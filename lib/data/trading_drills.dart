@@ -10,10 +10,14 @@ import 'models.dart';
 /// (liquidity above / bullish) and mirrored half the time, so both sides get
 /// practised with the same code.
 
-enum DrillKind { structure, orderBlock, fvg, premium, spot, sweep, target, stop }
+enum DrillKind { srLiq, breakout, reversal, structure, orderBlock, fvg, premium, spot, sweep, target, stop }
 
 /// Drills for one lesson topic (shown as "Practice this" after the lesson).
 const lessonDrills = <String, List<DrillKind>>{
+  'pa-sr': [DrillKind.srLiq, DrillKind.breakout],
+  'pa-sr-liq': [DrillKind.srLiq],
+  'pa-breakout': [DrillKind.breakout],
+  'pa-reversal': [DrillKind.reversal],
   'structure': [DrillKind.structure],
   'liquidity': [DrillKind.spot, DrillKind.sweep],
   'orderblock': [DrillKind.orderBlock],
@@ -33,6 +37,7 @@ const lessonDrills = <String, List<DrillKind>>{
 
 /// Drill sets for a course's practice card.
 const courseDrills = <String, List<DrillKind>>{
+  'pa': [DrillKind.srLiq, DrillKind.breakout, DrillKind.reversal, DrillKind.sweep, DrillKind.structure],
   'smc': [DrillKind.structure, DrillKind.spot, DrillKind.sweep, DrillKind.orderBlock, DrillKind.fvg, DrillKind.premium],
   'smc-liq': [DrillKind.spot, DrillKind.sweep, DrillKind.target, DrillKind.stop],
   'smc-strat': DrillKind.values,
@@ -40,6 +45,9 @@ const courseDrills = <String, List<DrillKind>>{
 
 extension DrillKindInfo on DrillKind {
   String get label => switch (this) {
+    DrillKind.srLiq => 'S/R or liquidity',
+    DrillKind.breakout => 'Breakout checklist',
+    DrillKind.reversal => 'Reversal checklist',
     DrillKind.structure => 'BOS or CHoCH',
     DrillKind.orderBlock => 'Find the OB',
     DrillKind.fvg => 'Find the FVG',
@@ -50,6 +58,9 @@ extension DrillKindInfo on DrillKind {
     DrillKind.stop => 'Stop placement',
   };
   IconData get icon => switch (this) {
+    DrillKind.srLiq => Icons.horizontal_rule_rounded,
+    DrillKind.breakout => Icons.open_in_full_rounded,
+    DrillKind.reversal => Icons.u_turn_left_rounded,
     DrillKind.structure => Icons.stacked_line_chart_rounded,
     DrillKind.orderBlock => Icons.view_agenda_rounded,
     DrillKind.fvg => Icons.unfold_more_rounded,
@@ -144,6 +155,9 @@ class TradingDrills {
       DrillKind.orderBlock => _orderBlock(f, r),
       DrillKind.fvg => _fvg(f, r),
       DrillKind.premium => _premium(f, r),
+      DrillKind.srLiq => _srLiq(f, r),
+      DrillKind.breakout => _breakout(f, r),
+      DrillKind.reversal => _reversal(f, r),
     };
   }
 
@@ -162,6 +176,202 @@ class TradingDrills {
     return k;
   }
 
+
+  // ── S/R or liquidity: a fresh level with a strong reaction, or equal lows with weakening bounces.
+  static Drill _srLiq(_F f, math.Random r) {
+    final l = 50 + _j(r, -2, 2);
+    final strong = r.nextBool();
+    final cs = <Candle>[];
+    if (strong) {
+      cs.addAll(buildLegs(l + _j(r, 14, 18), [
+        [l, _n(r, 5, 6)],
+        [l + _j(r, 11, 14), _n(r, 4, 5)],
+        [l + _j(r, 4, 6), _n(r, 4, 5)],
+      ], amp: 1.0).candles);
+    } else {
+      cs.addAll(buildLegs(l + _j(r, 12, 15), [
+        [l, _n(r, 4, 5)],
+        [l + _j(r, 7, 8.5), 3],
+        [l + _j(r, -.2, .2), 3],
+        [l + _j(r, 4.5, 5.5), 2],
+        [l + _j(r, -.2, .2), 2],
+        [l + _j(r, 2.5, 3.2), 2],
+        [l + _j(r, 1.2, 1.6), 1],
+      ], amp: .8).candles);
+    }
+    final lvl = _lo(cs, 0, cs.length - 1);
+    final firstI = _argLo(cs, 0, 7);
+    final n0 = cs.length;
+    if (strong) {
+      cs.addAll(buildLegs(cs.last.c, [[lvl + 1.4, 2]], amp: .7).candles);
+      final o = cs.last.c;
+      cs.add(Candle(o, o + 2.6, lvl + .2, o + 2.3)); // rejection right on the level
+      cs.addAll(buildLegs(cs.last.c, [[lvl + _j(r, 11, 14), _n(r, 4, 5)]], amp: .9).candles);
+    } else {
+      final o = cs.last.c;
+      cs.add(Candle(o, o + .4, lvl - _j(r, 3, 4), lvl + .8)); // run through the stops
+      cs.addAll(buildLegs(lvl + .8, [[lvl + _j(r, 8, 11), _n(r, 4, 5)]], amp: .9).candles);
+    }
+    final end = cs.length + 1.0, x = n0 + (strong ? 2.0 : 0.0);
+    final side = f.w('support', 'resistance');
+    return Drill(
+      kind: DrillKind.srLiq,
+      prompt:
+          'Price is heading back to this level. Will it act as real $side, or is it liquidity that gets run through?',
+      chart: f.chart(cs, n0, [
+        f.hline(firstI.toDouble(), end, lvl, C.cyan, text: 'level', start: .1, end: .4),
+      ], [
+        strong
+            ? f.tag(x, lvl - 5, 'HELD', C.green, start: .4, end: .6)
+            : f.tag(x, lvl - 6, 'SWEPT', C.red, start: .3, end: .5),
+        if (strong) f.ring(x, lvl + .2, C.green, start: .3, end: .5) else f.ring(x, cs[n0].l, C.red, start: .2, end: .4),
+      ], checks: strong
+          ? const [CheckItem('Fresh: one touch', CheckState.pass), CheckItem('Fast, big reaction', CheckState.pass)]
+          : const [CheckItem('Many equal touches', CheckState.fail), CheckItem('Bounces getting weaker', CheckState.fail)]),
+      options: ['Real $side: likely to hold', 'Liquidity: likely to be run through'],
+      answer: strong ? 0 : 1,
+      why: strong
+          ? 'The level was touched once and price left fast and far. A fresh level with a strong reaction usually holds on the first retest.'
+          : 'Equal touches again and again, each bounce smaller: orders were used up and stops piled up beyond the level. Obvious levels like this get swept.',
+    );
+  }
+
+  // ── Breakout checklist: which checkpoint is missing?
+  static Drill _breakout(_F f, math.Random r) {
+    final b = buildLegs(50 + _j(r, -2, 2), [
+      [64 + _j(r, -.5, .5), _n(r, 4, 5)],
+      [56 + _j(r, -1, 1), 3],
+      [64 + _j(r, -.3, .3), 3],
+      [59 + _j(r, -1, 0), 3],
+      [62.6, 2],
+    ], amp: .9);
+    final cs = <Candle>[...b.candles];
+    final lvl = _hi(cs, 0, cs.length - 1);
+    final v = r.nextInt(4); // 0 wick only, 1 weak candle, 2 retest fails, 3 valid
+    final o0 = cs.last.c;
+    cs.add(Candle(o0, lvl - .5, o0 - .3, lvl - .9)); // creep up to the level
+    final bI = cs.length;
+    final o = cs.last.c;
+    int n0;
+    switch (v) {
+      case 0:
+        final c = lvl - _j(r, .8, 1.6);
+        cs.add(Candle(o, lvl + _j(r, 2.5, 4), math.min(o, c) - .4, c));
+        n0 = cs.length;
+        cs.addAll(buildLegs(cs.last.c, [[lvl - _j(r, 9, 12), _n(r, 5, 6)]], amp: .9).candles);
+      case 1:
+        cs.add(Candle(o, lvl + .7, o - .2, lvl + .3)); // closes just above, small body
+        n0 = cs.length;
+        cs.addAll(buildLegs(cs.last.c, [[lvl - _j(r, 9, 12), _n(r, 5, 6)]], amp: .9).candles);
+      case 2:
+        final c = lvl + _j(r, 3, 4);
+        cs.add(Candle(o, c + .4, o - .3, c));
+        cs.add(Candle(c, c + .3, lvl - 2.2, lvl - 1.8)); // retest closes back inside
+        n0 = cs.length;
+        cs.addAll(buildLegs(cs.last.c, [[lvl - _j(r, 8, 11), _n(r, 4, 6)]], amp: .9).candles);
+      default:
+        final c = lvl + _j(r, 3, 4);
+        cs.add(Candle(o, c + .4, o - .3, c));
+        cs.add(Candle(c, c + .3, lvl + .5, lvl + 1.1)); // retest holds above
+        n0 = cs.length;
+        cs.addAll(buildLegs(cs.last.c, [[lvl + _j(r, 9, 12), _n(r, 4, 6)]], amp: .9).candles);
+    }
+    final end = cs.length + 1.0, bx = bI.toDouble();
+    final up = f.w('above', 'below');
+    const miss = [
+      'The body closed back inside: only the wick broke the level. That is a sweep, not a breakout.',
+      'The candle barely closed beyond the level with a small body. No momentum, no conviction: it fell back.',
+      'The breakout candle was strong, but the retest closed back inside the level. A real breakout holds its retest.',
+      'Body close beyond, strong candle, and the retest held. Every checkpoint passed: a real breakout.',
+    ];
+    return Drill(
+      kind: DrillKind.breakout,
+      prompt:
+          'Price pushed $up ${f.w('resistance', 'support')}. Check it against the breakout checklist. What is missing?',
+      chart: f.chart(cs, n0, [
+        f.hline(0, end, lvl, C.amber, text: f.w('resistance', 'support'), start: .1, end: .4),
+        Ann.candleHL(bx, C.cyan, start: .7, end: .9),
+      ], [
+        v == 3
+            ? f.tag(bx + 1, lvl + 9, 'REAL BREAKOUT', C.green, start: .2, end: .4)
+            : f.tag(bx + 1, lvl + 7, 'FAKEOUT', C.red, start: .2, end: .4),
+      ]),
+      options: [
+        'A body close beyond the level',
+        'Momentum: a strong candle',
+        'A retest that holds',
+        'Nothing: it is a valid breakout',
+      ],
+      answer: v,
+      why: miss[v],
+    );
+  }
+
+  // ── Reversal checklist: rejection and CHoCH at a key level.
+  static Drill _reversal(_F f, math.Random r) {
+    final b = buildLegs(40 + _j(r, -2, 2), [
+      [54 + _j(r, -1, 1), 4],
+      [48 + _j(r, -1, 1), 3],
+      [60 + _j(r, -.5, .5), _n(r, 3, 4)],
+      [54 + _j(r, -.5, .5), 3],
+      [58.6, 2],
+    ], amp: .9);
+    final cs = <Candle>[...b.candles];
+    final ph = _hi(cs, 0, cs.length - 1);
+    final hlI = _argLo(cs, b.ends[2], cs.length - 1);
+    final hl = cs[hlI].l;
+    final zt = ph + 5, zb = ph + .4;
+    final v = r.nextInt(3); // 0 no rejection, 1 no CHoCH, 2 valid
+    final o = cs.last.c;
+    if (v == 0) {
+      cs.add(Candle(o, zt + 1.4, o - .3, zt + 1)); // closes through the zone
+      final n0 = cs.length;
+      cs.addAll(buildLegs(cs.last.c, [[zt - .5, 2], [zt + _j(r, 7, 10), _n(r, 4, 5)]], amp: .8).candles);
+      return _rev(f, cs, n0, v, zt, zb, hl, hlI);
+    }
+    cs.add(Candle(o, ph + _j(r, 2.5, 3.8), o - 1, o - .8)); // rejection wick into the zone
+    if (v == 1) {
+      cs.addAll(buildLegs(cs.last.c, [[hl + _j(r, 1.5, 2.5), 2], [ph - 1, 2]], amp: .7).candles);
+      final n0 = cs.length;
+      cs.addAll(buildLegs(cs.last.c, [[zt + _j(r, 6, 9), _n(r, 5, 6)]], amp: .8).candles);
+      return _rev(f, cs, n0, v, zt, zb, hl, hlI);
+    }
+    cs.addAll(buildLegs(cs.last.c, [[ph - 2.5, 2]], amp: .7).candles);
+    cs.add(Candle(cs.last.c, cs.last.c + .3, hl - 2.8, hl - 2.4)); // CHoCH
+    final n0 = cs.length;
+    cs.addAll(buildLegs(cs.last.c, [[hl - .4, 2], [hl - _j(r, 9, 12), _n(r, 4, 5)]], amp: .8).candles);
+    return _rev(f, cs, n0, v, zt, zb, hl, hlI);
+  }
+
+  static Drill _rev(_F f, List<Candle> cs, int n0, int v, double zt, double zb, double hl, int hlI) {
+    final end = cs.length + 1.0;
+    final tops = f.w('top', 'bottom');
+    const why = [
+      'There was no rejection: the candle closed straight through the zone. Strong closes through a level are breakouts, not reversals.',
+      'The rejection wick was there, but price never closed beyond the last swing. No CHoCH, so it was only a pullback and the trend continued.',
+      'Key level, rejection wick, then a close beyond the last swing (CHoCH). All checkpoints passed: the reversal was real.',
+    ];
+    return Drill(
+      kind: DrillKind.reversal,
+      prompt:
+          'The trend ran into a higher-timeframe zone. Is this a confirmed $tops, or is a reversal checkpoint missing?',
+      chart: f.chart(cs, n0, [
+        f.zone(2, end, zt, zb, C.red, text: 'HTF ZONE', start: .1, end: .4),
+        f.hline(hlI.toDouble(), end, hl, C.amber, text: f.w('last higher low', 'last lower high'), start: .2, end: .5),
+      ], [
+        v == 2
+            ? f.tag(n0 - 1.0, hl - 7, 'REVERSAL', C.red, start: .2, end: .4)
+            : f.tag(n0 - 1.0, zt + 4, 'NO REVERSAL', C.green, start: .2, end: .4),
+      ]),
+      options: const [
+        'A rejection candle at the level',
+        'A structure break (CHoCH)',
+        'Nothing: the reversal is confirmed',
+      ],
+      answer: v,
+      why: why[v],
+    );
+  }
 
   // ── BOS or CHoCH: an uptrend (mirrored: downtrend), then a close beyond a level.
   static Drill _structure(_F f, math.Random r) {

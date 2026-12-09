@@ -7,7 +7,7 @@ Teacher-paced animated lessons (cover -> step -> Next, no autoplay), with pre-re
 
 ## Layout
 - `lib/data/models.dart` Lesson, LessonStep, Ann (chart annotations), Scene/SNode/SEdge (diagrams), Phrase, Convo (dialogues)
-- `lib/data/lessons_a/b/c.dart` SMC chart lessons; `lessons_liq.dart` Liquidity course (`liq-*`, teaching text in `assets/teaching/liquidity.json`); `trading_drills.dart` generates random practice charts for `screens/drill_screen.dart` (shown on courses with `drills: true`; mirrored highs/lows, tested in `test/trading_drills_test.dart`); `catalog.dart` course list; `tech_lessons.dart` loads `assets/lessons/*.json`
+- `lib/data/lessons_a/b/c.dart` SMC chart lessons; `lessons_pa.dart` Price Action course (`pa-*`, `assets/teaching/price_action.json`); `lessons_liq.dart` Liquidity course (`liq-*`, teaching text in `assets/teaching/liquidity.json`); `trading_drills.dart` generates random practice charts for `screens/drill_screen.dart` (shown on courses with `drills: true`; mirrored highs/lows, tested in `test/trading_drills_test.dart`); `catalog.dart` course list; `tech_lessons.dart` loads `assets/lessons/*.json`
 - `lib/data/sections.dart` home layout: LANGUAGES (language -> tracks), STUDY (subject -> grade -> chapter; a chapter is a catalog course), DEVELOPMENT, TRADING. New courses must be placed here or they land in MORE.
 - `assets/teaching/*.json` extra text for SMC lessons; `assets/lessons/*.json` all other lessons (content + teaching text + quiz)
 - `lib/screens/lesson_screen.dart` the player (voice sequencing, Next, speed, keyboard)
@@ -26,4 +26,5 @@ All clips: MP3 in `assets/voice/`, 24 kHz mono 48k CBR with no tags, no Xing hea
 - Progress and Daily Review (`lib/core/review.dart`, Leitner boxes 1/3/7/14/30/60 days) are saved with shared_preferences. Review pulls items from finished language lessons.
 - Not yet compiled by the author on every change; run `flutter analyze` first. `flutter test` also needs the short path (see Android build below).
 - Arabic/Persian/Urdu content needs a native-speaker review before release.
+- Release signing: `android/key.properties` (git-ignored) points at the keystore in `C:\Users\Pakistan Zindabad\keys\`; without it release builds use the debug key. Gradle needs `JAVA_HOME=C:\Program Files\Android\Android Studio\jbr`. Lessons map to drills in `lessonDrills` / `courseDrills` (`trading_drills.dart`).
 - Android build: the space in the user folder breaks the objective_c hook. Build with `C:\Users\PAKIST~1\Development\flutter\bin\flutter.bat build apk --release`.

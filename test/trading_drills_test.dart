@@ -138,4 +138,66 @@ void main() {
       expect(d.answer, (p - eq).sign == startSide ? 0 : 1);
     }
   });
+
+  test('price action lessons are in the catalog', () {
+    final pa = catalog.firstWhere((c) => c.id == 'pa');
+    expect(pa.lessons.map((l) => l.id), ['pa-sr', 'pa-sr-liq', 'pa-breakout', 'pa-reversal']);
+  });
+
+  test('S/R or liquidity drills: support holds, liquidity is run through', () {
+    for (var i = 0; i < 300; i++) {
+      final d = TradingDrills.make(DrillKind.srLiq, r);
+      validCandles(d.chart);
+      final lvl = d.chart.steps[0].overlays.first.y1;
+      final q = d.chart.candles.take(d.chart.steps[0].visible).toList();
+      final after = d.chart.candles.skip(d.chart.steps[0].visible).toList();
+      // which side of the level price lives on
+      final side = (q.last.c - lvl).sign;
+      final pierced = after.any((c) => side > 0 ? c.l < lvl - 2 : c.h > lvl + 2);
+      final nearMiss = after.every((c) => side > 0 ? c.l > lvl - .3 : c.h < lvl + .3);
+      expect(d.answer == 1 ? pierced : nearMiss, isTrue, reason: 'drill $i');
+    }
+  });
+
+  test('breakout drills: the missing checkpoint is the one that failed', () {
+    for (var i = 0; i < 300; i++) {
+      final d = TradingDrills.make(DrillKind.breakout, r);
+      validCandles(d.chart);
+      final lvl = d.chart.steps[0].overlays.first.y1;
+      final bI = d.chart.steps[0].overlays[1].x1.toInt();
+      final q = d.chart.candles;
+      final side = (q[0].c - lvl).sign; // the range side
+      bool beyond(double p) => (p - lvl).sign != side;
+      final b = q[bI];
+      final n0 = d.chart.steps[0].visible;
+      final info = 'drill $i ans ${d.answer} lvl $lvl side $side o ${b.o} c ${b.c} last ${q[n0 - 1].c}';
+      switch (d.answer) {
+        case 0:
+          expect(beyond(b.c), isFalse, reason: info);
+        case 1:
+          expect(beyond(b.c) && (b.c - b.o).abs() < 1.5 && (b.c - lvl).abs() < .5, isTrue, reason: info);
+        case 2:
+          expect(beyond(b.c) && !beyond(q[n0 - 1].c), isTrue, reason: info);
+        default:
+          expect(beyond(b.c) && beyond(q[n0 - 1].c) && (b.c - lvl).abs() > 2.5, isTrue, reason: info);
+      }
+    }
+  });
+
+  test('reversal drills: rejection and CHoCH decide the answer', () {
+    for (var i = 0; i < 300; i++) {
+      final d = TradingDrills.make(DrillKind.reversal, r);
+      validCandles(d.chart);
+      final q0 = d.chart.steps[0].overlays;
+      final zone = q0[0], hl = q0[1].y1;
+      final cs = d.chart.candles, n0 = d.chart.steps[0].visible;
+      final up = zone.y2 > hl; // zone above the swing = uptrend frame
+      final far = up ? zone.y1 : zone.y2; // far edge of the zone
+      final hlI = q0[1].x1.toInt();
+      final recent = cs.sublist(hlI + 1, n0);
+      final closedThrough = recent.any((c) => up ? c.c > far : c.c < far);
+      final choch = recent.any((c) => up ? c.c < hl : c.c > hl);
+      expect(d.answer, closedThrough ? 0 : (choch ? 2 : 1), reason: 'drill $i');
+    }
+  });
 }

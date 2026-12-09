@@ -5,10 +5,27 @@ import 'lessons_a.dart';
 import 'lessons_b.dart';
 import 'lessons_c.dart';
 import 'lessons_liq.dart';
+import 'lessons_pa.dart';
 import 'models.dart';
 import 'tech_lessons.dart';
 
 late final List<Course> catalog = [
+  Course(
+    id: 'pa',
+    title: 'Trading: Price Action',
+    tagline:
+        'Support and resistance zones, when a level is S/R and when it is liquidity, and the checklists for breakouts and reversals. With practice drills.',
+    level: 'Beginner',
+    icon: Icons.show_chart_rounded,
+    accent: C.teal,
+    lessons: [
+      paSupportResistance(),
+      paSrOrLiquidity(),
+      paBreakout(),
+      paReversal(),
+    ],
+    drills: true,
+  ),
   Course(
     id: 'smc',
     title: 'Trading: Smart Money Concepts',
