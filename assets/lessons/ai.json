@@ -1,0 +1,642 @@
+{
+ "lessons": [
+  {
+   "id": "ai-loop",
+   "title": "The Agent Loop",
+   "emoji": "01",
+   "accent": "red",
+   "hook": "Think, act, observe, repeat: the loop that turns a model into an agent.",
+   "intro": "Welcome. A chatbot answers once. An agent keeps working until the job is done. The difference is a simple loop, and in this lesson you will see exactly how it runs.",
+   "keyPoints": [
+    "The model decides; tools do.",
+    "Every result is fed back to the model.",
+    "The loop ends when the model decides the goal is met."
+   ],
+   "quiz": {
+    "q": "What makes an agent different from a single chatbot answer?",
+    "options": [
+     "It loops: act, observe, then decide again",
+     "It uses a bigger model",
+     "It never uses tools",
+     "It answers faster"
+    ],
+    "answer": 0,
+    "why": "An agent repeats the cycle of choosing an action, seeing the result, and deciding what to do next."
+   },
+   "scene": {
+    "title": "AGENT LOOP",
+    "nodes": [
+     {
+      "id": "user",
+      "label": "You",
+      "x": 0.1,
+      "y": 0.5,
+      "w": 0.14,
+      "sub": "the goal"
+     },
+     {
+      "id": "model",
+      "label": "Model",
+      "x": 0.45,
+      "y": 0.5,
+      "w": 0.18,
+      "sub": "decides",
+      "color": "red"
+     },
+     {
+      "id": "tool",
+      "label": "Tool",
+      "x": 0.88,
+      "y": 0.5,
+      "w": 0.16,
+      "sub": "does things",
+      "color": "cyan"
+     }
+    ],
+    "edges": [
+     {
+      "from": "user",
+      "to": "model",
+      "label": "fix the failing test"
+     },
+     {
+      "from": "model",
+      "to": "user",
+      "label": "done: tests pass"
+     },
+     {
+      "from": "model",
+      "to": "tool",
+      "label": "run_tests()"
+     },
+     {
+      "from": "tool",
+      "to": "model",
+      "label": "2 tests failed"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "You give a goal",
+     "sub": "Not a question",
+     "caption": "You state an outcome you want, such as: make the failing test pass.",
+     "show": [
+      "user",
+      "model",
+      "user>model"
+     ],
+     "flow": [
+      "user>model"
+     ],
+     "hot": [
+      "user"
+     ],
+     "say": "It starts with a goal. Not a question to answer, but an outcome you want, for example: fix the failing test. You hand this to the model. From here, the model is in charge of deciding what to do, one step at a time.",
+     "points": [
+      "Agents work towards outcomes, not single replies.",
+      "A clear goal is the best prompt."
+     ],
+     "mistake": "Giving a vague goal like make it better. The agent cannot tell when it is done."
+    },
+    {
+     "title": "The model decides",
+     "sub": "Think",
+     "caption": "The model reads the goal and picks the next action. It cannot act on its own.",
+     "hot": [
+      "model"
+     ],
+     "say": "The model reads the goal and decides on the next action. Maybe it needs to run the tests first, to see what is failing. Importantly, the model itself can only produce text. It cannot run anything. It can only ask for an action to be run.",
+     "points": [
+      "The model chooses; it does not execute.",
+      "Its choice is written as a structured tool call."
+     ],
+     "mistake": "Imagining the model runs code itself. Something else must do the running."
+    },
+    {
+     "title": "Call a tool",
+     "sub": "Act",
+     "caption": "The model asks for run_tests(). The tool runs it for real.",
+     "show": [
+      "tool",
+      "model>tool"
+     ],
+     "flow": [
+      "model>tool"
+     ],
+     "hot": [
+      "tool"
+     ],
+     "say": "The model asks for a tool: run tests. The surrounding program sees that request and runs the real command on the model's behalf. This is the moment the agent touches the real world, whether that is files, a shell, or a web search.",
+     "points": [
+      "Tools are ordinary functions the model can request.",
+      "Examples: read a file, run a command, search the web."
+     ],
+     "mistake": "Giving an agent more tools than the job needs."
+    },
+    {
+     "title": "Observe the result",
+     "sub": "Observe",
+     "caption": "The result goes back to the model: 2 tests failed. Now it knows more.",
+     "show": [
+      "tool>model"
+     ],
+     "flow": [
+      "tool>model"
+     ],
+     "hot": [
+      "model"
+     ],
+     "say": "The tool returns a result, two tests failed, and that result is sent straight back to the model. This is the key. The model now sees what really happened, not what it imagined would happen, and it can decide what to do next based on facts.",
+     "points": [
+      "Results are appended to the conversation.",
+      "Grounding in real output reduces guessing."
+     ],
+     "mistake": "Hiding errors from the model. It needs to see failures to fix them."
+    },
+    {
+     "title": "Repeat",
+     "sub": "Loop",
+     "caption": "It fixes the code, runs the tests again, and keeps going until they pass.",
+     "vals": {
+      "model>tool": "edit_file()",
+      "tool>model": "file saved"
+     },
+     "flow": [
+      "model>tool",
+      "tool>model"
+     ],
+     "hot": [
+      "model"
+     ],
+     "say": "Now the loop repeats. The model decides to edit a file, the tool does it, the result comes back, then the model runs the tests again. Round after round, each step based on what the last one showed. This cycle of think, act and observe is the heart of every agent.",
+     "points": [
+      "Think, act, observe, repeat.",
+      "Set a step limit so a loop can never run forever."
+     ],
+     "mistake": "No stopping rule. Always cap the number of rounds."
+    },
+    {
+     "title": "Finish",
+     "sub": "Answer",
+     "caption": "When the tests pass, the model stops calling tools and reports back.",
+     "show": [
+      "model>user"
+     ],
+     "flow": [
+      "model>user"
+     ],
+     "tints": {
+      "user": "green"
+     },
+     "vals": {
+      "model>tool": "run_tests()",
+      "tool>model": "all pass"
+     },
+     "say": "Finally the tests pass. The model sees this, decides the goal is met, and stops calling tools. Instead it sends you a final answer. The loop ends not because of a timer, but because the model judged the job done. That is an agent.",
+     "points": [
+      "The model itself decides when to stop.",
+      "Always check the final result yourself."
+     ],
+     "mistake": "Trusting a success message without looking at what changed."
+    }
+   ]
+  },
+  {
+   "id": "ai-harness",
+   "title": "The Harness",
+   "emoji": "02",
+   "accent": "red",
+   "hook": "The program around the model: tools, context and rules.",
+   "intro": "Welcome. A model on its own can only read and write text. Everything else, the tools, the memory, the safety rules, comes from the program wrapped around it, called the harness. This lesson shows what the harness adds, piece by piece.",
+   "keyPoints": [
+    "The model only turns text into text.",
+    "The harness runs the loop and the tools.",
+    "It also manages context and enforces permissions."
+   ],
+   "quiz": {
+    "q": "Who actually runs a tool when the model asks for it?",
+    "options": [
+     "The harness",
+     "The model itself",
+     "The user's browser",
+     "The operating system on its own"
+    ],
+    "answer": 0,
+    "why": "The model only emits a request. The harness executes it and returns the result."
+   },
+   "scene": {
+    "title": "MODEL + HARNESS",
+    "nodes": [
+     {
+      "id": "model",
+      "label": "Model",
+      "x": 0.5,
+      "y": 0.1,
+      "w": 0.2,
+      "sub": "text in, text out",
+      "color": "red"
+     },
+     {
+      "id": "harness",
+      "label": "Harness",
+      "x": 0.5,
+      "y": 0.46,
+      "w": 0.32,
+      "sub": "loop + glue",
+      "color": "cyan"
+     },
+     {
+      "id": "files",
+      "label": "Files",
+      "x": 0.16,
+      "y": 0.86,
+      "w": 0.16,
+      "color": "green"
+     },
+     {
+      "id": "shell",
+      "label": "Shell",
+      "x": 0.5,
+      "y": 0.86,
+      "w": 0.16,
+      "color": "green"
+     },
+     {
+      "id": "web",
+      "label": "Web",
+      "x": 0.84,
+      "y": 0.86,
+      "w": 0.16,
+      "color": "green"
+     },
+     {
+      "id": "ctx",
+      "label": "Context",
+      "x": 0.12,
+      "y": 0.46,
+      "w": 0.16,
+      "sub": "what it sees",
+      "color": "amber"
+     },
+     {
+      "id": "perms",
+      "label": "Rules",
+      "x": 0.88,
+      "y": 0.46,
+      "w": 0.16,
+      "sub": "what is allowed",
+      "color": "violet"
+     }
+    ],
+    "edges": [
+     {
+      "from": "harness",
+      "to": "model",
+      "label": "prompt"
+     },
+     {
+      "from": "model",
+      "to": "harness",
+      "label": "reply"
+     },
+     {
+      "from": "harness",
+      "to": "files"
+     },
+     {
+      "from": "harness",
+      "to": "shell"
+     },
+     {
+      "from": "harness",
+      "to": "web"
+     },
+     {
+      "from": "ctx",
+      "to": "harness"
+     },
+     {
+      "from": "perms",
+      "to": "harness"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "A model alone",
+     "sub": "Text in, text out",
+     "caption": "On its own a model can only read text and write text. It cannot do anything.",
+     "show": [
+      "model"
+     ],
+     "hot": [
+      "model"
+     ],
+     "say": "On its own, a language model is a very capable text machine. Text goes in, text comes out. It cannot open a file, run a command or remember yesterday. Everything beyond writing text has to be built around it.",
+     "points": [
+      "No tools, no memory, no actions by itself.",
+      "Quality of output depends heavily on what you put in."
+     ],
+     "mistake": "Crediting the model for things the surrounding software does."
+    },
+    {
+     "title": "Add the harness",
+     "sub": "The loop",
+     "caption": "The harness sends the prompt, reads the reply, and runs the agent loop.",
+     "show": [
+      "harness",
+      "harness>model",
+      "model>harness"
+     ],
+     "hot": [
+      "harness"
+     ],
+     "flow": [
+      "harness>model",
+      "model>harness"
+     ],
+     "say": "The harness is the program around the model. It builds the prompt, sends it, reads the reply, and decides what to do with it. It is also what runs the agent loop we saw earlier. If the reply is a tool request, the harness handles it.",
+     "points": [
+      "The harness owns the loop.",
+      "The same model in a different harness behaves very differently."
+     ],
+     "mistake": "Comparing models without noticing the harness differs."
+    },
+    {
+     "title": "Give it tools",
+     "sub": "Hands for the model",
+     "caption": "The harness connects tools: files, a shell, the web. The model asks, the harness runs.",
+     "show": [
+      "files",
+      "shell",
+      "web",
+      "harness>files",
+      "harness>shell",
+      "harness>web"
+     ],
+     "flow": [
+      "harness>shell"
+     ],
+     "hot": [
+      "shell"
+     ],
+     "say": "Next, tools. The harness connects things the model can ask for: read and write files, run shell commands, search the web. The model never touches them directly. It sends a request, the harness runs the tool, and returns the result.",
+     "points": [
+      "Each tool has a name, inputs and a description.",
+      "Good tool descriptions make the model use them well."
+     ],
+     "mistake": "Writing vague tool descriptions. The model picks tools from them."
+    },
+    {
+     "title": "Manage context",
+     "sub": "What the model sees",
+     "caption": "The harness decides what goes into the prompt: instructions, files, history.",
+     "show": [
+      "ctx",
+      "ctx>harness"
+     ],
+     "flow": [
+      "ctx>harness"
+     ],
+     "hot": [
+      "ctx"
+     ],
+     "say": "The model only knows what is in its prompt, so the harness curates it. It includes the instructions, relevant files, and the history of what has happened so far. Choosing what to include, and what to leave out, matters as much as the model's power.",
+     "points": [
+      "Context is the model's entire working memory.",
+      "More is not better; relevant is better."
+     ],
+     "mistake": "Stuffing everything in. Noise hides what matters."
+    },
+    {
+     "title": "Set the rules",
+     "sub": "Permissions",
+     "caption": "The harness decides what is allowed, and can ask you before risky actions.",
+     "show": [
+      "perms",
+      "perms>harness"
+     ],
+     "flow": [
+      "perms>harness"
+     ],
+     "hot": [
+      "perms"
+     ],
+     "tints": {
+      "perms": "green"
+     },
+     "say": "Last, rules. The harness decides which actions are allowed. Reading a file might be fine automatically, while deleting files or running unknown commands asks you first. These permissions are what make it safe to hand real work to an agent.",
+     "points": [
+      "Allow safe actions, ask before risky ones.",
+      "Rules live in the harness, not in the prompt."
+     ],
+     "mistake": "Relying on the prompt alone for safety. A rule enforced in code cannot be talked around."
+    }
+   ]
+  },
+  {
+   "id": "ai-context",
+   "title": "Context and Memory",
+   "emoji": "03",
+   "accent": "red",
+   "hook": "The model has a limited window. See how agents cope with long jobs.",
+   "intro": "Welcome. A model can only look at a limited amount of text at once, called its context window. Long tasks can fill it up. This lesson shows how agents manage that limit with summaries and memory files.",
+   "keyPoints": [
+    "The context window is the model's only working memory.",
+    "Compaction summarises old work to free space.",
+    "A memory file keeps facts across sessions."
+   ],
+   "quiz": {
+    "q": "What does compaction do when the context window is nearly full?",
+    "options": [
+     "Replaces old details with a short summary",
+     "Deletes the whole conversation",
+     "Makes the window bigger",
+     "Switches to a new model"
+    ],
+    "answer": 0,
+    "why": "Compaction condenses earlier work into a summary so the agent can keep going in the freed space."
+   },
+   "scene": {
+    "title": "CONTEXT WINDOW",
+    "nodes": [
+     {
+      "id": "wtitle",
+      "label": "CONTEXT WINDOW",
+      "x": 0.42,
+      "y": 0.08,
+      "w": 0.46,
+      "shape": "round",
+      "color": "dim"
+     },
+     {
+      "id": "win",
+      "label": "",
+      "x": 0.42,
+      "y": 0.5,
+      "w": 0.6,
+      "h": 0.66,
+      "color": "dim"
+     },
+     {
+      "id": "i1",
+      "label": "System prompt",
+      "x": 0.42,
+      "y": 0.28,
+      "w": 0.5,
+      "h": 0.11,
+      "color": "cyan"
+     },
+     {
+      "id": "i2",
+      "label": "Your request",
+      "x": 0.42,
+      "y": 0.42,
+      "w": 0.5,
+      "h": 0.11,
+      "color": "cyan"
+     },
+     {
+      "id": "i3",
+      "label": "Tool results",
+      "x": 0.42,
+      "y": 0.56,
+      "w": 0.5,
+      "h": 0.11,
+      "color": "amber"
+     },
+     {
+      "id": "i4",
+      "label": "More tool results",
+      "x": 0.42,
+      "y": 0.7,
+      "w": 0.5,
+      "h": 0.11,
+      "color": "amber"
+     },
+     {
+      "id": "sum",
+      "label": "Summary of work so far",
+      "x": 0.42,
+      "y": 0.56,
+      "w": 0.5,
+      "h": 0.11,
+      "color": "green"
+     },
+     {
+      "id": "mem",
+      "label": "Memory file",
+      "x": 0.88,
+      "y": 0.5,
+      "w": 0.17,
+      "sub": "notes.md",
+      "color": "violet"
+     }
+    ],
+    "edges": [
+     {
+      "from": "win",
+      "to": "mem",
+      "label": "save notes"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "The window",
+     "sub": "Limited working memory",
+     "caption": "The model only sees what is inside its window: instructions and the conversation.",
+     "show": [
+      "wtitle",
+      "win",
+      "i1",
+      "i2"
+     ],
+     "hot": [
+      "win"
+     ],
+     "say": "The model does not remember anything between calls. It only sees what is inside its context window: the system instructions, your request, and everything that has happened so far. That window has a fixed size, measured in tokens.",
+     "points": [
+      "Anything outside the window does not exist for the model.",
+      "Size is measured in tokens, roughly word pieces."
+     ],
+     "mistake": "Assuming the model remembers earlier chats. It only knows what is in the window."
+    },
+    {
+     "title": "It fills up",
+     "sub": "Long jobs grow",
+     "caption": "Every tool result adds text. After many steps the window is nearly full.",
+     "show": [
+      "i3",
+      "i4"
+     ],
+     "vals": {
+      "wtitle": "CONTEXT WINDOW  (nearly full)"
+     },
+     "tints": {
+      "wtitle": "amber",
+      "i4": "red"
+     },
+     "hot": [
+      "i4"
+     ],
+     "say": "Every action adds to the window: every file it read and every command output. After many steps the window is nearly full. If nothing is done, the agent either stops or starts to lose the beginning of the job.",
+     "points": [
+      "Big tool outputs fill the window quickly.",
+      "A full window means worse answers, then errors."
+     ],
+     "mistake": "Letting tools dump huge outputs into the window."
+    },
+    {
+     "title": "Compaction",
+     "sub": "Summarise the past",
+     "caption": "Old details are replaced by a short summary, freeing space to continue.",
+     "gone": [
+      "i3",
+      "i4"
+     ],
+     "show": [
+      "sum"
+     ],
+     "vals": {
+      "wtitle": "CONTEXT WINDOW  (room again)"
+     },
+     "tints": {
+      "wtitle": "green"
+     },
+     "hot": [
+      "sum"
+     ],
+     "say": "The fix is compaction. The harness asks the model to summarise the work so far: what was done, what was learned, what is left. The long details are dropped and the short summary takes their place. Space is free again, and the agent can keep going.",
+     "points": [
+      "Keep decisions and facts; drop raw output.",
+      "Summaries lose detail, so keep the important parts."
+     ],
+     "mistake": "Summarising too early and losing details you still need."
+    },
+    {
+     "title": "Memory files",
+     "sub": "Remember across sessions",
+     "caption": "Important facts are saved to a file, and loaded again in a future session.",
+     "show": [
+      "mem",
+      "win>mem"
+     ],
+     "flow": [
+      "win>mem"
+     ],
+     "hot": [
+      "mem"
+     ],
+     "say": "A summary only lives inside one session. For facts that should last, the agent writes them to a memory file, for example your project's conventions. The next session loads that file into the window at the start, so the agent begins already knowing what matters.",
+     "points": [
+      "Memory is just a file the harness loads.",
+      "Keep it short and specific, or it wastes the window."
+     ],
+     "mistake": "Saving everything. A bloated memory file crowds out the real task."
+    }
+   ]
+  }
+ ]
+}

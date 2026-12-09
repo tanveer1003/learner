@@ -1,0 +1,206 @@
+{
+ "which-ob": {
+  "intro": "Order blocks are only useful if you pick the right one. In this lesson, three blocks sit on the same chart. You will learn three tests that tell you which block price is really respecting, and which ones to ignore. Watch the checklist under the chart, it keeps score for you.",
+  "steps": [
+   {
+    "say": "Charts often show several order blocks, and beginners ask which one to trade. The answer is the one that price respects. First, mark every candidate. Here are three: block one at the bottom, block two in the middle, and block three higher up. We will test each one with three simple rules.",
+    "points": [
+     "List every candidate before judging any.",
+     "Then eliminate with rules, not feelings."
+    ],
+    "mistake": "Falling in love with the first block you drew."
+   },
+   {
+    "say": "Test one: displacement. A real order block is followed by a strong move that breaks structure. Block one was followed by a break of structure. Block two was too. Block three only produced a weak bounce that failed to break the previous high. It fails the first test, and you can see it fade.",
+    "points": [
+     "A valid OB is followed by an impulse and a break of structure.",
+     "A weak bounce means a weak block."
+    ],
+    "mistake": "Judging a block by its color alone and ignoring what happened after it."
+   },
+   {
+    "say": "Test two: location. Draw the fifty percent line of the range. For buys, we want blocks in discount. Blocks one and two sit below the line. Block three is above it, in premium, so it earns a second strike against it.",
+    "points": [
+     "Buy from discount, sell from premium.",
+     "A deep discount block can be good but may be far from price."
+    ],
+    "mistake": "Buying a block in premium just because it is the closest to price."
+   },
+   {
+    "say": "Test three: what price does when it arrives. Price sells off, and a candle body closes below block three. A close through the body breaks a block. It is now invalid, and we ignore it. This is how you eliminate a block with evidence instead of opinion.",
+    "points": [
+     "A wick through the zone may still be a respect.",
+     "A body close through the zone means it is broken."
+    ],
+    "mistake": "Hoping a broken block will work again."
+   },
+   {
+    "say": "Now price drops into block two. See the wick pushing inside the zone, but the candle closes back above the low of the block. It holds. This is what respecting looks like: price touches the zone and refuses to close through it. Block two is the one that price respects, so block two is our trade.",
+    "points": [
+     "Respected means a wick in and the body closing back out.",
+     "Look for a confirmation candle on a lower timeframe."
+    ],
+    "mistake": "Entering before price reaches the block and shows a reaction."
+   },
+   {
+    "say": "Price rallies from block two and breaks the previous high. We never needed block one, and block three would have stopped us out. Always trade the block that price respects, not the one that looks best on the chart.",
+    "points": [
+     "Fewer, better trades beat many guesses.",
+     "Block one stays on the chart for later, not for now."
+    ],
+    "mistake": "Trading all three blocks at once to be safe."
+   }
+  ]
+ },
+ "strat-sweep": {
+  "intro": "This lesson is a complete reversal strategy, from the first clue to the final trade plan. It combines everything so far: liquidity, a sweep, a change of character, and an order block with a fair value gap. A checklist under the chart will turn green as each step is confirmed.",
+  "steps": [
+   {
+    "say": "This is a full reversal setup. We start with liquidity. Price has made equal highs in the upper part of the range. Buyers have stops and breakout orders sitting just above them. Keep an eye on the checklist under the chart. We will tick it off one step at a time.",
+    "points": [
+     "Step 1: find obvious liquidity.",
+     "Prefer highs formed in premium."
+    ],
+    "mistake": "Jumping to the trade before the setup is complete."
+   },
+   {
+    "say": "Step two, the sweep. Price spikes above the equal highs, and the candle closes back below them. The stops are triggered and the breakout buyers are trapped. The sweep is the trigger for our idea. It is not our entry.",
+    "points": [
+     "A close back inside the range means rejection.",
+     "Mark the sweep high. It becomes your stop."
+    ],
+    "mistake": "Selling the very top of the spike."
+   },
+   {
+    "say": "Step three, confirmation. A strong sell candle closes below the last higher low, shown by the red dashed line. That is a change of character. Without it, never sell a sweep, because price can keep going higher. With it, the structure has flipped in our favor.",
+    "points": [
+     "No CHoCH, no trade.",
+     "Strong displacement candles make it more reliable."
+    ],
+    "mistake": "Skipping the confirmation because the sweep looked obvious."
+   },
+   {
+    "say": "Step four, the zone. Find the last up candle before the drop. That is the bearish order block, highlighted in violet. The big sell candle also left a fair value gap right below it, in cyan. Together they form the area where we want to sell.",
+    "points": [
+     "The OB gives you the entry zone and the stop.",
+     "The FVG adds confluence."
+    ],
+    "mistake": "Drawing the zone before the CHoCH. The zone only counts after structure shifts."
+   },
+   {
+    "say": "Step five, the retest. Price rallies back into the order block. See it stall, fail to close above the block, and get rejected. The block is respected, so the last item on the checklist turns green. Now we have a valid entry.",
+    "points": [
+     "Respected means rejection from the zone.",
+     "A close above the block cancels the setup."
+    ],
+    "mistake": "Placing the order and walking away. Watch the reaction."
+   },
+   {
+    "say": "Now the plan. Sell at the block. Put the stop above the sweep high. Target the sell side liquidity at the old low. Risk is about seven and a half points, and reward is almost twenty two. That is nearly one to three. If any step on the checklist is missing, you skip the trade.",
+    "points": [
+     "Entry 64.5, stop 72, target 43.",
+     "Reward to risk is about 1:2.9."
+    ],
+    "mistake": "Moving the stop closer after entry just to feel safer."
+   }
+  ]
+ },
+ "strat-pullback": {
+  "intro": "This is the trend following buy: let price come back to you. You will combine structure, an order block, a fair value gap, and the discount filter into one clean plan. A checklist under the chart will show which conditions are met.",
+  "steps": [
+   {
+    "say": "This is the trend following buy. Direction first. Price is making higher highs and higher lows, so we only look for buys. If you cannot say which side is in control, skip the chart. The cyan line marks the latest swing high.",
+    "points": [
+     "Bias comes from structure.",
+     "No bias, no trade."
+    ],
+    "mistake": "Looking for buys inside a downtrend."
+   },
+   {
+    "say": "Step two. A big green candle closes above that swing high. That is a break of structure with displacement. Smart money is buying aggressively here, and it will leave footprints we can use.",
+    "points": [
+     "Displacement means large, one-sided candles.",
+     "The break must be a close, not a wick."
+    ],
+    "mistake": "Entering right at the breakout candle."
+   },
+   {
+    "say": "Step three. The last down candle before the impulse is the order block, in violet. And the impulse left a fair value gap right above it, in green. Two reasons stacked in one zone make it much stronger than either one alone.",
+    "points": [
+     "The OB shows where orders were placed.",
+     "The FVG shows where price moved too fast."
+    ],
+    "mistake": "Using a gap that is far from any order block."
+   },
+   {
+    "say": "Step four, the filter. Draw the fifty percent level of the move. Our zone sits below it, which means we are buying in discount. If the zone were above that line, we would skip the trade, because the reward to risk would be poor.",
+    "points": [
+     "A zone below EQ passes the buy filter.",
+     "Skip zones in premium."
+    ],
+    "mistake": "Ignoring location because the zone looks clean."
+   },
+   {
+    "say": "Step five, patience. Price pulls back into the fair value gap and stops there. It does not close into the order block below. The zone is respected, and the checklist is complete. Now we can buy.",
+    "points": [
+     "Respected means hold and bounce.",
+     "Closing below the OB means skip."
+    ],
+    "mistake": "Buying before price reaches the zone."
+   },
+   {
+    "say": "Now the plan. Buy at the gap. The stop goes just under the order block. The target is the previous high. Risk is about six points and reward is about twenty. That is a reward to risk of roughly one to three and a half. Risk small, aim big.",
+    "points": [
+     "Entry 51, stop 45.3, target 71.3.",
+     "Reward to risk is about 1:3.5."
+    ],
+    "mistake": "Taking profit at the first small push."
+   }
+  ]
+ },
+ "risk": {
+  "intro": "A good setup is worthless if you size it badly. In this lesson you will learn how to define your risk, plan the reward in multiples of that risk, size a position, and run a checklist before every trade. This is educational content, not financial advice.",
+  "steps": [
+   {
+    "say": "Before you enter any trade, know where you are wrong. The distance from your entry to your stop is your risk, and we call it one R. In this example we enter at fifty two and put the stop at forty eight. That red box is one R.",
+    "points": [
+     "The stop goes where the idea is invalid.",
+     "Risk is measured in price first, then in money."
+    ],
+    "mistake": "Choosing the stop based on how much money you want to risk."
+   },
+   {
+    "say": "Now stack the reward in multiples of the risk. One R above the entry, two R, and three R. A target three times your risk is called one to three. Aim for at least one to two, otherwise you need to win too often to make money.",
+    "points": [
+     "1R equals your risk. 2R is twice the risk.",
+     "Aim for a minimum of 1:2 for most strategies."
+    ],
+    "mistake": "Setting targets at random round numbers."
+   },
+   {
+    "say": "Position size comes next. Decide the percent of your account to risk. One percent is a common ceiling. On ten thousand dollars, that is one hundred dollars. The stop is four points, so one hundred divided by four gives twenty five units. If the stop is hit, you lose exactly one hundred dollars, no more.",
+    "points": [
+     "Size equals money at risk divided by stop distance.",
+     "The same risk on every trade keeps losses small."
+    ],
+    "mistake": "Using the same size on every trade regardless of the stop distance."
+   },
+   {
+    "say": "Win or lose, the math works. If price reaches three R, you make three hundred dollars. If the stop is hit, you lose one hundred. At one to three, you only need to win one trade in four to break even. That is why a good ratio gives you room to be wrong.",
+    "points": [
+     "Break-even win rate is 1 divided by (1 plus reward to risk).",
+     "At 1:3 that is 25 percent."
+    ],
+    "mistake": "Judging a strategy by a single trade."
+   },
+   {
+    "say": "Finally, a checklist. Bias aligned, liquidity swept, a break of structure or change of character, an order block that price respects, a reward to risk of at least one to two, and risk capped at one percent. If any box is empty, you skip the trade. This is educational content, not financial advice. Practice on a demo account first.",
+    "points": [
+     "Every box must be green.",
+     "Skipping trades is part of the edge."
+    ],
+    "mistake": "Taking the trade anyway because it is almost a match."
+   }
+  ]
+ }
+}

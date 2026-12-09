@@ -1,0 +1,3571 @@
+{
+ "lessons": [
+  {
+   "id": "ar-meet",
+   "title": "Meeting Someone",
+   "arTitle": "التَّعَارُفُ",
+   "role": "Omar",
+   "icon": "people",
+   "emoji": "01",
+   "accent": "teal",
+   "hook": "Greet a new person, say who you are and where you are from.",
+   "intro": "Welcome. Imagine you have just met a friendly man called Omar. In this scene you will greet him, ask how he is, give your name, and say goodbye. Listen first, then choose your reply. Tap any answer to hear it before you pick.",
+   "keyPoints": [
+    "Greet with as-salamu alaykum and answer with the words flipped.",
+    "Say your name with ismi, and where you are from with ana min.",
+    "Finish with a polite goodbye."
+   ],
+   "quiz": {
+    "q": "Omar says \"as-salamu alaykum\". What is the right reply?",
+    "options": [
+     "Wa alaykumu s-salam",
+     "Shukran",
+     "Ma‘a s-salama",
+     "Afwan"
+    ],
+    "answer": 0,
+    "why": "The reply flips the words and adds wa: and upon you, peace."
+   },
+   "steps": [
+    {
+     "title": "Greeting",
+     "sub": "Omar says hello",
+     "caption": "Omar greets you. Reply with the same blessing, flipped.",
+     "say": "Omar greets you with as salaamu alaykum, peace be upon you. The polite reply is wa alaykum as salaam, and upon you, peace. Tap each answer to hear it, then choose the one that fits.",
+     "points": [
+      "Wa = and. The reply swaps the order of the words.",
+      "Say it warmly, with a smile."
+     ],
+     "mistake": "Answering shukran. Thank you is not a greeting.",
+     "convo": {
+      "them": {
+       "ar": "السَّلَامُ عَلَيْكُمْ",
+       "tr": "as-salāmu ʿalaykum",
+       "en": "Peace be upon you",
+       "parts": [
+        {
+         "ar": "السَّلَامُ",
+         "tr": "as-salāmu",
+         "en": "the peace"
+        },
+        {
+         "ar": "عَلَيْكُمْ",
+         "tr": "ʿalaykum",
+         "en": "upon you"
+        }
+       ]
+      },
+      "you": {
+       "ar": "وَعَلَيْكُمُ السَّلَامُ",
+       "tr": "wa ʿalaykumu s-salām",
+       "en": "And upon you, peace",
+       "parts": [
+        {
+         "ar": "وَ",
+         "tr": "wa",
+         "en": "and"
+        },
+        {
+         "ar": "عَلَيْكُمُ",
+         "tr": "ʿalaykumu",
+         "en": "upon you"
+        },
+        {
+         "ar": "السَّلَامُ",
+         "tr": "as-salām",
+         "en": "the peace"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "وَعَلَيْكُمُ السَّلَامُ",
+        "tr": "wa ʿalaykumu s-salām",
+        "en": "and upon you, peace"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How are you?",
+     "sub": "Small talk",
+     "caption": "Omar asks how you are. Say you are fine, thank God.",
+     "say": "Omar asks kayfa haaluka, how are you. The ending ka means he is talking to a man. A woman would hear haaluki. The usual answer is bi khayr, al hamdu lillaah: fine, praise be to God.",
+     "points": [
+      "-ka speaks to a man; -ki to a woman.",
+      "Al-ḥamdu lillāh is said almost every time."
+     ],
+     "mistake": "Telling him your whole day. A short answer is polite.",
+     "convo": {
+      "them": {
+       "ar": "كَيْفَ حَالُكَ؟",
+       "tr": "kayfa ḥāluka?",
+       "en": "How are you?",
+       "parts": [
+        {
+         "ar": "كَيْفَ",
+         "tr": "kayfa",
+         "en": "how"
+        },
+        {
+         "ar": "حَالُكَ",
+         "tr": "ḥāluka",
+         "en": "your state"
+        }
+       ]
+      },
+      "you": {
+       "ar": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ",
+       "tr": "bi-khayr, al-ḥamdu lillāh",
+       "en": "Fine, praise be to God",
+       "parts": [
+        {
+         "ar": "بِخَيْرٍ",
+         "tr": "bi-khayr",
+         "en": "fine"
+        },
+        {
+         "ar": "الْحَمْدُ لِلَّهِ",
+         "tr": "al-ḥamdu lillāh",
+         "en": "praise be to God"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ",
+        "tr": "bi-khayr, al-ḥamdu lillāh",
+        "en": "fine, praise be to God"
+       },
+       {
+        "ar": "مَرْحَبًا",
+        "tr": "marḥaban",
+        "en": "hello"
+       },
+       {
+        "ar": "عَفْوًا",
+        "tr": "ʿafwan",
+        "en": "you are welcome"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your name",
+     "sub": "Say it yourself",
+     "caption": "Omar asks your name. Listen, then say it out loud.",
+     "say": "Omar asks maa ismuka, what is your name. Maa means what, ismuka means your name. Answer with ismi, my name, followed by your own name. Here we use Ahmad as an example. Say it out loud with the voice.",
+     "points": [
+      "Mā = what. Ismī = my name.",
+      "Arabic leaves out \"is\": ismī + name."
+     ],
+     "mistake": "Adding extra words for is. Just ismī and your name.",
+     "convo": {
+      "them": {
+       "ar": "مَا اسْمُكَ؟",
+       "tr": "mā ismuka?",
+       "en": "What is your name?",
+       "parts": [
+        {
+         "ar": "مَا",
+         "tr": "mā",
+         "en": "what"
+        },
+        {
+         "ar": "اسْمُكَ",
+         "tr": "ismuka",
+         "en": "your name"
+        }
+       ]
+      },
+      "you": {
+       "ar": "اِسْمِي أَحْمَد",
+       "tr": "ismī aḥmad",
+       "en": "My name is Ahmad",
+       "parts": [
+        {
+         "ar": "اِسْمِي",
+         "tr": "ismī",
+         "en": "my name"
+        },
+        {
+         "ar": "أَحْمَد",
+         "tr": "aḥmad",
+         "en": "(your name)"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Where from?",
+     "sub": "Say your country",
+     "caption": "Omar asks where you are from. Pakistan starts with a B in Arabic.",
+     "say": "Omar asks min ayna anta, where are you from. Min means from and ayna means where. Your answer is ana min Baakistaan, I am from Pakistan. Arabic has no P sound, so Pakistan is said with a B.",
+     "points": [
+      "Min = from. Ayna = where.",
+      "No P in Arabic: Pakistan becomes Bākistān."
+     ],
+     "mistake": "Saying Pakistan with a P. Arabic speakers will say it with a B.",
+     "convo": {
+      "them": {
+       "ar": "مِنْ أَيْنَ أَنْتَ؟",
+       "tr": "min ayna anta?",
+       "en": "Where are you from?",
+       "parts": [
+        {
+         "ar": "مِنْ",
+         "tr": "min",
+         "en": "from"
+        },
+        {
+         "ar": "أَيْنَ",
+         "tr": "ayna",
+         "en": "where"
+        },
+        {
+         "ar": "أَنْتَ",
+         "tr": "anta",
+         "en": "you"
+        }
+       ]
+      },
+      "you": {
+       "ar": "أَنَا مِنْ بَاكِسْتَان",
+       "tr": "anā min Bākistān",
+       "en": "I am from Pakistan",
+       "parts": [
+        {
+         "ar": "أَنَا",
+         "tr": "anā",
+         "en": "I"
+        },
+        {
+         "ar": "مِنْ",
+         "tr": "min",
+         "en": "from"
+        },
+        {
+         "ar": "بَاكِسْتَان",
+         "tr": "Bākistān",
+         "en": "Pakistan"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "أَنَا مِنْ بَاكِسْتَان",
+        "tr": "anā min Bākistān",
+        "en": "I am from Pakistan"
+       },
+       {
+        "ar": "أَنَا طَالِب",
+        "tr": "anā ṭālib",
+        "en": "I am a student"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Nice to meet you",
+     "sub": "A warm reply",
+     "caption": "Omar says it is an honour. Say the honour is yours too.",
+     "say": "Omar says tasharrafna, nice to meet you, literally we are honoured. The polite answer is ash sharafu lee, the honour is mine. Say it out loud after the voice.",
+     "points": [
+      "Tasharrafnā = nice to meet you.",
+      "Ash-sharafu lī = the honour is mine."
+     ],
+     "mistake": "Pronouncing the l in ash-sharaf. It melts into the sh.",
+     "convo": {
+      "them": {
+       "ar": "تَشَرَّفْنَا",
+       "tr": "tasharrafnā",
+       "en": "Nice to meet you",
+       "parts": [
+        {
+         "ar": "تَشَرَّفْنَا",
+         "tr": "tasharrafnā",
+         "en": "we are honoured"
+        }
+       ]
+      },
+      "you": {
+       "ar": "الشَّرَفُ لِي",
+       "tr": "ash-sharafu lī",
+       "en": "The honour is mine",
+       "parts": [
+        {
+         "ar": "الشَّرَفُ",
+         "tr": "ash-sharafu",
+         "en": "the honour"
+        },
+        {
+         "ar": "لِي",
+         "tr": "lī",
+         "en": "is mine"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Goodbye",
+     "sub": "Leaving politely",
+     "caption": "Omar says see you soon. Reply with a goodbye.",
+     "say": "To end, Omar says ilaa al liqaa, until we meet. You can reply maa as salaama, which means go with safety. Tap each option and choose the goodbye.",
+     "points": [
+      "Ilā l-liqāʾ = until we meet.",
+      "Maʿa s-salāma = goodbye."
+     ],
+     "mistake": "Leaving without a goodbye. It is considered rude.",
+     "convo": {
+      "them": {
+       "ar": "إِلَى اللِّقَاءِ",
+       "tr": "ilā l-liqāʾ",
+       "en": "Until we meet",
+       "parts": [
+        {
+         "ar": "إِلَى",
+         "tr": "ilā",
+         "en": "until"
+        },
+        {
+         "ar": "اللِّقَاءِ",
+         "tr": "al-liqāʾ",
+         "en": "the meeting"
+        }
+       ]
+      },
+      "you": {
+       "ar": "مَعَ السَّلَامَةِ",
+       "tr": "maʿa s-salāma",
+       "en": "Goodbye",
+       "parts": [
+        {
+         "ar": "مَعَ",
+         "tr": "maʿa",
+         "en": "with"
+        },
+        {
+         "ar": "السَّلَامَةِ",
+         "tr": "as-salāma",
+         "en": "safety"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       },
+       {
+        "ar": "مَرْحَبًا",
+        "tr": "marḥaban",
+        "en": "hello"
+       },
+       {
+        "ar": "كَيْفَ حَالُكَ؟",
+        "tr": "kayfa ḥāluka?",
+        "en": "how are you?"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-airport",
+   "title": "At the Airport",
+   "arTitle": "فِي الْمَطَارِ",
+   "role": "Officer",
+   "icon": "airport",
+   "emoji": "02",
+   "accent": "teal",
+   "hook": "Get through passport control: papers, reason for your visit, how long, where.",
+   "intro": "Welcome to passport control. The officer will ask you four or five simple questions. You will hear each question, then choose the best answer. In this scene you are visiting for work, for five days, and staying in a hotel.",
+   "keyPoints": [
+    "Hand over your passport with tafaddal.",
+    "Say why you are here, for how long, and where you will stay.",
+    "Short, polite answers are enough."
+   ],
+   "quiz": {
+    "q": "What does \"tafaddal\" mean when you hand over your passport?",
+    "options": [
+     "Here you are",
+     "Goodbye",
+     "Thank you",
+     "How much?"
+    ],
+    "answer": 0,
+    "why": "Tafaddal is a polite \"here you are\" or \"please, go ahead\"."
+   },
+   "steps": [
+    {
+     "title": "Passport",
+     "sub": "The first request",
+     "caption": "The officer asks for your passport. Hand it over politely.",
+     "say": "The officer says jawaaz as safar, min fadlika: passport, please. Hand it over and say tafaddal, which means here you are. Tafaddal is one of the most useful words in Arabic.",
+     "points": [
+      "Jawāz as-safar = passport.",
+      "Tafaḍḍal = here you are / please go ahead."
+     ],
+     "mistake": "Handing it over silently. A word makes it polite.",
+     "convo": {
+      "them": {
+       "ar": "جَوَازُ السَّفَرِ، مِنْ فَضْلِكَ",
+       "tr": "jawāzu s-safar, min faḍlika",
+       "en": "Passport, please",
+       "parts": [
+        {
+         "ar": "جَوَازُ السَّفَرِ",
+         "tr": "jawāzu s-safar",
+         "en": "passport"
+        },
+        {
+         "ar": "مِنْ فَضْلِكَ",
+         "tr": "min faḍlika",
+         "en": "please"
+        }
+       ]
+      },
+      "you": {
+       "ar": "تَفَضَّلْ",
+       "tr": "tafaḍḍal",
+       "en": "Here you are",
+       "parts": [
+        {
+         "ar": "تَفَضَّلْ",
+         "tr": "tafaḍḍal",
+         "en": "here you are"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "تَفَضَّلْ",
+        "tr": "tafaḍḍal",
+        "en": "here you are"
+       },
+       {
+        "ar": "لَا، شُكْرًا",
+        "tr": "lā, shukran",
+        "en": "no, thank you"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Reason for visit",
+     "sub": "Why are you here?",
+     "caption": "You are here for work. Say li-l-ʿamal.",
+     "say": "The officer asks maa sabab az ziyaara, what is the reason for the visit. In this scene you are here for work. You say ana huna li al amal, I am here for work. Listen to all three options first.",
+     "points": [
+      "Sabab = reason. Ziyāra = visit.",
+      "Li-l-ʿamal = for work. Li-s-siyāḥa = for tourism."
+     ],
+     "mistake": "Giving a long story. One short sentence is enough.",
+     "convo": {
+      "them": {
+       "ar": "مَا سَبَبُ الزِّيَارَةِ؟",
+       "tr": "mā sababu z-ziyāra?",
+       "en": "What is the reason for the visit?",
+       "parts": [
+        {
+         "ar": "مَا",
+         "tr": "mā",
+         "en": "what"
+        },
+        {
+         "ar": "سَبَبُ",
+         "tr": "sababu",
+         "en": "reason of"
+        },
+        {
+         "ar": "الزِّيَارَةِ",
+         "tr": "az-ziyāra",
+         "en": "the visit"
+        }
+       ]
+      },
+      "you": {
+       "ar": "أَنَا هُنَا لِلْعَمَلِ",
+       "tr": "anā hunā lil-ʿamal",
+       "en": "I am here for work",
+       "parts": [
+        {
+         "ar": "أَنَا",
+         "tr": "anā",
+         "en": "I"
+        },
+        {
+         "ar": "هُنَا",
+         "tr": "hunā",
+         "en": "here"
+        },
+        {
+         "ar": "لِلْعَمَلِ",
+         "tr": "lil-ʿamal",
+         "en": "for work"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "أَنَا هُنَا لِلْعَمَلِ",
+        "tr": "anā hunā lil-ʿamal",
+        "en": "I am here for work"
+       },
+       {
+        "ar": "أَنَا هُنَا لِلسِّيَاحَةِ",
+        "tr": "anā hunā lis-siyāḥa",
+        "en": "I am here for tourism"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How long?",
+     "sub": "Days of your stay",
+     "caption": "You are staying five days. Say khamsatu ayyam.",
+     "say": "Next the officer asks kam yawman sa tabqa, how many days will you stay. You answer khamsatu ayyaam, five days. Khamsa is five, and ayyaam means days. You learned khamsa in the numbers.",
+     "points": [
+      "Kam = how many. Yawm = day, ayyām = days.",
+      "Khamsa = five."
+     ],
+     "mistake": "Saying the number without the word days.",
+     "convo": {
+      "them": {
+       "ar": "كَمْ يَوْمًا سَتَبْقَى؟",
+       "tr": "kam yawman sa-tabqā?",
+       "en": "How many days will you stay?",
+       "parts": [
+        {
+         "ar": "كَمْ",
+         "tr": "kam",
+         "en": "how many"
+        },
+        {
+         "ar": "يَوْمًا",
+         "tr": "yawman",
+         "en": "days"
+        },
+        {
+         "ar": "سَتَبْقَى",
+         "tr": "sa-tabqā",
+         "en": "you will stay"
+        }
+       ]
+      },
+      "you": {
+       "ar": "خَمْسَةُ أَيَّامٍ",
+       "tr": "khamsatu ayyām",
+       "en": "Five days",
+       "parts": [
+        {
+         "ar": "خَمْسَةُ",
+         "tr": "khamsatu",
+         "en": "five"
+        },
+        {
+         "ar": "أَيَّامٍ",
+         "tr": "ayyām",
+         "en": "days"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "خَمْسَةُ أَيَّامٍ",
+        "tr": "khamsatu ayyām",
+        "en": "five days"
+       },
+       {
+        "ar": "لَا أَعْرِفُ",
+        "tr": "lā aʿrif",
+        "en": "I don't know"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Where will you stay?",
+     "sub": "The address",
+     "caption": "You are staying in a hotel. Say fi funduq.",
+     "say": "The officer asks ayna sa taskun, where will you stay. You say fee funduq, in a hotel. Fee means in, and funduq is hotel. You will use fee again in the next scene.",
+     "points": [
+      "Fī = in. Funduq = hotel.",
+      "Ayna = where."
+     ],
+     "mistake": "Forgetting fī. Without it you only say hotel.",
+     "convo": {
+      "them": {
+       "ar": "أَيْنَ سَتَسْكُنُ؟",
+       "tr": "ayna sa-taskun?",
+       "en": "Where will you stay?",
+       "parts": [
+        {
+         "ar": "أَيْنَ",
+         "tr": "ayna",
+         "en": "where"
+        },
+        {
+         "ar": "سَتَسْكُنُ",
+         "tr": "sa-taskun",
+         "en": "you will stay"
+        }
+       ]
+      },
+      "you": {
+       "ar": "فِي فُنْدُقٍ",
+       "tr": "fī funduq",
+       "en": "In a hotel",
+       "parts": [
+        {
+         "ar": "فِي",
+         "tr": "fī",
+         "en": "in"
+        },
+        {
+         "ar": "فُنْدُقٍ",
+         "tr": "funduq",
+         "en": "a hotel"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "فِي فُنْدُقٍ",
+        "tr": "fī funduq",
+        "en": "in a hotel"
+       },
+       {
+        "ar": "فِي الْمَطَارِ",
+        "tr": "fī l-maṭār",
+        "en": "in the airport"
+       },
+       {
+        "ar": "مِنْ بَاكِسْتَان",
+        "tr": "min Bākistān",
+        "en": "from Pakistan"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Welcome",
+     "sub": "You are through",
+     "caption": "The officer welcomes you. Thank him warmly.",
+     "say": "The officer smiles and says ahlan wa sahlan, welcome, and iqaama saeeda, have a pleasant stay. Thank him with shukran jazeelan, thank you very much. Say it out loud with the voice.",
+     "points": [
+      "Iqāma saʿīda = a happy stay.",
+      "Shukran jazīlan = thank you very much."
+     ],
+     "mistake": "Rushing off. A thank you finishes the exchange well.",
+     "convo": {
+      "them": {
+       "ar": "أَهْلًا وَسَهْلًا. إِقَامَةً سَعِيدَةً",
+       "tr": "ahlan wa sahlan. iqāmatan saʿīda",
+       "en": "Welcome. Have a pleasant stay.",
+       "parts": [
+        {
+         "ar": "أَهْلًا وَسَهْلًا",
+         "tr": "ahlan wa sahlan",
+         "en": "welcome"
+        },
+        {
+         "ar": "إِقَامَةً سَعِيدَةً",
+         "tr": "iqāmatan saʿīda",
+         "en": "a happy stay"
+        }
+       ]
+      },
+      "you": {
+       "ar": "شُكْرًا جَزِيلًا",
+       "tr": "shukran jazīlan",
+       "en": "Thank you very much",
+       "parts": [
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        },
+        {
+         "ar": "جَزِيلًا",
+         "tr": "jazīlan",
+         "en": "very much"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-hotel",
+   "title": "At the Hotel",
+   "arTitle": "فِي الْفُنْدُقِ",
+   "role": "Receptionist",
+   "icon": "hotel",
+   "emoji": "03",
+   "accent": "teal",
+   "hook": "Check in: reservation, name, nights, room key, and a question about breakfast.",
+   "intro": "Welcome to the hotel. You have just arrived and the receptionist is ready to help. You will check in, give your name, say how many nights, and ask about breakfast. Tap each answer to hear it before you choose.",
+   "keyPoints": [
+    "Say you have a reservation with indī ḥajz.",
+    "Give the number of nights.",
+    "Ask simple questions with hal and ayna."
+   ],
+   "quiz": {
+    "q": "How do you say \"I have a reservation\"?",
+    "options": [
+     "ʿIndī ḥajz",
+     "Shukran jazīlan",
+     "Ayna al-miṣʿad?",
+     "Kam laylatan?"
+    ],
+    "answer": 0,
+    "why": "ʿIndī means I have (it is with me), and ḥajz is reservation."
+   },
+   "steps": [
+    {
+     "title": "Check in",
+     "sub": "Arriving",
+     "caption": "The receptionist offers help. Say you have a reservation.",
+     "say": "The receptionist says kayfa usaaiduka, how can I help you. You say indee hajz, I have a reservation. Indee literally means with me, so it is how Arabic says I have.",
+     "points": [
+      "ʿIndī = I have.",
+      "Ḥajz = reservation."
+     ],
+     "mistake": "Looking for a word for have. Arabic says \"with me\".",
+     "convo": {
+      "them": {
+       "ar": "أَهْلًا وَسَهْلًا. كَيْفَ أُسَاعِدُكَ؟",
+       "tr": "ahlan wa sahlan. kayfa usāʿiduka?",
+       "en": "Welcome. How can I help you?",
+       "parts": [
+        {
+         "ar": "كَيْفَ",
+         "tr": "kayfa",
+         "en": "how"
+        },
+        {
+         "ar": "أُسَاعِدُكَ",
+         "tr": "usāʿiduka",
+         "en": "I help you"
+        }
+       ]
+      },
+      "you": {
+       "ar": "عِنْدِي حَجْزٌ",
+       "tr": "ʿindī ḥajz",
+       "en": "I have a reservation",
+       "parts": [
+        {
+         "ar": "عِنْدِي",
+         "tr": "ʿindī",
+         "en": "I have"
+        },
+        {
+         "ar": "حَجْزٌ",
+         "tr": "ḥajz",
+         "en": "a reservation"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "عِنْدِي حَجْزٌ",
+        "tr": "ʿindī ḥajz",
+        "en": "I have a reservation"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your name",
+     "sub": "For the booking",
+     "caption": "She asks your name. Say it out loud.",
+     "say": "She asks maa ismuka, min fadlika, what is your name, please. Answer with ismee and your name. You practised this with Omar, and now it is automatic.",
+     "points": [
+      "Ismī + name.",
+      "Add min faḍlika to be polite when asking."
+     ],
+     "mistake": "Whispering. Speak clearly so she can spell it.",
+     "convo": {
+      "them": {
+       "ar": "مَا اسْمُكَ، مِنْ فَضْلِكَ؟",
+       "tr": "mā ismuka, min faḍlika?",
+       "en": "Your name, please?",
+       "parts": [
+        {
+         "ar": "مَا اسْمُكَ",
+         "tr": "mā ismuka",
+         "en": "your name?"
+        },
+        {
+         "ar": "مِنْ فَضْلِكَ",
+         "tr": "min faḍlika",
+         "en": "please"
+        }
+       ]
+      },
+      "you": {
+       "ar": "اِسْمِي أَحْمَد",
+       "tr": "ismī aḥmad",
+       "en": "My name is Ahmad",
+       "parts": [
+        {
+         "ar": "اِسْمِي",
+         "tr": "ismī",
+         "en": "my name"
+        },
+        {
+         "ar": "أَحْمَد",
+         "tr": "aḥmad",
+         "en": "(your name)"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How many nights?",
+     "sub": "Length of stay",
+     "caption": "You are staying three nights. Say thalathu layalin.",
+     "say": "She asks kam laylatan, how many nights. You answer thalaathu layaalin, three nights. The word for night is layla, and the plural is layaali.",
+     "points": [
+      "Laylatan = a night. Layālin = nights.",
+      "Thalātha = three."
+     ],
+     "mistake": "Saying days when the hotel counts nights.",
+     "convo": {
+      "them": {
+       "ar": "كَمْ لَيْلَةً؟",
+       "tr": "kam laylatan?",
+       "en": "How many nights?",
+       "parts": [
+        {
+         "ar": "كَمْ",
+         "tr": "kam",
+         "en": "how many"
+        },
+        {
+         "ar": "لَيْلَةً",
+         "tr": "laylatan",
+         "en": "nights"
+        }
+       ]
+      },
+      "you": {
+       "ar": "ثَلَاثُ لَيَالٍ",
+       "tr": "thalāthu layālin",
+       "en": "Three nights",
+       "parts": [
+        {
+         "ar": "ثَلَاثُ",
+         "tr": "thalāthu",
+         "en": "three"
+        },
+        {
+         "ar": "لَيَالٍ",
+         "tr": "layālin",
+         "en": "nights"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "ثَلَاثُ لَيَالٍ",
+        "tr": "thalāthu layālin",
+        "en": "three nights"
+       },
+       {
+        "ar": "خَمْسَةُ أَيَّامٍ",
+        "tr": "khamsatu ayyām",
+        "en": "five days"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Room key",
+     "sub": "Say thanks",
+     "caption": "She gives you your key. Thank her properly.",
+     "say": "She hands you the key and says haadha miftaah ghurfatika, this is your room key. Reply shukran jazeelan, thank you very much. The usual answer to thanks is afwan.",
+     "points": [
+      "Miftāḥ = key. Ghurfa = room.",
+      "Shukran jazīlan = thank you very much."
+     ],
+     "mistake": "Silence. A thank you is expected.",
+     "convo": {
+      "them": {
+       "ar": "هَذَا مِفْتَاحُ غُرْفَتِكَ",
+       "tr": "hādhā miftāḥu ghurfatika",
+       "en": "This is your room key",
+       "parts": [
+        {
+         "ar": "مِفْتَاحُ",
+         "tr": "miftāḥu",
+         "en": "key of"
+        },
+        {
+         "ar": "غُرْفَتِكَ",
+         "tr": "ghurfatika",
+         "en": "your room"
+        }
+       ]
+      },
+      "you": {
+       "ar": "شُكْرًا جَزِيلًا",
+       "tr": "shukran jazīlan",
+       "en": "Thank you very much",
+       "parts": [
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        },
+        {
+         "ar": "جَزِيلًا",
+         "tr": "jazīlan",
+         "en": "very much"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "شُكْرًا جَزِيلًا",
+        "tr": "shukran jazīlan",
+        "en": "thank you very much"
+       },
+       {
+        "ar": "عَفْوًا",
+        "tr": "ʿafwan",
+        "en": "you are welcome"
+       },
+       {
+        "ar": "مَرْحَبًا",
+        "tr": "marḥaban",
+        "en": "hello"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Breakfast?",
+     "sub": "Ask a question",
+     "caption": "She offers more help. Ask if breakfast is included.",
+     "say": "She asks hal tureedu shayan aakhar, do you want anything else. You ask hal al futoor mashmool, is breakfast included. Hal at the start turns a sentence into a yes or no question.",
+     "points": [
+      "Hal + sentence = yes/no question.",
+      "Futūr = breakfast. Mashmūl = included."
+     ],
+     "mistake": "Raising your voice only. In Arabic, start with hal.",
+     "convo": {
+      "them": {
+       "ar": "هَلْ تُرِيدُ شَيْئًا آخَرَ؟",
+       "tr": "hal turīdu shayʾan ākhar?",
+       "en": "Do you want anything else?",
+       "parts": [
+        {
+         "ar": "هَلْ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "تُرِيدُ",
+         "tr": "turīdu",
+         "en": "you want"
+        },
+        {
+         "ar": "شَيْئًا آخَرَ",
+         "tr": "shayʾan ākhar",
+         "en": "something else"
+        }
+       ]
+      },
+      "you": {
+       "ar": "هَلِ الْفُطُورُ مَشْمُولٌ؟",
+       "tr": "hal al-futūru mashmūl?",
+       "en": "Is breakfast included?",
+       "parts": [
+        {
+         "ar": "هَلِ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "الْفُطُورُ",
+         "tr": "al-futūru",
+         "en": "breakfast"
+        },
+        {
+         "ar": "مَشْمُولٌ",
+         "tr": "mashmūl",
+         "en": "included"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "هَلِ الْفُطُورُ مَشْمُولٌ؟",
+        "tr": "hal al-futūru mashmūl?",
+        "en": "is breakfast included?"
+       },
+       {
+        "ar": "كَمِ الْأُجْرَةُ؟",
+        "tr": "kam al-ujra?",
+        "en": "how much is the fare?"
+       },
+       {
+        "ar": "مَرْحَبًا",
+        "tr": "marḥaban",
+        "en": "hello"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Find the lift",
+     "sub": "Asking where",
+     "caption": "She says yes. Now ask where the lift is.",
+     "say": "She answers naam, al futoor mashmool: yes, breakfast is included. Now ask ayna al misad, where is the lift. Ayna is the word for where, and you will use it everywhere.",
+     "points": [
+      "Naʿam = yes. Lā = no.",
+      "Ayna = where."
+     ],
+     "mistake": "Pointing and shrugging. Ayna + the thing is all you need.",
+     "convo": {
+      "them": {
+       "ar": "نَعَمْ، الْفُطُورُ مَشْمُولٌ",
+       "tr": "naʿam, al-futūru mashmūl",
+       "en": "Yes, breakfast is included",
+       "parts": [
+        {
+         "ar": "نَعَمْ",
+         "tr": "naʿam",
+         "en": "yes"
+        },
+        {
+         "ar": "مَشْمُولٌ",
+         "tr": "mashmūl",
+         "en": "included"
+        }
+       ]
+      },
+      "you": {
+       "ar": "أَيْنَ الْمِصْعَدُ؟",
+       "tr": "ayna l-miṣʿad?",
+       "en": "Where is the lift?",
+       "parts": [
+        {
+         "ar": "أَيْنَ",
+         "tr": "ayna",
+         "en": "where"
+        },
+        {
+         "ar": "الْمِصْعَدُ",
+         "tr": "al-miṣʿad",
+         "en": "the lift"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "أَيْنَ الْمِصْعَدُ؟",
+        "tr": "ayna l-miṣʿad?",
+        "en": "where is the lift?"
+       },
+       {
+        "ar": "أَنَا مِنْ بَاكِسْتَان",
+        "tr": "anā min Bākistān",
+        "en": "I am from Pakistan"
+       },
+       {
+        "ar": "كَمْ لَيْلَةً؟",
+        "tr": "kam laylatan?",
+        "en": "how many nights?"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-restaurant",
+   "title": "At the Restaurant",
+   "arTitle": "فِي الْمَطْعَمِ",
+   "role": "Waiter",
+   "icon": "food",
+   "emoji": "04",
+   "accent": "teal",
+   "hook": "Get a table, order a drink and a meal, compliment the food and ask for the bill.",
+   "intro": "Welcome to the restaurant. In this scene you will ask for a table, order water and a meal, say the food is delicious, and ask for the bill. The waiter speaks first each time. Tap the answers to hear them, then choose.",
+   "keyPoints": [
+    "Say how many people with shakhsan or shakhsan.",
+    "Order with uriidu, I want.",
+    "Ask for the bill with al-ḥisāb, min faḍlika."
+   ],
+   "quiz": {
+    "q": "How do you ask for the bill?",
+    "options": [
+     "Al-ḥisāb, min faḍlika",
+     "Shukran jazīlan",
+     "Mā ismuka?",
+     "Ayna al-miṣʿad?"
+    ],
+    "answer": 0,
+    "why": "Al-ḥisāb means the bill, and min faḍlika makes it a polite request."
+   },
+   "steps": [
+    {
+     "title": "A table",
+     "sub": "How many people?",
+     "caption": "The waiter asks how many people. You are two.",
+     "say": "The waiter says marhaban, kam shakhsan, hello, how many people. You are two, so you say shakhsaan. This ending, aan, means exactly two of something.",
+     "points": [
+      "Kam shakhṣan = how many people.",
+      "The ending -ān means exactly two."
+     ],
+     "mistake": "Holding up fingers only. Say it.",
+     "convo": {
+      "them": {
+       "ar": "مَرْحَبًا! كَمْ شَخْصًا؟",
+       "tr": "marḥaban! kam shakhṣan?",
+       "en": "Hello! How many people?",
+       "parts": [
+        {
+         "ar": "كَمْ",
+         "tr": "kam",
+         "en": "how many"
+        },
+        {
+         "ar": "شَخْصًا",
+         "tr": "shakhṣan",
+         "en": "people"
+        }
+       ]
+      },
+      "you": {
+       "ar": "شَخْصَانِ",
+       "tr": "shakhṣān",
+       "en": "Two people",
+       "parts": [
+        {
+         "ar": "شَخْصَانِ",
+         "tr": "shakhṣān",
+         "en": "two people"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "شَخْصَانِ",
+        "tr": "shakhṣān",
+        "en": "two people"
+       },
+       {
+        "ar": "ثَلَاثُ لَيَالٍ",
+        "tr": "thalāthu layālin",
+        "en": "three nights"
+       },
+       {
+        "ar": "عَفْوًا",
+        "tr": "ʿafwan",
+        "en": "you are welcome"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The menu",
+     "sub": "Take it politely",
+     "caption": "He gives you the menu. Thank him.",
+     "say": "He says tafaddal, haadhihi al qaa-ima: here you are, this is the menu. Reply shukran, thank you. Say it out loud with the voice.",
+     "points": [
+      "Qāʾima = menu / list.",
+      "Hādhihi = this (feminine)."
+     ],
+     "mistake": "Taking it without a word.",
+     "convo": {
+      "them": {
+       "ar": "تَفَضَّلْ. هَذِهِ الْقَائِمَةُ",
+       "tr": "tafaḍḍal. hādhihi l-qāʾima",
+       "en": "Here you are. This is the menu",
+       "parts": [
+        {
+         "ar": "تَفَضَّلْ",
+         "tr": "tafaḍḍal",
+         "en": "here you are"
+        },
+        {
+         "ar": "الْقَائِمَةُ",
+         "tr": "al-qāʾima",
+         "en": "the menu"
+        }
+       ]
+      },
+      "you": {
+       "ar": "شُكْرًا",
+       "tr": "shukran",
+       "en": "Thank you",
+       "parts": [
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Something to drink",
+     "sub": "Order water",
+     "caption": "The waiter asks what you want to drink. Ask for water.",
+     "say": "He asks maadha tureedu an tashraba, what would you like to drink. You say ureedu maa-an, min fadlika: I want water, please. Ureedu means I want, and you will use it for everything you order.",
+     "points": [
+      "Urīdu = I want.",
+      "Māʾ = water."
+     ],
+     "mistake": "Saying only water. Urīdu and min faḍlika are polite.",
+     "convo": {
+      "them": {
+       "ar": "مَاذَا تُرِيدُ أَنْ تَشْرَبَ؟",
+       "tr": "mādhā turīdu an tashrab?",
+       "en": "What would you like to drink?",
+       "parts": [
+        {
+         "ar": "مَاذَا",
+         "tr": "mādhā",
+         "en": "what"
+        },
+        {
+         "ar": "تُرِيدُ",
+         "tr": "turīdu",
+         "en": "you want"
+        },
+        {
+         "ar": "تَشْرَبَ",
+         "tr": "tashrab",
+         "en": "to drink"
+        }
+       ]
+      },
+      "you": {
+       "ar": "أُرِيدُ مَاءً، مِنْ فَضْلِكَ",
+       "tr": "urīdu māʾan, min faḍlika",
+       "en": "I want water, please",
+       "parts": [
+        {
+         "ar": "أُرِيدُ",
+         "tr": "urīdu",
+         "en": "I want"
+        },
+        {
+         "ar": "مَاءً",
+         "tr": "māʾan",
+         "en": "water"
+        },
+        {
+         "ar": "مِنْ فَضْلِكَ",
+         "tr": "min faḍlika",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "أُرِيدُ مَاءً، مِنْ فَضْلِكَ",
+        "tr": "urīdu māʾan, min faḍlika",
+        "en": "I want water, please"
+       },
+       {
+        "ar": "عِنْدِي حَجْزٌ",
+        "tr": "ʿindī ḥajz",
+        "en": "I have a reservation"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your meal",
+     "sub": "Order food",
+     "caption": "He asks what you want to eat. Order chicken and rice.",
+     "say": "He asks wa maadha tureedu an taakula, and what would you like to eat. You say ureedu dajaajan wa aruzzan: I want chicken and rice. Wa means and, so you can join any two things.",
+     "points": [
+      "Dajāj = chicken. Aruzz = rice.",
+      "Wa = and."
+     ],
+     "mistake": "Forgetting urīdu. It makes a request, not a statement.",
+     "convo": {
+      "them": {
+       "ar": "وَمَاذَا تُرِيدُ أَنْ تَأْكُلَ؟",
+       "tr": "wa-mādhā turīdu an taʾkul?",
+       "en": "And what would you like to eat?",
+       "parts": [
+        {
+         "ar": "مَاذَا",
+         "tr": "mādhā",
+         "en": "what"
+        },
+        {
+         "ar": "تَأْكُلَ",
+         "tr": "taʾkul",
+         "en": "to eat"
+        }
+       ]
+      },
+      "you": {
+       "ar": "أُرِيدُ دَجَاجًا وَأَرُزًّا",
+       "tr": "urīdu dajājan wa-aruzzan",
+       "en": "I want chicken and rice",
+       "parts": [
+        {
+         "ar": "أُرِيدُ",
+         "tr": "urīdu",
+         "en": "I want"
+        },
+        {
+         "ar": "دَجَاجًا",
+         "tr": "dajājan",
+         "en": "chicken"
+        },
+        {
+         "ar": "وَأَرُزًّا",
+         "tr": "wa-aruzzan",
+         "en": "and rice"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "أُرِيدُ دَجَاجًا وَأَرُزًّا",
+        "tr": "urīdu dajājan wa-aruzzan",
+        "en": "I want chicken and rice"
+       },
+       {
+        "ar": "أُرِيدُ مَاءً",
+        "tr": "urīdu māʾan",
+        "en": "I want water"
+       },
+       {
+        "ar": "هَذَا غَالٍ",
+        "tr": "hādhā ghālin",
+        "en": "this is expensive"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Compliment",
+     "sub": "Say it is delicious",
+     "caption": "The food arrives. Tell him it is delicious.",
+     "say": "He says haadir, tafaddal: right away, here you are. After tasting, say at taaam ladheedh, the food is delicious. It is a compliment every cook loves to hear.",
+     "points": [
+      "Ḥāḍir = right away, as you wish.",
+      "Laḏīḏ = delicious."
+     ],
+     "mistake": "Eating without a word. A compliment is the best tip.",
+     "convo": {
+      "them": {
+       "ar": "حَاضِر. تَفَضَّلْ",
+       "tr": "ḥāḍir. tafaḍḍal",
+       "en": "Right away. Here you are.",
+       "parts": [
+        {
+         "ar": "حَاضِر",
+         "tr": "ḥāḍir",
+         "en": "right away"
+        },
+        {
+         "ar": "تَفَضَّلْ",
+         "tr": "tafaḍḍal",
+         "en": "here you are"
+        }
+       ]
+      },
+      "you": {
+       "ar": "الطَّعَامُ لَذِيذٌ!",
+       "tr": "aṭ-ṭaʿāmu ladhīdh!",
+       "en": "The food is delicious!",
+       "parts": [
+        {
+         "ar": "الطَّعَامُ",
+         "tr": "aṭ-ṭaʿām",
+         "en": "the food"
+        },
+        {
+         "ar": "لَذِيذٌ",
+         "tr": "ladhīdh",
+         "en": "delicious"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "الطَّعَامُ لَذِيذٌ!",
+        "tr": "aṭ-ṭaʿāmu ladhīdh!",
+        "en": "the food is delicious!"
+       },
+       {
+        "ar": "الطَّعَامُ غَالٍ",
+        "tr": "aṭ-ṭaʿāmu ghālin",
+        "en": "the food is expensive"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The bill",
+     "sub": "Time to pay",
+     "caption": "He asks if you want anything else. Ask for the bill.",
+     "say": "He asks hal tureedu shayan aakhar, anything else. You say al hisaab, min fadlika: the bill, please. Al hisaab is a word worth remembering anywhere you eat.",
+     "points": [
+      "Al-ḥisāb = the bill.",
+      "Min faḍlika = please."
+     ],
+     "mistake": "Waving the waiter over without words. Say al-ḥisāb.",
+     "convo": {
+      "them": {
+       "ar": "هَلْ تُرِيدُ شَيْئًا آخَرَ؟",
+       "tr": "hal turīdu shayʾan ākhar?",
+       "en": "Do you want anything else?",
+       "parts": [
+        {
+         "ar": "هَلْ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "شَيْئًا آخَرَ",
+         "tr": "shayʾan ākhar",
+         "en": "something else"
+        }
+       ]
+      },
+      "you": {
+       "ar": "الْحِسَابَ، مِنْ فَضْلِكَ",
+       "tr": "al-ḥisāb, min faḍlika",
+       "en": "The bill, please",
+       "parts": [
+        {
+         "ar": "الْحِسَابَ",
+         "tr": "al-ḥisāb",
+         "en": "the bill"
+        },
+        {
+         "ar": "مِنْ فَضْلِكَ",
+         "tr": "min faḍlika",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "الْحِسَابَ، مِنْ فَضْلِكَ",
+        "tr": "al-ḥisāb, min faḍlika",
+        "en": "the bill, please"
+       },
+       {
+        "ar": "اِسْمِي أَحْمَد",
+        "tr": "ismī aḥmad",
+        "en": "my name is Ahmad"
+       },
+       {
+        "ar": "أُرِيدُ مَاءً",
+        "tr": "urīdu māʾan",
+        "en": "I want water"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-taxi",
+   "title": "In a Taxi",
+   "arTitle": "فِي سَيَّارَةِ الْأُجْرَةِ",
+   "role": "Driver",
+   "icon": "taxi",
+   "emoji": "05",
+   "accent": "teal",
+   "hook": "Say where you are going, ask about distance and price, and tell the driver where to stop.",
+   "intro": "Welcome to the taxi. In this scene you are going to your hotel. You will give the destination, ask if it is far, ask about the fare, and tell the driver where to stop. The driver speaks first each time.",
+   "keyPoints": [
+    "Say ilā + place to give a destination.",
+    "Ask kam al-ujra to hear the fare.",
+    "Say hunā, min faḍlika to stop."
+   ],
+   "quiz": {
+    "q": "What does \"kam al-ujra?\" ask?",
+    "options": [
+     "How much is the fare?",
+     "Where are we?",
+     "How far is it?",
+     "What is your name?"
+    ],
+    "answer": 0,
+    "why": "Kam means how much, and al-ujra is the fare."
+   },
+   "steps": [
+    {
+     "title": "Destination",
+     "sub": "Where to?",
+     "caption": "The driver asks where to. You are going to the hotel.",
+     "say": "The driver greets you and asks ila ayna, to where. You reply wa alaykum as salaam, then ila al funduq, min fadlika: to the hotel, please. Ila means to.",
+     "points": [
+      "Ilā = to.",
+      "Greet first, then give the place."
+     ],
+     "mistake": "Jumping straight to the destination without a greeting.",
+     "convo": {
+      "them": {
+       "ar": "السَّلَامُ عَلَيْكُمْ. إِلَى أَيْنَ؟",
+       "tr": "as-salāmu ʿalaykum. ilā ayna?",
+       "en": "Peace be upon you. To where?",
+       "parts": [
+        {
+         "ar": "إِلَى",
+         "tr": "ilā",
+         "en": "to"
+        },
+        {
+         "ar": "أَيْنَ",
+         "tr": "ayna",
+         "en": "where"
+        }
+       ]
+      },
+      "you": {
+       "ar": "إِلَى الْفُنْدُقِ، مِنْ فَضْلِكَ",
+       "tr": "ilā l-funduq, min faḍlika",
+       "en": "To the hotel, please",
+       "parts": [
+        {
+         "ar": "إِلَى",
+         "tr": "ilā",
+         "en": "to"
+        },
+        {
+         "ar": "الْفُنْدُقِ",
+         "tr": "al-funduq",
+         "en": "the hotel"
+        },
+        {
+         "ar": "مِنْ فَضْلِكَ",
+         "tr": "min faḍlika",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "إِلَى الْفُنْدُقِ، مِنْ فَضْلِكَ",
+        "tr": "ilā l-funduq, min faḍlika",
+        "en": "to the hotel, please"
+       },
+       {
+        "ar": "إِلَى الْمَطْعَمِ، مِنْ فَضْلِكَ",
+        "tr": "ilā l-maṭʿam, min faḍlika",
+        "en": "to the restaurant, please"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Is it far?",
+     "sub": "Distance",
+     "caption": "The driver agrees. Ask if the road is far.",
+     "say": "The driver says haadir, right away. You ask hal at tareeq baeed, is the road far. Tareeq is road, and baeed means far.",
+     "points": [
+      "Ṭarīq = road. Baʿīd = far.",
+      "Qarīb = near."
+     ],
+     "mistake": "Asking in one word. Hal + sentence sounds natural.",
+     "convo": {
+      "them": {
+       "ar": "حَاضِر",
+       "tr": "ḥāḍir",
+       "en": "Right away",
+       "parts": [
+        {
+         "ar": "حَاضِر",
+         "tr": "ḥāḍir",
+         "en": "right away"
+        }
+       ]
+      },
+      "you": {
+       "ar": "هَلِ الطَّرِيقُ بَعِيدٌ؟",
+       "tr": "hal aṭ-ṭarīqu baʿīd?",
+       "en": "Is the road far?",
+       "parts": [
+        {
+         "ar": "هَلِ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "الطَّرِيقُ",
+         "tr": "aṭ-ṭarīq",
+         "en": "the road"
+        },
+        {
+         "ar": "بَعِيدٌ",
+         "tr": "baʿīd",
+         "en": "far"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "هَلِ الطَّرِيقُ بَعِيدٌ؟",
+        "tr": "hal aṭ-ṭarīqu baʿīd?",
+        "en": "is the road far?"
+       },
+       {
+        "ar": "كَمْ لَيْلَةً؟",
+        "tr": "kam laylatan?",
+        "en": "how many nights?"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The fare",
+     "sub": "Ask the price",
+     "caption": "He says it is near, ten minutes. Ask the fare.",
+     "say": "He answers laa, qareeb, ashru daqaa-iq: no, it is near, ten minutes. Always agree the price. Ask kam al ujra, how much is the fare.",
+     "points": [
+      "Daqāʾiq = minutes. ʿAshra = ten.",
+      "Kam = how much. Al-ujra = the fare."
+     ],
+     "mistake": "Not asking the price first. Agree before you go.",
+     "convo": {
+      "them": {
+       "ar": "لَا، قَرِيبٌ. عَشْرُ دَقَائِقَ",
+       "tr": "lā, qarīb. ʿashru daqāʾiq",
+       "en": "No, it is near. Ten minutes.",
+       "parts": [
+        {
+         "ar": "قَرِيبٌ",
+         "tr": "qarīb",
+         "en": "near"
+        },
+        {
+         "ar": "عَشْرُ",
+         "tr": "ʿashru",
+         "en": "ten"
+        },
+        {
+         "ar": "دَقَائِقَ",
+         "tr": "daqāʾiq",
+         "en": "minutes"
+        }
+       ]
+      },
+      "you": {
+       "ar": "كَمِ الْأُجْرَةُ؟",
+       "tr": "kam al-ujra?",
+       "en": "How much is the fare?",
+       "parts": [
+        {
+         "ar": "كَمْ",
+         "tr": "kam",
+         "en": "how much"
+        },
+        {
+         "ar": "الْأُجْرَةُ",
+         "tr": "al-ujra",
+         "en": "the fare"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "كَمِ الْأُجْرَةُ؟",
+        "tr": "kam al-ujra?",
+        "en": "how much is the fare?"
+       },
+       {
+        "ar": "كَمْ شَخْصًا؟",
+        "tr": "kam shakhṣan?",
+        "en": "how many people?"
+       },
+       {
+        "ar": "مَرْحَبًا",
+        "tr": "marḥaban",
+        "en": "hello"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The price",
+     "sub": "Agree and move on",
+     "caption": "He says twenty riyals. Agree.",
+     "say": "He says ishroona riyaalan, twenty riyals. If it is fair, say hasanan, okay, and tafaddal. Listen, then say it out loud.",
+     "points": [
+      "ʿIshrūn = twenty.",
+      "Ḥasanan = okay, fine."
+     ],
+     "mistake": "Nodding only. A word closes the deal.",
+     "convo": {
+      "them": {
+       "ar": "عِشْرُونَ رِيَالًا",
+       "tr": "ʿishrūna riyālan",
+       "en": "Twenty riyals",
+       "parts": [
+        {
+         "ar": "عِشْرُونَ",
+         "tr": "ʿishrūn",
+         "en": "twenty"
+        },
+        {
+         "ar": "رِيَالًا",
+         "tr": "riyālan",
+         "en": "riyals"
+        }
+       ]
+      },
+      "you": {
+       "ar": "حَسَنًا، تَفَضَّلْ",
+       "tr": "ḥasanan, tafaḍḍal",
+       "en": "OK, go ahead",
+       "parts": [
+        {
+         "ar": "حَسَنًا",
+         "tr": "ḥasanan",
+         "en": "OK"
+        },
+        {
+         "ar": "تَفَضَّلْ",
+         "tr": "tafaḍḍal",
+         "en": "go ahead"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Stop here",
+     "sub": "Arriving",
+     "caption": "You see the hotel. Tell him to stop here.",
+     "say": "The driver asks hal naqifu huna, shall we stop here. Your hotel is right there. You say naam, huna, min fadlika: yes, here, please. Huna means here.",
+     "points": [
+      "Hunā = here.",
+      "Naʿam = yes."
+     ],
+     "mistake": "Saying shukran too early. Tell him where to stop first.",
+     "convo": {
+      "them": {
+       "ar": "هَلْ نَقِفُ هُنَا؟",
+       "tr": "hal naqifu hunā?",
+       "en": "Shall we stop here?",
+       "parts": [
+        {
+         "ar": "هَلْ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "نَقِفُ",
+         "tr": "naqifu",
+         "en": "we stop"
+        },
+        {
+         "ar": "هُنَا",
+         "tr": "hunā",
+         "en": "here"
+        }
+       ]
+      },
+      "you": {
+       "ar": "نَعَمْ، هُنَا، مِنْ فَضْلِكَ",
+       "tr": "naʿam, hunā, min faḍlika",
+       "en": "Yes, here, please",
+       "parts": [
+        {
+         "ar": "نَعَمْ",
+         "tr": "naʿam",
+         "en": "yes"
+        },
+        {
+         "ar": "هُنَا",
+         "tr": "hunā",
+         "en": "here"
+        },
+        {
+         "ar": "مِنْ فَضْلِكَ",
+         "tr": "min faḍlika",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "نَعَمْ، هُنَا، مِنْ فَضْلِكَ",
+        "tr": "naʿam, hunā, min faḍlika",
+        "en": "yes, here, please"
+       },
+       {
+        "ar": "لَا، اِذْهَبْ",
+        "tr": "lā, idhhab",
+        "en": "no, keep going"
+       },
+       {
+        "ar": "كَمِ الْأُجْرَةُ؟",
+        "tr": "kam al-ujra?",
+        "en": "how much is the fare?"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Goodbye",
+     "sub": "Thank the driver",
+     "caption": "You pay. He thanks you. Say goodbye.",
+     "say": "He says shukran, maa as salaama: thank you, goodbye. Reply maa as salaama. You have just taken a whole taxi ride in Arabic.",
+     "points": [
+      "Maʿa s-salāma = goodbye.",
+      "A short thanks is polite."
+     ],
+     "mistake": "Slamming the door in silence.",
+     "convo": {
+      "them": {
+       "ar": "شُكْرًا. مَعَ السَّلَامَةِ",
+       "tr": "shukran. maʿa s-salāma",
+       "en": "Thank you. Goodbye.",
+       "parts": [
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        },
+        {
+         "ar": "مَعَ السَّلَامَةِ",
+         "tr": "maʿa s-salāma",
+         "en": "goodbye"
+        }
+       ]
+      },
+      "you": {
+       "ar": "مَعَ السَّلَامَةِ",
+       "tr": "maʿa s-salāma",
+       "en": "Goodbye",
+       "parts": [
+        {
+         "ar": "مَعَ السَّلَامَةِ",
+         "tr": "maʿa s-salāma",
+         "en": "goodbye"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-market",
+   "title": "At the Market",
+   "arTitle": "فِي السُّوقِ",
+   "role": "Seller",
+   "icon": "shop",
+   "emoji": "06",
+   "accent": "teal",
+   "hook": "Ask the price, say it is too expensive, and agree on a better one.",
+   "intro": "Welcome to the market. Prices here are often a conversation. You will ask how much something costs, say it is expensive, and agree a better price. Stay friendly. Smiling is part of the deal.",
+   "keyPoints": [
+    "Kam hādhā? = how much is this?",
+    "Hādhā ghālin = this is expensive.",
+    "Ākhudhuhu = I will take it."
+   ],
+   "quiz": {
+    "q": "What does \"hādhā ghālin\" mean?",
+    "options": [
+     "This is expensive",
+     "This is delicious",
+     "This is near",
+     "This is mine"
+    ],
+    "answer": 0,
+    "why": "Ghālin means expensive. Saying it is the polite start of bargaining."
+   },
+   "steps": [
+    {
+     "title": "How much?",
+     "sub": "The first question",
+     "caption": "The seller welcomes you. Ask the price of the item.",
+     "say": "The seller says ahlan, tafaddal, welcome. You point at an item and ask kam haadha, how much is this. Kam is how much, and haadha is this.",
+     "points": [
+      "Kam = how much / how many.",
+      "Hādhā = this."
+     ],
+     "mistake": "Pointing and holding up money. Ask with words.",
+     "convo": {
+      "them": {
+       "ar": "أَهْلًا! تَفَضَّلْ",
+       "tr": "ahlan! tafaḍḍal",
+       "en": "Welcome! Please come in.",
+       "parts": [
+        {
+         "ar": "أَهْلًا",
+         "tr": "ahlan",
+         "en": "welcome"
+        },
+        {
+         "ar": "تَفَضَّلْ",
+         "tr": "tafaḍḍal",
+         "en": "please"
+        }
+       ]
+      },
+      "you": {
+       "ar": "كَمْ هَذَا؟",
+       "tr": "kam hādhā?",
+       "en": "How much is this?",
+       "parts": [
+        {
+         "ar": "كَمْ",
+         "tr": "kam",
+         "en": "how much"
+        },
+        {
+         "ar": "هَذَا",
+         "tr": "hādhā",
+         "en": "this"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "كَمْ هَذَا؟",
+        "tr": "kam hādhā?",
+        "en": "how much is this?"
+       },
+       {
+        "ar": "أَيْنَ الْفُنْدُقُ؟",
+        "tr": "ayna l-funduq?",
+        "en": "where is the hotel?"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Too expensive",
+     "sub": "Start bargaining",
+     "caption": "He says twenty riyals. Say it is expensive.",
+     "say": "He says ishroona riyaalan, twenty riyals. Say haadha ghaalin, this is expensive. It is not rude, it is how bargaining starts.",
+     "points": [
+      "Ghālin = expensive.",
+      "Say it with a smile."
+     ],
+     "mistake": "Saying yes to the first price.",
+     "convo": {
+      "them": {
+       "ar": "عِشْرُونَ رِيَالًا",
+       "tr": "ʿishrūna riyālan",
+       "en": "Twenty riyals",
+       "parts": [
+        {
+         "ar": "عِشْرُونَ",
+         "tr": "ʿishrūn",
+         "en": "twenty"
+        },
+        {
+         "ar": "رِيَالًا",
+         "tr": "riyālan",
+         "en": "riyals"
+        }
+       ]
+      },
+      "you": {
+       "ar": "هَذَا غَالٍ!",
+       "tr": "hādhā ghālin!",
+       "en": "This is expensive!",
+       "parts": [
+        {
+         "ar": "هَذَا",
+         "tr": "hādhā",
+         "en": "this"
+        },
+        {
+         "ar": "غَالٍ",
+         "tr": "ghālin",
+         "en": "expensive"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "هَذَا غَالٍ!",
+        "tr": "hādhā ghālin!",
+        "en": "this is expensive!"
+       },
+       {
+        "ar": "هَذَا لَذِيذٌ",
+        "tr": "hādhā ladhīdh",
+        "en": "this is delicious"
+       },
+       {
+        "ar": "مَرْحَبًا",
+        "tr": "marḥaban",
+        "en": "hello"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "A better price",
+     "sub": "Agree",
+     "caption": "He offers fifteen. Say you will take it.",
+     "say": "He smiles. Laka, khamsata ashara riyaalan: for you, fifteen riyals. That is a good price. Say mumtaaz, excellent, aakhudhuhu, I will take it.",
+     "points": [
+      "Laka = for you (to a man).",
+      "Mumtāz = excellent. Ākhudhuhu = I take it."
+     ],
+     "mistake": "Bargaining again after he agrees.",
+     "convo": {
+      "them": {
+       "ar": "لَكَ، خَمْسَةَ عَشَرَ رِيَالًا",
+       "tr": "laka, khamsata ʿashara riyālan",
+       "en": "For you, fifteen riyals",
+       "parts": [
+        {
+         "ar": "لَكَ",
+         "tr": "laka",
+         "en": "for you"
+        },
+        {
+         "ar": "خَمْسَةَ عَشَرَ",
+         "tr": "khamsata ʿashara",
+         "en": "fifteen"
+        },
+        {
+         "ar": "رِيَالًا",
+         "tr": "riyālan",
+         "en": "riyals"
+        }
+       ]
+      },
+      "you": {
+       "ar": "مُمْتَاز! آخُذُهُ",
+       "tr": "mumtāz! ākhudhuhu",
+       "en": "Excellent! I will take it.",
+       "parts": [
+        {
+         "ar": "مُمْتَاز",
+         "tr": "mumtāz",
+         "en": "excellent"
+        },
+        {
+         "ar": "آخُذُهُ",
+         "tr": "ākhudhuhu",
+         "en": "I take it"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "مُمْتَاز! آخُذُهُ",
+        "tr": "mumtāz! ākhudhuhu",
+        "en": "excellent! I will take it"
+       },
+       {
+        "ar": "لَا، شُكْرًا",
+        "tr": "lā, shukran",
+        "en": "no, thank you"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Anything else?",
+     "sub": "Be polite",
+     "caption": "He asks if you want more. Decline politely.",
+     "say": "He asks hal tureedu shayan aakhar, anything else. You decline with laa, shukran: no, thank you. Say it out loud with the voice.",
+     "points": [
+      "Lā, shukran = no, thank you.",
+      "Polite refusal is normal."
+     ],
+     "mistake": "Only saying no. Add shukran.",
+     "convo": {
+      "them": {
+       "ar": "هَلْ تُرِيدُ شَيْئًا آخَرَ؟",
+       "tr": "hal turīdu shayʾan ākhar?",
+       "en": "Do you want anything else?",
+       "parts": [
+        {
+         "ar": "هَلْ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "شَيْئًا آخَرَ",
+         "tr": "shayʾan ākhar",
+         "en": "something else"
+        }
+       ]
+      },
+      "you": {
+       "ar": "لَا، شُكْرًا",
+       "tr": "lā, shukran",
+       "en": "No, thank you",
+       "parts": [
+        {
+         "ar": "لَا",
+         "tr": "lā",
+         "en": "no"
+        },
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Leaving",
+     "sub": "Say goodbye",
+     "caption": "He thanks you. Say goodbye.",
+     "say": "He says tafaddal, shukran: here you are, thank you. You answer maa as salaama. You have shopped in Arabic, congratulations.",
+     "points": [
+      "Maʿa s-salāma = goodbye.",
+      "Shukran = thank you."
+     ],
+     "mistake": "Leaving without a word.",
+     "convo": {
+      "them": {
+       "ar": "تَفَضَّلْ. شُكْرًا!",
+       "tr": "tafaḍḍal. shukran!",
+       "en": "Here you are. Thank you!",
+       "parts": [
+        {
+         "ar": "تَفَضَّلْ",
+         "tr": "tafaḍḍal",
+         "en": "here you are"
+        },
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        }
+       ]
+      },
+      "you": {
+       "ar": "مَعَ السَّلَامَةِ",
+       "tr": "maʿa s-salāma",
+       "en": "Goodbye",
+       "parts": [
+        {
+         "ar": "مَعَ السَّلَامَةِ",
+         "tr": "maʿa s-salāma",
+         "en": "goodbye"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-directions",
+   "title": "Asking Directions",
+   "arTitle": "فِي الشَّارِعِ",
+   "role": "Passer-by",
+   "icon": "map",
+   "emoji": "07",
+   "accent": "teal",
+   "hook": "Stop someone politely, ask where something is, and understand straight, right and left.",
+   "intro": "Welcome to the street. You are lost and looking for your hotel. You will stop a friendly passer-by, ask where it is, and understand the directions. Listen for the key words: straight, right, left, and next to.",
+   "keyPoints": [
+    "Law samaḥta = excuse me.",
+    "Mustaqīman = straight. Yamīnan = right. Yasāran = left.",
+    "Bi-jānib = next to."
+   ],
+   "quiz": {
+    "q": "What does \"yamīnan\" mean?",
+    "options": [
+     "To the right",
+     "To the left",
+     "Straight",
+     "Near"
+    ],
+    "answer": 0,
+    "why": "Yamīnan is right and yasāran is left. Think: yameen is the right hand."
+   },
+   "steps": [
+    {
+     "title": "Excuse me",
+     "sub": "Stop someone politely",
+     "caption": "He offers help. Ask where the hotel is.",
+     "say": "The man says as salaamu alaykum, hal tahtaaju musaaada, do you need help. You say law samahta, ayna al funduq: excuse me, where is the hotel. Law samahta is the polite way to get someone's attention.",
+     "points": [
+      "Law samaḥta = excuse me (to a man).",
+      "Ayna + place = where is it."
+     ],
+     "mistake": "Starting with ayna and no polite opening.",
+     "convo": {
+      "them": {
+       "ar": "السَّلَامُ عَلَيْكُمْ. هَلْ تَحْتَاجُ مُسَاعَدَةً؟",
+       "tr": "as-salāmu ʿalaykum. hal taḥtāju musāʿada?",
+       "en": "Peace be upon you. Do you need help?",
+       "parts": [
+        {
+         "ar": "هَلْ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "تَحْتَاجُ",
+         "tr": "taḥtāju",
+         "en": "you need"
+        },
+        {
+         "ar": "مُسَاعَدَةً",
+         "tr": "musāʿada",
+         "en": "help"
+        }
+       ]
+      },
+      "you": {
+       "ar": "لَوْ سَمَحْتَ، أَيْنَ الْفُنْدُقُ؟",
+       "tr": "law samaḥta, ayna l-funduq?",
+       "en": "Excuse me, where is the hotel?",
+       "parts": [
+        {
+         "ar": "لَوْ سَمَحْتَ",
+         "tr": "law samaḥta",
+         "en": "excuse me"
+        },
+        {
+         "ar": "أَيْنَ",
+         "tr": "ayna",
+         "en": "where"
+        },
+        {
+         "ar": "الْفُنْدُقُ",
+         "tr": "al-funduq",
+         "en": "the hotel"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "لَوْ سَمَحْتَ، أَيْنَ الْفُنْدُقُ؟",
+        "tr": "law samaḥta, ayna l-funduq?",
+        "en": "excuse me, where is the hotel?"
+       },
+       {
+        "ar": "لَوْ سَمَحْتَ، كَمِ الْأُجْرَةُ؟",
+        "tr": "law samaḥta, kam al-ujra?",
+        "en": "excuse me, how much is the fare?"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Straight on",
+     "sub": "First instruction",
+     "caption": "He says walk straight. Ask if it is far.",
+     "say": "He says imshi mustaqeeman, walk straight. Mustaqeeman means straight. You ask hal huwa baeed, is it far. Huwa means it or he, and baeed means far.",
+     "points": [
+      "Imshi = walk. Mustaqīman = straight.",
+      "Hal huwa baʿīd? = is it far?"
+     ],
+     "mistake": "Nodding without checking the distance.",
+     "convo": {
+      "them": {
+       "ar": "اِمْشِ مُسْتَقِيمًا",
+       "tr": "imshi mustaqīman",
+       "en": "Walk straight",
+       "parts": [
+        {
+         "ar": "اِمْشِ",
+         "tr": "imshi",
+         "en": "walk"
+        },
+        {
+         "ar": "مُسْتَقِيمًا",
+         "tr": "mustaqīman",
+         "en": "straight"
+        }
+       ]
+      },
+      "you": {
+       "ar": "هَلْ هُوَ بَعِيدٌ؟",
+       "tr": "hal huwa baʿīd?",
+       "en": "Is it far?",
+       "parts": [
+        {
+         "ar": "هَلْ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "هُوَ",
+         "tr": "huwa",
+         "en": "it / he"
+        },
+        {
+         "ar": "بَعِيدٌ",
+         "tr": "baʿīd",
+         "en": "far"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "هَلْ هُوَ بَعِيدٌ؟",
+        "tr": "hal huwa baʿīd?",
+        "en": "is it far?"
+       },
+       {
+        "ar": "أُرِيدُ مَاءً",
+        "tr": "urīdu māʾan",
+        "en": "I want water"
+       },
+       {
+        "ar": "عَفْوًا",
+        "tr": "ʿafwan",
+        "en": "you are welcome"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Right and left",
+     "sub": "Understand the turns",
+     "caption": "Right, then left. Repeat it to check.",
+     "say": "He says laa, qareeb, thumma inataf yameenan thumma yasaaran: no, it is near, then turn right, then left. Yameenan is right and yasaaran is left. Repeat the directions back to be sure.",
+     "points": [
+      "Yamīnan = right. Yasāran = left.",
+      "Thumma = then."
+     ],
+     "mistake": "Not repeating the directions. Repeating prevents mistakes.",
+     "convo": {
+      "them": {
+       "ar": "لَا، قَرِيبٌ. ثُمَّ اِنْعَطِفْ يَمِينًا ثُمَّ يَسَارًا",
+       "tr": "lā, qarīb. thumma inʿaṭif yamīnan thumma yasāran",
+       "en": "No, it is near. Then turn right, then left.",
+       "parts": [
+        {
+         "ar": "قَرِيبٌ",
+         "tr": "qarīb",
+         "en": "near"
+        },
+        {
+         "ar": "يَمِينًا",
+         "tr": "yamīnan",
+         "en": "right"
+        },
+        {
+         "ar": "يَسَارًا",
+         "tr": "yasāran",
+         "en": "left"
+        }
+       ]
+      },
+      "you": {
+       "ar": "يَمِينًا ثُمَّ يَسَارًا. حَسَنًا",
+       "tr": "yamīnan thumma yasāran. ḥasanan",
+       "en": "Right, then left. OK.",
+       "parts": [
+        {
+         "ar": "يَمِينًا",
+         "tr": "yamīnan",
+         "en": "right"
+        },
+        {
+         "ar": "ثُمَّ",
+         "tr": "thumma",
+         "en": "then"
+        },
+        {
+         "ar": "يَسَارًا",
+         "tr": "yasāran",
+         "en": "left"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Landmarks",
+     "sub": "Next to the mosque",
+     "caption": "He gives you a landmark. Thank him.",
+     "say": "He adds al funduq bi jaanib al masjid: the hotel is next to the mosque. Bi jaanib means next to. Landmarks are how people really give directions. Now thank him with shukran jazeelan.",
+     "points": [
+      "Bi-jānib = next to. Al-masjid = the mosque.",
+      "Landmarks matter more than street names."
+     ],
+     "mistake": "Waiting for street names. People use landmarks.",
+     "convo": {
+      "them": {
+       "ar": "الْفُنْدُقُ بِجَانِبِ الْمَسْجِدِ",
+       "tr": "al-funduqu bi-jānibi l-masjid",
+       "en": "The hotel is next to the mosque",
+       "parts": [
+        {
+         "ar": "بِجَانِبِ",
+         "tr": "bi-jānib",
+         "en": "next to"
+        },
+        {
+         "ar": "الْمَسْجِدِ",
+         "tr": "al-masjid",
+         "en": "the mosque"
+        }
+       ]
+      },
+      "you": {
+       "ar": "شُكْرًا جَزِيلًا",
+       "tr": "shukran jazīlan",
+       "en": "Thank you very much",
+       "parts": [
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        },
+        {
+         "ar": "جَزِيلًا",
+         "tr": "jazīlan",
+         "en": "very much"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "شُكْرًا جَزِيلًا",
+        "tr": "shukran jazīlan",
+        "en": "thank you very much"
+       },
+       {
+        "ar": "عِنْدِي حَجْزٌ",
+        "tr": "ʿindī ḥajz",
+        "en": "I have a reservation"
+       },
+       {
+        "ar": "كَمِ الْأُجْرَةُ؟",
+        "tr": "kam al-ujra?",
+        "en": "how much is the fare?"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-pharmacy",
+   "title": "At the Pharmacy",
+   "arTitle": "فِي الصَّيْدَلِيَّةِ",
+   "role": "Pharmacist",
+   "icon": "pharmacy",
+   "emoji": "08",
+   "accent": "teal",
+   "hook": "Say what is wrong, answer simple questions and understand how to take the medicine.",
+   "intro": "Welcome to the pharmacy. You have a headache. The pharmacist will ask a few questions, and you will answer. This is a very practical scene: take it slowly, and listen for how long, and how often.",
+   "keyPoints": [
+    "ʿIndī + a pain word = I have a ...",
+    "Mundhu amsi = since yesterday.",
+    "Marratayn fī l-yawm = twice a day."
+   ],
+   "quiz": {
+    "q": "How do you say \"I have a headache\"?",
+    "options": [
+     "ʿIndī ṣudāʿ",
+     "ʿIndī ḥajz",
+     "Urīdu māʾan",
+     "Ayna l-funduq?"
+    ],
+    "answer": 0,
+    "why": "ʿIndī means I have, and ṣudāʿ is headache."
+   },
+   "steps": [
+    {
+     "title": "What is wrong?",
+     "sub": "Say your problem",
+     "caption": "The pharmacist asks how he can help. Say you have a headache.",
+     "say": "The pharmacist says marhaban, kayfa usaaiduka. You say indee sudaa, I have a headache. Indee means I have, and sudaa is headache. Replace sudaa with other words to describe other problems.",
+     "points": [
+      "ʿIndī + noun for a problem.",
+      "Ṣudāʿ = headache."
+     ],
+     "mistake": "Saying only \"head\". Use ʿindī ṣudāʿ.",
+     "convo": {
+      "them": {
+       "ar": "مَرْحَبًا. كَيْفَ أُسَاعِدُكَ؟",
+       "tr": "marḥaban. kayfa usāʿiduka?",
+       "en": "Hello. How can I help you?",
+       "parts": [
+        {
+         "ar": "كَيْفَ",
+         "tr": "kayfa",
+         "en": "how"
+        },
+        {
+         "ar": "أُسَاعِدُكَ",
+         "tr": "usāʿiduka",
+         "en": "I help you"
+        }
+       ]
+      },
+      "you": {
+       "ar": "عِنْدِي صُدَاعٌ",
+       "tr": "ʿindī ṣudāʿ",
+       "en": "I have a headache",
+       "parts": [
+        {
+         "ar": "عِنْدِي",
+         "tr": "ʿindī",
+         "en": "I have"
+        },
+        {
+         "ar": "صُدَاعٌ",
+         "tr": "ṣudāʿ",
+         "en": "a headache"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "عِنْدِي صُدَاعٌ",
+        "tr": "ʿindī ṣudāʿ",
+        "en": "I have a headache"
+       },
+       {
+        "ar": "عِنْدِي حَجْزٌ",
+        "tr": "ʿindī ḥajz",
+        "en": "I have a reservation"
+       },
+       {
+        "ar": "أُرِيدُ مَاءً",
+        "tr": "urīdu māʾan",
+        "en": "I want water"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Since when?",
+     "sub": "Timing",
+     "caption": "He asks since when. You say since yesterday.",
+     "say": "He asks mundhu mataa, since when. You answer mundhu amsi, since yesterday. You already know amsi from the days lesson. Mundhu means since.",
+     "points": [
+      "Mundhu = since. Matā = when.",
+      "Amsi = yesterday."
+     ],
+     "mistake": "Answering with the day name only. Say mundhu first.",
+     "convo": {
+      "them": {
+       "ar": "مُنْذُ مَتَى؟",
+       "tr": "mundhu matā?",
+       "en": "Since when?",
+       "parts": [
+        {
+         "ar": "مُنْذُ",
+         "tr": "mundhu",
+         "en": "since"
+        },
+        {
+         "ar": "مَتَى",
+         "tr": "matā",
+         "en": "when"
+        }
+       ]
+      },
+      "you": {
+       "ar": "مُنْذُ أَمْسِ",
+       "tr": "mundhu amsi",
+       "en": "Since yesterday",
+       "parts": [
+        {
+         "ar": "مُنْذُ",
+         "tr": "mundhu",
+         "en": "since"
+        },
+        {
+         "ar": "أَمْسِ",
+         "tr": "amsi",
+         "en": "yesterday"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "مُنْذُ أَمْسِ",
+        "tr": "mundhu amsi",
+        "en": "since yesterday"
+       },
+       {
+        "ar": "غَدًا",
+        "tr": "ghadan",
+        "en": "tomorrow"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Fever?",
+     "sub": "A health question",
+     "caption": "He asks if you have a fever. You do not.",
+     "say": "He asks hal indaka haraara, do you have a fever. You do not, so you say laa, laysa indee haraara: no, I do not have a fever. Laysa is the word for is not, and it goes before the thing.",
+     "points": [
+      "Ḥarāra = fever / heat.",
+      "Laysa ʿindī = I do not have."
+     ],
+     "mistake": "Answering only lā when more detail helps the pharmacist.",
+     "convo": {
+      "them": {
+       "ar": "هَلْ عِنْدَكَ حَرَارَةٌ؟",
+       "tr": "hal ʿindaka ḥarāra?",
+       "en": "Do you have a fever?",
+       "parts": [
+        {
+         "ar": "هَلْ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "عِنْدَكَ",
+         "tr": "ʿindaka",
+         "en": "you have"
+        },
+        {
+         "ar": "حَرَارَةٌ",
+         "tr": "ḥarāra",
+         "en": "fever"
+        }
+       ]
+      },
+      "you": {
+       "ar": "لَا، لَيْسَ عِنْدِي حَرَارَةٌ",
+       "tr": "lā, laysa ʿindī ḥarāra",
+       "en": "No, I do not have a fever",
+       "parts": [
+        {
+         "ar": "لَا",
+         "tr": "lā",
+         "en": "no"
+        },
+        {
+         "ar": "لَيْسَ",
+         "tr": "laysa",
+         "en": "is not"
+        },
+        {
+         "ar": "عِنْدِي",
+         "tr": "ʿindī",
+         "en": "I have"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "لَا، لَيْسَ عِنْدِي حَرَارَةٌ",
+        "tr": "lā, laysa ʿindī ḥarāra",
+        "en": "no, I do not have a fever"
+       },
+       {
+        "ar": "نَعَمْ، عِنْدِي حَرَارَةٌ",
+        "tr": "naʿam, ʿindī ḥarāra",
+        "en": "yes, I have a fever"
+       },
+       {
+        "ar": "أَنَا بِخَيْرٍ",
+        "tr": "anā bi-khayr",
+        "en": "I am fine"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How to take it",
+     "sub": "Understand the dose",
+     "caption": "He explains the dose. Repeat it back.",
+     "say": "He gives you the medicine: khudh haadha ad dawaa marratayn fee al yawm, take this medicine twice a day. Marratayn means twice, and fee al yawm means in the day. Repeat it back to be sure.",
+     "points": [
+      "Marratayn = twice. Marra = once.",
+      "Fī l-yawm = per day."
+     ],
+     "mistake": "Guessing the dose. Always repeat it back.",
+     "convo": {
+      "them": {
+       "ar": "خُذْ هَذَا الدَّوَاءَ مَرَّتَيْنِ فِي الْيَوْمِ",
+       "tr": "khudh hādhā d-dawāʾ marratayn fī l-yawm",
+       "en": "Take this medicine twice a day",
+       "parts": [
+        {
+         "ar": "خُذْ",
+         "tr": "khudh",
+         "en": "take"
+        },
+        {
+         "ar": "الدَّوَاءَ",
+         "tr": "ad-dawāʾ",
+         "en": "the medicine"
+        },
+        {
+         "ar": "مَرَّتَيْنِ",
+         "tr": "marratayn",
+         "en": "twice"
+        }
+       ]
+      },
+      "you": {
+       "ar": "مَرَّتَيْنِ فِي الْيَوْمِ؟ حَسَنًا",
+       "tr": "marratayn fī l-yawm? ḥasanan",
+       "en": "Twice a day? OK.",
+       "parts": [
+        {
+         "ar": "مَرَّتَيْنِ",
+         "tr": "marratayn",
+         "en": "twice"
+        },
+        {
+         "ar": "فِي الْيَوْمِ",
+         "tr": "fī l-yawm",
+         "en": "a day"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Get well soon",
+     "sub": "A kind wish",
+     "caption": "He wishes you a quick recovery. Answer kindly.",
+     "say": "He says in shaa Allaah tatahassan qareeban, God willing you will get better soon. A kind reply is aameen, shukran: amen, thank you. Remember this is a practice scene. For real health problems, see a doctor.",
+     "points": [
+      "In shāʾ Allāh = God willing.",
+      "Āmīn = amen."
+     ],
+     "mistake": "Skipping the kind words. In Arabic culture they are part of the service.",
+     "convo": {
+      "them": {
+       "ar": "إِنْ شَاءَ اللَّهُ تَتَحَسَّنُ قَرِيبًا",
+       "tr": "in shāʾ Allāh tataḥassanu qarīban",
+       "en": "God willing, you will get better soon",
+       "parts": [
+        {
+         "ar": "إِنْ شَاءَ اللَّهُ",
+         "tr": "in shāʾ Allāh",
+         "en": "God willing"
+        },
+        {
+         "ar": "تَتَحَسَّنُ",
+         "tr": "tataḥassan",
+         "en": "you get better"
+        },
+        {
+         "ar": "قَرِيبًا",
+         "tr": "qarīban",
+         "en": "soon"
+        }
+       ]
+      },
+      "you": {
+       "ar": "آمِين، شُكْرًا",
+       "tr": "āmīn, shukran",
+       "en": "Amen, thank you",
+       "parts": [
+        {
+         "ar": "آمِين",
+         "tr": "āmīn",
+         "en": "amen"
+        },
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-cafe",
+   "title": "At the Café",
+   "arTitle": "فِي الْمَقْهَى",
+   "role": "Waiter",
+   "icon": "cafe",
+   "emoji": "09",
+   "accent": "teal",
+   "hook": "Order Arabic coffee the way locals do, with or without sugar, and something sweet.",
+   "intro": "Welcome to the café. Coffee is at the heart of Arab hospitality. In this scene you will order Arabic coffee, choose your sugar, ask for dates, and compliment the coffee. Tap each answer to hear it before you choose.",
+   "keyPoints": [
+    "Qahwa ʿarabiyya = Arabic coffee.",
+    "Bi-sukkar / bi-dūn sukkar = with / without sugar.",
+    "Tamr = dates."
+   ],
+   "quiz": {
+    "q": "What does \"bi-dūn sukkar\" mean?",
+    "options": [
+     "Without sugar",
+     "With sugar",
+     "With milk",
+     "Very hot"
+    ],
+    "answer": 0,
+    "why": "Bi-dūn means without, and sukkar is sugar."
+   },
+   "steps": [
+    {
+     "title": "Your drink",
+     "sub": "Order Arabic coffee",
+     "caption": "He asks what you would like to drink. Ask for Arabic coffee.",
+     "say": "The waiter says ahlan, maadha tuhibbu an tashraba, what would you like to drink. You say qahwa arabiyya, min fadlika: Arabic coffee, please. You do not need ureedu every time. Just the thing and min fadlika is polite.",
+     "points": [
+      "Qahwa = coffee. ʿArabiyya = Arabic.",
+      "You can just name the drink and add min faḍlika."
+     ],
+     "mistake": "Expecting a big latte. Arabic coffee is small and strong.",
+     "convo": {
+      "them": {
+       "ar": "أَهْلًا! مَاذَا تُحِبُّ أَنْ تَشْرَبَ؟",
+       "tr": "ahlan! mādhā tuḥibbu an tashrab?",
+       "en": "Welcome! What would you like to drink?",
+       "parts": [
+        {
+         "ar": "مَاذَا",
+         "tr": "mādhā",
+         "en": "what"
+        },
+        {
+         "ar": "تُحِبُّ",
+         "tr": "tuḥibbu",
+         "en": "you like"
+        },
+        {
+         "ar": "تَشْرَبَ",
+         "tr": "tashrab",
+         "en": "to drink"
+        }
+       ]
+      },
+      "you": {
+       "ar": "قَهْوَةً عَرَبِيَّةً، مِنْ فَضْلِكَ",
+       "tr": "qahwatan ʿarabiyya, min faḍlika",
+       "en": "Arabic coffee, please",
+       "parts": [
+        {
+         "ar": "قَهْوَةً",
+         "tr": "qahwatan",
+         "en": "coffee"
+        },
+        {
+         "ar": "عَرَبِيَّةً",
+         "tr": "ʿarabiyya",
+         "en": "Arabic"
+        },
+        {
+         "ar": "مِنْ فَضْلِكَ",
+         "tr": "min faḍlika",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "قَهْوَةً عَرَبِيَّةً، مِنْ فَضْلِكَ",
+        "tr": "qahwatan ʿarabiyya, min faḍlika",
+        "en": "Arabic coffee, please"
+       },
+       {
+        "ar": "أُرِيدُ دَجَاجًا",
+        "tr": "urīdu dajājan",
+        "en": "I want chicken"
+       },
+       {
+        "ar": "عِنْدِي حَجْزٌ",
+        "tr": "ʿindī ḥajz",
+        "en": "I have a reservation"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Sugar?",
+     "sub": "With or without",
+     "caption": "He asks about sugar. You prefer none.",
+     "say": "He asks bi sukkar am bi doon sukkar, with sugar or without. Am means or. You prefer none, so you say bi doon sukkar, without sugar. Bi means with, and doon means without.",
+     "points": [
+      "Bi = with. Bi-dūn = without.",
+      "Am = or (in a question)."
+     ],
+     "mistake": "Answering yes or no. A choice question needs a choice answer.",
+     "convo": {
+      "them": {
+       "ar": "بِسُكَّرٍ أَمْ بِدُونِ سُكَّرٍ؟",
+       "tr": "bi-sukkar am bi-dūni sukkar?",
+       "en": "With sugar or without sugar?",
+       "parts": [
+        {
+         "ar": "بِسُكَّرٍ",
+         "tr": "bi-sukkar",
+         "en": "with sugar"
+        },
+        {
+         "ar": "أَمْ",
+         "tr": "am",
+         "en": "or"
+        },
+        {
+         "ar": "بِدُونِ سُكَّرٍ",
+         "tr": "bi-dūni sukkar",
+         "en": "without sugar"
+        }
+       ]
+      },
+      "you": {
+       "ar": "بِدُونِ سُكَّرٍ",
+       "tr": "bi-dūni sukkar",
+       "en": "Without sugar",
+       "parts": [
+        {
+         "ar": "بِدُونِ",
+         "tr": "bi-dūni",
+         "en": "without"
+        },
+        {
+         "ar": "سُكَّرٍ",
+         "tr": "sukkar",
+         "en": "sugar"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "بِدُونِ سُكَّرٍ",
+        "tr": "bi-dūni sukkar",
+        "en": "without sugar"
+       },
+       {
+        "ar": "بِسُكَّرٍ",
+        "tr": "bi-sukkar",
+        "en": "with sugar"
+       },
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Something sweet",
+     "sub": "Dates with coffee",
+     "caption": "He offers something to eat. Ask for dates.",
+     "say": "He asks hal tureedu shayan lil akl, do you want something to eat. Coffee is traditionally served with dates. Say tamr, min fadlika: dates, please. Tamr is the word for dates.",
+     "points": [
+      "Tamr = dates.",
+      "Lil-akl = to eat."
+     ],
+     "mistake": "Ordering dessert instead. Dates are the traditional partner of coffee.",
+     "convo": {
+      "them": {
+       "ar": "هَلْ تُرِيدُ شَيْئًا لِلْأَكْلِ؟",
+       "tr": "hal turīdu shayʾan lil-akl?",
+       "en": "Do you want something to eat?",
+       "parts": [
+        {
+         "ar": "هَلْ",
+         "tr": "hal",
+         "en": "(question)"
+        },
+        {
+         "ar": "شَيْئًا",
+         "tr": "shayʾan",
+         "en": "something"
+        },
+        {
+         "ar": "لِلْأَكْلِ",
+         "tr": "lil-akl",
+         "en": "to eat"
+        }
+       ]
+      },
+      "you": {
+       "ar": "تَمْرٌ، مِنْ فَضْلِكَ",
+       "tr": "tamr, min faḍlika",
+       "en": "Dates, please",
+       "parts": [
+        {
+         "ar": "تَمْرٌ",
+         "tr": "tamr",
+         "en": "dates"
+        },
+        {
+         "ar": "مِنْ فَضْلِكَ",
+         "tr": "min faḍlika",
+         "en": "please"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Enjoy",
+     "sub": "A compliment",
+     "caption": "The coffee arrives. Say it is delicious.",
+     "say": "He brings it with tafaddal, qahwatuka: here you are, your coffee. After the first sip say al qahwa ladheedha, the coffee is delicious. Ladheedha has an a at the end because qahwa is feminine.",
+     "points": [
+      "Qahwatuka = your coffee.",
+      "Ladhīdha = delicious (f.)."
+     ],
+     "mistake": "Using ladhīdh for qahwa. Feminine nouns need ladhīdha.",
+     "convo": {
+      "them": {
+       "ar": "تَفَضَّلْ، قَهْوَتُكَ",
+       "tr": "tafaḍḍal, qahwatuka",
+       "en": "Here you are, your coffee",
+       "parts": [
+        {
+         "ar": "تَفَضَّلْ",
+         "tr": "tafaḍḍal",
+         "en": "here you are"
+        },
+        {
+         "ar": "قَهْوَتُكَ",
+         "tr": "qahwatuka",
+         "en": "your coffee"
+        }
+       ]
+      },
+      "you": {
+       "ar": "شُكْرًا. الْقَهْوَةُ لَذِيذَةٌ",
+       "tr": "shukran. al-qahwatu ladhīdha",
+       "en": "Thank you. The coffee is delicious.",
+       "parts": [
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        },
+        {
+         "ar": "الْقَهْوَةُ",
+         "tr": "al-qahwa",
+         "en": "the coffee"
+        },
+        {
+         "ar": "لَذِيذَةٌ",
+         "tr": "ladhīdha",
+         "en": "delicious"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "شُكْرًا. الْقَهْوَةُ لَذِيذَةٌ",
+        "tr": "shukran. al-qahwatu ladhīdha",
+        "en": "thank you. The coffee is delicious."
+       },
+       {
+        "ar": "الْقَهْوَةُ غَالِيَةٌ",
+        "tr": "al-qahwatu ghāliya",
+        "en": "the coffee is expensive"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-visit",
+   "title": "Visiting a Home",
+   "arTitle": "فِي بَيْتِ صَدِيقٍ",
+   "role": "Host",
+   "icon": "home",
+   "emoji": "10",
+   "accent": "teal",
+   "hook": "Arab hospitality: how to enter, accept tea, politely refuse more food, and say thanks.",
+   "intro": "Welcome to a friend's home. Arab hospitality is famous, and knowing a few phrases makes a big difference. In this scene you will greet your host, admire the house, accept tea, politely decline more food, and say thank you.",
+   "keyPoints": [
+    "Greet when you enter: as-salāmu ʿalaykum.",
+    "Compliment the home: baytun jamīl.",
+    "Decline more food kindly: al-ḥamdu lillāh, shabiʿtu."
+   ],
+   "quiz": {
+    "q": "How do you politely say you are full?",
+    "options": [
+     "Al-ḥamdu lillāh, shabiʿtu",
+     "Bi-dūn sukkar",
+     "Law samaḥta",
+     "Mumtāz"
+    ],
+    "answer": 0,
+    "why": "Shabiʿtu means I am full. Starting with al-ḥamdu lillāh is the polite way."
+   },
+   "steps": [
+    {
+     "title": "Come in",
+     "sub": "Greet at the door",
+     "caption": "The host welcomes you in. Greet him with the blessing.",
+     "say": "Your friend opens the door: ahlan wa sahlan, tafaddal, udkhul. Welcome, please, come in. The right answer is to greet him with as salaamu alaykum. Remember to take off your shoes if others have.",
+     "points": [
+      "Udkhul = come in.",
+      "Greet first, always."
+     ],
+     "mistake": "Walking in without greeting.",
+     "convo": {
+      "them": {
+       "ar": "أَهْلًا وَسَهْلًا! تَفَضَّلْ، اُدْخُلْ",
+       "tr": "ahlan wa sahlan! tafaḍḍal, udkhul",
+       "en": "Welcome! Please, come in.",
+       "parts": [
+        {
+         "ar": "أَهْلًا وَسَهْلًا",
+         "tr": "ahlan wa sahlan",
+         "en": "welcome"
+        },
+        {
+         "ar": "اُدْخُلْ",
+         "tr": "udkhul",
+         "en": "come in"
+        }
+       ]
+      },
+      "you": {
+       "ar": "السَّلَامُ عَلَيْكُمْ",
+       "tr": "as-salāmu ʿalaykum",
+       "en": "Peace be upon you",
+       "parts": [
+        {
+         "ar": "السَّلَامُ",
+         "tr": "as-salāmu",
+         "en": "peace"
+        },
+        {
+         "ar": "عَلَيْكُمْ",
+         "tr": "ʿalaykum",
+         "en": "upon you"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "السَّلَامُ عَلَيْكُمْ",
+        "tr": "as-salāmu ʿalaykum",
+        "en": "peace be upon you"
+       },
+       {
+        "ar": "مَعَ السَّلَامَةِ",
+        "tr": "maʿa s-salāma",
+        "en": "goodbye"
+       },
+       {
+        "ar": "الْحِسَابَ، مِنْ فَضْلِكَ",
+        "tr": "al-ḥisāb, min faḍlika",
+        "en": "the bill, please"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Sit down",
+     "sub": "Admire the home",
+     "caption": "He asks you to sit. Compliment the house.",
+     "say": "He says tafaddal, ijlis: please, sit. Complimenting the home is polite. Say baytun jameel, a beautiful house. Jameel means beautiful, and it works for nearly anything.",
+     "points": [
+      "Ijlis = sit.",
+      "Jamīl = beautiful."
+     ],
+     "mistake": "Saying nothing. Compliments are expected.",
+     "convo": {
+      "them": {
+       "ar": "تَفَضَّلْ، اِجْلِسْ",
+       "tr": "tafaḍḍal, ijlis",
+       "en": "Please, sit",
+       "parts": [
+        {
+         "ar": "تَفَضَّلْ",
+         "tr": "tafaḍḍal",
+         "en": "please"
+        },
+        {
+         "ar": "اِجْلِسْ",
+         "tr": "ijlis",
+         "en": "sit"
+        }
+       ]
+      },
+      "you": {
+       "ar": "بَيْتٌ جَمِيلٌ!",
+       "tr": "baytun jamīl!",
+       "en": "A beautiful house!",
+       "parts": [
+        {
+         "ar": "بَيْتٌ",
+         "tr": "bayt",
+         "en": "house"
+        },
+        {
+         "ar": "جَمِيلٌ",
+         "tr": "jamīl",
+         "en": "beautiful"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "بَيْتٌ جَمِيلٌ!",
+        "tr": "baytun jamīl!",
+        "en": "a beautiful house!"
+       },
+       {
+        "ar": "هَذَا غَالٍ",
+        "tr": "hādhā ghālin",
+        "en": "this is expensive"
+       },
+       {
+        "ar": "عِنْدِي حَجْزٌ",
+        "tr": "ʿindī ḥajz",
+        "en": "I have a reservation"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Tea or coffee",
+     "sub": "Accept the offer",
+     "caption": "He offers tea or coffee. Ask for tea.",
+     "say": "He asks hal tashrabu shaayan aw qahwa, tea or coffee. Aw means or. You choose tea: shaayan, min fadlika. Refusing a drink completely can feel unfriendly, so accept at least a little.",
+     "points": [
+      "Shāy = tea. Qahwa = coffee. Aw = or.",
+      "Accept something to be polite."
+     ],
+     "mistake": "Refusing everything. Take at least a small cup.",
+     "convo": {
+      "them": {
+       "ar": "هَلْ تَشْرَبُ شَايًا أَوْ قَهْوَةً؟",
+       "tr": "hal tashrabu shāyan aw qahwa?",
+       "en": "Do you drink tea or coffee?",
+       "parts": [
+        {
+         "ar": "تَشْرَبُ",
+         "tr": "tashrabu",
+         "en": "you drink"
+        },
+        {
+         "ar": "شَايًا",
+         "tr": "shāyan",
+         "en": "tea"
+        },
+        {
+         "ar": "أَوْ",
+         "tr": "aw",
+         "en": "or"
+        },
+        {
+         "ar": "قَهْوَةً",
+         "tr": "qahwa",
+         "en": "coffee"
+        }
+       ]
+      },
+      "you": {
+       "ar": "شَايًا، مِنْ فَضْلِكَ",
+       "tr": "shāyan, min faḍlika",
+       "en": "Tea, please",
+       "parts": [
+        {
+         "ar": "شَايًا",
+         "tr": "shāyan",
+         "en": "tea"
+        },
+        {
+         "ar": "مِنْ فَضْلِكَ",
+         "tr": "min faḍlika",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "شَايًا، مِنْ فَضْلِكَ",
+        "tr": "shāyan, min faḍlika",
+        "en": "tea, please"
+       },
+       {
+        "ar": "لَا أَعْرِفُ",
+        "tr": "lā aʿrif",
+        "en": "I don't know"
+       },
+       {
+        "ar": "الْحِسَابَ",
+        "tr": "al-ḥisāb",
+        "en": "the bill"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Enough, thank you",
+     "sub": "Decline more food",
+     "caption": "He offers more food. Say you are full, kindly.",
+     "say": "He says tafaddal, kul: please, eat. After a good meal, say al hamdu lillaah, shabiatu: praise be to God, I am full. Your host will be pleased, because it shows you enjoyed it.",
+     "points": [
+      "Kul = eat. Shabiʿtu = I am full.",
+      "Start with al-ḥamdu lillāh."
+     ],
+     "mistake": "Saying no thanks flatly. Add al-ḥamdu lillāh.",
+     "convo": {
+      "them": {
+       "ar": "تَفَضَّلْ، كُلْ!",
+       "tr": "tafaḍḍal, kul!",
+       "en": "Please, eat!",
+       "parts": [
+        {
+         "ar": "تَفَضَّلْ",
+         "tr": "tafaḍḍal",
+         "en": "please"
+        },
+        {
+         "ar": "كُلْ",
+         "tr": "kul",
+         "en": "eat"
+        }
+       ]
+      },
+      "you": {
+       "ar": "الْحَمْدُ لِلَّهِ، شَبِعْتُ",
+       "tr": "al-ḥamdu lillāh, shabiʿtu",
+       "en": "Praise be to God, I am full",
+       "parts": [
+        {
+         "ar": "الْحَمْدُ لِلَّهِ",
+         "tr": "al-ḥamdu lillāh",
+         "en": "praise be to God"
+        },
+        {
+         "ar": "شَبِعْتُ",
+         "tr": "shabiʿtu",
+         "en": "I am full"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "الْحَمْدُ لِلَّهِ، شَبِعْتُ",
+        "tr": "al-ḥamdu lillāh, shabiʿtu",
+        "en": "praise be to God, I am full"
+       },
+       {
+        "ar": "أُرِيدُ دَجَاجًا",
+        "tr": "urīdu dajājan",
+        "en": "I want chicken"
+       },
+       {
+        "ar": "كَمِ الْأُجْرَةُ؟",
+        "tr": "kam al-ujra?",
+        "en": "how much is the fare?"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thank the host",
+     "sub": "Leaving warmly",
+     "caption": "He invites you to come again. Thank him for his hospitality.",
+     "say": "He says zurnaa marratan ukhraa, visit us again. You answer in shaa Allaah, shukran ala ad diyaafa: God willing, thank you for the hospitality. Diyaafa is hospitality, and it is a core value.",
+     "points": [
+      "Ḍiyāfa = hospitality.",
+      "Marra ukhrā = another time."
+     ],
+     "mistake": "Leaving quickly after eating. Stay a little and chat.",
+     "convo": {
+      "them": {
+       "ar": "زُرْنَا مَرَّةً أُخْرَى!",
+       "tr": "zurnā marratan ukhrā!",
+       "en": "Visit us again!",
+       "parts": [
+        {
+         "ar": "زُرْنَا",
+         "tr": "zurnā",
+         "en": "visit us"
+        },
+        {
+         "ar": "مَرَّةً أُخْرَى",
+         "tr": "marratan ukhrā",
+         "en": "another time"
+        }
+       ]
+      },
+      "you": {
+       "ar": "إِنْ شَاءَ اللَّهُ. شُكْرًا عَلَى الضِّيَافَةِ",
+       "tr": "in shāʾ Allāh. shukran ʿalā ḍ-ḍiyāfa",
+       "en": "God willing. Thank you for the hospitality.",
+       "parts": [
+        {
+         "ar": "إِنْ شَاءَ اللَّهُ",
+         "tr": "in shāʾ Allāh",
+         "en": "God willing"
+        },
+        {
+         "ar": "شُكْرًا",
+         "tr": "shukran",
+         "en": "thank you"
+        },
+        {
+         "ar": "الضِّيَافَةِ",
+         "tr": "aḍ-ḍiyāfa",
+         "en": "the hospitality"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

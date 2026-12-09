@@ -1,0 +1,595 @@
+{
+ "lessons": [
+  {
+   "id": "en-lost",
+   "title": "When You Don't Understand",
+   "lang": "en",
+   "emoji": "01",
+   "accent": "amber",
+   "hook": "پانچ جملے جو کسی بھی مشکل گفتگو کو سنبھال لیتے ہیں۔",
+   "intro": "خوش آمدید۔ شروع میں آپ ہر بات نہیں سمجھیں گے، اور یہ بالکل عام بات ہے۔ اس سبق میں پانچ ایسے جملے ہیں جو ہر گفتگو کو بچا لیتے ہیں: میں نہیں سمجھا، دوبارہ کہیں، آہستہ بولیں، میں انگریزی سیکھ رہا ہوں، اور اس کا کیا مطلب ہے۔ یہ سب سے پہلے یاد کریں۔",
+   "keyPoints": [
+    "Sorry, I don't understand = معاف کیجیے، میں نہیں سمجھا۔",
+    "Could you repeat that, please? = دوبارہ کہیں گے؟",
+    "Could you speak more slowly? = تھوڑا آہستہ بولیں گے؟"
+   ],
+   "quiz": {
+    "q": "I don't understand کا مطلب کیا ہے؟",
+    "options": [
+     "میں نہیں جانتا",
+     "میں نہیں سمجھا",
+     "مجھے نہیں چاہیے",
+     "میں سیکھ رہا ہوں"
+    ],
+    "answer": 1,
+    "why": "I don't understand یعنی میں نہیں سمجھا۔ میں نہیں جانتا کے لیے I don't know کہتے ہیں۔"
+   },
+   "steps": [
+    {
+     "title": "I don't understand",
+     "sub": "پہلا سہارا",
+     "caption": "Sorry, I don't understand. معاف کیجیے، میں نہیں سمجھا۔",
+     "say": "سب سے پہلا جملہ ہے Sorry, I don't understand، معاف کیجیے، میں نہیں سمجھا۔ Understand یعنی سمجھنا، اور don't یعنی نہیں۔ یہ جملہ مسکرا کر اور آرام سے کہیں، لوگ خود ہی آہستہ ہو کر مدد کریں گے۔",
+     "points": [
+      "Understand = سمجھنا۔",
+      "Don't = do not = نہیں۔"
+     ],
+     "mistake": "سمجھ نہ آئے تو بھی سر ہلاتے رہنا۔ صاف کہہ دیں: I don't understand۔",
+     "phrase": {
+      "ar": "Sorry, I don't understand.",
+      "tr": "ساری، آئی ڈونٹ انڈرسٹینڈ۔",
+      "en": "معاف کیجیے، میں نہیں سمجھا۔",
+      "parts": [
+       {
+        "ar": "Sorry",
+        "tr": "ساری",
+        "en": "معاف کیجیے"
+       },
+       {
+        "ar": "I don't",
+        "tr": "آئی ڈونٹ",
+        "en": "میں نہیں"
+       },
+       {
+        "ar": "understand",
+        "tr": "انڈرسٹینڈ",
+        "en": "سمجھا"
+       }
+      ],
+      "arSay": "Sorry, I don't understand."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Please repeat",
+     "sub": "ایک بار پھر",
+     "caption": "Could you repeat that, please? دوبارہ کہیں گے؟",
+     "say": "اگلا جملہ: Could you repeat that, please? کیا آپ دوبارہ کہیں گے؟ Repeat یعنی دہرانا۔ Could you سے شروع ہونے والا جملہ بہت شائستہ ہوتا ہے۔ اکثر دوسری بار آپ زیادہ سمجھ جائیں گے۔",
+     "points": [
+      "Repeat = دہرانا۔",
+      "Could you ...? = کیا آپ ... کریں گے؟ (شائستہ)"
+     ],
+     "mistake": "صرف What? کہنا۔ یہ روکھا لگتا ہے۔ Sorry? یا Could you repeat that? کہیں۔",
+     "phrase": {
+      "ar": "Could you repeat that, please?",
+      "tr": "کُڈ یو رِپیٹ دیٹ، پلیز؟",
+      "en": "کیا آپ دوبارہ کہیں گے؟",
+      "parts": [
+       {
+        "ar": "Could you",
+        "tr": "کُڈ یو",
+        "en": "کیا آپ"
+       },
+       {
+        "ar": "repeat",
+        "tr": "رِپیٹ",
+        "en": "دہرائیں گے"
+       },
+       {
+        "ar": "that",
+        "tr": "دیٹ",
+        "en": "وہ"
+       },
+       {
+        "ar": "please",
+        "tr": "پلیز",
+        "en": "مہربانی"
+       }
+      ],
+      "arSay": "Could you repeat that, please?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Speak slowly",
+     "sub": "آہستہ بولیں",
+     "caption": "Could you speak more slowly, please? تھوڑا آہستہ بولیں گے؟",
+     "say": "لوگ اکثر بہت تیز بولتے ہیں۔ ان سے کہیں Could you speak more slowly, please? کیا آپ تھوڑا آہستہ بولیں گے؟ Slowly یعنی آہستہ، اور more slowly یعنی اور آہستہ۔",
+     "points": [
+      "Slowly = آہستہ۔",
+      "More slowly = اور آہستہ۔"
+     ],
+     "mistake": "Speak slow کہنا۔ صحیح: speak slowly۔",
+     "phrase": {
+      "ar": "Could you speak more slowly, please?",
+      "tr": "کُڈ یو سپیک مور سلولی، پلیز؟",
+      "en": "کیا آپ تھوڑا آہستہ بولیں گے؟",
+      "parts": [
+       {
+        "ar": "Could you",
+        "tr": "کُڈ یو",
+        "en": "کیا آپ"
+       },
+       {
+        "ar": "speak",
+        "tr": "سپیک",
+        "en": "بولیں گے"
+       },
+       {
+        "ar": "more slowly",
+        "tr": "مور سلولی",
+        "en": "اور آہستہ"
+       }
+      ],
+      "arSay": "Could you speak more slowly, please?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I'm learning",
+     "sub": "میں سیکھ رہا ہوں",
+     "caption": "I'm learning English. میں انگریزی سیکھ رہا ہوں۔",
+     "say": "یہ جملہ جادو کی طرح کام کرتا ہے: I'm learning English، میں انگریزی سیکھ رہا ہوں۔ یہ سن کر لوگ صبر سے آسان الفاظ میں بات کرتے ہیں۔ Learning یعنی سیکھ رہا ہوں، ing کا مطلب ہے ابھی جاری ہے۔",
+     "points": [
+      "Learning = سیکھ رہا ہوں۔",
+      "-ing = ابھی ہو رہا ہے۔"
+     ],
+     "mistake": "اپنی انگریزی کے بارے میں شرمندہ ہونا۔ یہ جملہ کہیں اور اعتماد سے بولیں۔",
+     "phrase": {
+      "ar": "I'm learning English.",
+      "tr": "آئم لرننگ انگلش۔",
+      "en": "میں انگریزی سیکھ رہا ہوں۔",
+      "parts": [
+       {
+        "ar": "I'm",
+        "tr": "آئم",
+        "en": "میں ہوں"
+       },
+       {
+        "ar": "learning",
+        "tr": "لرننگ",
+        "en": "سیکھ رہا"
+       },
+       {
+        "ar": "English",
+        "tr": "انگلش",
+        "en": "انگریزی"
+       }
+      ],
+      "arSay": "I'm learning English."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "What does it mean?",
+     "sub": "مطلب پوچھیں",
+     "caption": "What does this word mean? اس لفظ کا کیا مطلب ہے؟",
+     "say": "کوئی نیا لفظ سنیں تو پوچھیں What does this word mean? اس لفظ کا کیا مطلب ہے؟ یا اس لفظ کا نام لے کر: What does receipt mean? یہی سب سے تیز طریقہ ہے نئے لفظ سیکھنے کا۔",
+     "points": [
+      "Mean = مطلب ہونا۔",
+      "What does ... mean? = ... کا کیا مطلب ہے؟"
+     ],
+     "mistake": "What is meaning? کہنا۔ صحیح: What does it mean?",
+     "phrase": {
+      "ar": "What does this word mean?",
+      "tr": "واٹ ڈز دِس ورڈ مِین؟",
+      "en": "اس لفظ کا کیا مطلب ہے؟",
+      "parts": [
+       {
+        "ar": "What does",
+        "tr": "واٹ ڈز",
+        "en": "کیا"
+       },
+       {
+        "ar": "this word",
+        "tr": "دِس ورڈ",
+        "en": "یہ لفظ"
+       },
+       {
+        "ar": "mean",
+        "tr": "مِین",
+        "en": "مطلب رکھتا ہے"
+       }
+      ],
+      "arSay": "What does this word mean?"
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-help",
+   "title": "Help and Emergencies",
+   "lang": "en",
+   "emoji": "02",
+   "accent": "amber",
+   "hook": "مدد مانگیں، بتائیں کہ آپ راستہ بھول گئے یا بیمار ہیں، اور پولیس یا ایمبولینس بلائیں۔",
+   "intro": "امید ہے آپ کو کبھی ان جملوں کی ضرورت نہ پڑے، مگر انہیں یاد رکھنا بہت ضروری ہے۔ اس سبق میں مدد مانگنا، راستہ بھولنا، بیماری، اور ایمرجنسی کے جملے ہیں۔",
+   "keyPoints": [
+    "Can you help me, please? = میری مدد کریں گے؟",
+    "I'm lost = میں راستہ بھول گیا ہوں۔",
+    "Call an ambulance! = ایمبولینس بلائیں!"
+   ],
+   "quiz": {
+    "q": "I'm lost کا مطلب کیا ہے؟",
+    "options": [
+     "میں تھک گیا ہوں",
+     "میں راستہ بھول گیا ہوں",
+     "میں ہار گیا ہوں",
+     "میں بیمار ہوں"
+    ],
+    "answer": 1,
+    "why": "I'm lost یعنی میں راستہ بھول گیا ہوں۔ بیماری کے لیے I'm sick یا I don't feel well۔"
+   },
+   "steps": [
+    {
+     "title": "Help me",
+     "sub": "مدد",
+     "caption": "Can you help me, please? کیا آپ میری مدد کریں گے؟",
+     "say": "مدد چاہیے تو کہیں Excuse me, can you help me, please? معاف کیجیے، کیا آپ میری مدد کریں گے؟ Help یعنی مدد۔ اصل ایمرجنسی میں صرف Help! زور سے پکاریں۔",
+     "points": [
+      "Help = مدد۔",
+      "Help! = بچاؤ! (ایمرجنسی میں)"
+     ],
+     "mistake": "شرم کی وجہ سے مدد نہ مانگنا۔ لوگ عام طور پر خوشی سے مدد کرتے ہیں۔",
+     "phrase": {
+      "ar": "Can you help me, please?",
+      "tr": "کین یو ہیلپ می، پلیز؟",
+      "en": "کیا آپ میری مدد کریں گے؟",
+      "parts": [
+       {
+        "ar": "Can you",
+        "tr": "کین یو",
+        "en": "کیا آپ"
+       },
+       {
+        "ar": "help me",
+        "tr": "ہیلپ می",
+        "en": "میری مدد کریں گے"
+       },
+       {
+        "ar": "please",
+        "tr": "پلیز",
+        "en": "مہربانی"
+       }
+      ],
+      "arSay": "Can you help me, please?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I'm lost",
+     "sub": "راستہ بھول گئے",
+     "caption": "I'm lost. میں راستہ بھول گیا ہوں۔",
+     "say": "راستہ بھول جائیں تو کہیں I'm lost، میں راستہ بھول گیا ہوں۔ پھر جہاں جانا ہے اس کا نام لیں: I'm looking for the City Hotel، میں سٹی ہوٹل ڈھونڈ رہا ہوں۔ ہوٹل کا کارڈ یا پتہ ہمیشہ ساتھ رکھیں۔",
+     "points": [
+      "I'm lost = میں راستہ بھول گیا ہوں۔",
+      "I'm looking for ... = میں ... ڈھونڈ رہا ہوں۔"
+     ],
+     "mistake": "I am missing کہنا۔ اس کا مطلب ہے میں گم شدہ ہوں۔ صحیح: I'm lost۔",
+     "phrase": {
+      "ar": "I'm lost. I'm looking for this hotel.",
+      "tr": "آئم لاسٹ۔ آئم لُکنگ فار دِس ہوٹل۔",
+      "en": "میں راستہ بھول گیا ہوں۔ میں یہ ہوٹل ڈھونڈ رہا ہوں۔",
+      "parts": [
+       {
+        "ar": "I'm lost",
+        "tr": "آئم لاسٹ",
+        "en": "میں راستہ بھول گیا"
+       },
+       {
+        "ar": "I'm looking for",
+        "tr": "آئم لُکنگ فار",
+        "en": "میں ڈھونڈ رہا ہوں"
+       },
+       {
+        "ar": "this hotel",
+        "tr": "دِس ہوٹل",
+        "en": "یہ ہوٹل"
+       }
+      ],
+      "arSay": "I'm lost. I'm looking for this hotel."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I don't feel well",
+     "sub": "طبیعت خراب",
+     "caption": "I don't feel well. I need a doctor.",
+     "say": "طبیعت خراب ہو تو کہیں I don't feel well، میری طبیعت ٹھیک نہیں۔ ڈاکٹر چاہیے تو I need a doctor، مجھے ڈاکٹر کی ضرورت ہے۔ Need یعنی ضرورت ہونا۔ ہسپتال کو hospital کہتے ہیں۔",
+     "points": [
+      "I don't feel well = طبیعت ٹھیک نہیں۔",
+      "I need ... = مجھے ... کی ضرورت ہے۔"
+     ],
+     "mistake": "I am not well feeling کہنا۔ صحیح: I don't feel well۔",
+     "phrase": {
+      "ar": "I don't feel well. I need a doctor.",
+      "tr": "آئی ڈونٹ فیل ویل۔ آئی نیڈ اے ڈاکٹر۔",
+      "en": "میری طبیعت ٹھیک نہیں۔ مجھے ڈاکٹر چاہیے۔",
+      "parts": [
+       {
+        "ar": "I don't feel well",
+        "tr": "آئی ڈونٹ فیل ویل",
+        "en": "طبیعت ٹھیک نہیں"
+       },
+       {
+        "ar": "I need",
+        "tr": "آئی نیڈ",
+        "en": "مجھے چاہیے"
+       },
+       {
+        "ar": "a doctor",
+        "tr": "اے ڈاکٹر",
+        "en": "ڈاکٹر"
+       }
+      ],
+      "arSay": "I don't feel well. I need a doctor."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Call for help",
+     "sub": "ایمرجنسی",
+     "caption": "Please call an ambulance! یا Call the police!",
+     "say": "سنگین ایمرجنسی میں کہیں Please call an ambulance! ایمبولینس بلائیں! یا چوری ہو جائے تو Call the police! پولیس بلائیں! ایمرجنسی نمبر ہر ملک میں مختلف ہے: برطانیہ میں 999، امریکہ میں 911، اور یورپ میں 112۔ سفر سے پہلے نمبر یاد کر لیں۔",
+     "points": [
+      "Ambulance = ایمبولینس، police = پولیس۔",
+      "UK 999، USA 911، Europe 112۔"
+     ],
+     "mistake": "گھبرا کر اردو میں بولنے لگنا۔ ایک ہی لفظ زور سے کہیں: Ambulance! Police!",
+     "phrase": {
+      "ar": "Please call an ambulance!",
+      "tr": "پلیز کال این ایمبولینس!",
+      "en": "مہربانی کر کے ایمبولینس بلائیں!",
+      "parts": [
+       {
+        "ar": "Please",
+        "tr": "پلیز",
+        "en": "مہربانی"
+       },
+       {
+        "ar": "call",
+        "tr": "کال",
+        "en": "بلائیں"
+       },
+       {
+        "ar": "an ambulance",
+        "tr": "این ایمبولینس",
+        "en": "ایمبولینس"
+       }
+      ],
+      "arSay": "Please call an ambulance!"
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-money",
+   "title": "Money and Numbers",
+   "lang": "en",
+   "emoji": "03",
+   "accent": "amber",
+   "hook": "بیس سے سو تک، بڑی رقمیں، قیمت پوچھنا، اور کارڈ یا نقد میں ادائیگی۔",
+   "intro": "اس سبق میں پیسوں کی بات کریں گے: بیس سے سو تک گنتی، سو اور ہزار، قیمت پوچھنا، اور ادائیگی کا طریقہ۔ دکان، ٹیکسی اور ہوٹل میں یہ سب ہر روز کام آئے گا۔",
+   "keyPoints": [
+    "Twenty, thirty, forty, fifty: دہائیوں کے آخر میں -ty۔",
+    "A hundred = سو، a thousand = ہزار۔",
+    "Can I pay by card? = کیا کارڈ سے ادائیگی ہو سکتی ہے؟"
+   ],
+   "quiz": {
+    "q": "ایک سو پچاس کو انگریزی میں کیسے کہتے ہیں؟",
+    "options": [
+     "one fifty hundred",
+     "a hundred and fifty",
+     "fifteen hundred",
+     "a hundred fifteen"
+    ],
+    "answer": 1,
+    "why": "A hundred and fifty یعنی 150۔ برطانیہ میں درمیان میں and لگتا ہے۔"
+   },
+   "steps": [
+    {
+     "title": "Twenty to fifty",
+     "sub": "بیس سے پچاس",
+     "caption": "Twenty، thirty، forty، fifty۔",
+     "say": "دہائیاں: twenty بیس، thirty تیس، forty چالیس، fifty پچاس۔ دھیان دیں، forty میں u نہیں ہوتا، یعنی four کی طرح نہیں لکھا جاتا۔ ان سب میں زور شروع پر ہے۔",
+     "points": [
+      "Twenty = 20، thirty = 30، forty = 40، fifty = 50۔",
+      "Forty کے ہجے: F-O-R-T-Y۔"
+     ],
+     "mistake": "Fifty کو fifteen سمجھ لینا۔ زور شروع پر ہو تو fifty۔",
+     "phrase": {
+      "ar": "twenty, thirty, forty, fifty",
+      "tr": "ٹوینٹی، تھرٹی، فورٹی، فِفٹی",
+      "en": "۲۰، ۳۰، ۴۰، ۵۰: بیس، تیس، چالیس، پچاس",
+      "parts": [
+       {
+        "ar": "twenty",
+        "tr": "ٹوینٹی",
+        "en": "بیس"
+       },
+       {
+        "ar": "thirty",
+        "tr": "تھرٹی",
+        "en": "تیس"
+       },
+       {
+        "ar": "forty",
+        "tr": "فورٹی",
+        "en": "چالیس"
+       },
+       {
+        "ar": "fifty",
+        "tr": "فِفٹی",
+        "en": "پچاس"
+       }
+      ],
+      "arSay": "Twenty. Thirty. Forty. Fifty."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Sixty to a hundred",
+     "sub": "ساٹھ سے سو",
+     "caption": "Sixty، seventy، eighty، ninety، a hundred۔",
+     "say": "پھر sixty ساٹھ، seventy ستر، eighty اسی، ninety نوے، اور a hundred سو۔ بیچ کے نمبر جوڑ کر بنتے ہیں: twenty-five پچیس، ninety-nine ننانوے۔ اردو کی طرح ہر نمبر کا الگ نام یاد نہیں کرنا پڑتا، یہ آسان ہے۔",
+     "points": [
+      "Twenty-five = 20 + 5 = 25۔",
+      "A hundred = one hundred = 100۔"
+     ],
+     "mistake": "Five twenty کہنا، جیسے اردو میں پچیس۔ انگریزی میں پہلے دہائی: twenty-five۔",
+     "phrase": {
+      "ar": "sixty, seventy, eighty, ninety, a hundred",
+      "tr": "سِکسٹی، سیونٹی، ایٹی، نائنٹی، اے ہنڈرڈ",
+      "en": "۶۰، ۷۰، ۸۰، ۹۰، ۱۰۰",
+      "parts": [
+       {
+        "ar": "sixty",
+        "tr": "سِکسٹی",
+        "en": "ساٹھ"
+       },
+       {
+        "ar": "seventy",
+        "tr": "سیونٹی",
+        "en": "ستر"
+       },
+       {
+        "ar": "eighty",
+        "tr": "ایٹی",
+        "en": "اسی"
+       },
+       {
+        "ar": "ninety",
+        "tr": "نائنٹی",
+        "en": "نوے"
+       },
+       {
+        "ar": "a hundred",
+        "tr": "اے ہنڈرڈ",
+        "en": "سو"
+       }
+      ],
+      "arSay": "Sixty. Seventy. Eighty. Ninety. A hundred."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Big numbers",
+     "sub": "بڑی رقم",
+     "caption": "A hundred and fifty = 150۔ A thousand = 1000۔",
+     "say": "سو کے بعد: a hundred and fifty یعنی ایک سو پچاس۔ برطانیہ میں سو کے بعد and لگتا ہے۔ ہزار کو a thousand کہتے ہیں۔ دھیان دیں، انگریزی میں لاکھ اور کروڑ نہیں ہوتے: ایک لاکھ کو a hundred thousand کہتے ہیں، اور دس لاکھ کو a million۔",
+     "points": [
+      "A thousand = ہزار۔",
+      "لاکھ = a hundred thousand، دس لاکھ = a million۔"
+     ],
+     "mistake": "One lakh کہنا۔ باہر کے لوگ لاکھ نہیں سمجھتے۔",
+     "phrase": {
+      "ar": "a hundred and fifty",
+      "tr": "اے ہنڈرڈ اینڈ فِفٹی",
+      "en": "۱۵۰: ایک سو پچاس",
+      "parts": [
+       {
+        "ar": "a hundred",
+        "tr": "اے ہنڈرڈ",
+        "en": "سو"
+       },
+       {
+        "ar": "and",
+        "tr": "اینڈ",
+        "en": "اور"
+       },
+       {
+        "ar": "fifty",
+        "tr": "فِفٹی",
+        "en": "پچاس"
+       }
+      ],
+      "arSay": "A hundred and fifty."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Prices",
+     "sub": "قیمت",
+     "caption": "How much does it cost? اس کی کیا قیمت ہے؟",
+     "say": "قیمت پوچھنے کا ایک اور طریقہ: How much does it cost? اس کی کیا قیمت ہے؟ قیمت سنتے وقت کرنسی کا نام بھی آئے گا: dollars ڈالر، pounds پاؤنڈ، euros یورو۔ مہنگا لگے تو کہیں That's too expensive، یہ بہت مہنگا ہے۔",
+     "points": [
+      "Cost = قیمت ہونا۔",
+      "Too expensive = بہت مہنگا۔ Cheap = سستا۔"
+     ],
+     "mistake": "How much it costs? کہنا۔ سوال میں does: How much does it cost?",
+     "phrase": {
+      "ar": "How much does it cost?",
+      "tr": "ہاؤ مچ ڈز اِٹ کاسٹ؟",
+      "en": "اس کی کیا قیمت ہے؟",
+      "parts": [
+       {
+        "ar": "How much",
+        "tr": "ہاؤ مچ",
+        "en": "کتنا"
+       },
+       {
+        "ar": "does it",
+        "tr": "ڈز اِٹ",
+        "en": "یہ"
+       },
+       {
+        "ar": "cost",
+        "tr": "کاسٹ",
+        "en": "قیمت رکھتا ہے"
+       }
+      ],
+      "arSay": "How much does it cost?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Paying",
+     "sub": "ادائیگی",
+     "caption": "Can I pay by card? کیا کارڈ سے ادائیگی ہو سکتی ہے؟",
+     "say": "ادائیگی سے پہلے پوچھ لیں Can I pay by card? کیا میں کارڈ سے ادائیگی کر سکتا ہوں؟ چھوٹی دکانوں میں کبھی کبھی صرف cash چلتا ہے۔ رسید چاہیے تو کہیں Can I have a receipt, please? Receipt میں p خاموش ہے: رسیٹ۔",
+     "points": [
+      "Pay by card = کارڈ سے ادائیگی۔",
+      "Receipt = رسید، p خاموش۔"
+     ],
+     "mistake": "Receipt کو رسیپٹ بولنا۔ صحیح: رسیٹ۔",
+     "phrase": {
+      "ar": "Can I pay by card?",
+      "tr": "کین آئی پے بائے کارڈ؟",
+      "en": "کیا میں کارڈ سے ادائیگی کر سکتا ہوں؟",
+      "parts": [
+       {
+        "ar": "Can I",
+        "tr": "کین آئی",
+        "en": "کیا میں"
+       },
+       {
+        "ar": "pay",
+        "tr": "پے",
+        "en": "ادائیگی کروں"
+       },
+       {
+        "ar": "by card",
+        "tr": "بائے کارڈ",
+        "en": "کارڈ سے"
+       }
+      ],
+      "arSay": "Can I pay by card?"
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "structure": {
+  "intro": "Welcome. In this lesson you will learn to read market structure, which is simply the shape of the price waves. By the end you will be able to look at any chart and say whether buyers or sellers are in control, and spot the exact moment that control changes. Take your time with each step. When you are ready for the next one, press the button or the right arrow key.",
+  "steps": [
+   {
+    "say": "Price never moves in a straight line. It moves in waves, and every turn in those waves matters. When price turns down after a push up, the peak is a swing high. When it turns up after a drop, the bottom is a swing low. Watch the rings appear on each turn. These swings are the building blocks of everything else in this course.",
+    "points": [
+     "A swing high is a peak with lower highs on both sides.",
+     "A swing low is a trough with higher lows on both sides."
+    ],
+    "mistake": "Marking every tiny wiggle. Only mark turns that clearly stand out on your timeframe."
+   },
+   {
+    "say": "Now connect the swings. In an uptrend each peak is higher than the one before. We call that a higher high. And each pullback bottoms out higher than the last one. That is a higher low. Notice the green line climbing in steps. As long as this pattern holds, buyers are in control, and we only look for buys.",
+    "points": [
+     "Higher highs plus higher lows means a bullish structure.",
+     "A downtrend is the mirror image: lower lows and lower highs."
+    ],
+    "mistake": "Calling a trend after a single higher high. The pullback must hold above the previous low too."
+   },
+   {
+    "say": "Here price pushes above the previous high, and a candle closes there. That is a break of structure, or B O S. It tells us the trend is continuing, not ending. Notice the dashed line at the old high, and the ring where price closes above it. A break of structure is a confirmation. It is not a signal to chase.",
+    "points": [
+     "BOS means a close beyond the last swing, in the trend direction.",
+     "It confirms the trend. It does not tell you where to enter."
+    ],
+    "mistake": "Treating a wick through the level as a break. Wait for a candle body to close beyond it."
+   },
+   {
+    "say": "After a break, price usually pulls back. Watch this pullback find support above the old high and turn up again. That low becomes the last higher low, and it is the most important level on the chart right now, because it decides whether the trend survives.",
+    "points": [
+     "The last higher low is the level to protect in an uptrend.",
+     "Mark it now. You will need it in the next step."
+    ],
+    "mistake": "Ignoring the pullback and only buying breakouts. The pullback is where better entries appear."
+   },
+   {
+    "say": "This time price comes back down and closes below that last higher low. This is the change of character, or CHoCH. For the first time in this trend, price broke the level that buyers were defending. It does not guarantee a reversal, but it is the first warning. The red dashed line shows the level that was lost.",
+    "points": [
+     "CHoCH means a close beyond the last protected swing, against the trend.",
+     "BOS continues the trend. CHoCH is the first sign of a flip."
+    ],
+    "mistake": "Selling a single CHoCH blindly. Look for a retest or other confirmation first."
+   },
+   {
+    "say": "So what do you do with this? After a break of structure, stay with the trend and look for pullback entries. After a change of character, stop buying and start looking for sell setups on the retrace. The red zone marks where sellers now have the edge. Structure gives you the bias. The rest of this course gives you the entries.",
+    "points": [
+     "BOS: keep your bias and wait for a pullback.",
+     "CHoCH: pause the buys and hunt for sells on the retrace."
+    ],
+    "mistake": "Switching bias because of noise on a tiny timeframe. Read structure on the timeframe you trade."
+   }
+  ]
+ },
+ "liquidity": {
+  "intro": "Price does not move randomly. It moves toward orders. In this lesson you will learn what liquidity is, where it hides, and why price so often spikes through an obvious level and then reverses. Go at your own pace and press next when you are ready.",
+  "steps": [
+   {
+    "say": "Look at these three highs. They stop at almost the same price. To most traders this looks like strong resistance, so they place stop losses just above it, and breakout traders place buy orders there too. All those orders are waiting in one spot. That pool of resting orders is called liquidity.",
+    "points": [
+     "Equal highs and equal lows are the most obvious liquidity.",
+     "The more times a level is tested, the more orders pile up behind it."
+    ],
+    "mistake": "Treating an obvious level as a guaranteed bounce. Obvious levels are targets as often as they are barriers."
+   },
+   {
+    "say": "Why does this matter? Big players need counterparties. To fill a large sell order they need lots of buyers, and the stops and breakout orders above these highs provide exactly that. The amber zone marks the buy side liquidity. Price is drawn to it like a magnet.",
+    "points": [
+     "Buy-side liquidity sits above highs.",
+     "Sell-side liquidity sits below lows."
+    ],
+    "mistake": "Placing your own stop right at the obvious level. That is where everyone else puts theirs."
+   },
+   {
+    "say": "Now watch. Price spikes above the equal highs, triggers those orders, and then closes back below them. A wick through the level followed by a close back inside is a liquidity sweep. The traders who bought the breakout are now trapped in a losing position.",
+    "points": [
+     "Sweep means a wick beyond the level and a close back inside.",
+     "A sweep alone is not a signal. It is a clue."
+    ],
+    "mistake": "Entering on the spike itself. Wait for confirmation that price will really reverse."
+   },
+   {
+    "say": "With the liquidity collected, nothing holds price up any more. Sellers step in and price drops quickly. The arrow shows the move, and the trapped buyers have to exit, which adds even more selling pressure. Fast, one-sided candles after a sweep are called displacement.",
+    "points": [
+     "Displacement means strong candles that leave imbalance behind.",
+     "Trapped traders closing losing trades fuel the move."
+    ],
+    "mistake": "Expecting every sweep to reverse. Without displacement, price may keep going."
+   },
+   {
+    "say": "Where does price go next? To the next pool of liquidity. The cyan line marks the sell side liquidity under the previous lows, and that becomes the target. Plan your trade from the sweep down to that level, and you have a logical stop and a logical target.",
+    "points": [
+     "The stop goes beyond the sweep high.",
+     "The target is the opposite liquidity pool."
+    ],
+    "mistake": "Taking profit at random. Anchor targets to real liquidity, not round numbers."
+   }
+  ]
+ },
+ "orderblock": {
+  "intro": "An order block is the footprint that banks and large funds leave before a big move. In this lesson you will learn to find the right candle, draw the zone properly, and plan a trade around it with a tight stop. Press next whenever you are ready to continue.",
+  "steps": [
+   {
+    "say": "Start with the move, not the candle. Find an explosive push that breaks the previous high. Notice the line marking that high, and how price smashes through it. A move like this cannot come from small traders alone. Big money was behind it, and big money leaves footprints.",
+    "points": [
+     "An impulse is a run of large candles in one direction.",
+     "It must break structure, otherwise it is just noise."
+    ],
+    "mistake": "Marking order blocks on weak, choppy moves."
+   },
+   {
+    "say": "Now walk back to where the move began. Find the last bearish candle before the impulse. That candle is the order block. It is the place where large buyers were soaking up sell orders before price took off.",
+    "points": [
+     "A bullish OB is the last down candle before an up impulse.",
+     "A bearish OB is the last up candle before a down impulse."
+    ],
+    "mistake": "Picking the first candle you see. It must be the last opposite candle right before the impulse."
+   },
+   {
+    "say": "Draw the zone from the high to the low of that candle, and extend it to the right. The idea is simple. Those big buyers probably did not fill every order. When price comes back, the remaining orders may defend the zone again.",
+    "points": [
+     "Use the full candle range, or just the body for a tighter zone.",
+     "Extend the zone until price trades through it."
+    ],
+    "mistake": "Making the zone huge. A tight zone gives a smaller stop and a better reward."
+   },
+   {
+    "say": "Now price drifts back down into the zone. This return is called a mitigation, or a retest. Watch the ring appear as price touches the block. This is the moment we have been waiting for, because it is where we can enter with a small risk.",
+    "points": [
+     "Not every return will hold, so wait for a reaction.",
+     "The first touch is usually the strongest."
+    ],
+    "mistake": "Placing a buy order inside the zone with no confirmation and no stop."
+   },
+   {
+    "say": "Here is the plan. Enter at the zone. Put your stop just below the block, because if price closes beneath it, the idea is wrong. Aim for the next high. See how small the risk is compared with the reward. That ratio is why traders love order blocks.",
+    "points": [
+     "The stop sits just beyond the block.",
+     "Target the next swing high or liquidity pool."
+    ],
+    "mistake": "Moving the stop further away because price is close to it. If it breaks, accept the loss."
+   }
+  ]
+ },
+ "fvg": {
+  "intro": "A fair value gap is a footprint of speed. When price moves too fast, it leaves a hole behind, and price often comes back to fill it. In this lesson you will learn to spot the gap using just three candles, and to use it as an entry area.",
+  "steps": [
+   {
+    "say": "Look at these three candles. The first is small, the second is very large, and the third continues the move. I am numbering them one, two and three. The big middle candle is the one that matters, because it moved so fast that it left something behind.",
+    "points": [
+     "Candle 2 is a strong displacement candle.",
+     "Look at candles 1 and 3, not only the big one."
+    ],
+    "mistake": "Looking only at the big candle and missing the gap."
+   },
+   {
+    "say": "Now compare the top wick of candle one with the bottom wick of candle three. They do not touch. The high of the first candle sits below the low of the third. That empty space between them is the fair value gap. Price moved so quickly that it never traded here.",
+    "points": [
+     "Bullish FVG: candle 1 high is below candle 3 low.",
+     "Bearish FVG: candle 1 low is above candle 3 high."
+    ],
+    "mistake": "Counting a gap when the wicks overlap. If they touch, there is no FVG."
+   },
+   {
+    "say": "Why does this matter? A gap means buyers were so aggressive that sellers barely traded. The market is out of balance, and price often comes back to even things out. Think of it as unfinished business.",
+    "points": [
+     "Imbalance means one side dominated.",
+     "Price often revisits the gap before continuing."
+    ],
+    "mistake": "Expecting every gap to fill completely."
+   },
+   {
+    "say": "Now price pulls back and enters the gap. Watch the ring appear. This is the entry area. We are buying where the market was previously out of balance, and we can place a stop just beyond the gap.",
+    "points": [
+     "Partial fills are common. The 50 percent level is popular.",
+     "Combine the gap with an order block for stronger entries."
+    ],
+    "mistake": "Entering as soon as price touches the edge. Wait for a reaction candle."
+   },
+   {
+    "say": "Price fills part of the gap and bounces away. The gap was respected, and the trend continues from here. If instead price had closed fully through the gap, we would call it invalid and step aside.",
+    "points": [
+     "A close through the whole gap invalidates it.",
+     "Respect shows up as a rejection and a push away."
+    ],
+    "mistake": "Holding a trade after a candle closes through the gap."
+   }
+  ]
+ },
+ "premium": {
+  "intro": "Good traders buy cheap and sell expensive. But cheap compared to what? In this lesson you will learn a simple way to measure it, by splitting a range in half, so you stop buying at the top and selling at the bottom.",
+  "steps": [
+   {
+    "say": "Start by marking the range. Pick the latest major swing low, and the swing high that followed it. These two cyan lines define the dealing range. Everything we do next is measured inside this box.",
+    "points": [
+     "Use swings that matter on your timeframe.",
+     "Redraw the range when a new major swing forms."
+    ],
+    "mistake": "Using a range from a different timeframe than your entries."
+   },
+   {
+    "say": "Now cut the range in half. The amber line is equilibrium, the fifty percent level. Above it, price is expensive relative to the range. Below it, price is cheap.",
+    "points": [
+     "EQ is the range high plus the range low, divided by two.",
+     "Think of it as the fair price inside this range."
+    ],
+    "mistake": "Eyeballing the middle. Use a tool and measure it."
+   },
+   {
+    "say": "The top half is premium and the bottom half is discount. Smart money sells in premium and buys in discount. The red zone says look to sell. The green zone says look to buy. This one filter removes many bad trades.",
+    "points": [
+     "With a bullish bias, only buy in discount.",
+     "With a bearish bias, only sell in premium."
+    ],
+    "mistake": "Buying in premium because price looks strong."
+   },
+   {
+    "say": "In an uptrend, do not chase highs. Wait for price to drop into the discount half, ideally at an order block or a fair value gap. Watch it fall to the ring, deep in the green zone. That is where the odds and the reward to risk are best.",
+    "points": [
+     "Patience gives you a tighter stop.",
+     "Stack discount with an OB or an FVG."
+    ],
+    "mistake": "Entering in the middle because you fear missing the move."
+   },
+   {
+    "say": "Price now rallies into premium, the red zone. This is where you take profits, not where you open new buys. You bought cheap and you sell expensive. The same logic works in reverse for downtrends.",
+    "points": [
+     "Take profit near the opposite end of the range.",
+     "If price reaches premium, tighten your stop or exit."
+    ],
+    "mistake": "Opening fresh buys at the top of the range."
+   }
+  ]
+ }
+}

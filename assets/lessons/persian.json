@@ -1,0 +1,3486 @@
+{
+ "lessons": [
+  {
+   "id": "fa-meet",
+   "lang": "fa",
+   "title": "Meeting Someone",
+   "arTitle": "آشنایی",
+   "role": "Reza",
+   "icon": "people",
+   "emoji": "01",
+   "accent": "pink",
+   "hook": "Greet a new person, say your name and where you are from.",
+   "intro": "Welcome. You have just met a friendly man called Reza. You will greet him, answer how you are, give your name and country, and say goodbye. Persian is the same for men and women, so you do not need to worry about gender. Tap any answer to hear it before you pick.",
+   "keyPoints": [
+    "Salām, then hāletun chetore?",
+    "Esmam ... = my name is ...",
+    "Man ahl-e ... am = I am from ..."
+   ],
+   "quiz": {
+    "q": "How do you answer \"hāletun chetore?\"",
+    "options": [
+     "Khubam, mersi",
+     "Khodāhāfez",
+     "Lotfan",
+     "Bebakhshid"
+    ],
+    "answer": 0,
+    "why": "Khubam, mersi means I am well, thanks."
+   },
+   "steps": [
+    {
+     "title": "Hello",
+     "sub": "Reza greets you",
+     "caption": "Reza says hello. Say it back.",
+     "say": "Reza smiles and says salaam. The reply is simply salaam. Tap each answer to hear it before you choose.",
+     "points": [
+      "Salām is hello for everyone.",
+      "Reply with the same word."
+     ],
+     "mistake": "Answering mamnun. Thank you is not a greeting.",
+     "convo": {
+      "them": {
+       "ar": "سلام!",
+       "tr": "salām!",
+       "en": "Hello!",
+       "parts": [
+        {
+         "ar": "سلام",
+         "tr": "salām",
+         "en": "hello"
+        }
+       ]
+      },
+      "you": {
+       "ar": "سلام",
+       "tr": "salām",
+       "en": "Hello",
+       "parts": [
+        {
+         "ar": "سلام",
+         "tr": "salām",
+         "en": "hello"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "سلام",
+        "tr": "salām",
+        "en": "hello"
+       },
+       {
+        "ar": "ممنون",
+        "tr": "mamnun",
+        "en": "thank you"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How are you?",
+     "sub": "Small talk",
+     "caption": "Reza asks how you are. Say you are well.",
+     "say": "Reza asks haaletoon chetore, how are you. You answer khoobam, mersi: I am well, thanks. The ending oon makes it polite.",
+     "points": [
+      "Hālet-un = your state (polite).",
+      "Khubam = I am well."
+     ],
+     "mistake": "Answering with a long story. A short answer is polite.",
+     "convo": {
+      "them": {
+       "ar": "حالتون چطوره؟",
+       "tr": "hāletun chetore?",
+       "en": "How are you?",
+       "parts": [
+        {
+         "ar": "حالتون",
+         "tr": "hāletun",
+         "en": "your state"
+        },
+        {
+         "ar": "چطوره",
+         "tr": "chetore",
+         "en": "how is it"
+        }
+       ]
+      },
+      "you": {
+       "ar": "خوبم، مرسی",
+       "tr": "khubam, mersi",
+       "en": "I am well, thanks",
+       "parts": [
+        {
+         "ar": "خوبم",
+         "tr": "khubam",
+         "en": "I am well"
+        },
+        {
+         "ar": "مرسی",
+         "tr": "mersi",
+         "en": "thanks"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "خوبم، مرسی",
+        "tr": "khubam, mersi",
+        "en": "I am well, thanks"
+       },
+       {
+        "ar": "لطفاً",
+        "tr": "lotfan",
+        "en": "please"
+       },
+       {
+        "ar": "ببخشید",
+        "tr": "bebakhshid",
+        "en": "excuse me"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your name",
+     "sub": "Say it yourself",
+     "caption": "Reza asks your name. Listen, then say it.",
+     "say": "Reza asks esme shomaa chiye, what is your name. You answer esmam Ahmade, my name is Ahmad. Put your own name in. The ending e after the name means is.",
+     "points": [
+      "Esm = name. Esmam = my name.",
+      "-e = is, attached to the name."
+     ],
+     "mistake": "Saying the whole formal sentence. Esmam ... is enough.",
+     "convo": {
+      "them": {
+       "ar": "اسم شما چیه؟",
+       "tr": "esm-e shomā chiye?",
+       "en": "What is your name?",
+       "parts": [
+        {
+         "ar": "اسم",
+         "tr": "esm",
+         "en": "name"
+        },
+        {
+         "ar": "شما",
+         "tr": "shomā",
+         "en": "you"
+        },
+        {
+         "ar": "چیه",
+         "tr": "chiye",
+         "en": "what is it"
+        }
+       ]
+      },
+      "you": {
+       "ar": "اسمم احمده",
+       "tr": "esmam Ahmade",
+       "en": "My name is Ahmad",
+       "parts": [
+        {
+         "ar": "اسمم",
+         "tr": "esmam",
+         "en": "my name"
+        },
+        {
+         "ar": "احمده",
+         "tr": "Ahmade",
+         "en": "is Ahmad"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Where from?",
+     "sub": "Say your country",
+     "caption": "Reza asks where you are from. Pakistan has a P in Persian.",
+     "say": "Reza asks ahle kojaayeed, where are you from. You say man ahle Paakestaanam, I am from Pakistan. Unlike Arabic, Persian has the p sound, so you say Pakistan as normal.",
+     "points": [
+      "Ahl-e kojā = from where.",
+      "Persian has a p: Pākestān."
+     ],
+     "mistake": "Saying it with a b like in Arabic. Persian keeps the p.",
+     "convo": {
+      "them": {
+       "ar": "اهل کجایید؟",
+       "tr": "ahl-e kojāyid?",
+       "en": "Where are you from?",
+       "parts": [
+        {
+         "ar": "اهل",
+         "tr": "ahl",
+         "en": "from"
+        },
+        {
+         "ar": "کجا",
+         "tr": "kojā",
+         "en": "where"
+        }
+       ]
+      },
+      "you": {
+       "ar": "من اهل پاکستانم",
+       "tr": "man ahl-e Pākestānam",
+       "en": "I am from Pakistan",
+       "parts": [
+        {
+         "ar": "من",
+         "tr": "man",
+         "en": "I"
+        },
+        {
+         "ar": "اهل",
+         "tr": "ahl",
+         "en": "from"
+        },
+        {
+         "ar": "پاکستانم",
+         "tr": "Pākestānam",
+         "en": "Pakistan, I am"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "من اهل پاکستانم",
+        "tr": "man ahl-e Pākestānam",
+        "en": "I am from Pakistan"
+       },
+       {
+        "ar": "من دانشجو هستم",
+        "tr": "man dāneshju hastam",
+        "en": "I am a student"
+       },
+       {
+        "ar": "ممنون",
+        "tr": "mamnun",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Nice to meet you",
+     "sub": "Be polite",
+     "caption": "Reza says he is happy. Say so too.",
+     "say": "Reza says khoshbakhtam, nice to meet you. The reply is the same with man ham in front: man ham khoshbakhtam, me too. Say it out loud.",
+     "points": [
+      "Khoshbakhtam = nice to meet you.",
+      "Man ham = me too."
+     ],
+     "mistake": "Staying silent. Return the courtesy.",
+     "convo": {
+      "them": {
+       "ar": "خوشبختم",
+       "tr": "khoshbakhtam",
+       "en": "Nice to meet you",
+       "parts": [
+        {
+         "ar": "خوشبختم",
+         "tr": "khoshbakhtam",
+         "en": "nice to meet you"
+        }
+       ]
+      },
+      "you": {
+       "ar": "من هم خوشبختم",
+       "tr": "man ham khoshbakhtam",
+       "en": "Me too",
+       "parts": [
+        {
+         "ar": "من هم",
+         "tr": "man ham",
+         "en": "me too"
+        },
+        {
+         "ar": "خوشبختم",
+         "tr": "khoshbakhtam",
+         "en": "nice to meet you"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Goodbye",
+     "sub": "Part kindly",
+     "caption": "Reza says see you again. Say goodbye.",
+     "say": "Reza says be omide deedaar, hoping to see you. You answer khodaahaafez. Tap each option and choose the goodbye.",
+     "points": [
+      "Be omid-e didār = hoping to see you.",
+      "Khodāhāfez = goodbye."
+     ],
+     "mistake": "Leaving without a goodbye.",
+     "convo": {
+      "them": {
+       "ar": "به امید دیدار",
+       "tr": "be omid-e didār",
+       "en": "Hoping to see you",
+       "parts": [
+        {
+         "ar": "به امید",
+         "tr": "be omid",
+         "en": "hoping"
+        },
+        {
+         "ar": "دیدار",
+         "tr": "didār",
+         "en": "meeting"
+        }
+       ]
+      },
+      "you": {
+       "ar": "خداحافظ",
+       "tr": "khodāhāfez",
+       "en": "Goodbye",
+       "parts": [
+        {
+         "ar": "خداحافظ",
+         "tr": "khodāhāfez",
+         "en": "goodbye"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       },
+       {
+        "ar": "سلام",
+        "tr": "salām",
+        "en": "hello"
+       },
+       {
+        "ar": "اسم شما چیه؟",
+        "tr": "esm-e shomā chiye?",
+        "en": "what is your name?"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-airport",
+   "lang": "fa",
+   "title": "At the Airport",
+   "arTitle": "در فرودگاه",
+   "role": "Officer",
+   "icon": "airport",
+   "emoji": "02",
+   "accent": "pink",
+   "hook": "Passport control: papers, reason for visit, how long, where you will stay.",
+   "intro": "Welcome to passport control. The officer asks four or five simple questions. In this scene you are visiting for work, for five days, and staying in a hotel. Listen to each question, then choose.",
+   "keyPoints": [
+    "Befarmāyid = here you are / please.",
+    "Barāye kār umadam = I came for work.",
+    "Tuye hotel = in a hotel."
+   ],
+   "quiz": {
+    "q": "What does \"befarmāyid\" mean when you hand over your passport?",
+    "options": [
+     "Here you are",
+     "Goodbye",
+     "Thank you",
+     "How much?"
+    ],
+    "answer": 0,
+    "why": "Befarmāyid is a polite here you are or please go ahead."
+   },
+   "steps": [
+    {
+     "title": "Passport",
+     "sub": "The first request",
+     "caption": "Hand over your passport politely.",
+     "say": "The officer says paasport, lotfan. Hand it over and say befarmaayeed, here you are. Befarmaayeed is one of the most useful Persian words: it means please, go ahead, here you are.",
+     "points": [
+      "Pāsport = passport.",
+      "Befarmāyid = here you are / please."
+     ],
+     "mistake": "Handing it over silently.",
+     "convo": {
+      "them": {
+       "ar": "پاسپورت، لطفاً",
+       "tr": "pāsport, lotfan",
+       "en": "Passport, please",
+       "parts": [
+        {
+         "ar": "پاسپورت",
+         "tr": "pāsport",
+         "en": "passport"
+        },
+        {
+         "ar": "لطفاً",
+         "tr": "lotfan",
+         "en": "please"
+        }
+       ]
+      },
+      "you": {
+       "ar": "بفرمایید",
+       "tr": "befarmāyid",
+       "en": "Here you are",
+       "parts": [
+        {
+         "ar": "بفرمایید",
+         "tr": "befarmāyid",
+         "en": "here you are"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "بفرمایید",
+        "tr": "befarmāyid",
+        "en": "here you are"
+       },
+       {
+        "ar": "نه، ممنون",
+        "tr": "na, mamnun",
+        "en": "no, thank you"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Reason for visit",
+     "sub": "Why are you here?",
+     "caption": "You are here for work.",
+     "say": "He asks hadafe safare shomaa chiye, what is the purpose of your trip. You say baraaye kaar umadam, I came for work. Baraaye means for, and kaar is work.",
+     "points": [
+      "Hadaf = purpose. Safar = trip.",
+      "Barāye kār = for work."
+     ],
+     "mistake": "A long story. One sentence is enough.",
+     "convo": {
+      "them": {
+       "ar": "هدف سفر شما چیه؟",
+       "tr": "hadaf-e safar-e shomā chiye?",
+       "en": "What is the purpose of your trip?",
+       "parts": [
+        {
+         "ar": "هدف",
+         "tr": "hadaf",
+         "en": "purpose"
+        },
+        {
+         "ar": "سفر",
+         "tr": "safar",
+         "en": "trip"
+        },
+        {
+         "ar": "شما",
+         "tr": "shomā",
+         "en": "your"
+        }
+       ]
+      },
+      "you": {
+       "ar": "برای کار اومدم",
+       "tr": "barāye kār umadam",
+       "en": "I came for work",
+       "parts": [
+        {
+         "ar": "برای",
+         "tr": "barāye",
+         "en": "for"
+        },
+        {
+         "ar": "کار",
+         "tr": "kār",
+         "en": "work"
+        },
+        {
+         "ar": "اومدم",
+         "tr": "umadam",
+         "en": "I came"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "برای کار اومدم",
+        "tr": "barāye kār umadam",
+        "en": "I came for work"
+       },
+       {
+        "ar": "برای گردش اومدم",
+        "tr": "barāye gardesh umadam",
+        "en": "I came for tourism"
+       },
+       {
+        "ar": "ممنون",
+        "tr": "mamnun",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How long?",
+     "sub": "Days of your stay",
+     "caption": "You are staying five days.",
+     "say": "He asks chand rooz mimoonid, how many days will you stay. You say panj rooz, five days. Panj is five, and rooz is day.",
+     "points": [
+      "Chand ruz = how many days.",
+      "Panj = 5."
+     ],
+     "mistake": "Saying the number only. Add ruz.",
+     "convo": {
+      "them": {
+       "ar": "چند روز می‌مونید؟",
+       "tr": "chand ruz mimunid?",
+       "en": "How many days will you stay?",
+       "parts": [
+        {
+         "ar": "چند",
+         "tr": "chand",
+         "en": "how many"
+        },
+        {
+         "ar": "روز",
+         "tr": "ruz",
+         "en": "days"
+        },
+        {
+         "ar": "می‌مونید",
+         "tr": "mimunid",
+         "en": "you stay"
+        }
+       ]
+      },
+      "you": {
+       "ar": "پنج روز",
+       "tr": "panj ruz",
+       "en": "Five days",
+       "parts": [
+        {
+         "ar": "پنج",
+         "tr": "panj",
+         "en": "five"
+        },
+        {
+         "ar": "روز",
+         "tr": "ruz",
+         "en": "days"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "پنج روز",
+        "tr": "panj ruz",
+        "en": "five days"
+       },
+       {
+        "ar": "سه شب",
+        "tr": "se shab",
+        "en": "three nights"
+       },
+       {
+        "ar": "نمی‌دونم",
+        "tr": "nemidunam",
+        "en": "I don't know"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Where will you stay?",
+     "sub": "The address",
+     "caption": "You are staying in a hotel.",
+     "say": "He asks kojaa mimoonid, where will you stay. You say tooye hotel, in a hotel. Tooye means in.",
+     "points": [
+      "Kojā = where.",
+      "Tuye = in."
+     ],
+     "mistake": "Forgetting tuye. Hotel alone is only a word.",
+     "convo": {
+      "them": {
+       "ar": "کجا می‌مونید؟",
+       "tr": "kojā mimunid?",
+       "en": "Where will you stay?",
+       "parts": [
+        {
+         "ar": "کجا",
+         "tr": "kojā",
+         "en": "where"
+        },
+        {
+         "ar": "می‌مونید",
+         "tr": "mimunid",
+         "en": "you stay"
+        }
+       ]
+      },
+      "you": {
+       "ar": "توی هتل",
+       "tr": "tuye hotel",
+       "en": "In a hotel",
+       "parts": [
+        {
+         "ar": "توی",
+         "tr": "tuye",
+         "en": "in"
+        },
+        {
+         "ar": "هتل",
+         "tr": "hotel",
+         "en": "hotel"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "توی هتل",
+        "tr": "tuye hotel",
+        "en": "in a hotel"
+       },
+       {
+        "ar": "توی فرودگاه",
+        "tr": "tuye forudgāh",
+        "en": "in the airport"
+       },
+       {
+        "ar": "از پاکستان",
+        "tr": "az Pākestān",
+        "en": "from Pakistan"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Welcome",
+     "sub": "You are through",
+     "caption": "Thank him warmly.",
+     "say": "The officer says khosh umadeed, safare khoobi daashte baasheed: welcome, have a good trip. Thank him with kheyli mamnoon, thank you very much.",
+     "points": [
+      "Khosh umadid = welcome.",
+      "Kheyli mamnun = thank you very much."
+     ],
+     "mistake": "Rushing off.",
+     "convo": {
+      "them": {
+       "ar": "خوش اومدید. سفر خوبی داشته باشید",
+       "tr": "khosh umadid. safar-e khubi dāshte bāshid",
+       "en": "Welcome. Have a good trip.",
+       "parts": [
+        {
+         "ar": "خوش اومدید",
+         "tr": "khosh umadid",
+         "en": "welcome"
+        },
+        {
+         "ar": "سفر خوبی",
+         "tr": "safar-e khubi",
+         "en": "a good trip"
+        }
+       ]
+      },
+      "you": {
+       "ar": "خیلی ممنون",
+       "tr": "kheyli mamnun",
+       "en": "Thank you very much",
+       "parts": [
+        {
+         "ar": "خیلی",
+         "tr": "kheyli",
+         "en": "very"
+        },
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thanks"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-hotel",
+   "lang": "fa",
+   "title": "At the Hotel",
+   "arTitle": "در هتل",
+   "role": "Receptionist",
+   "icon": "hotel",
+   "emoji": "03",
+   "accent": "pink",
+   "hook": "Check in: reservation, name, nights, room key, breakfast and the lift.",
+   "intro": "Welcome to the hotel. You have arrived, and the receptionist is ready. You will check in, give your name and number of nights, take your key, and ask about breakfast and the lift. Tap each answer to hear it before you choose.",
+   "keyPoints": [
+    "Rezerv dāram = I have a reservation.",
+    "Chand shab? = how many nights?",
+    "Kojāst? = where is it?"
+   ],
+   "quiz": {
+    "q": "How do you say \"I have a reservation\"?",
+    "options": [
+     "Rezerv dāram",
+     "Kheyli mamnun",
+     "Kojāst?",
+     "Chand shab?"
+    ],
+    "answer": 0,
+    "why": "Dāram means I have, and rezerv is reservation."
+   },
+   "steps": [
+    {
+     "title": "Check in",
+     "sub": "Arriving",
+     "caption": "Say you have a reservation.",
+     "say": "The receptionist says salaam, mitoonam komaketoon konam, can I help you. You say rezerv daaram, I have a reservation. Daaram means I have, and it goes at the end.",
+     "points": [
+      "Dāram = I have.",
+      "The verb goes last."
+     ],
+     "mistake": "Putting dāram first.",
+     "convo": {
+      "them": {
+       "ar": "سلام، می‌تونم کمکتون کنم؟",
+       "tr": "salām, mitunam komaketun konam?",
+       "en": "Hello, can I help you?",
+       "parts": [
+        {
+         "ar": "می‌تونم",
+         "tr": "mitunam",
+         "en": "I can"
+        },
+        {
+         "ar": "کمکتون",
+         "tr": "komaketun",
+         "en": "help you"
+        }
+       ]
+      },
+      "you": {
+       "ar": "رزرو دارم",
+       "tr": "rezerv dāram",
+       "en": "I have a reservation",
+       "parts": [
+        {
+         "ar": "رزرو",
+         "tr": "rezerv",
+         "en": "reservation"
+        },
+        {
+         "ar": "دارم",
+         "tr": "dāram",
+         "en": "I have"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "رزرو دارم",
+        "tr": "rezerv dāram",
+        "en": "I have a reservation"
+       },
+       {
+        "ar": "ممنون",
+        "tr": "mamnun",
+        "en": "thank you"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your name",
+     "sub": "For the booking",
+     "caption": "Give your name out loud.",
+     "say": "She asks esme shomaa, lotfan, your name, please. Answer esmam Ahmade. You practised this with Reza.",
+     "points": [
+      "Esmam + name + e.",
+      "Add lotfan to be polite."
+     ],
+     "mistake": "Whispering. Speak clearly so she can spell it.",
+     "convo": {
+      "them": {
+       "ar": "اسم شما، لطفاً؟",
+       "tr": "esm-e shomā, lotfan?",
+       "en": "Your name, please?",
+       "parts": [
+        {
+         "ar": "اسم شما",
+         "tr": "esm-e shomā",
+         "en": "your name"
+        },
+        {
+         "ar": "لطفاً",
+         "tr": "lotfan",
+         "en": "please"
+        }
+       ]
+      },
+      "you": {
+       "ar": "اسمم احمده",
+       "tr": "esmam Ahmade",
+       "en": "My name is Ahmad",
+       "parts": [
+        {
+         "ar": "اسمم",
+         "tr": "esmam",
+         "en": "my name"
+        },
+        {
+         "ar": "احمده",
+         "tr": "Ahmade",
+         "en": "is Ahmad"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How many nights?",
+     "sub": "Length of stay",
+     "caption": "You are staying three nights.",
+     "say": "She asks chand shab, how many nights. You say se shab, three nights. Se is three, and shab is night.",
+     "points": [
+      "Shab = night.",
+      "Se = 3."
+     ],
+     "mistake": "Saying days when the hotel counts nights.",
+     "convo": {
+      "them": {
+       "ar": "چند شب؟",
+       "tr": "chand shab?",
+       "en": "How many nights?",
+       "parts": [
+        {
+         "ar": "چند",
+         "tr": "chand",
+         "en": "how many"
+        },
+        {
+         "ar": "شب",
+         "tr": "shab",
+         "en": "nights"
+        }
+       ]
+      },
+      "you": {
+       "ar": "سه شب",
+       "tr": "se shab",
+       "en": "Three nights",
+       "parts": [
+        {
+         "ar": "سه",
+         "tr": "se",
+         "en": "three"
+        },
+        {
+         "ar": "شب",
+         "tr": "shab",
+         "en": "nights"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "سه شب",
+        "tr": "se shab",
+        "en": "three nights"
+       },
+       {
+        "ar": "پنج روز",
+        "tr": "panj ruz",
+        "en": "five days"
+       },
+       {
+        "ar": "مرسی",
+        "tr": "mersi",
+        "en": "thanks"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Room key",
+     "sub": "Say thanks",
+     "caption": "She gives you the key.",
+     "say": "She says in kelide otaaghetoone, this is your room key. You say kheyli mamnoon. The answer to thanks is khaahesh mikonam.",
+     "points": [
+      "Kelid = key. Otāgh = room.",
+      "Kheyli mamnun = thank you very much."
+     ],
+     "mistake": "Taking it silently.",
+     "convo": {
+      "them": {
+       "ar": "این کلید اتاقتونه",
+       "tr": "in kelid-e otāghetune",
+       "en": "This is your room key",
+       "parts": [
+        {
+         "ar": "این",
+         "tr": "in",
+         "en": "this"
+        },
+        {
+         "ar": "کلید",
+         "tr": "kelid",
+         "en": "key"
+        },
+        {
+         "ar": "اتاقتون",
+         "tr": "otāghetun",
+         "en": "your room"
+        }
+       ]
+      },
+      "you": {
+       "ar": "خیلی ممنون",
+       "tr": "kheyli mamnun",
+       "en": "Thank you very much",
+       "parts": [
+        {
+         "ar": "خیلی",
+         "tr": "kheyli",
+         "en": "very"
+        },
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thanks"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "خیلی ممنون",
+        "tr": "kheyli mamnun",
+        "en": "thank you very much"
+       },
+       {
+        "ar": "خواهش می‌کنم",
+        "tr": "khāhesh mikonam",
+        "en": "you are welcome"
+       },
+       {
+        "ar": "سلام",
+        "tr": "salām",
+        "en": "hello"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Breakfast?",
+     "sub": "Ask a question",
+     "caption": "Ask if breakfast is included.",
+     "say": "She asks chiz e dige-i laazem daareed, do you need anything else. You ask sobhaane shaamel hast, is breakfast included. For a yes or no question you just raise your voice at the end.",
+     "points": [
+      "Sobhāne = breakfast. Shāmel = included.",
+      "A question can be just a rising voice."
+     ],
+     "mistake": "Looking for a word like hal. Persian just raises the voice.",
+     "convo": {
+      "them": {
+       "ar": "چیز دیگه‌ای لازم دارید؟",
+       "tr": "chiz-e dige‌i lāzem dārid?",
+       "en": "Do you need anything else?",
+       "parts": [
+        {
+         "ar": "چیز دیگه‌ای",
+         "tr": "chiz-e dige-i",
+         "en": "anything else"
+        },
+        {
+         "ar": "لازم دارید",
+         "tr": "lāzem dārid",
+         "en": "you need"
+        }
+       ]
+      },
+      "you": {
+       "ar": "صبحانه شامل هست؟",
+       "tr": "sobhāne shāmel hast?",
+       "en": "Is breakfast included?",
+       "parts": [
+        {
+         "ar": "صبحانه",
+         "tr": "sobhāne",
+         "en": "breakfast"
+        },
+        {
+         "ar": "شامل",
+         "tr": "shāmel",
+         "en": "included"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "صبحانه شامل هست؟",
+        "tr": "sobhāne shāmel hast?",
+        "en": "is breakfast included?"
+       },
+       {
+        "ar": "چند شب؟",
+        "tr": "chand shab?",
+        "en": "how many nights?"
+       },
+       {
+        "ar": "سلام",
+        "tr": "salām",
+        "en": "hello"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Find the lift",
+     "sub": "Asking where",
+     "caption": "Ask where the lift is.",
+     "say": "She says bale, sobhaane shaamele: yes, breakfast is included. Now ask aasaansor kojaast, where is the lift. Kojaast means where is it.",
+     "points": [
+      "Bale = yes.",
+      "Kojāst = where is it."
+     ],
+     "mistake": "Pointing and shrugging.",
+     "convo": {
+      "them": {
+       "ar": "بله، صبحانه شامله",
+       "tr": "bale, sobhāne shāmele",
+       "en": "Yes, breakfast is included",
+       "parts": [
+        {
+         "ar": "بله",
+         "tr": "bale",
+         "en": "yes"
+        },
+        {
+         "ar": "شامله",
+         "tr": "shāmele",
+         "en": "is included"
+        }
+       ]
+      },
+      "you": {
+       "ar": "آسانسور کجاست؟",
+       "tr": "āsānsor kojāst?",
+       "en": "Where is the lift?",
+       "parts": [
+        {
+         "ar": "آسانسور",
+         "tr": "āsānsor",
+         "en": "lift"
+        },
+        {
+         "ar": "کجاست",
+         "tr": "kojāst",
+         "en": "where is it"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "آسانسور کجاست؟",
+        "tr": "āsānsor kojāst?",
+        "en": "where is the lift?"
+       },
+       {
+        "ar": "اسم شما چیه؟",
+        "tr": "esm-e shomā chiye?",
+        "en": "what is your name?"
+       },
+       {
+        "ar": "چند شب؟",
+        "tr": "chand shab?",
+        "en": "how many nights?"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-restaurant",
+   "lang": "fa",
+   "title": "At the Restaurant",
+   "arTitle": "در رستوران",
+   "role": "Waiter",
+   "icon": "food",
+   "emoji": "04",
+   "accent": "pink",
+   "hook": "Get a table, order drinks and food, compliment the meal, and ask for the bill.",
+   "intro": "Welcome to the restaurant. You will ask for a table, order water and a classic meal, compliment the food, and ask for the bill. In Iran, kebab and rice are classics. The waiter speaks first each time.",
+   "keyPoints": [
+    "Do nafar = two people.",
+    "Mikhām = I want.",
+    "Surat-hesāb, lotfan = the bill, please."
+   ],
+   "quiz": {
+    "q": "How do you ask for the bill?",
+    "options": [
+     "Surat-hesāb, lotfan",
+     "Esmam Ahmade",
+     "Kojāst?",
+     "Khodāhāfez"
+    ],
+    "answer": 0,
+    "why": "Surat-hesāb is the bill; lotfan makes it polite."
+   },
+   "steps": [
+    {
+     "title": "A table",
+     "sub": "How many people?",
+     "caption": "You are two.",
+     "say": "The waiter says salaam, chand nafar hasteed, how many people. You are two: do nafar. Nafar is the counting word for people.",
+     "points": [
+      "Nafar = person (counting word).",
+      "Do nafar = two people."
+     ],
+     "mistake": "Saying only do. Add nafar.",
+     "convo": {
+      "them": {
+       "ar": "سلام! چند نفر هستید؟",
+       "tr": "salām! chand nafar hastid?",
+       "en": "Hello! How many people?",
+       "parts": [
+        {
+         "ar": "چند",
+         "tr": "chand",
+         "en": "how many"
+        },
+        {
+         "ar": "نفر",
+         "tr": "nafar",
+         "en": "people"
+        }
+       ]
+      },
+      "you": {
+       "ar": "دو نفر",
+       "tr": "do nafar",
+       "en": "Two people",
+       "parts": [
+        {
+         "ar": "دو",
+         "tr": "do",
+         "en": "two"
+        },
+        {
+         "ar": "نفر",
+         "tr": "nafar",
+         "en": "people"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "دو نفر",
+        "tr": "do nafar",
+        "en": "two people"
+       },
+       {
+        "ar": "سه شب",
+        "tr": "se shab",
+        "en": "three nights"
+       },
+       {
+        "ar": "خواهش می‌کنم",
+        "tr": "khāhesh mikonam",
+        "en": "you are welcome"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The menu",
+     "sub": "Take it politely",
+     "caption": "He gives you the menu.",
+     "say": "He says befarmaayeed, in menu. Here you are, this is the menu. Reply mamnoon. Befarmaayeed again means here you are.",
+     "points": [
+      "Menu = menu.",
+      "Befarmāyid = here you are."
+     ],
+     "mistake": "Taking it without a word.",
+     "convo": {
+      "them": {
+       "ar": "بفرمایید، این منو",
+       "tr": "befarmāyid, in menu",
+       "en": "Here you are, this is the menu",
+       "parts": [
+        {
+         "ar": "بفرمایید",
+         "tr": "befarmāyid",
+         "en": "here you are"
+        },
+        {
+         "ar": "منو",
+         "tr": "menu",
+         "en": "menu"
+        }
+       ]
+      },
+      "you": {
+       "ar": "ممنون",
+       "tr": "mamnun",
+       "en": "Thank you",
+       "parts": [
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thank you"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Something to drink",
+     "sub": "Order water",
+     "caption": "Ask for water.",
+     "say": "He asks nooshidani chi meyl daareed, what would you like to drink. You say aab mikhaam, lotfan: I want water, please. Mikhaam means I want.",
+     "points": [
+      "Āb = water. Mikhām = I want.",
+      "Lotfan makes it polite."
+     ],
+     "mistake": "Forgetting lotfan.",
+     "convo": {
+      "them": {
+       "ar": "نوشیدنی چی میل دارید؟",
+       "tr": "nushidani chi meyl dārid?",
+       "en": "What would you like to drink?",
+       "parts": [
+        {
+         "ar": "نوشیدنی",
+         "tr": "nushidani",
+         "en": "drink"
+        },
+        {
+         "ar": "چی",
+         "tr": "chi",
+         "en": "what"
+        }
+       ]
+      },
+      "you": {
+       "ar": "آب می‌خوام، لطفاً",
+       "tr": "āb mikhām, lotfan",
+       "en": "I want water, please",
+       "parts": [
+        {
+         "ar": "آب",
+         "tr": "āb",
+         "en": "water"
+        },
+        {
+         "ar": "می‌خوام",
+         "tr": "mikhām",
+         "en": "I want"
+        },
+        {
+         "ar": "لطفاً",
+         "tr": "lotfan",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "آب می‌خوام، لطفاً",
+        "tr": "āb mikhām, lotfan",
+        "en": "I want water, please"
+       },
+       {
+        "ar": "رزرو دارم",
+        "tr": "rezerv dāram",
+        "en": "I have a reservation"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your meal",
+     "sub": "Order food",
+     "caption": "Order chicken kebab and rice.",
+     "say": "He asks ghazaa chi meyl daareed, what food would you like. You say jooje kabaab o berenj mikhaam: I want chicken kebab and rice. Va means and, and in speech it becomes o.",
+     "points": [
+      "Jujé kabāb = chicken kebab. Berenj = rice.",
+      "Va / o = and."
+     ],
+     "mistake": "Forgetting the verb. Mikhām goes last.",
+     "convo": {
+      "them": {
+       "ar": "غذا چی میل دارید؟",
+       "tr": "ghazā chi meyl dārid?",
+       "en": "What food would you like?",
+       "parts": [
+        {
+         "ar": "غذا",
+         "tr": "ghazā",
+         "en": "food"
+        },
+        {
+         "ar": "میل دارید",
+         "tr": "meyl dārid",
+         "en": "you would like"
+        }
+       ]
+      },
+      "you": {
+       "ar": "جوجه کباب و برنج می‌خوام",
+       "tr": "jujé kabāb o berenj mikhām",
+       "en": "I want chicken kebab and rice",
+       "parts": [
+        {
+         "ar": "جوجه کباب",
+         "tr": "jujé kabāb",
+         "en": "chicken kebab"
+        },
+        {
+         "ar": "برنج",
+         "tr": "berenj",
+         "en": "rice"
+        },
+        {
+         "ar": "می‌خوام",
+         "tr": "mikhām",
+         "en": "I want"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "جوجه کباب و برنج می‌خوام",
+        "tr": "jujé kabāb o berenj mikhām",
+        "en": "I want chicken kebab and rice"
+       },
+       {
+        "ar": "آب می‌خوام",
+        "tr": "āb mikhām",
+        "en": "I want water"
+       },
+       {
+        "ar": "خیلی گرونه",
+        "tr": "kheyli gerune",
+        "en": "it is very expensive"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Compliment",
+     "sub": "Say it is delicious",
+     "caption": "The food arrives.",
+     "say": "He says befarmaayeed, noosh e jaan: here you are, enjoy. After tasting say kheyli khoshmazast, it is very delicious. Noosh e jaan means may it nourish your soul.",
+     "points": [
+      "Nush-e jān = bon appétit.",
+      "Khoshmaze = delicious."
+     ],
+     "mistake": "Eating without a word.",
+     "convo": {
+      "them": {
+       "ar": "بفرمایید، نوش جان",
+       "tr": "befarmāyid, nush-e jān",
+       "en": "Here you are, enjoy",
+       "parts": [
+        {
+         "ar": "بفرمایید",
+         "tr": "befarmāyid",
+         "en": "here you are"
+        },
+        {
+         "ar": "نوش جان",
+         "tr": "nush-e jān",
+         "en": "enjoy"
+        }
+       ]
+      },
+      "you": {
+       "ar": "خیلی خوشمزه‌ست!",
+       "tr": "kheyli khoshmazast!",
+       "en": "It is very delicious!",
+       "parts": [
+        {
+         "ar": "خیلی",
+         "tr": "kheyli",
+         "en": "very"
+        },
+        {
+         "ar": "خوشمزه",
+         "tr": "khoshmaze",
+         "en": "delicious"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "خیلی خوشمزه‌ست!",
+        "tr": "kheyli khoshmazast!",
+        "en": "it is very delicious!"
+       },
+       {
+        "ar": "خیلی گرونه",
+        "tr": "kheyli gerune",
+        "en": "it is very expensive"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The bill",
+     "sub": "Time to pay",
+     "caption": "Ask for the bill.",
+     "say": "He asks chiz e dige-i meekhaaheed, anything else. You say surat hesaab, lotfan: the bill, please. Surat hesaab literally means the account statement.",
+     "points": [
+      "Surat-hesāb = the bill.",
+      "Lotfan = please."
+     ],
+     "mistake": "Waving instead of asking.",
+     "convo": {
+      "them": {
+       "ar": "چیز دیگه‌ای می‌خواید؟",
+       "tr": "chiz-e dige‌i mikhāyd?",
+       "en": "Do you want anything else?",
+       "parts": [
+        {
+         "ar": "چیز دیگه‌ای",
+         "tr": "chiz-e dige-i",
+         "en": "anything else"
+        },
+        {
+         "ar": "می‌خواید",
+         "tr": "mikhāyd",
+         "en": "you want"
+        }
+       ]
+      },
+      "you": {
+       "ar": "صورت‌حساب، لطفاً",
+       "tr": "surat-hesāb, lotfan",
+       "en": "The bill, please",
+       "parts": [
+        {
+         "ar": "صورت‌حساب",
+         "tr": "surat-hesāb",
+         "en": "the bill"
+        },
+        {
+         "ar": "لطفاً",
+         "tr": "lotfan",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "صورت‌حساب، لطفاً",
+        "tr": "surat-hesāb, lotfan",
+        "en": "the bill, please"
+       },
+       {
+        "ar": "اسمم احمده",
+        "tr": "esmam Ahmade",
+        "en": "my name is Ahmad"
+       },
+       {
+        "ar": "آب می‌خوام",
+        "tr": "āb mikhām",
+        "en": "I want water"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-taxi",
+   "lang": "fa",
+   "title": "In a Taxi",
+   "arTitle": "در تاکسی",
+   "role": "Driver",
+   "icon": "taxi",
+   "emoji": "05",
+   "accent": "pink",
+   "hook": "Say where you are going, ask about distance and fare, and tell the driver where to stop.",
+   "intro": "Welcome to the taxi. You are going to your hotel. You will give the destination, ask if it is far, ask the fare, and tell the driver where to stop. Prices in Iran are usually said in tomans.",
+   "keyPoints": [
+    "Kojā berim? = where shall we go?",
+    "Kerāyash chande? = how much is the fare?",
+    "Hamin-jā = right here."
+   ],
+   "quiz": {
+    "q": "What does \"kerāyash chande?\" ask?",
+    "options": [
+     "How much is the fare?",
+     "Where are we?",
+     "Is it far?",
+     "What is your name?"
+    ],
+    "answer": 0,
+    "why": "Kerāye is the fare and chande is how much is it."
+   },
+   "steps": [
+    {
+     "title": "Destination",
+     "sub": "Where to?",
+     "caption": "Say you are going to the hotel.",
+     "say": "The driver says salaam, kojaa berim, where shall we go. You say hotel, lotfan. In Iran taxis often follow shared routes, so say your destination clearly.",
+     "points": [
+      "Kojā berim? = where shall we go?",
+      "Place + lotfan."
+     ],
+     "mistake": "Not greeting first.",
+     "convo": {
+      "them": {
+       "ar": "سلام. کجا بریم؟",
+       "tr": "salām. kojā berim?",
+       "en": "Hello. Where shall we go?",
+       "parts": [
+        {
+         "ar": "کجا",
+         "tr": "kojā",
+         "en": "where"
+        },
+        {
+         "ar": "بریم",
+         "tr": "berim",
+         "en": "shall we go"
+        }
+       ]
+      },
+      "you": {
+       "ar": "هتل، لطفاً",
+       "tr": "hotel, lotfan",
+       "en": "The hotel, please",
+       "parts": [
+        {
+         "ar": "هتل",
+         "tr": "hotel",
+         "en": "hotel"
+        },
+        {
+         "ar": "لطفاً",
+         "tr": "lotfan",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "هتل، لطفاً",
+        "tr": "hotel, lotfan",
+        "en": "the hotel, please"
+       },
+       {
+        "ar": "رستوران، لطفاً",
+        "tr": "resturān, lotfan",
+        "en": "the restaurant, please"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Is it far?",
+     "sub": "Distance",
+     "caption": "Ask if it is far.",
+     "say": "The driver says baashe, okay. You ask doore, is it far. Door means far, and e is the is ending.",
+     "points": [
+      "Dur = far.",
+      "Doore? = is it far?"
+     ],
+     "mistake": "Not asking. Know the distance.",
+     "convo": {
+      "them": {
+       "ar": "باشه",
+       "tr": "bāshe",
+       "en": "OK",
+       "parts": [
+        {
+         "ar": "باشه",
+         "tr": "bāshe",
+         "en": "OK"
+        }
+       ]
+      },
+      "you": {
+       "ar": "دوره؟",
+       "tr": "dure?",
+       "en": "Is it far?",
+       "parts": [
+        {
+         "ar": "دوره",
+         "tr": "dure",
+         "en": "is it far"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "دوره؟",
+        "tr": "dure?",
+        "en": "is it far?"
+       },
+       {
+        "ar": "چند نفر؟",
+        "tr": "chand nafar?",
+        "en": "how many people?"
+       },
+       {
+        "ar": "ممنون",
+        "tr": "mamnun",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The fare",
+     "sub": "Ask the price",
+     "caption": "He says it is near. Ask the fare.",
+     "say": "He says na, nazdike, dah daghighe: no, it is near, ten minutes. Ask the price first: keraayash chande, how much is the fare.",
+     "points": [
+      "Daghighe = minutes. Dah = 10.",
+      "Kerāyash chande? = how much is the fare?"
+     ],
+     "mistake": "Agreeing the price at the end.",
+     "convo": {
+      "them": {
+       "ar": "نه، نزدیکه. ده دقیقه",
+       "tr": "na, nazdike. dah daghighe",
+       "en": "No, it is near. Ten minutes.",
+       "parts": [
+        {
+         "ar": "نزدیکه",
+         "tr": "nazdike",
+         "en": "it is near"
+        },
+        {
+         "ar": "ده",
+         "tr": "dah",
+         "en": "ten"
+        },
+        {
+         "ar": "دقیقه",
+         "tr": "daghighe",
+         "en": "minutes"
+        }
+       ]
+      },
+      "you": {
+       "ar": "کرایه‌اش چنده؟",
+       "tr": "kerāyash chande?",
+       "en": "How much is the fare?",
+       "parts": [
+        {
+         "ar": "کرایه",
+         "tr": "kerāye",
+         "en": "fare"
+        },
+        {
+         "ar": "چنده",
+         "tr": "chande",
+         "en": "how much is it"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "کرایه‌اش چنده؟",
+        "tr": "kerāyash chande?",
+        "en": "how much is the fare?"
+       },
+       {
+        "ar": "چند نفر هستید؟",
+        "tr": "chand nafar hastid?",
+        "en": "how many people?"
+       },
+       {
+        "ar": "سلام",
+        "tr": "salām",
+        "en": "hello"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The price",
+     "sub": "Agree",
+     "caption": "He says twenty thousand tomans.",
+     "say": "He says bist hezaar toomaan, twenty thousand tomans. If it is fine, say baashe, befarmaayeed. In Iran prices are spoken in tomans, but written prices are often in rials, ten times larger.",
+     "points": [
+      "Bist = 20. Hezār = 1000.",
+      "1 toman = 10 rials."
+     ],
+     "mistake": "Confusing toman and rial. Ask which one is meant.",
+     "convo": {
+      "them": {
+       "ar": "بیست هزار تومان",
+       "tr": "bist hezār tomān",
+       "en": "Twenty thousand tomans",
+       "parts": [
+        {
+         "ar": "بیست",
+         "tr": "bist",
+         "en": "twenty"
+        },
+        {
+         "ar": "هزار",
+         "tr": "hezār",
+         "en": "thousand"
+        },
+        {
+         "ar": "تومان",
+         "tr": "tomān",
+         "en": "toman"
+        }
+       ]
+      },
+      "you": {
+       "ar": "باشه، بفرمایید",
+       "tr": "bāshe, befarmāyid",
+       "en": "OK, here you are",
+       "parts": [
+        {
+         "ar": "باشه",
+         "tr": "bāshe",
+         "en": "OK"
+        },
+        {
+         "ar": "بفرمایید",
+         "tr": "befarmāyid",
+         "en": "here you are"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Stop here",
+     "sub": "Arriving",
+     "caption": "Tell him to stop here.",
+     "say": "He asks hamin-jaa, right here. You say bale, hamin-jaa, lotfan. Hamin-jaa means right here.",
+     "points": [
+      "Hamin-jā = right here.",
+      "Bale = yes."
+     ],
+     "mistake": "Saying thank you too early.",
+     "convo": {
+      "them": {
+       "ar": "همین‌جا؟",
+       "tr": "hamin-jā?",
+       "en": "Right here?",
+       "parts": [
+        {
+         "ar": "همین‌جا",
+         "tr": "hamin-jā",
+         "en": "right here"
+        }
+       ]
+      },
+      "you": {
+       "ar": "بله، همین‌جا، لطفاً",
+       "tr": "bale, hamin-jā, lotfan",
+       "en": "Yes, right here, please",
+       "parts": [
+        {
+         "ar": "بله",
+         "tr": "bale",
+         "en": "yes"
+        },
+        {
+         "ar": "همین‌جا",
+         "tr": "hamin-jā",
+         "en": "right here"
+        },
+        {
+         "ar": "لطفاً",
+         "tr": "lotfan",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "بله، همین‌جا، لطفاً",
+        "tr": "bale, hamin-jā, lotfan",
+        "en": "yes, right here, please"
+       },
+       {
+        "ar": "نه، برو",
+        "tr": "na, boro",
+        "en": "no, keep going"
+       },
+       {
+        "ar": "کرایه‌اش چنده؟",
+        "tr": "kerāyash chande?",
+        "en": "how much is the fare?"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Goodbye",
+     "sub": "Thank the driver",
+     "caption": "Say goodbye.",
+     "say": "He says mamnoon, khodaahaafez. You answer khodaahaafez. You have just done a whole taxi ride in Persian.",
+     "points": [
+      "Khodāhāfez = goodbye.",
+      "A short thanks is polite."
+     ],
+     "mistake": "Slamming the door in silence.",
+     "convo": {
+      "them": {
+       "ar": "ممنون. خداحافظ",
+       "tr": "mamnun. khodāhāfez",
+       "en": "Thank you. Goodbye.",
+       "parts": [
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thank you"
+        },
+        {
+         "ar": "خداحافظ",
+         "tr": "khodāhāfez",
+         "en": "goodbye"
+        }
+       ]
+      },
+      "you": {
+       "ar": "خداحافظ",
+       "tr": "khodāhāfez",
+       "en": "Goodbye",
+       "parts": [
+        {
+         "ar": "خداحافظ",
+         "tr": "khodāhāfez",
+         "en": "goodbye"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-bazaar",
+   "lang": "fa",
+   "title": "At the Bazaar",
+   "arTitle": "در بازار",
+   "role": "Seller",
+   "icon": "shop",
+   "emoji": "06",
+   "accent": "pink",
+   "hook": "Ask the price, say it is expensive, agree on a better one, and meet your first tāʿārof.",
+   "intro": "Welcome to the bazaar. Bargaining is part of the fun. You will ask the price, say it is expensive, agree a better price, and meet taarof, the Persian art of polite offers. Stay friendly and smile.",
+   "keyPoints": [
+    "In chande? = how much is this?",
+    "Gerune! = expensive!",
+    "Ghābel nadāre = a polite \"it is nothing\"."
+   ],
+   "quiz": {
+    "q": "What does \"gerune\" mean?",
+    "options": [
+     "It is expensive",
+     "It is delicious",
+     "It is near",
+     "It is mine"
+    ],
+    "answer": 0,
+    "why": "Gerun is expensive."
+   },
+   "steps": [
+    {
+     "title": "How much?",
+     "sub": "The first question",
+     "caption": "Ask the price.",
+     "say": "The seller says salaam, befarmaayeed. You point and ask in chande, how much is this. Chande means how much is it.",
+     "points": [
+      "In = this.",
+      "Chande? = how much is it?"
+     ],
+     "mistake": "Pointing with money. Ask with words.",
+     "convo": {
+      "them": {
+       "ar": "سلام، بفرمایید",
+       "tr": "salām, befarmāyid",
+       "en": "Hello, please",
+       "parts": [
+        {
+         "ar": "سلام",
+         "tr": "salām",
+         "en": "hello"
+        },
+        {
+         "ar": "بفرمایید",
+         "tr": "befarmāyid",
+         "en": "please"
+        }
+       ]
+      },
+      "you": {
+       "ar": "این چنده؟",
+       "tr": "in chande?",
+       "en": "How much is this?",
+       "parts": [
+        {
+         "ar": "این",
+         "tr": "in",
+         "en": "this"
+        },
+        {
+         "ar": "چنده",
+         "tr": "chande",
+         "en": "how much is it"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "این چنده؟",
+        "tr": "in chande?",
+        "en": "how much is this?"
+       },
+       {
+        "ar": "هتل کجاست؟",
+        "tr": "hotel kojāst?",
+        "en": "where is the hotel?"
+       },
+       {
+        "ar": "ممنون",
+        "tr": "mamnun",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Too expensive",
+     "sub": "Start bargaining",
+     "caption": "He says twenty thousand.",
+     "say": "He says bist hezaar toomaan, twenty thousand tomans. You say gerune, it is expensive. Saying this is not rude: it opens the bargaining.",
+     "points": [
+      "Gerun = expensive.",
+      "Say it with a smile."
+     ],
+     "mistake": "Accepting the first price.",
+     "convo": {
+      "them": {
+       "ar": "بیست هزار تومان",
+       "tr": "bist hezār tomān",
+       "en": "Twenty thousand tomans",
+       "parts": [
+        {
+         "ar": "بیست",
+         "tr": "bist",
+         "en": "twenty"
+        },
+        {
+         "ar": "هزار",
+         "tr": "hezār",
+         "en": "thousand"
+        }
+       ]
+      },
+      "you": {
+       "ar": "گرونه!",
+       "tr": "gerune!",
+       "en": "It is expensive!",
+       "parts": [
+        {
+         "ar": "گرونه",
+         "tr": "gerune",
+         "en": "it is expensive"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "گرونه!",
+        "tr": "gerune!",
+        "en": "it is expensive!"
+       },
+       {
+        "ar": "خوشمزه‌ست",
+        "tr": "khoshmazast",
+        "en": "it is delicious"
+       },
+       {
+        "ar": "سلام",
+        "tr": "salām",
+        "en": "hello"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "A better price",
+     "sub": "Agree",
+     "caption": "He offers fifteen.",
+     "say": "He says baraaye shomaa, paanzdah hezaar toomaan: for you, fifteen thousand. Say aaliye, mikharam: excellent, I will buy it. Mikharam means I buy.",
+     "points": [
+      "Barāye shomā = for you.",
+      "Mikharam = I will buy it."
+     ],
+     "mistake": "Bargaining again after he agrees.",
+     "convo": {
+      "them": {
+       "ar": "برای شما، پانزده هزار تومان",
+       "tr": "barāye shomā, pānzdah hezār tomān",
+       "en": "For you, fifteen thousand tomans",
+       "parts": [
+        {
+         "ar": "برای شما",
+         "tr": "barāye shomā",
+         "en": "for you"
+        },
+        {
+         "ar": "پانزده",
+         "tr": "pānzdah",
+         "en": "fifteen"
+        }
+       ]
+      },
+      "you": {
+       "ar": "عالیه! می‌خرم",
+       "tr": "āliye! mikharam",
+       "en": "Excellent! I will buy it",
+       "parts": [
+        {
+         "ar": "عالیه",
+         "tr": "āliye",
+         "en": "it is excellent"
+        },
+        {
+         "ar": "می‌خرم",
+         "tr": "mikharam",
+         "en": "I buy"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "عالیه! می‌خرم",
+        "tr": "āliye! mikharam",
+        "en": "excellent! I will buy it"
+       },
+       {
+        "ar": "نه، ممنون",
+        "tr": "na, mamnun",
+        "en": "no, thank you"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Anything else?",
+     "sub": "Be polite",
+     "caption": "Decline kindly.",
+     "say": "He asks chiz e dige-i meekhaaheed. You say na, mamnoon, no thank you. Say it out loud with the voice.",
+     "points": [
+      "Na, mamnun = no, thank you.",
+      "Polite refusal is normal."
+     ],
+     "mistake": "Only saying na. Add mamnun.",
+     "convo": {
+      "them": {
+       "ar": "چیز دیگه‌ای می‌خواید؟",
+       "tr": "chiz-e dige‌i mikhāyd?",
+       "en": "Do you want anything else?",
+       "parts": [
+        {
+         "ar": "چیز دیگه‌ای",
+         "tr": "chiz-e dige-i",
+         "en": "anything else"
+        }
+       ]
+      },
+      "you": {
+       "ar": "نه، ممنون",
+       "tr": "na, mamnun",
+       "en": "No, thank you",
+       "parts": [
+        {
+         "ar": "نه",
+         "tr": "na",
+         "en": "no"
+        },
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thank you"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Taarof",
+     "sub": "A polite surprise",
+     "caption": "He says it is not worthy of you. Do not worry.",
+     "say": "As you pay, he says ghaabele shomaa ro nadaare, it is not worthy of you. This is taarof, a polite phrase that can sound like he is offering it free. He does not mean it literally. Just say mamnoon and pay.",
+     "points": [
+      "Ghābel nadāre is polite, not literal.",
+      "Taʿārof = ritual politeness."
+     ],
+     "mistake": "Walking away with the goods. Always pay.",
+     "convo": {
+      "them": {
+       "ar": "قابل شما رو نداره",
+       "tr": "ghābel-e shomā ro nadāre",
+       "en": "It is not worthy of you",
+       "parts": [
+        {
+         "ar": "قابل",
+         "tr": "ghābel",
+         "en": "worthy"
+        },
+        {
+         "ar": "نداره",
+         "tr": "nadāre",
+         "en": "does not have"
+        }
+       ]
+      },
+      "you": {
+       "ar": "ممنون، خداحافظ",
+       "tr": "mamnun, khodāhāfez",
+       "en": "Thank you, goodbye",
+       "parts": [
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thank you"
+        },
+        {
+         "ar": "خداحافظ",
+         "tr": "khodāhāfez",
+         "en": "goodbye"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-directions",
+   "lang": "fa",
+   "title": "Asking Directions",
+   "arTitle": "در خیابان",
+   "role": "Passer-by",
+   "icon": "map",
+   "emoji": "07",
+   "accent": "pink",
+   "hook": "Stop someone politely, ask where something is, and understand straight, right and left.",
+   "intro": "Welcome to the street. You are lost and looking for your hotel. You will stop a passer-by and ask, then understand straight, right and left. Listen for the key words.",
+   "keyPoints": [
+    "Bebakhshid = excuse me.",
+    "Mostaghim = straight. Rāst = right. Chap = left.",
+    "Kenār-e = next to."
+   ],
+   "quiz": {
+    "q": "What does \"rāst\" mean as a direction?",
+    "options": [
+     "Right",
+     "Left",
+     "Straight",
+     "Near"
+    ],
+    "answer": 0,
+    "why": "Rāst is right and chap is left."
+   },
+   "steps": [
+    {
+     "title": "Excuse me",
+     "sub": "Stop someone politely",
+     "caption": "Ask where the hotel is.",
+     "say": "He says salaam, komaki laazem daareed, do you need help. You say bebakhsheed, hotel kojaast, excuse me, where is the hotel.",
+     "points": [
+      "Bebakhshid = excuse me.",
+      "Place + kojāst = where is it."
+     ],
+     "mistake": "Starting without bebakhshid.",
+     "convo": {
+      "them": {
+       "ar": "سلام. کمکی لازم دارید؟",
+       "tr": "salām. komaki lāzem dārid?",
+       "en": "Hello. Do you need help?",
+       "parts": [
+        {
+         "ar": "کمکی",
+         "tr": "komaki",
+         "en": "any help"
+        },
+        {
+         "ar": "لازم دارید",
+         "tr": "lāzem dārid",
+         "en": "you need"
+        }
+       ]
+      },
+      "you": {
+       "ar": "ببخشید، هتل کجاست؟",
+       "tr": "bebakhshid, hotel kojāst?",
+       "en": "Excuse me, where is the hotel?",
+       "parts": [
+        {
+         "ar": "ببخشید",
+         "tr": "bebakhshid",
+         "en": "excuse me"
+        },
+        {
+         "ar": "کجاست",
+         "tr": "kojāst",
+         "en": "where is it"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "ببخشید، هتل کجاست؟",
+        "tr": "bebakhshid, hotel kojāst?",
+        "en": "excuse me, where is the hotel?"
+       },
+       {
+        "ar": "ببخشید، کرایه چنده؟",
+        "tr": "bebakhshid, kerāye chande?",
+        "en": "excuse me, how much is the fare?"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Straight on",
+     "sub": "First instruction",
+     "caption": "He says go straight. Ask if it is far.",
+     "say": "He says mostaghim bereed, go straight. You ask doore, is it far.",
+     "points": [
+      "Mostaghim = straight.",
+      "Dure? = is it far?"
+     ],
+     "mistake": "Nodding without checking.",
+     "convo": {
+      "them": {
+       "ar": "مستقیم برید",
+       "tr": "mostaghim berid",
+       "en": "Go straight",
+       "parts": [
+        {
+         "ar": "مستقیم",
+         "tr": "mostaghim",
+         "en": "straight"
+        },
+        {
+         "ar": "برید",
+         "tr": "berid",
+         "en": "go"
+        }
+       ]
+      },
+      "you": {
+       "ar": "دوره؟",
+       "tr": "dure?",
+       "en": "Is it far?",
+       "parts": [
+        {
+         "ar": "دوره",
+         "tr": "dure",
+         "en": "is it far"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "دوره؟",
+        "tr": "dure?",
+        "en": "is it far?"
+       },
+       {
+        "ar": "آب می‌خوام",
+        "tr": "āb mikhām",
+        "en": "I want water"
+       },
+       {
+        "ar": "خواهش می‌کنم",
+        "tr": "khāhesh mikonam",
+        "en": "you are welcome"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Right and left",
+     "sub": "Understand the turns",
+     "caption": "Repeat the directions.",
+     "say": "He says na, nazdike, bad bepeechid raast, bad chap: no, it is near, then turn right, then left. Raast is right and chap is left. Repeat them back.",
+     "points": [
+      "Rāst = right. Chap = left.",
+      "Bad = then."
+     ],
+     "mistake": "Not repeating. Repeating prevents mistakes.",
+     "convo": {
+      "them": {
+       "ar": "نه، نزدیکه. بعد بپیچید راست، بعد چپ",
+       "tr": "na, nazdike. baʿd bepichid rāst, baʿd chap",
+       "en": "No, it is near. Then turn right, then left.",
+       "parts": [
+        {
+         "ar": "نزدیکه",
+         "tr": "nazdike",
+         "en": "near"
+        },
+        {
+         "ar": "راست",
+         "tr": "rāst",
+         "en": "right"
+        },
+        {
+         "ar": "چپ",
+         "tr": "chap",
+         "en": "left"
+        }
+       ]
+      },
+      "you": {
+       "ar": "راست، بعد چپ. باشه",
+       "tr": "rāst, baʿd chap. bāshe",
+       "en": "Right, then left. OK.",
+       "parts": [
+        {
+         "ar": "راست",
+         "tr": "rāst",
+         "en": "right"
+        },
+        {
+         "ar": "بعد",
+         "tr": "baʿd",
+         "en": "then"
+        },
+        {
+         "ar": "چپ",
+         "tr": "chap",
+         "en": "left"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Landmarks",
+     "sub": "Next to the mosque",
+     "caption": "Thank him.",
+     "say": "He adds hotel kenaare masjede, the hotel is next to the mosque. Kenaar means next to. Now thank him: kheyli mamnoon.",
+     "points": [
+      "Kenār-e = next to. Masjed = mosque.",
+      "Landmarks help more than street names."
+     ],
+     "mistake": "Waiting for street names.",
+     "convo": {
+      "them": {
+       "ar": "هتل کنار مسجده",
+       "tr": "hotel kenār-e masjede",
+       "en": "The hotel is next to the mosque",
+       "parts": [
+        {
+         "ar": "کنار",
+         "tr": "kenār",
+         "en": "next to"
+        },
+        {
+         "ar": "مسجد",
+         "tr": "masjed",
+         "en": "mosque"
+        }
+       ]
+      },
+      "you": {
+       "ar": "خیلی ممنون",
+       "tr": "kheyli mamnun",
+       "en": "Thank you very much",
+       "parts": [
+        {
+         "ar": "خیلی",
+         "tr": "kheyli",
+         "en": "very"
+        },
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thanks"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "خیلی ممنون",
+        "tr": "kheyli mamnun",
+        "en": "thank you very much"
+       },
+       {
+        "ar": "رزرو دارم",
+        "tr": "rezerv dāram",
+        "en": "I have a reservation"
+       },
+       {
+        "ar": "کرایه‌اش چنده؟",
+        "tr": "kerāyash chande?",
+        "en": "how much is the fare?"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-pharmacy",
+   "lang": "fa",
+   "title": "At the Pharmacy",
+   "arTitle": "در داروخانه",
+   "role": "Pharmacist",
+   "icon": "pharmacy",
+   "emoji": "08",
+   "accent": "pink",
+   "hook": "Say what is wrong, answer simple questions, and understand how to take medicine.",
+   "intro": "Welcome to the pharmacy. You have a headache. The pharmacist asks a few questions and you answer. Listen for since when, and how often to take it. This is a practice scene. For real problems, see a doctor.",
+   "keyPoints": [
+    "Sardard dāram = I have a headache.",
+    "Az dirūz = since yesterday.",
+    "Ruzi do bār = twice a day."
+   ],
+   "quiz": {
+    "q": "How do you say \"I have a headache\"?",
+    "options": [
+     "Sardard dāram",
+     "Rezerv dāram",
+     "Āb mikhām",
+     "Kojāst?"
+    ],
+    "answer": 0,
+    "why": "Sardard is headache and dāram is I have."
+   },
+   "steps": [
+    {
+     "title": "What is wrong?",
+     "sub": "Say your problem",
+     "caption": "Say you have a headache.",
+     "say": "The pharmacist says che komaki mitoonam bokonam, how can I help. You say sardard daaram, I have a headache. Sar is head and dard is pain.",
+     "points": [
+      "Sardard = headache (head + pain).",
+      "Dāram = I have."
+     ],
+     "mistake": "Saying only the head. Use sardard.",
+     "convo": {
+      "them": {
+       "ar": "سلام. چه کمکی می‌تونم بکنم؟",
+       "tr": "salām. che komaki mitunam bokonam?",
+       "en": "Hello. How can I help?",
+       "parts": [
+        {
+         "ar": "چه کمکی",
+         "tr": "che komaki",
+         "en": "what help"
+        },
+        {
+         "ar": "می‌تونم",
+         "tr": "mitunam",
+         "en": "I can"
+        }
+       ]
+      },
+      "you": {
+       "ar": "سردرد دارم",
+       "tr": "sardard dāram",
+       "en": "I have a headache",
+       "parts": [
+        {
+         "ar": "سردرد",
+         "tr": "sardard",
+         "en": "headache"
+        },
+        {
+         "ar": "دارم",
+         "tr": "dāram",
+         "en": "I have"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "سردرد دارم",
+        "tr": "sardard dāram",
+        "en": "I have a headache"
+       },
+       {
+        "ar": "رزرو دارم",
+        "tr": "rezerv dāram",
+        "en": "I have a reservation"
+       },
+       {
+        "ar": "آب می‌خوام",
+        "tr": "āb mikhām",
+        "en": "I want water"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Since when?",
+     "sub": "Timing",
+     "caption": "Say since yesterday.",
+     "say": "He asks az key, since when. You answer az deeroz, since yesterday. Az is from or since.",
+     "points": [
+      "Az = since / from.",
+      "Dirūz = yesterday."
+     ],
+     "mistake": "Answering with only the day.",
+     "convo": {
+      "them": {
+       "ar": "از کی؟",
+       "tr": "az key?",
+       "en": "Since when?",
+       "parts": [
+        {
+         "ar": "از",
+         "tr": "az",
+         "en": "since"
+        },
+        {
+         "ar": "کی",
+         "tr": "key",
+         "en": "when"
+        }
+       ]
+      },
+      "you": {
+       "ar": "از دیروز",
+       "tr": "az dirūz",
+       "en": "Since yesterday",
+       "parts": [
+        {
+         "ar": "از",
+         "tr": "az",
+         "en": "since"
+        },
+        {
+         "ar": "دیروز",
+         "tr": "dirūz",
+         "en": "yesterday"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "از دیروز",
+        "tr": "az dirūz",
+        "en": "since yesterday"
+       },
+       {
+        "ar": "فردا",
+        "tr": "fardā",
+        "en": "tomorrow"
+       },
+       {
+        "ar": "ممنون",
+        "tr": "mamnun",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Fever?",
+     "sub": "A health question",
+     "caption": "You have no fever.",
+     "say": "He asks tab ham daareed, do you have a fever too. You say na, tab nadaaram, no, I do not have a fever. Na before a verb makes it negative.",
+     "points": [
+      "Tab = fever.",
+      "Nadāram = I do not have."
+     ],
+     "mistake": "Answering only na.",
+     "convo": {
+      "them": {
+       "ar": "تب هم دارید؟",
+       "tr": "tab ham dārid?",
+       "en": "Do you have a fever too?",
+       "parts": [
+        {
+         "ar": "تب",
+         "tr": "tab",
+         "en": "fever"
+        },
+        {
+         "ar": "دارید",
+         "tr": "dārid",
+         "en": "you have"
+        }
+       ]
+      },
+      "you": {
+       "ar": "نه، تب ندارم",
+       "tr": "na, tab nadāram",
+       "en": "No, I do not have a fever",
+       "parts": [
+        {
+         "ar": "نه",
+         "tr": "na",
+         "en": "no"
+        },
+        {
+         "ar": "تب",
+         "tr": "tab",
+         "en": "fever"
+        },
+        {
+         "ar": "ندارم",
+         "tr": "nadāram",
+         "en": "I do not have"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "نه، تب ندارم",
+        "tr": "na, tab nadāram",
+        "en": "no, I do not have a fever"
+       },
+       {
+        "ar": "بله، تب دارم",
+        "tr": "bale, tab dāram",
+        "en": "yes, I have a fever"
+       },
+       {
+        "ar": "خوبم",
+        "tr": "khubam",
+        "en": "I am well"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How to take it",
+     "sub": "Understand the dose",
+     "caption": "Repeat it back.",
+     "say": "He says in daaroo ro roozi do baar bokhooreed, take this medicine twice a day. Roozi do baar means twice a day. Repeat it back.",
+     "points": [
+      "Ruzi do bār = twice a day.",
+      "Dāru = medicine."
+     ],
+     "mistake": "Guessing the dose.",
+     "convo": {
+      "them": {
+       "ar": "این دارو رو روزی دو بار بخورید",
+       "tr": "in dāru ro ruzi do bār bokhorid",
+       "en": "Take this medicine twice a day",
+       "parts": [
+        {
+         "ar": "دارو",
+         "tr": "dāru",
+         "en": "medicine"
+        },
+        {
+         "ar": "روزی",
+         "tr": "ruzi",
+         "en": "per day"
+        },
+        {
+         "ar": "دو بار",
+         "tr": "do bār",
+         "en": "twice"
+        }
+       ]
+      },
+      "you": {
+       "ar": "روزی دو بار؟ باشه",
+       "tr": "ruzi do bār? bāshe",
+       "en": "Twice a day? OK.",
+       "parts": [
+        {
+         "ar": "روزی",
+         "tr": "ruzi",
+         "en": "per day"
+        },
+        {
+         "ar": "دو بار",
+         "tr": "do bār",
+         "en": "twice"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Get well soon",
+     "sub": "A kind wish",
+     "caption": "Answer kindly.",
+     "say": "He says enshaallaah zood khoob misheed, God willing you will get better soon. A kind reply is mamnoon, lotf daareed: thank you, you are kind.",
+     "points": [
+      "Enshāllāh = God willing.",
+      "Lotf dārid = you are kind."
+     ],
+     "mistake": "Skipping the kind words.",
+     "convo": {
+      "them": {
+       "ar": "ان‌شاءالله زود خوب می‌شید",
+       "tr": "enshāllāh zud khub misid",
+       "en": "God willing, you will soon be well",
+       "parts": [
+        {
+         "ar": "ان‌شاءالله",
+         "tr": "enshāllāh",
+         "en": "God willing"
+        },
+        {
+         "ar": "زود",
+         "tr": "zud",
+         "en": "soon"
+        },
+        {
+         "ar": "خوب می‌شید",
+         "tr": "khub misid",
+         "en": "you will be well"
+        }
+       ]
+      },
+      "you": {
+       "ar": "ممنون، لطف دارید",
+       "tr": "mamnun, lotf dārid",
+       "en": "Thank you, you are kind",
+       "parts": [
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thank you"
+        },
+        {
+         "ar": "لطف دارید",
+         "tr": "lotf dārid",
+         "en": "you are kind"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-teahouse",
+   "lang": "fa",
+   "title": "At the Teahouse",
+   "arTitle": "در چایخانه",
+   "role": "Waiter",
+   "icon": "cafe",
+   "emoji": "09",
+   "accent": "pink",
+   "hook": "Order tea the Persian way, with or without sugar, and something sweet.",
+   "intro": "Welcome to the teahouse. Tea is at the heart of Iranian life. You will order tea, choose sugar, ask for sweets, and compliment the tea. Many people drink tea holding a sugar cube between their teeth.",
+   "keyPoints": [
+    "Yek chāy, lotfan = one tea, please.",
+    "Bā ghand / bedun-e ghand = with / without sugar.",
+    "Shirini = sweets."
+   ],
+   "quiz": {
+    "q": "What does \"bedun-e ghand\" mean?",
+    "options": [
+     "Without sugar",
+     "With sugar",
+     "With milk",
+     "Very hot"
+    ],
+    "answer": 0,
+    "why": "Bedun-e means without, and ghand is sugar."
+   },
+   "steps": [
+    {
+     "title": "Your drink",
+     "sub": "Order tea",
+     "caption": "Ask for one tea.",
+     "say": "The waiter says salaam, chi meyl daareed, what would you like. You say yek chaay, lotfan, one tea, please. Chaay is tea, and it is the national drink.",
+     "points": [
+      "Chāy = tea. Yek = one.",
+      "Item + lotfan."
+     ],
+     "mistake": "Ordering coffee first. Tea is the habit.",
+     "convo": {
+      "them": {
+       "ar": "سلام! چی میل دارید؟",
+       "tr": "salām! chi meyl dārid?",
+       "en": "Hello! What would you like?",
+       "parts": [
+        {
+         "ar": "چی",
+         "tr": "chi",
+         "en": "what"
+        },
+        {
+         "ar": "میل دارید",
+         "tr": "meyl dārid",
+         "en": "you would like"
+        }
+       ]
+      },
+      "you": {
+       "ar": "یک چای، لطفاً",
+       "tr": "yek chāy, lotfan",
+       "en": "One tea, please",
+       "parts": [
+        {
+         "ar": "یک",
+         "tr": "yek",
+         "en": "one"
+        },
+        {
+         "ar": "چای",
+         "tr": "chāy",
+         "en": "tea"
+        },
+        {
+         "ar": "لطفاً",
+         "tr": "lotfan",
+         "en": "please"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "یک چای، لطفاً",
+        "tr": "yek chāy, lotfan",
+        "en": "one tea, please"
+       },
+       {
+        "ar": "جوجه کباب می‌خوام",
+        "tr": "jujé kabāb mikhām",
+        "en": "I want chicken kebab"
+       },
+       {
+        "ar": "رزرو دارم",
+        "tr": "rezerv dāram",
+        "en": "I have a reservation"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Sugar?",
+     "sub": "With or without",
+     "caption": "You prefer none.",
+     "say": "He asks baa ghand yaa bedoone ghand, with sugar or without. You say bedoone ghand. Baa is with and bedoone is without.",
+     "points": [
+      "Bā = with. Bedun-e = without.",
+      "Yā = or."
+     ],
+     "mistake": "Answering yes or no to a choice.",
+     "convo": {
+      "them": {
+       "ar": "با قند یا بدون قند؟",
+       "tr": "bā ghand yā bedun-e ghand?",
+       "en": "With sugar or without?",
+       "parts": [
+        {
+         "ar": "با قند",
+         "tr": "bā ghand",
+         "en": "with sugar"
+        },
+        {
+         "ar": "یا",
+         "tr": "yā",
+         "en": "or"
+        },
+        {
+         "ar": "بدون قند",
+         "tr": "bedun-e ghand",
+         "en": "without sugar"
+        }
+       ]
+      },
+      "you": {
+       "ar": "بدون قند",
+       "tr": "bedun-e ghand",
+       "en": "Without sugar",
+       "parts": [
+        {
+         "ar": "بدون",
+         "tr": "bedun",
+         "en": "without"
+        },
+        {
+         "ar": "قند",
+         "tr": "ghand",
+         "en": "sugar"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "بدون قند",
+        "tr": "bedun-e ghand",
+        "en": "without sugar"
+       },
+       {
+        "ar": "با قند",
+        "tr": "bā ghand",
+        "en": "with sugar"
+       },
+       {
+        "ar": "ممنون",
+        "tr": "mamnun",
+        "en": "thank you"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Something sweet",
+     "sub": "Ask for sweets",
+     "caption": "Ask for a sweet.",
+     "say": "He asks shirini ham meyl daareed, would you like a sweet too. You say bale, yek shirini, lotfan. Shirini means sweets or pastries.",
+     "points": [
+      "Shirini = sweets.",
+      "Bale = yes."
+     ],
+     "mistake": "Only saying bale. Name the item.",
+     "convo": {
+      "them": {
+       "ar": "شیرینی هم میل دارید؟",
+       "tr": "shirini ham meyl dārid?",
+       "en": "Would you like a sweet too?",
+       "parts": [
+        {
+         "ar": "شیرینی",
+         "tr": "shirini",
+         "en": "sweets"
+        },
+        {
+         "ar": "هم",
+         "tr": "ham",
+         "en": "too"
+        }
+       ]
+      },
+      "you": {
+       "ar": "بله، یک شیرینی، لطفاً",
+       "tr": "bale, yek shirini, lotfan",
+       "en": "Yes, one sweet, please",
+       "parts": [
+        {
+         "ar": "بله",
+         "tr": "bale",
+         "en": "yes"
+        },
+        {
+         "ar": "شیرینی",
+         "tr": "shirini",
+         "en": "sweet"
+        },
+        {
+         "ar": "لطفاً",
+         "tr": "lotfan",
+         "en": "please"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Enjoy",
+     "sub": "A compliment",
+     "caption": "Say the tea is very good.",
+     "say": "He says befarmaayeed. Say chaay kheyli khoobe, the tea is very good. Khoob is good.",
+     "points": [
+      "Khub = good.",
+      "Kheyli = very."
+     ],
+     "mistake": "Drinking without a word.",
+     "convo": {
+      "them": {
+       "ar": "بفرمایید",
+       "tr": "befarmāyid",
+       "en": "Here you are",
+       "parts": [
+        {
+         "ar": "بفرمایید",
+         "tr": "befarmāyid",
+         "en": "here you are"
+        }
+       ]
+      },
+      "you": {
+       "ar": "چای خیلی خوبه!",
+       "tr": "chāy kheyli khube!",
+       "en": "The tea is very good!",
+       "parts": [
+        {
+         "ar": "چای",
+         "tr": "chāy",
+         "en": "tea"
+        },
+        {
+         "ar": "خیلی",
+         "tr": "kheyli",
+         "en": "very"
+        },
+        {
+         "ar": "خوبه",
+         "tr": "khube",
+         "en": "is good"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "چای خیلی خوبه!",
+        "tr": "chāy kheyli khube!",
+        "en": "the tea is very good!"
+       },
+       {
+        "ar": "چای گرونه",
+        "tr": "chāy gerune",
+        "en": "the tea is expensive"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-visit",
+   "lang": "fa",
+   "title": "Visiting a Home",
+   "arTitle": "مهمانی",
+   "role": "Host",
+   "icon": "home",
+   "emoji": "10",
+   "accent": "pink",
+   "hook": "Persian hospitality and taarof: how to enter, accept tea, decline more food, and say thanks.",
+   "intro": "Welcome to a friend's home. Iranian hospitality is legendary, and so is taarof, the polite back and forth of offers. In this scene you will greet your host, admire the home, accept tea, decline more food kindly, and thank them.",
+   "keyPoints": [
+    "Che khune-ye ghashangi! = what a beautiful home!",
+    "Sir shodam = I am full.",
+    "Dastetun dard nakone = thank you for your effort."
+   ],
+   "quiz": {
+    "q": "How do you politely say you are full?",
+    "options": [
+     "Sir shodam",
+     "Ghand mikhām",
+     "Kojāst?",
+     "Bebakhshid"
+    ],
+    "answer": 0,
+    "why": "Sir shodam means I am full. Add mamnun to be polite."
+   },
+   "steps": [
+    {
+     "title": "Come in",
+     "sub": "Greet at the door",
+     "caption": "The host welcomes you.",
+     "say": "Your friend opens the door: salaam, khosh umadeed, befarmaayeed too. Welcome, please come in. Greet back with salaam, mamnoon.",
+     "points": [
+      "Befarmāyid tu = please come in.",
+      "Greet first."
+     ],
+     "mistake": "Walking in without greeting.",
+     "convo": {
+      "them": {
+       "ar": "سلام، خوش اومدید! بفرمایید تو",
+       "tr": "salām, khosh umadid! befarmāyid tu",
+       "en": "Hello, welcome! Please come in.",
+       "parts": [
+        {
+         "ar": "خوش اومدید",
+         "tr": "khosh umadid",
+         "en": "welcome"
+        },
+        {
+         "ar": "تو",
+         "tr": "tu",
+         "en": "inside"
+        }
+       ]
+      },
+      "you": {
+       "ar": "سلام، ممنون",
+       "tr": "salām, mamnun",
+       "en": "Hello, thank you",
+       "parts": [
+        {
+         "ar": "سلام",
+         "tr": "salām",
+         "en": "hello"
+        },
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thank you"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "سلام، ممنون",
+        "tr": "salām, mamnun",
+        "en": "hello, thank you"
+       },
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       },
+       {
+        "ar": "صورت‌حساب، لطفاً",
+        "tr": "surat-hesāb, lotfan",
+        "en": "the bill, please"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Sit down",
+     "sub": "Admire the home",
+     "caption": "Compliment the house.",
+     "say": "He says befarmaayeed beshineed, please sit. Compliment the home: che khoone-ye ghashangi, what a beautiful home. Ghashang means beautiful.",
+     "points": [
+      "Beshinid = sit.",
+      "Ghashang = beautiful."
+     ],
+     "mistake": "Saying nothing. Compliments are expected.",
+     "convo": {
+      "them": {
+       "ar": "بفرمایید بشینید",
+       "tr": "befarmāyid beshinid",
+       "en": "Please sit",
+       "parts": [
+        {
+         "ar": "بفرمایید",
+         "tr": "befarmāyid",
+         "en": "please"
+        },
+        {
+         "ar": "بشینید",
+         "tr": "beshinid",
+         "en": "sit"
+        }
+       ]
+      },
+      "you": {
+       "ar": "چه خونه قشنگی!",
+       "tr": "che khune-ye ghashangi!",
+       "en": "What a beautiful home!",
+       "parts": [
+        {
+         "ar": "چه",
+         "tr": "che",
+         "en": "what a"
+        },
+        {
+         "ar": "خونه",
+         "tr": "khune",
+         "en": "home"
+        },
+        {
+         "ar": "قشنگ",
+         "tr": "ghashang",
+         "en": "beautiful"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "چه خونه قشنگی!",
+        "tr": "che khune-ye ghashangi!",
+        "en": "what a beautiful home!"
+       },
+       {
+        "ar": "خیلی گرونه",
+        "tr": "kheyli gerune",
+        "en": "it is very expensive"
+       },
+       {
+        "ar": "رزرو دارم",
+        "tr": "rezerv dāram",
+        "en": "I have a reservation"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Tea?",
+     "sub": "Accept the offer",
+     "caption": "He offers tea.",
+     "say": "He asks chaay meyl daareed, would you like tea. Accept: bale, mamnoon. Refusing everything can feel unfriendly.",
+     "points": [
+      "Chāy meyl dārid? = would you like tea?",
+      "Accept at least a little."
+     ],
+     "mistake": "Refusing everything.",
+     "convo": {
+      "them": {
+       "ar": "چای میل دارید؟",
+       "tr": "chāy meyl dārid?",
+       "en": "Would you like tea?",
+       "parts": [
+        {
+         "ar": "چای",
+         "tr": "chāy",
+         "en": "tea"
+        },
+        {
+         "ar": "میل دارید",
+         "tr": "meyl dārid",
+         "en": "would you like"
+        }
+       ]
+      },
+      "you": {
+       "ar": "بله، ممنون",
+       "tr": "bale, mamnun",
+       "en": "Yes, thank you",
+       "parts": [
+        {
+         "ar": "بله",
+         "tr": "bale",
+         "en": "yes"
+        },
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thank you"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "بله، ممنون",
+        "tr": "bale, mamnun",
+        "en": "yes, thank you"
+       },
+       {
+        "ar": "صورت‌حساب، لطفاً",
+        "tr": "surat-hesāb, lotfan",
+        "en": "the bill, please"
+       },
+       {
+        "ar": "اسمم احمده",
+        "tr": "esmam Ahmade",
+        "en": "my name is Ahmad"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Enough, thank you",
+     "sub": "Decline more food",
+     "caption": "Say you are full.",
+     "say": "He offers fruit and sweets and says taarof nakoneed, do not be formal. You say mamnoon, seer shodam, thank you, I am full. Your host will be pleased.",
+     "points": [
+      "Taʿārof nakonid = do not be formal.",
+      "Sir shodam = I am full."
+     ],
+     "mistake": "A flat no thanks.",
+     "convo": {
+      "them": {
+       "ar": "بفرمایید میوه و شیرینی. تعارف نکنید",
+       "tr": "befarmāyid mive o shirini. taʿārof nakonid",
+       "en": "Please have fruit and sweets. Do not be formal.",
+       "parts": [
+        {
+         "ar": "میوه",
+         "tr": "mive",
+         "en": "fruit"
+        },
+        {
+         "ar": "شیرینی",
+         "tr": "shirini",
+         "en": "sweets"
+        },
+        {
+         "ar": "تعارف نکنید",
+         "tr": "taʿārof nakonid",
+         "en": "do not be formal"
+        }
+       ]
+      },
+      "you": {
+       "ar": "ممنون، سیر شدم",
+       "tr": "mamnun, sir shodam",
+       "en": "Thank you, I am full",
+       "parts": [
+        {
+         "ar": "ممنون",
+         "tr": "mamnun",
+         "en": "thank you"
+        },
+        {
+         "ar": "سیر شدم",
+         "tr": "sir shodam",
+         "en": "I am full"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "ممنون، سیر شدم",
+        "tr": "mamnun, sir shodam",
+        "en": "thank you, I am full"
+       },
+       {
+        "ar": "آب می‌خوام",
+        "tr": "āb mikhām",
+        "en": "I want water"
+       },
+       {
+        "ar": "دوره؟",
+        "tr": "dure?",
+        "en": "is it far?"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thank the host",
+     "sub": "Leaving warmly",
+     "caption": "He invites you again.",
+     "say": "He says baaz ham tashrif biyaareed, visit us again. You answer hatman, dastetoon dard nakone: certainly, thank you for your effort. Dastetoon dard nakone is a lovely phrase of thanks.",
+     "points": [
+      "Hatman = certainly.",
+      "Dastetun dard nakone = thanks for your effort."
+     ],
+     "mistake": "Leaving too fast.",
+     "convo": {
+      "them": {
+       "ar": "باز هم تشریف بیارید",
+       "tr": "bāz ham tashrif biyārid",
+       "en": "Please visit again",
+       "parts": [
+        {
+         "ar": "باز هم",
+         "tr": "bāz ham",
+         "en": "again"
+        },
+        {
+         "ar": "تشریف بیارید",
+         "tr": "tashrif biyārid",
+         "en": "please come"
+        }
+       ]
+      },
+      "you": {
+       "ar": "حتماً. دستتون درد نکنه",
+       "tr": "hatman. dastetun dard nakone",
+       "en": "Certainly. Thank you for your effort.",
+       "parts": [
+        {
+         "ar": "حتماً",
+         "tr": "hatman",
+         "en": "certainly"
+        },
+        {
+         "ar": "دستتون درد نکنه",
+         "tr": "dastetun dard nakone",
+         "en": "thank you"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

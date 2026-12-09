@@ -1,0 +1,1908 @@
+{
+ "lessons": [
+  {
+   "id": "en-x-routine",
+   "title": "My Daily Routine",
+   "lang": "en",
+   "emoji": "01",
+   "accent": "amber",
+   "hook": "روزمرہ کی باتیں انگریزی میں: Present Simple کی مشق۔",
+   "intro": "ترجمے کی مشق: روزمرہ کا معمول۔ ہر مرحلے میں ایک اردو جملہ آئے گا۔ پہلے خود سوچیں اور اونچی آواز میں انگریزی میں بولیں، پھر جواب دیکھیں بٹن دبا کر چیک کریں اور صحیح جملہ سنیں۔ غلطی ہو جائے تو پریشان نہ ہوں، یاد کرنے کی کوشش ہی اصل سیکھنا ہے۔",
+   "keyPoints": [
+    "روٹین کے لیے Present Simple۔",
+    "He / she کے ساتھ فعل پر s۔",
+    "وقت آخر میں: every day۔"
+   ],
+   "quiz": {
+    "q": "میں ناشتے میں چائے پیتا ہوں۔",
+    "options": [
+     "I drink tea in breakfast.",
+     "I drink tea for breakfast.",
+     "I tea drink at breakfast.",
+     "I am drinking tea breakfast."
+    ],
+    "answer": 1,
+    "why": "کھانے کے ساتھ for: for breakfast، for lunch۔"
+   },
+   "steps": [
+    {
+     "title": "Waking up",
+     "sub": "جملہ 1",
+     "caption": "انگریزی میں کہیں: میں روز صبح چھ بجے اٹھتا ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں روز صبح چھ بجے اٹھتا ہوں۔۔ اشارہ: روٹین: Present Simple، گھڑی کا وقت at۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Every morning آخر میں۔",
+      "At six = چھ بجے۔"
+     ],
+     "mistake": "I am waking up at six every morning: روٹین کے لیے ing نہیں۔",
+     "phrase": {
+      "ar": "I wake up at six every morning.",
+      "tr": "آئی ویک اَپ ایٹ سِکس ایوری مارننگ۔",
+      "en": "میں روز صبح چھ بجے اٹھتا ہوں۔",
+      "parts": [
+       {
+        "ar": "I wake up",
+        "tr": "آئی ویک اَپ",
+        "en": "میں اٹھتا ہوں"
+       },
+       {
+        "ar": "at six",
+        "tr": "ایٹ سِکس",
+        "en": "چھ بجے"
+       },
+       {
+        "ar": "every morning",
+        "tr": "ایوری مارننگ",
+        "en": "ہر صبح"
+       }
+      ],
+      "arSay": "I wake up at six every morning.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Breakfast",
+     "sub": "جملہ 2",
+     "caption": "انگریزی میں کہیں: میں ناشتے میں چائے پیتا ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں ناشتے میں چائے پیتا ہوں۔۔ اشارہ: کھانے کے ساتھ for۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "For breakfast / lunch / dinner۔",
+      "Have breakfast = ناشتہ کرنا۔"
+     ],
+     "mistake": "In breakfast کہنا۔",
+     "phrase": {
+      "ar": "I drink tea for breakfast.",
+      "tr": "آئی ڈرنک ٹی فار بریک فاسٹ۔",
+      "en": "میں ناشتے میں چائے پیتا ہوں۔",
+      "parts": [
+       {
+        "ar": "I drink",
+        "tr": "آئی ڈرنک",
+        "en": "میں پیتا ہوں"
+       },
+       {
+        "ar": "tea",
+        "tr": "ٹی",
+        "en": "چائے"
+       },
+       {
+        "ar": "for breakfast",
+        "tr": "فار بریک فاسٹ",
+        "en": "ناشتے میں"
+       }
+      ],
+      "arSay": "I drink tea for breakfast.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "To work",
+     "sub": "جملہ 3",
+     "caption": "انگریزی میں کہیں: میرے والد بس سے دفتر جاتے ہیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میرے والد بس سے دفتر جاتے ہیں۔۔ اشارہ: ایک شخص: goes، سواری کے لیے by۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "By bus، by car، by train، on foot۔",
+      "My father goes: ایک شخص، es۔"
+     ],
+     "mistake": "My father go to office with bus۔",
+     "phrase": {
+      "ar": "My father goes to the office by bus.",
+      "tr": "مائی فادر گوز ٹو دا آفس بائے بس۔",
+      "en": "میرے والد بس سے دفتر جاتے ہیں۔",
+      "parts": [
+       {
+        "ar": "My father",
+        "tr": "مائی فادر",
+        "en": "میرے والد"
+       },
+       {
+        "ar": "goes",
+        "tr": "گوز",
+        "en": "جاتے ہیں"
+       },
+       {
+        "ar": "to the office",
+        "tr": "ٹو دا آفس",
+        "en": "دفتر"
+       },
+       {
+        "ar": "by bus",
+        "tr": "بائے بس",
+        "en": "بس سے"
+       }
+      ],
+      "arSay": "My father goes to the office by bus.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Evening",
+     "sub": "جملہ 4",
+     "caption": "انگریزی میں کہیں: شام کو ہم ٹی وی دیکھتے ہیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: شام کو ہم ٹی وی دیکھتے ہیں۔۔ اشارہ: ٹی وی کے لیے watch، شام = in the evening۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Watch TV، see نہیں۔",
+      "We کے ساتھ s نہیں۔"
+     ],
+     "mistake": "We see TV in evening۔",
+     "phrase": {
+      "ar": "We watch TV in the evening.",
+      "tr": "وی واچ ٹی وی اِن دا ایوننگ۔",
+      "en": "شام کو ہم ٹی وی دیکھتے ہیں۔",
+      "parts": [
+       {
+        "ar": "We watch",
+        "tr": "وی واچ",
+        "en": "ہم دیکھتے ہیں"
+       },
+       {
+        "ar": "TV",
+        "tr": "ٹی وی",
+        "en": "ٹی وی"
+       },
+       {
+        "ar": "in the evening",
+        "tr": "اِن دا ایوننگ",
+        "en": "شام کو"
+       }
+      ],
+      "arSay": "We watch TV in the evening.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Never",
+     "sub": "جملہ 5",
+     "caption": "انگریزی میں کہیں: میں کبھی دیر سے نہیں سوتا۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں کبھی دیر سے نہیں سوتا۔۔ اشارہ: Never فعل سے پہلے، اور never کے ساتھ not نہیں۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Go to bed = سونے جانا۔",
+      "Never میں نہیں پہلے سے شامل ہے۔"
+     ],
+     "mistake": "I don't never sleep late: دو بار نفی۔",
+     "phrase": {
+      "ar": "I never go to bed late.",
+      "tr": "آئی نیور گو ٹو بیڈ لیٹ۔",
+      "en": "میں کبھی دیر سے نہیں سوتا۔",
+      "parts": [
+       {
+        "ar": "I never",
+        "tr": "آئی نیور",
+        "en": "میں کبھی نہیں"
+       },
+       {
+        "ar": "go to bed",
+        "tr": "گو ٹو بیڈ",
+        "en": "سوتا"
+       },
+       {
+        "ar": "late",
+        "tr": "لیٹ",
+        "en": "دیر سے"
+       }
+      ],
+      "arSay": "I never go to bed late.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Weekend",
+     "sub": "جملہ 6",
+     "caption": "انگریزی میں کہیں: وہ اتوار کو کرکٹ کھیلتی ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: وہ اتوار کو کرکٹ کھیلتی ہے۔۔ اشارہ: دن کے ساتھ on، she کے ساتھ s۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "On Sundays = ہر اتوار۔",
+      "کھیل کے ساتھ the نہیں۔"
+     ],
+     "mistake": "She play the cricket on Sunday۔",
+     "phrase": {
+      "ar": "She plays cricket on Sundays.",
+      "tr": "شی پلیز کرکٹ آن سنڈیز۔",
+      "en": "وہ اتوار کو کرکٹ کھیلتی ہے۔",
+      "parts": [
+       {
+        "ar": "She plays",
+        "tr": "شی پلیز",
+        "en": "وہ کھیلتی ہے"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       },
+       {
+        "ar": "on Sundays",
+        "tr": "آن سنڈیز",
+        "en": "اتوار کو"
+       }
+      ],
+      "arSay": "She plays cricket on Sundays.",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-x-now",
+   "title": "Right Now",
+   "lang": "en",
+   "emoji": "02",
+   "accent": "amber",
+   "hook": "ابھی کیا ہو رہا ہے: Present Continuous کی مشق۔",
+   "intro": "ترجمے کی مشق: ابھی ہونے والے کام۔ ہر مرحلے میں ایک اردو جملہ آئے گا۔ پہلے خود سوچیں اور اونچی آواز میں انگریزی میں بولیں، پھر جواب دیکھیں بٹن دبا کر چیک کریں اور صحیح جملہ سنیں۔ غلطی ہو جائے تو پریشان نہ ہوں، یاد کرنے کی کوشش ہی اصل سیکھنا ہے۔",
+   "keyPoints": [
+    "ابھی کے لیے am / is / are + ing۔",
+    "فون پر سب سے زیادہ کام آتا ہے۔",
+    "Know، like، want کے ساتھ ing نہیں۔"
+   ],
+   "quiz": {
+    "q": "میں آپ کو جانتا ہوں۔",
+    "options": [
+     "I am knowing you.",
+     "I know you.",
+     "I knowing you.",
+     "I am know you."
+    ],
+    "answer": 1,
+    "why": "Know کے ساتھ ing نہیں لگتا: I know you۔"
+   },
+   "steps": [
+    {
+     "title": "Cooking",
+     "sub": "جملہ 1",
+     "caption": "انگریزی میں کہیں: امی کھانا پکا رہی ہیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: امی کھانا پکا رہی ہیں۔۔ اشارہ: ابھی: is + ing، اور ایک شخص کے ساتھ is۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Is cooking = پکا رہی ہیں۔",
+      "Cook dinner = رات کا کھانا پکانا۔"
+     ],
+     "mistake": "My mother cooking: is ضروری۔",
+     "phrase": {
+      "ar": "My mother is cooking.",
+      "tr": "مائی مدر اِز کُکنگ۔",
+      "en": "امی کھانا پکا رہی ہیں۔",
+      "parts": [
+       {
+        "ar": "My mother",
+        "tr": "مائی مدر",
+        "en": "امی"
+       },
+       {
+        "ar": "is cooking",
+        "tr": "اِز کُکنگ",
+        "en": "پکا رہی ہیں"
+       }
+      ],
+      "arSay": "My mother is cooking.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Driving",
+     "sub": "جملہ 2",
+     "caption": "انگریزی میں کہیں: میں گاڑی چلا رہا ہوں، بعد میں فون کروں گا۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں گاڑی چلا رہا ہوں، بعد میں فون کروں گا۔۔ اشارہ: ابھی: am + ing، بعد میں: will۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Call you = آپ کو فون کرنا، to نہیں۔",
+      "I'll = I will۔"
+     ],
+     "mistake": "I will call to you۔",
+     "phrase": {
+      "ar": "I'm driving. I'll call you later.",
+      "tr": "آئم ڈرائیونگ۔ آئیل کال یو لیٹر۔",
+      "en": "میں گاڑی چلا رہا ہوں، بعد میں فون کروں گا۔",
+      "parts": [
+       {
+        "ar": "I'm driving",
+        "tr": "آئم ڈرائیونگ",
+        "en": "میں گاڑی چلا رہا ہوں"
+       },
+       {
+        "ar": "I'll call you",
+        "tr": "آئیل کال یو",
+        "en": "میں آپ کو فون کروں گا"
+       },
+       {
+        "ar": "later",
+        "tr": "لیٹر",
+        "en": "بعد میں"
+       }
+      ],
+      "arSay": "I'm driving. I'll call you later.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Raining",
+     "sub": "جملہ 3",
+     "caption": "انگریزی میں کہیں: باہر بارش ہو رہی ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: باہر بارش ہو رہی ہے۔۔ اشارہ: موسم کے لیے it، ابھی کے لیے is + ing۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "موسم میں ہمیشہ it: it is hot، it is raining۔",
+      "Outside = باہر۔"
+     ],
+     "mistake": "Rain is coming outside۔",
+     "phrase": {
+      "ar": "It's raining outside.",
+      "tr": "اِٹس رییننگ آؤٹ سائیڈ۔",
+      "en": "باہر بارش ہو رہی ہے۔",
+      "parts": [
+       {
+        "ar": "It's raining",
+        "tr": "اِٹس رییننگ",
+        "en": "بارش ہو رہی ہے"
+       },
+       {
+        "ar": "outside",
+        "tr": "آؤٹ سائیڈ",
+        "en": "باہر"
+       }
+      ],
+      "arSay": "It's raining outside.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Waiting",
+     "sub": "جملہ 4",
+     "caption": "انگریزی میں کہیں: ہم آپ کا انتظار کر رہے ہیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: ہم آپ کا انتظار کر رہے ہیں۔۔ اشارہ: Wait کے بعد for۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Wait for = کا انتظار کرنا۔",
+      "We کے ساتھ are۔"
+     ],
+     "mistake": "We are waiting you: for ضروری۔",
+     "phrase": {
+      "ar": "We are waiting for you.",
+      "tr": "وی آر ویٹنگ فار یو۔",
+      "en": "ہم آپ کا انتظار کر رہے ہیں۔",
+      "parts": [
+       {
+        "ar": "We are waiting",
+        "tr": "وی آر ویٹنگ",
+        "en": "ہم انتظار کر رہے ہیں"
+       },
+       {
+        "ar": "for you",
+        "tr": "فار یو",
+        "en": "آپ کا"
+       }
+      ],
+      "arSay": "We are waiting for you.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Not now",
+     "sub": "جملہ 5",
+     "caption": "انگریزی میں کہیں: وہ ابھی سو رہا ہے، بعد میں آئیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: وہ ابھی سو رہا ہے، بعد میں آئیں۔۔ اشارہ: منفی نہیں، بس is + ing، پھر حکم۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Please + فعل = شائستہ حکم۔",
+      "Later = بعد میں۔"
+     ],
+     "mistake": "He sleeping now۔",
+     "phrase": {
+      "ar": "He is sleeping now. Please come later.",
+      "tr": "ہی اِز سلیپنگ ناؤ۔ پلیز کم لیٹر۔",
+      "en": "وہ ابھی سو رہا ہے، بعد میں آئیں۔",
+      "parts": [
+       {
+        "ar": "He is sleeping",
+        "tr": "ہی اِز سلیپنگ",
+        "en": "وہ سو رہا ہے"
+       },
+       {
+        "ar": "now",
+        "tr": "ناؤ",
+        "en": "ابھی"
+       },
+       {
+        "ar": "Please come later",
+        "tr": "پلیز کم لیٹر",
+        "en": "بعد میں آئیں"
+       }
+      ],
+      "arSay": "He is sleeping now. Please come later.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "What are you doing",
+     "sub": "جملہ 6",
+     "caption": "انگریزی میں کہیں: آپ کیا کر رہے ہیں؟",
+     "say": "اس جملے کو انگریزی میں کہیں: آپ کیا کر رہے ہیں؟۔ اشارہ: سوال: What + are + you + ing۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "What are you doing? بہت عام سوال۔",
+      "جواب: I am working۔"
+     ],
+     "mistake": "What you are doing?",
+     "phrase": {
+      "ar": "What are you doing?",
+      "tr": "واٹ آر یو ڈوئنگ؟",
+      "en": "آپ کیا کر رہے ہیں؟",
+      "parts": [
+       {
+        "ar": "What",
+        "tr": "واٹ",
+        "en": "کیا"
+       },
+       {
+        "ar": "are you",
+        "tr": "آر یو",
+        "en": "آپ"
+       },
+       {
+        "ar": "doing",
+        "tr": "ڈوئنگ",
+        "en": "کر رہے ہیں"
+       }
+      ],
+      "arSay": "What are you doing?",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-x-past",
+   "title": "Yesterday",
+   "lang": "en",
+   "emoji": "03",
+   "accent": "amber",
+   "hook": "کل کیا ہوا: Past Simple کی مشق۔",
+   "intro": "ترجمے کی مشق: گزرے ہوئے کل کی باتیں۔ ہر مرحلے میں ایک اردو جملہ آئے گا۔ پہلے خود سوچیں اور اونچی آواز میں انگریزی میں بولیں، پھر جواب دیکھیں بٹن دبا کر چیک کریں اور صحیح جملہ سنیں۔ غلطی ہو جائے تو پریشان نہ ہوں، یاد کرنے کی کوشش ہی اصل سیکھنا ہے۔",
+   "keyPoints": [
+    "ماضی کے لیے دوسری شکل: went، ate، bought۔",
+    "منفی اور سوال میں did + سادہ فعل۔",
+    "Ago = پہلے: two days ago۔"
+   ],
+   "quiz": {
+    "q": "میں کل بازار گیا۔",
+    "options": [
+     "I go to the market yesterday.",
+     "I went to the market yesterday.",
+     "I goed to the market yesterday.",
+     "I was go to the market yesterday."
+    ],
+    "answer": 1,
+    "why": "Go کا ماضی went ہے۔"
+   },
+   "steps": [
+    {
+     "title": "Market",
+     "sub": "جملہ 1",
+     "caption": "انگریزی میں کہیں: میں کل بازار گیا۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں کل بازار گیا۔۔ اشارہ: Go کا ماضی went۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Went = گیا۔",
+      "Yesterday آخر میں۔"
+     ],
+     "mistake": "I goed۔",
+     "phrase": {
+      "ar": "I went to the market yesterday.",
+      "tr": "آئی وینٹ ٹو دا مارکیٹ یسٹرڈے۔",
+      "en": "میں کل بازار گیا۔",
+      "parts": [
+       {
+        "ar": "I went",
+        "tr": "آئی وینٹ",
+        "en": "میں گیا"
+       },
+       {
+        "ar": "to the market",
+        "tr": "ٹو دا مارکیٹ",
+        "en": "بازار"
+       },
+       {
+        "ar": "yesterday",
+        "tr": "یسٹرڈے",
+        "en": "کل"
+       }
+      ],
+      "arSay": "I went to the market yesterday.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Shopping",
+     "sub": "جملہ 2",
+     "caption": "انگریزی میں کہیں: میں نے ایک نئی قمیض خریدی۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں نے ایک نئی قمیض خریدی۔۔ اشارہ: Buy کا ماضی bought، اور ایک چیز کے لیے a۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Bought = خریدا۔",
+      "صفت چیز سے پہلے: new shirt۔"
+     ],
+     "mistake": "I buyed new shirt۔",
+     "phrase": {
+      "ar": "I bought a new shirt.",
+      "tr": "آئی باٹ اَ نیو شرٹ۔",
+      "en": "میں نے ایک نئی قمیض خریدی۔",
+      "parts": [
+       {
+        "ar": "I bought",
+        "tr": "آئی باٹ",
+        "en": "میں نے خریدی"
+       },
+       {
+        "ar": "a new shirt",
+        "tr": "اَ نیو شرٹ",
+        "en": "ایک نئی قمیض"
+       }
+      ],
+      "arSay": "I bought a new shirt.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Not there",
+     "sub": "جملہ 3",
+     "caption": "انگریزی میں کہیں: وہ کل اسکول نہیں گئی۔",
+     "say": "اس جملے کو انگریزی میں کہیں: وہ کل اسکول نہیں گئی۔۔ اشارہ: منفی: did not + سادہ فعل۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Didn't + go، went نہیں۔",
+      "To school: یہاں the نہیں۔"
+     ],
+     "mistake": "She didn't went۔",
+     "phrase": {
+      "ar": "She didn't go to school yesterday.",
+      "tr": "شی ڈِڈنٹ گو ٹو سکول یسٹرڈے۔",
+      "en": "وہ کل اسکول نہیں گئی۔",
+      "parts": [
+       {
+        "ar": "She",
+        "tr": "شی",
+        "en": "وہ"
+       },
+       {
+        "ar": "didn't go",
+        "tr": "ڈِڈنٹ گو",
+        "en": "نہیں گئی"
+       },
+       {
+        "ar": "to school",
+        "tr": "ٹو سکول",
+        "en": "اسکول"
+       },
+       {
+        "ar": "yesterday",
+        "tr": "یسٹرڈے",
+        "en": "کل"
+       }
+      ],
+      "arSay": "She didn't go to school yesterday.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "جملہ 4",
+     "caption": "انگریزی میں کہیں: کیا آپ نے کھانا کھایا؟",
+     "say": "اس جملے کو انگریزی میں کہیں: کیا آپ نے کھانا کھایا؟۔ اشارہ: سوال: Did + you + سادہ فعل۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Did you eat? یا Have you eaten؟ دونوں چلتے ہیں۔",
+      "جواب: Yes, I did۔"
+     ],
+     "mistake": "Did you ate?",
+     "phrase": {
+      "ar": "Did you eat?",
+      "tr": "ڈِڈ یو ایٹ؟",
+      "en": "کیا آپ نے کھانا کھایا؟",
+      "parts": [
+       {
+        "ar": "Did",
+        "tr": "ڈِڈ",
+        "en": "کیا"
+       },
+       {
+        "ar": "you",
+        "tr": "یو",
+        "en": "آپ نے"
+       },
+       {
+        "ar": "eat",
+        "tr": "ایٹ",
+        "en": "کھایا"
+       }
+      ],
+      "arSay": "Did you eat?",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Ago",
+     "sub": "جملہ 5",
+     "caption": "انگریزی میں کہیں: میں دو سال پہلے کراچی آیا۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں دو سال پہلے کراچی آیا۔۔ اشارہ: Come کا ماضی came، اور پہلے = ago۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Ago مدت کے بعد: two years ago۔",
+      "Came = آیا۔"
+     ],
+     "mistake": "Before two years کہنا۔",
+     "phrase": {
+      "ar": "I came to Karachi two years ago.",
+      "tr": "آئی کیم ٹو کراچی ٹُو ایئرز اگو۔",
+      "en": "میں دو سال پہلے کراچی آیا۔",
+      "parts": [
+       {
+        "ar": "I came",
+        "tr": "آئی کیم",
+        "en": "میں آیا"
+       },
+       {
+        "ar": "to Karachi",
+        "tr": "ٹو کراچی",
+        "en": "کراچی"
+       },
+       {
+        "ar": "two years ago",
+        "tr": "ٹُو ایئرز اگو",
+        "en": "دو سال پہلے"
+       }
+      ],
+      "arSay": "I came to Karachi two years ago.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Lost",
+     "sub": "جملہ 6",
+     "caption": "انگریزی میں کہیں: میرا فون گم ہو گیا۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میرا فون گم ہو گیا۔۔ اشارہ: گم کرنا = lose، ماضی lost۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Lose → lost۔",
+      "My phone is lost بھی صحیح ہے۔"
+     ],
+     "mistake": "My phone has been missed۔",
+     "phrase": {
+      "ar": "I lost my phone.",
+      "tr": "آئی لاسٹ مائی فون۔",
+      "en": "میرا فون گم ہو گیا۔",
+      "parts": [
+       {
+        "ar": "I lost",
+        "tr": "آئی لاسٹ",
+        "en": "میں نے گم کر دیا"
+       },
+       {
+        "ar": "my phone",
+        "tr": "مائی فون",
+        "en": "میرا فون"
+       }
+      ],
+      "arSay": "I lost my phone.",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-x-plans",
+   "title": "Plans",
+   "lang": "en",
+   "emoji": "04",
+   "accent": "amber",
+   "hook": "آنے والے منصوبے: will اور going to کی مشق۔",
+   "intro": "ترجمے کی مشق: آنے والے منصوبوں۔ ہر مرحلے میں ایک اردو جملہ آئے گا۔ پہلے خود سوچیں اور اونچی آواز میں انگریزی میں بولیں، پھر جواب دیکھیں بٹن دبا کر چیک کریں اور صحیح جملہ سنیں۔ غلطی ہو جائے تو پریشان نہ ہوں، یاد کرنے کی کوشش ہی اصل سیکھنا ہے۔",
+   "keyPoints": [
+    "فوری فیصلہ: will۔",
+    "طے شدہ منصوبہ: going to۔",
+    "منفی: won't۔"
+   ],
+   "quiz": {
+    "q": "میں کل آپ کو فون کروں گا۔",
+    "options": [
+     "I will call you tomorrow.",
+     "I will calling you tomorrow.",
+     "I call you tomorrow will.",
+     "I will to call you tomorrow."
+    ],
+    "answer": 0,
+    "why": "Will + سادہ فعل: will call۔"
+   },
+   "steps": [
+    {
+     "title": "Call you",
+     "sub": "جملہ 1",
+     "caption": "انگریزی میں کہیں: میں کل آپ کو فون کروں گا۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں کل آپ کو فون کروں گا۔۔ اشارہ: وعدہ: will + سادہ فعل۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Will + call، to نہیں۔",
+      "Tomorrow آخر میں۔"
+     ],
+     "mistake": "I will call to you۔",
+     "phrase": {
+      "ar": "I will call you tomorrow.",
+      "tr": "آئی وِل کال یو ٹومارو۔",
+      "en": "میں کل آپ کو فون کروں گا۔",
+      "parts": [
+       {
+        "ar": "I will call",
+        "tr": "آئی وِل کال",
+        "en": "میں فون کروں گا"
+       },
+       {
+        "ar": "you",
+        "tr": "یو",
+        "en": "آپ کو"
+       },
+       {
+        "ar": "tomorrow",
+        "tr": "ٹومارو",
+        "en": "کل"
+       }
+      ],
+      "arSay": "I will call you tomorrow.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Visit",
+     "sub": "جملہ 2",
+     "caption": "انگریزی میں کہیں: ہم اگلے مہینے دبئی جا رہے ہیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: ہم اگلے مہینے دبئی جا رہے ہیں۔۔ اشارہ: طے شدہ منصوبہ: are going to۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Next month = اگلے مہینے۔",
+      "Going to = طے شدہ ارادہ۔"
+     ],
+     "mistake": "We are going Dubai next month: یہ بھی چلتا ہے، مگر to visit زیادہ صاف ہے۔",
+     "phrase": {
+      "ar": "We are going to visit Dubai next month.",
+      "tr": "وی آر گوئنگ ٹو وِزِٹ دبئی نیکسٹ منتھ۔",
+      "en": "ہم اگلے مہینے دبئی جا رہے ہیں۔",
+      "parts": [
+       {
+        "ar": "We are going to",
+        "tr": "وی آر گوئنگ ٹو",
+        "en": "ہمارا ارادہ ہے"
+       },
+       {
+        "ar": "visit Dubai",
+        "tr": "وِزِٹ دبئی",
+        "en": "دبئی جانا"
+       },
+       {
+        "ar": "next month",
+        "tr": "نیکسٹ منتھ",
+        "en": "اگلے مہینے"
+       }
+      ],
+      "arSay": "We are going to visit Dubai next month.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Help",
+     "sub": "جملہ 3",
+     "caption": "انگریزی میں کہیں: فکر نہ کریں، میں آپ کی مدد کروں گا۔",
+     "say": "اس جملے کو انگریزی میں کہیں: فکر نہ کریں، میں آپ کی مدد کروں گا۔۔ اشارہ: Don't worry، پھر will۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Don't worry = فکر نہ کریں۔",
+      "Help you، to نہیں۔"
+     ],
+     "mistake": "I will help to you۔",
+     "phrase": {
+      "ar": "Don't worry. I will help you.",
+      "tr": "ڈونٹ وری۔ آئی وِل ہیلپ یو۔",
+      "en": "فکر نہ کریں، میں آپ کی مدد کروں گا۔",
+      "parts": [
+       {
+        "ar": "Don't worry",
+        "tr": "ڈونٹ وری",
+        "en": "فکر نہ کریں"
+       },
+       {
+        "ar": "I will help",
+        "tr": "آئی وِل ہیلپ",
+        "en": "میں مدد کروں گا"
+       },
+       {
+        "ar": "you",
+        "tr": "یو",
+        "en": "آپ کی"
+       }
+      ],
+      "arSay": "Don't worry. I will help you.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Not coming",
+     "sub": "جملہ 4",
+     "caption": "انگریزی میں کہیں: وہ آج رات نہیں آئے گا۔",
+     "say": "اس جملے کو انگریزی میں کہیں: وہ آج رات نہیں آئے گا۔۔ اشارہ: منفی: won't + سادہ فعل۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Won't = will not۔",
+      "Tonight = آج رات۔"
+     ],
+     "mistake": "He will not comes۔",
+     "phrase": {
+      "ar": "He won't come tonight.",
+      "tr": "ہی ووؤنٹ کم ٹونائٹ۔",
+      "en": "وہ آج رات نہیں آئے گا۔",
+      "parts": [
+       {
+        "ar": "He",
+        "tr": "ہی",
+        "en": "وہ"
+       },
+       {
+        "ar": "won't come",
+        "tr": "ووؤنٹ کم",
+        "en": "نہیں آئے گا"
+       },
+       {
+        "ar": "tonight",
+        "tr": "ٹونائٹ",
+        "en": "آج رات"
+       }
+      ],
+      "arSay": "He won't come tonight.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Rain",
+     "sub": "جملہ 5",
+     "caption": "انگریزی میں کہیں: میرا خیال ہے کل بارش ہوگی۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میرا خیال ہے کل بارش ہوگی۔۔ اشارہ: اندازہ: I think + will۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "اندازے کے لیے will۔",
+      "موسم میں it۔"
+     ],
+     "mistake": "I think tomorrow rain will come۔",
+     "phrase": {
+      "ar": "I think it will rain tomorrow.",
+      "tr": "آئی تھِنک اِٹ وِل رین ٹومارو۔",
+      "en": "میرا خیال ہے کل بارش ہوگی۔",
+      "parts": [
+       {
+        "ar": "I think",
+        "tr": "آئی تھِنک",
+        "en": "میرا خیال ہے"
+       },
+       {
+        "ar": "it will rain",
+        "tr": "اِٹ وِل رین",
+        "en": "بارش ہوگی"
+       },
+       {
+        "ar": "tomorrow",
+        "tr": "ٹومارو",
+        "en": "کل"
+       }
+      ],
+      "arSay": "I think it will rain tomorrow.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "جملہ 6",
+     "caption": "انگریزی میں کہیں: کیا آپ میری شادی پر آئیں گے؟",
+     "say": "اس جملے کو انگریزی میں کہیں: کیا آپ میری شادی پر آئیں گے؟۔ اشارہ: سوال: Will + you + سادہ فعل۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Wedding = شادی کی تقریب۔",
+      "Marriage = شادی کا رشتہ۔"
+     ],
+     "mistake": "You will come on my marriage?",
+     "phrase": {
+      "ar": "Will you come to my wedding?",
+      "tr": "وِل یو کم ٹو مائی ویڈنگ؟",
+      "en": "کیا آپ میری شادی پر آئیں گے؟",
+      "parts": [
+       {
+        "ar": "Will you come",
+        "tr": "وِل یو کم",
+        "en": "کیا آپ آئیں گے"
+       },
+       {
+        "ar": "to my wedding",
+        "tr": "ٹو مائی ویڈنگ",
+        "en": "میری شادی پر"
+       }
+      ],
+      "arSay": "Will you come to my wedding?",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-x-done",
+   "title": "Already Done",
+   "lang": "en",
+   "emoji": "05",
+   "accent": "amber",
+   "hook": "جو ہو چکا: Present Perfect کی مشق۔",
+   "intro": "ترجمے کی مشق: ہو چکے کاموں۔ ہر مرحلے میں ایک اردو جملہ آئے گا۔ پہلے خود سوچیں اور اونچی آواز میں انگریزی میں بولیں، پھر جواب دیکھیں بٹن دبا کر چیک کریں اور صحیح جملہ سنیں۔ غلطی ہو جائے تو پریشان نہ ہوں، یاد کرنے کی کوشش ہی اصل سیکھنا ہے۔",
+   "keyPoints": [
+    "Has / have + تیسری شکل۔",
+    "Already، just، yet، ever۔",
+    "خاص ماضی کا وقت ہو تو Past Simple۔"
+   ],
+   "quiz": {
+    "q": "کیا آپ کبھی لاہور گئے ہیں؟",
+    "options": [
+     "Did you ever go Lahore?",
+     "Have you ever been to Lahore?",
+     "Have you ever went to Lahore?",
+     "Are you ever gone Lahore?"
+    ],
+    "answer": 1,
+    "why": "زندگی کے تجربے کے لیے Have you ever been to ...?"
+   },
+   "steps": [
+    {
+     "title": "Already eaten",
+     "sub": "جملہ 1",
+     "caption": "انگریزی میں کہیں: میں پہلے ہی کھانا کھا چکا ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں پہلے ہی کھانا کھا چکا ہوں۔۔ اشارہ: Have + already + تیسری شکل۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Already have اور تیسری شکل کے بیچ۔",
+      "Eat → ate → eaten۔"
+     ],
+     "mistake": "I have already ate۔",
+     "phrase": {
+      "ar": "I have already eaten.",
+      "tr": "آئی ہیو آلریڈی ایٹن۔",
+      "en": "میں پہلے ہی کھانا کھا چکا ہوں۔",
+      "parts": [
+       {
+        "ar": "I have",
+        "tr": "آئی ہیو",
+        "en": "میں چکا ہوں"
+       },
+       {
+        "ar": "already",
+        "tr": "آلریڈی",
+        "en": "پہلے ہی"
+       },
+       {
+        "ar": "eaten",
+        "tr": "ایٹن",
+        "en": "کھا"
+       }
+      ],
+      "arSay": "I have already eaten.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Just",
+     "sub": "جملہ 2",
+     "caption": "انگریزی میں کہیں: وہ ابھی ابھی پہنچا ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: وہ ابھی ابھی پہنچا ہے۔۔ اشارہ: ابھی ابھی = just، اور he کے ساتھ has۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Just = ابھی ابھی۔",
+      "Arrive = پہنچنا۔"
+     ],
+     "mistake": "He is just arrived۔",
+     "phrase": {
+      "ar": "He has just arrived.",
+      "tr": "ہی ہیز جسٹ ارائیوڈ۔",
+      "en": "وہ ابھی ابھی پہنچا ہے۔",
+      "parts": [
+       {
+        "ar": "He has",
+        "tr": "ہی ہیز",
+        "en": "وہ چکا ہے"
+       },
+       {
+        "ar": "just",
+        "tr": "جسٹ",
+        "en": "ابھی ابھی"
+       },
+       {
+        "ar": "arrived",
+        "tr": "ارائیوڈ",
+        "en": "پہنچ"
+       }
+      ],
+      "arSay": "He has just arrived.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Not yet",
+     "sub": "جملہ 3",
+     "caption": "انگریزی میں کہیں: میں نے ابھی تک ای میل نہیں بھیجی۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں نے ابھی تک ای میل نہیں بھیجی۔۔ اشارہ: منفی: haven't + تیسری شکل + yet۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Yet جملے کے آخر میں۔",
+      "Send → sent۔"
+     ],
+     "mistake": "I didn't send the email still۔",
+     "phrase": {
+      "ar": "I haven't sent the email yet.",
+      "tr": "آئی ہیونٹ سینٹ دا ای میل یٹ۔",
+      "en": "میں نے ابھی تک ای میل نہیں بھیجی۔",
+      "parts": [
+       {
+        "ar": "I haven't sent",
+        "tr": "آئی ہیونٹ سینٹ",
+        "en": "میں نے نہیں بھیجی"
+       },
+       {
+        "ar": "the email",
+        "tr": "دا ای میل",
+        "en": "ای میل"
+       },
+       {
+        "ar": "yet",
+        "tr": "یٹ",
+        "en": "ابھی تک"
+       }
+      ],
+      "arSay": "I haven't sent the email yet.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Ever",
+     "sub": "جملہ 4",
+     "caption": "انگریزی میں کہیں: کیا آپ کبھی لاہور گئے ہیں؟",
+     "say": "اس جملے کو انگریزی میں کہیں: کیا آپ کبھی لاہور گئے ہیں؟۔ اشارہ: تجربہ: Have you ever been to ...?۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Been to = جا کر واپس آ چکے۔",
+      "Ever = کبھی۔"
+     ],
+     "mistake": "Did you ever went to Lahore?",
+     "phrase": {
+      "ar": "Have you ever been to Lahore?",
+      "tr": "ہیو یو ایور بِن ٹو لاہور؟",
+      "en": "کیا آپ کبھی لاہور گئے ہیں؟",
+      "parts": [
+       {
+        "ar": "Have you ever",
+        "tr": "ہیو یو ایور",
+        "en": "کیا آپ کبھی"
+       },
+       {
+        "ar": "been to",
+        "tr": "بِن ٹو",
+        "en": "گئے ہیں"
+       },
+       {
+        "ar": "Lahore",
+        "tr": "لاہور",
+        "en": "لاہور"
+       }
+      ],
+      "arSay": "Have you ever been to Lahore?",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Lost keys",
+     "sub": "جملہ 5",
+     "caption": "انگریزی میں کہیں: میں اپنی چابیاں کھو بیٹھا ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں اپنی چابیاں کھو بیٹھا ہوں۔۔ اشارہ: اثر ابھی باقی: have + lost۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "چابیاں ابھی بھی گم ہیں، اس لیے have lost۔",
+      "Keys = چابیاں (جمع)۔"
+     ],
+     "mistake": "My keys have been missed۔",
+     "phrase": {
+      "ar": "I have lost my keys.",
+      "tr": "آئی ہیو لاسٹ مائی کیز۔",
+      "en": "میں اپنی چابیاں کھو بیٹھا ہوں۔",
+      "parts": [
+       {
+        "ar": "I have lost",
+        "tr": "آئی ہیو لاسٹ",
+        "en": "میں کھو چکا ہوں"
+       },
+       {
+        "ar": "my keys",
+        "tr": "مائی کیز",
+        "en": "اپنی چابیاں"
+       }
+      ],
+      "arSay": "I have lost my keys.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Since",
+     "sub": "جملہ 6",
+     "caption": "انگریزی میں کہیں: میں یہاں 2020 سے رہ رہا ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں یہاں 2020 سے رہ رہا ہوں۔۔ اشارہ: شروع کا سال ہو تو since، اور have been + ing۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Since + سال یا دن۔",
+      "I have lived here since 2020 بھی صحیح ہے۔"
+     ],
+     "mistake": "I am living here since 2020۔",
+     "phrase": {
+      "ar": "I have been living here since 2020.",
+      "tr": "آئی ہیو بِن لِونگ ہیئر سِنس ٹوینٹی ٹوینٹی۔",
+      "en": "میں یہاں 2020 سے رہ رہا ہوں۔",
+      "parts": [
+       {
+        "ar": "I have been living",
+        "tr": "آئی ہیو بِن لِونگ",
+        "en": "میں رہ رہا ہوں"
+       },
+       {
+        "ar": "here",
+        "tr": "ہیئر",
+        "en": "یہاں"
+       },
+       {
+        "ar": "since 2020",
+        "tr": "سِنس ٹوینٹی ٹوینٹی",
+        "en": "2020 سے"
+       }
+      ],
+      "arSay": "I have been living here since 2020.",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-x-work",
+   "title": "At Work",
+   "lang": "en",
+   "emoji": "06",
+   "accent": "amber",
+   "hook": "دفتر کی گفتگو انگریزی میں: میٹنگ، چھٹی، کام۔",
+   "intro": "ترجمے کی مشق: دفتر کی باتوں۔ ہر مرحلے میں ایک اردو جملہ آئے گا۔ پہلے خود سوچیں اور اونچی آواز میں انگریزی میں بولیں، پھر جواب دیکھیں بٹن دبا کر چیک کریں اور صحیح جملہ سنیں۔ غلطی ہو جائے تو پریشان نہ ہوں، یاد کرنے کی کوشش ہی اصل سیکھنا ہے۔",
+   "keyPoints": [
+    "Can I ...? سے اجازت لیں۔",
+    "Could you ...? سے شائستہ درخواست۔",
+    "On leave = چھٹی پر۔"
+   ],
+   "quiz": {
+    "q": "کیا میں کل چھٹی لے سکتا ہوں؟",
+    "options": [
+     "Can I take leave tomorrow?",
+     "Can I do leave tomorrow?",
+     "May I leave tomorrow off?",
+     "I can take leave tomorrow?"
+    ],
+    "answer": 0,
+    "why": "چھٹی لینا = take leave، اور اجازت کے لیے Can I ...?"
+   },
+   "steps": [
+    {
+     "title": "Leave",
+     "sub": "جملہ 1",
+     "caption": "انگریزی میں کہیں: کیا میں کل چھٹی لے سکتا ہوں؟",
+     "say": "اس جملے کو انگریزی میں کہیں: کیا میں کل چھٹی لے سکتا ہوں؟۔ اشارہ: اجازت: Can I، چھٹی لینا = take leave۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Take a day off بھی عام ہے۔",
+      "May I ...? اور زیادہ رسمی۔"
+     ],
+     "mistake": "Can I do leave? کہنا۔",
+     "phrase": {
+      "ar": "Can I take leave tomorrow?",
+      "tr": "کین آئی ٹیک لِیو ٹومارو؟",
+      "en": "کیا میں کل چھٹی لے سکتا ہوں؟",
+      "parts": [
+       {
+        "ar": "Can I",
+        "tr": "کین آئی",
+        "en": "کیا میں"
+       },
+       {
+        "ar": "take leave",
+        "tr": "ٹیک لِیو",
+        "en": "چھٹی لے سکتا ہوں"
+       },
+       {
+        "ar": "tomorrow",
+        "tr": "ٹومارو",
+        "en": "کل"
+       }
+      ],
+      "arSay": "Can I take leave tomorrow?",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Meeting",
+     "sub": "جملہ 2",
+     "caption": "انگریزی میں کہیں: میٹنگ تین بجے ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میٹنگ تین بجے ہے۔۔ اشارہ: گھڑی کا وقت at۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "At three o'clock = تین بجے۔",
+      "The meeting: خاص میٹنگ۔"
+     ],
+     "mistake": "Meeting is on three۔",
+     "phrase": {
+      "ar": "The meeting is at three.",
+      "tr": "دا میٹنگ اِز ایٹ تھری۔",
+      "en": "میٹنگ تین بجے ہے۔",
+      "parts": [
+       {
+        "ar": "The meeting",
+        "tr": "دا میٹنگ",
+        "en": "میٹنگ"
+       },
+       {
+        "ar": "is",
+        "tr": "اِز",
+        "en": "ہے"
+       },
+       {
+        "ar": "at three",
+        "tr": "ایٹ تھری",
+        "en": "تین بجے"
+       }
+      ],
+      "arSay": "The meeting is at three.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Finished",
+     "sub": "جملہ 3",
+     "caption": "انگریزی میں کہیں: میں نے رپورٹ مکمل کر لی ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں نے رپورٹ مکمل کر لی ہے۔۔ اشارہ: ابھی مکمل ہوا: have + finished۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Finish = مکمل کرنا۔",
+      "Complete بھی صحیح ہے۔"
+     ],
+     "mistake": "I have complete the report۔",
+     "phrase": {
+      "ar": "I have finished the report.",
+      "tr": "آئی ہیو فِنشڈ دا رپورٹ۔",
+      "en": "میں نے رپورٹ مکمل کر لی ہے۔",
+      "parts": [
+       {
+        "ar": "I have finished",
+        "tr": "آئی ہیو فِنشڈ",
+        "en": "میں نے مکمل کر لی"
+       },
+       {
+        "ar": "the report",
+        "tr": "دا رپورٹ",
+        "en": "رپورٹ"
+       }
+      ],
+      "arSay": "I have finished the report.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Please send",
+     "sub": "جملہ 4",
+     "caption": "انگریزی میں کہیں: کیا آپ مجھے فائل بھیج سکتے ہیں؟",
+     "say": "اس جملے کو انگریزی میں کہیں: کیا آپ مجھے فائل بھیج سکتے ہیں؟۔ اشارہ: شائستہ درخواست: Could you۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Could you = شائستہ درخواست۔",
+      "Send me، to me بھی چلتا ہے۔"
+     ],
+     "mistake": "Kindly do the needful: پرانی اور غیر واضح انگریزی۔",
+     "phrase": {
+      "ar": "Could you send me the file, please?",
+      "tr": "کُڈ یو سینڈ می دا فائل، پلیز؟",
+      "en": "کیا آپ مجھے فائل بھیج سکتے ہیں؟",
+      "parts": [
+       {
+        "ar": "Could you",
+        "tr": "کُڈ یو",
+        "en": "کیا آپ"
+       },
+       {
+        "ar": "send me",
+        "tr": "سینڈ می",
+        "en": "مجھے بھیج سکتے ہیں"
+       },
+       {
+        "ar": "the file",
+        "tr": "دا فائل",
+        "en": "فائل"
+       }
+      ],
+      "arSay": "Could you send me the file, please?",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Late",
+     "sub": "جملہ 5",
+     "caption": "انگریزی میں کہیں: معاف کیجیے، ٹریفک کی وجہ سے دیر ہو گئی۔",
+     "say": "اس جملے کو انگریزی میں کہیں: معاف کیجیے، ٹریفک کی وجہ سے دیر ہو گئی۔۔ اشارہ: وجہ: because of۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Because of + چیز۔ Because + جملہ۔",
+      "I'm late = مجھے دیر ہو گئی۔"
+     ],
+     "mistake": "Sorry, I got late due to traffic jam۔ یہ بھی سمجھ آتا ہے، مگر I'm late زیادہ عام ہے۔",
+     "phrase": {
+      "ar": "Sorry, I'm late because of the traffic.",
+      "tr": "ساری، آئم لیٹ بیکاز آف دا ٹریفک۔",
+      "en": "معاف کیجیے، ٹریفک کی وجہ سے دیر ہو گئی۔",
+      "parts": [
+       {
+        "ar": "Sorry",
+        "tr": "ساری",
+        "en": "معاف کیجیے"
+       },
+       {
+        "ar": "I'm late",
+        "tr": "آئم لیٹ",
+        "en": "مجھے دیر ہو گئی"
+       },
+       {
+        "ar": "because of the traffic",
+        "tr": "بیکاز آف دا ٹریفک",
+        "en": "ٹریفک کی وجہ سے"
+       }
+      ],
+      "arSay": "Sorry, I'm late because of the traffic.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Busy",
+     "sub": "جملہ 6",
+     "caption": "انگریزی میں کہیں: میں ابھی مصروف ہوں، کیا ہم بعد میں بات کر سکتے ہیں؟",
+     "say": "اس جملے کو انگریزی میں کہیں: میں ابھی مصروف ہوں، کیا ہم بعد میں بات کر سکتے ہیں؟۔ اشارہ: مصروف = busy، تجویز: Can we۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Right now = بالکل ابھی۔",
+      "Talk later = بعد میں بات کرنا۔"
+     ],
+     "mistake": "I am busy now, we will talk after۔",
+     "phrase": {
+      "ar": "I'm busy right now. Can we talk later?",
+      "tr": "آئم بِزی رائٹ ناؤ۔ کین وی ٹاک لیٹر؟",
+      "en": "میں ابھی مصروف ہوں، کیا ہم بعد میں بات کر سکتے ہیں؟",
+      "parts": [
+       {
+        "ar": "I'm busy",
+        "tr": "آئم بِزی",
+        "en": "میں مصروف ہوں"
+       },
+       {
+        "ar": "right now",
+        "tr": "رائٹ ناؤ",
+        "en": "ابھی"
+       },
+       {
+        "ar": "Can we talk later?",
+        "tr": "کین وی ٹاک لیٹر؟",
+        "en": "کیا ہم بعد میں بات کر سکتے ہیں؟"
+       }
+      ],
+      "arSay": "I'm busy right now. Can we talk later?",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-x-phone",
+   "title": "On the Phone",
+   "lang": "en",
+   "emoji": "07",
+   "accent": "amber",
+   "hook": "فون پر انگریزی: تعارف، کسی کو مانگنا، پیغام چھوڑنا۔",
+   "intro": "ترجمے کی مشق: فون پر بات چیت۔ ہر مرحلے میں ایک اردو جملہ آئے گا۔ پہلے خود سوچیں اور اونچی آواز میں انگریزی میں بولیں، پھر جواب دیکھیں بٹن دبا کر چیک کریں اور صحیح جملہ سنیں۔ غلطی ہو جائے تو پریشان نہ ہوں، یاد کرنے کی کوشش ہی اصل سیکھنا ہے۔",
+   "keyPoints": [
+    "This is Ali = میں علی بول رہا ہوں۔",
+    "Can I speak to ...? = کیا ... سے بات ہو سکتی ہے؟",
+    "Can I leave a message? = پیغام چھوڑ سکتا ہوں؟"
+   ],
+   "quiz": {
+    "q": "فون پر: میں علی بول رہا ہوں۔",
+    "options": [
+     "I am Ali speaking.",
+     "This is Ali.",
+     "Me Ali.",
+     "Ali is talking."
+    ],
+    "answer": 1,
+    "why": "فون پر اپنا تعارف This is ... سے کرتے ہیں۔"
+   },
+   "steps": [
+    {
+     "title": "Who",
+     "sub": "جملہ 1",
+     "caption": "انگریزی میں کہیں: ہیلو، میں علی بول رہا ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: ہیلو، میں علی بول رہا ہوں۔۔ اشارہ: فون پر تعارف: This is۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "فون پر this is، I am نہیں۔",
+      "Ali speaking بھی چلتا ہے۔"
+     ],
+     "mistake": "I am Ali from this side۔",
+     "phrase": {
+      "ar": "Hello, this is Ali.",
+      "tr": "ہیلو، دِس اِز علی۔",
+      "en": "ہیلو، میں علی بول رہا ہوں۔",
+      "parts": [
+       {
+        "ar": "Hello",
+        "tr": "ہیلو",
+        "en": "ہیلو"
+       },
+       {
+        "ar": "this is",
+        "tr": "دِس اِز",
+        "en": "میں ... بول رہا ہوں"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       }
+      ],
+      "arSay": "Hello, this is Ali.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Ask for",
+     "sub": "جملہ 2",
+     "caption": "انگریزی میں کہیں: کیا میری احمد صاحب سے بات ہو سکتی ہے؟",
+     "say": "اس جملے کو انگریزی میں کہیں: کیا میری احمد صاحب سے بات ہو سکتی ہے؟۔ اشارہ: Can I speak to۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Speak to = سے بات کرنا۔",
+      "Mr = صاحب، Ms = محترمہ۔"
+     ],
+     "mistake": "Give me Mr Ahmed۔",
+     "phrase": {
+      "ar": "Can I speak to Mr Ahmed, please?",
+      "tr": "کین آئی سپیک ٹو مسٹر احمد، پلیز؟",
+      "en": "کیا میری احمد صاحب سے بات ہو سکتی ہے؟",
+      "parts": [
+       {
+        "ar": "Can I speak to",
+        "tr": "کین آئی سپیک ٹو",
+        "en": "کیا میری بات ہو سکتی ہے"
+       },
+       {
+        "ar": "Mr Ahmed",
+        "tr": "مسٹر احمد",
+        "en": "احمد صاحب"
+       },
+       {
+        "ar": "please",
+        "tr": "پلیز",
+        "en": "مہربانی"
+       }
+      ],
+      "arSay": "Can I speak to Mr Ahmed, please?",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Wait",
+     "sub": "جملہ 3",
+     "caption": "انگریزی میں کہیں: ایک منٹ رکیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: ایک منٹ رکیں۔۔ اشارہ: Hold on یا one moment۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Hold on = فون پر رکنا۔",
+      "One moment, please بھی عام ہے۔"
+     ],
+     "mistake": "Wait one minute، روکھا لگتا ہے۔",
+     "phrase": {
+      "ar": "Hold on a minute, please.",
+      "tr": "ہولڈ آن اَ مِنٹ، پلیز۔",
+      "en": "ایک منٹ رکیں۔",
+      "parts": [
+       {
+        "ar": "Hold on",
+        "tr": "ہولڈ آن",
+        "en": "رکیں"
+       },
+       {
+        "ar": "a minute",
+        "tr": "اَ مِنٹ",
+        "en": "ایک منٹ"
+       },
+       {
+        "ar": "please",
+        "tr": "پلیز",
+        "en": "مہربانی"
+       }
+      ],
+      "arSay": "Hold on a minute, please.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Not here",
+     "sub": "جملہ 4",
+     "caption": "انگریزی میں کہیں: وہ ابھی دفتر میں نہیں ہیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: وہ ابھی دفتر میں نہیں ہیں۔۔ اشارہ: He isn't + in the office۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "In the office = دفتر میں۔",
+      "Out = باہر گئے ہیں۔"
+     ],
+     "mistake": "He is not available on his seat۔",
+     "phrase": {
+      "ar": "He isn't in the office right now.",
+      "tr": "ہی ازنٹ اِن دا آفس رائٹ ناؤ۔",
+      "en": "وہ ابھی دفتر میں نہیں ہیں۔",
+      "parts": [
+       {
+        "ar": "He",
+        "tr": "ہی",
+        "en": "وہ"
+       },
+       {
+        "ar": "isn't",
+        "tr": "ازنٹ",
+        "en": "نہیں ہیں"
+       },
+       {
+        "ar": "in the office",
+        "tr": "اِن دا آفس",
+        "en": "دفتر میں"
+       },
+       {
+        "ar": "right now",
+        "tr": "رائٹ ناؤ",
+        "en": "ابھی"
+       }
+      ],
+      "arSay": "He isn't in the office right now.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Message",
+     "sub": "جملہ 5",
+     "caption": "انگریزی میں کہیں: کیا میں پیغام چھوڑ سکتا ہوں؟",
+     "say": "اس جملے کو انگریزی میں کہیں: کیا میں پیغام چھوڑ سکتا ہوں؟۔ اشارہ: Can I + leave a message۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Leave a message = پیغام چھوڑنا۔",
+      "Take a message = پیغام لینا۔"
+     ],
+     "mistake": "Can I give a message۔",
+     "phrase": {
+      "ar": "Can I leave a message?",
+      "tr": "کین آئی لِیو اَ میسج؟",
+      "en": "کیا میں پیغام چھوڑ سکتا ہوں؟",
+      "parts": [
+       {
+        "ar": "Can I",
+        "tr": "کین آئی",
+        "en": "کیا میں"
+       },
+       {
+        "ar": "leave",
+        "tr": "لِیو",
+        "en": "چھوڑ سکتا ہوں"
+       },
+       {
+        "ar": "a message",
+        "tr": "اَ میسج",
+        "en": "پیغام"
+       }
+      ],
+      "arSay": "Can I leave a message?",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Call back",
+     "sub": "جملہ 6",
+     "caption": "انگریزی میں کہیں: براہ مہربانی انہیں مجھے واپس فون کرنے کو کہیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: براہ مہربانی انہیں مجھے واپس فون کرنے کو کہیں۔۔ اشارہ: Ask him to + call me back۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Call back = واپس فون کرنا۔",
+      "Ask him to = اسے کہیں کہ۔"
+     ],
+     "mistake": "Tell him to call back to me۔",
+     "phrase": {
+      "ar": "Please ask him to call me back.",
+      "tr": "پلیز آسک ہِم ٹو کال می بیک۔",
+      "en": "براہ مہربانی انہیں مجھے واپس فون کرنے کو کہیں۔",
+      "parts": [
+       {
+        "ar": "Please ask him",
+        "tr": "پلیز آسک ہِم",
+        "en": "انہیں کہیں"
+       },
+       {
+        "ar": "to call me back",
+        "tr": "ٹو کال می بیک",
+        "en": "مجھے واپس فون کریں"
+       }
+      ],
+      "arSay": "Please ask him to call me back.",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-x-polite",
+   "title": "Polite Requests",
+   "lang": "en",
+   "emoji": "08",
+   "accent": "amber",
+   "hook": "شائستہ انگریزی: درخواست، معذرت، شکریہ۔",
+   "intro": "ترجمے کی مشق: شائستہ درخواستوں۔ ہر مرحلے میں ایک اردو جملہ آئے گا۔ پہلے خود سوچیں اور اونچی آواز میں انگریزی میں بولیں، پھر جواب دیکھیں بٹن دبا کر چیک کریں اور صحیح جملہ سنیں۔ غلطی ہو جائے تو پریشان نہ ہوں، یاد کرنے کی کوشش ہی اصل سیکھنا ہے۔",
+   "keyPoints": [
+    "Could you ...? = کیا آپ ...؟ (شائستہ)",
+    "I'd like ... = مجھے ... چاہیے۔",
+    "Excuse me، sorry، thank you: ہر جگہ۔"
+   ],
+   "quiz": {
+    "q": "کھڑکی کھولنے کی شائستہ درخواست کون سی ہے؟",
+    "options": [
+     "Open the window.",
+     "Could you open the window, please?",
+     "You open window.",
+     "Window open please."
+    ],
+    "answer": 1,
+    "why": "Could you ..., please? سب سے شائستہ طریقہ ہے۔"
+   },
+   "steps": [
+    {
+     "title": "Window",
+     "sub": "جملہ 1",
+     "caption": "انگریزی میں کہیں: کیا آپ کھڑکی کھول دیں گے؟",
+     "say": "اس جملے کو انگریزی میں کہیں: کیا آپ کھڑکی کھول دیں گے؟۔ اشارہ: شائستہ: Could you ..., please۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Could you = شائستہ درخواست۔",
+      "Please آخر میں۔"
+     ],
+     "mistake": "Open the window: حکم لگتا ہے۔",
+     "phrase": {
+      "ar": "Could you open the window, please?",
+      "tr": "کُڈ یو اوپن دا وِنڈو، پلیز؟",
+      "en": "کیا آپ کھڑکی کھول دیں گے؟",
+      "parts": [
+       {
+        "ar": "Could you",
+        "tr": "کُڈ یو",
+        "en": "کیا آپ"
+       },
+       {
+        "ar": "open",
+        "tr": "اوپن",
+        "en": "کھول دیں گے"
+       },
+       {
+        "ar": "the window",
+        "tr": "دا وِنڈو",
+        "en": "کھڑکی"
+       }
+      ],
+      "arSay": "Could you open the window, please?",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Water",
+     "sub": "جملہ 2",
+     "caption": "انگریزی میں کہیں: مجھے ایک گلاس پانی چاہیے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: مجھے ایک گلاس پانی چاہیے۔۔ اشارہ: شائستہ: I'd like۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "A glass of = ایک گلاس۔",
+      "A cup of tea = ایک کپ چائے۔"
+     ],
+     "mistake": "Give me water۔",
+     "phrase": {
+      "ar": "I'd like a glass of water, please.",
+      "tr": "آئیڈ لائک اَ گلاس آف واٹر، پلیز۔",
+      "en": "مجھے ایک گلاس پانی چاہیے۔",
+      "parts": [
+       {
+        "ar": "I'd like",
+        "tr": "آئیڈ لائک",
+        "en": "مجھے چاہیے"
+       },
+       {
+        "ar": "a glass of water",
+        "tr": "اَ گلاس آف واٹر",
+        "en": "ایک گلاس پانی"
+       },
+       {
+        "ar": "please",
+        "tr": "پلیز",
+        "en": "مہربانی"
+       }
+      ],
+      "arSay": "I'd like a glass of water, please.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Sorry",
+     "sub": "جملہ 3",
+     "caption": "انگریزی میں کہیں: دیر سے جواب دینے پر معذرت۔",
+     "say": "اس جملے کو انگریزی میں کہیں: دیر سے جواب دینے پر معذرت۔۔ اشارہ: Sorry for + ing۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Sorry for + چیز یا ing۔",
+      "Reply = جواب۔"
+     ],
+     "mistake": "Sorry for late reply کہنا: the ضروری۔",
+     "phrase": {
+      "ar": "Sorry for the late reply.",
+      "tr": "ساری فار دا لیٹ رپلائی۔",
+      "en": "دیر سے جواب دینے پر معذرت۔",
+      "parts": [
+       {
+        "ar": "Sorry for",
+        "tr": "ساری فار",
+        "en": "معذرت"
+       },
+       {
+        "ar": "the late reply",
+        "tr": "دا لیٹ رپلائی",
+        "en": "دیر سے جواب"
+       }
+      ],
+      "arSay": "Sorry for the late reply.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Excuse me",
+     "sub": "جملہ 4",
+     "caption": "انگریزی میں کہیں: معاف کیجیے، کیا یہ سیٹ خالی ہے؟",
+     "say": "اس جملے کو انگریزی میں کہیں: معاف کیجیے، کیا یہ سیٹ خالی ہے؟۔ اشارہ: توجہ: Excuse me، خالی = free۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Free = خالی، فارغ۔",
+      "Taken = بھری ہوئی۔"
+     ],
+     "mistake": "This seat is empty? کہنا۔",
+     "phrase": {
+      "ar": "Excuse me, is this seat free?",
+      "tr": "ایکسکیوز می، اِز دِس سیٹ فری؟",
+      "en": "معاف کیجیے، کیا یہ سیٹ خالی ہے؟",
+      "parts": [
+       {
+        "ar": "Excuse me",
+        "tr": "ایکسکیوز می",
+        "en": "معاف کیجیے"
+       },
+       {
+        "ar": "is this seat",
+        "tr": "اِز دِس سیٹ",
+        "en": "کیا یہ سیٹ"
+       },
+       {
+        "ar": "free",
+        "tr": "فری",
+        "en": "خالی ہے"
+       }
+      ],
+      "arSay": "Excuse me, is this seat free?",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thanks",
+     "sub": "جملہ 5",
+     "caption": "انگریزی میں کہیں: آپ کی مدد کا بہت شکریہ۔",
+     "say": "اس جملے کو انگریزی میں کہیں: آپ کی مدد کا بہت شکریہ۔۔ اشارہ: Thank you for + چیز۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Thank you for + چیز۔",
+      "So much = بہت زیادہ۔"
+     ],
+     "mistake": "Thanks for helping me out a lot: ترتیب الجھی ہوئی۔",
+     "phrase": {
+      "ar": "Thank you so much for your help.",
+      "tr": "تھینک یو سو مچ فار یور ہیلپ۔",
+      "en": "آپ کی مدد کا بہت شکریہ۔",
+      "parts": [
+       {
+        "ar": "Thank you so much",
+        "tr": "تھینک یو سو مچ",
+        "en": "بہت شکریہ"
+       },
+       {
+        "ar": "for your help",
+        "tr": "فار یور ہیلپ",
+        "en": "آپ کی مدد کا"
+       }
+      ],
+      "arSay": "Thank you so much for your help.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Repeat",
+     "sub": "جملہ 6",
+     "caption": "انگریزی میں کہیں: معاف کیجیے، میں سمجھا نہیں۔ کیا آپ دوبارہ کہیں گے؟",
+     "say": "اس جملے کو انگریزی میں کہیں: معاف کیجیے، میں سمجھا نہیں۔ کیا آپ دوبارہ کہیں گے؟۔ اشارہ: Sorry, I didn't catch that۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "I didn't catch that = سن نہیں پایا۔",
+      "Say it again = دوبارہ کہیں۔"
+     ],
+     "mistake": "What? What? کہنا۔",
+     "phrase": {
+      "ar": "Sorry, I didn't catch that. Could you say it again?",
+      "tr": "ساری، آئی ڈِڈنٹ کیچ دیٹ۔ کُڈ یو سے اِٹ اگین؟",
+      "en": "معاف کیجیے، میں سمجھا نہیں۔ کیا آپ دوبارہ کہیں گے؟",
+      "parts": [
+       {
+        "ar": "Sorry",
+        "tr": "ساری",
+        "en": "معاف کیجیے"
+       },
+       {
+        "ar": "I didn't catch that",
+        "tr": "آئی ڈِڈنٹ کیچ دیٹ",
+        "en": "میں سمجھا نہیں"
+       },
+       {
+        "ar": "Could you say it again?",
+        "tr": "کُڈ یو سے اِٹ اگین؟",
+        "en": "دوبارہ کہیں گے؟"
+       }
+      ],
+      "arSay": "Sorry, I didn't catch that. Could you say it again?",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

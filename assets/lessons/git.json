@@ -1,0 +1,714 @@
+{
+ "lessons": [
+  {
+   "id": "git-basics",
+   "title": "Add, Commit, Push",
+   "emoji": "01",
+   "accent": "amber",
+   "hook": "The four places your code lives, and the commands that move it between them.",
+   "intro": "Welcome. Most Git confusion disappears once you know that your code lives in four different places, and every command simply moves changes from one place to the next. Let us walk a single file through all four.",
+   "keyPoints": [
+    "Working directory, staging area, local repo, remote.",
+    "git add stages, git commit saves, git push shares.",
+    "A commit is a snapshot, not a diff."
+   ],
+   "quiz": {
+    "q": "Which command copies your commits to the remote repository?",
+    "options": [
+     "git push",
+     "git add",
+     "git commit",
+     "git stage"
+    ],
+    "answer": 0,
+    "why": "git push uploads your local commits to the remote, such as GitHub."
+   },
+   "scene": {
+    "title": "GIT  ·  WHERE YOUR CHANGES LIVE",
+    "nodes": [
+     {
+      "id": "wd",
+      "label": "Working\ndir",
+      "x": 0.12,
+      "y": 0.55,
+      "w": 0.17,
+      "sub": "your files"
+     },
+     {
+      "id": "stage",
+      "label": "Staging",
+      "x": 0.38,
+      "y": 0.55,
+      "w": 0.17,
+      "sub": "next commit",
+      "color": "cyan"
+     },
+     {
+      "id": "repo",
+      "label": "Local\nrepo",
+      "x": 0.64,
+      "y": 0.55,
+      "w": 0.17,
+      "sub": "history",
+      "color": "green"
+     },
+     {
+      "id": "remote",
+      "label": "Remote",
+      "x": 0.89,
+      "y": 0.55,
+      "w": 0.17,
+      "sub": "GitHub",
+      "color": "violet"
+     },
+     {
+      "id": "file",
+      "label": "notes.txt",
+      "x": 0.12,
+      "y": 0.18,
+      "w": 0.17,
+      "shape": "round",
+      "color": "dim"
+     },
+     {
+      "id": "cm",
+      "label": "a1b2c3",
+      "x": 0.64,
+      "y": 0.9,
+      "w": 0.15,
+      "shape": "round",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "wd",
+      "to": "stage",
+      "label": "git add"
+     },
+     {
+      "from": "stage",
+      "to": "repo",
+      "label": "git commit"
+     },
+     {
+      "from": "repo",
+      "to": "remote",
+      "label": "git push"
+     },
+     {
+      "from": "remote",
+      "to": "repo",
+      "label": "git pull"
+     },
+     {
+      "from": "repo",
+      "to": "cm"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Four places",
+     "sub": "The mental model",
+     "caption": "Files travel: working directory, staging area, local repo, remote.",
+     "show": [
+      "wd",
+      "stage",
+      "repo",
+      "remote"
+     ],
+     "say": "Git has four places. Your working directory is the files you see and edit. The staging area is a waiting room for the next commit. The local repository is your saved history. And the remote is a shared copy, for example on GitHub. Every git command moves changes between these places.",
+     "points": [
+      "Edit in the working directory.",
+      "History lives in the repo; sharing happens through the remote."
+     ],
+     "mistake": "Thinking GitHub and Git are the same thing. Git is the tool; GitHub is one place to host a remote."
+    },
+    {
+     "title": "Edit a file",
+     "sub": "Only in your folder",
+     "caption": "You change notes.txt. Git sees it, but nothing is saved yet.",
+     "show": [
+      "file"
+     ],
+     "hot": [
+      "wd",
+      "file"
+     ],
+     "tints": {
+      "file": "amber"
+     },
+     "say": "You edit a file called notes dot txt. Git notices the change, but nothing is saved yet. The change exists only in your working directory. If you deleted the folder now, the edit would be gone for good.",
+     "points": [
+      "git status shows what changed.",
+      "Unsaved changes are not protected by Git."
+     ],
+     "mistake": "Assuming Git saves automatically. It only records what you commit."
+    },
+    {
+     "title": "git add",
+     "sub": "Stage the change",
+     "caption": "git add moves the change into the staging area: this goes in the next commit.",
+     "show": [
+      "wd>stage"
+     ],
+     "moves": {
+      "file": [
+       0.38,
+       0.18
+      ]
+     },
+     "tints": {
+      "file": "cyan"
+     },
+     "hot": [
+      "stage"
+     ],
+     "flow": [
+      "wd>stage"
+     ],
+     "say": "Git add moves the change to the staging area. Think of it as choosing what goes into the next snapshot. You can stage some files and leave others out, which lets you make small, focused commits instead of one giant one.",
+     "points": [
+      "Stage exactly what belongs together.",
+      "git add -p lets you stage part of a file."
+     ],
+     "mistake": "Using git add dot blindly and committing secrets or build files."
+    },
+    {
+     "title": "git commit",
+     "sub": "Save a snapshot",
+     "caption": "git commit saves the staged snapshot to your local history with a message.",
+     "show": [
+      "repo>cm",
+      "cm",
+      "stage>repo"
+     ],
+     "moves": {
+      "file": [
+       0.64,
+       0.18
+      ]
+     },
+     "tints": {
+      "file": "green"
+     },
+     "hot": [
+      "repo",
+      "cm"
+     ],
+     "flow": [
+      "stage>repo"
+     ],
+     "say": "Git commit takes everything in the staging area and saves it as a snapshot in your local repository. Each commit gets a unique I D, here a one b two c three, and a message that explains why you made the change. This is a save point you can always return to.",
+     "points": [
+      "A commit is a full snapshot with an ID.",
+      "Write messages that say why, not just what."
+     ],
+     "mistake": "Vague messages like fix or update. Your future self will not know what changed."
+    },
+    {
+     "title": "git push",
+     "sub": "Share with the team",
+     "caption": "git push uploads your commits to the remote. git pull brings others' work down.",
+     "show": [
+      "repo>remote",
+      "remote>repo"
+     ],
+     "moves": {
+      "file": [
+       0.89,
+       0.18
+      ]
+     },
+     "hot": [
+      "remote"
+     ],
+     "flow": [
+      "repo>remote"
+     ],
+     "say": "Finally, git push uploads your commits to the remote, so teammates and backups can see them. The opposite is git pull, which downloads other people's commits. That is the full cycle: edit, add, commit, push.",
+     "points": [
+      "Push shares commits; pull fetches and merges them.",
+      "Pull before you push to avoid conflicts."
+     ],
+     "mistake": "Pushing to the wrong branch, such as main, when you meant a feature branch."
+    }
+   ]
+  },
+  {
+   "id": "git-branch",
+   "title": "Branch and Merge",
+   "emoji": "02",
+   "accent": "amber",
+   "hook": "Work on an idea safely on the side, then bring it back together.",
+   "intro": "Welcome. Branches are Git's best idea. They let you try something new without touching the working code, and merge it back when it is ready. Let us watch a branch being born and merged.",
+   "keyPoints": [
+    "A branch is just a movable label on a commit.",
+    "Branches let work happen in parallel.",
+    "A merge commit joins two lines of history."
+   ],
+   "quiz": {
+    "q": "What is a Git branch, technically?",
+    "options": [
+     "A movable pointer to a commit",
+     "A full copy of the project folder",
+     "A backup on the server",
+     "A list of changed files"
+    ],
+    "answer": 0,
+    "why": "A branch is a lightweight label that points at a commit, which is why creating one is instant."
+   },
+   "scene": {
+    "title": "GIT  ·  BRANCHES",
+    "nodes": [
+     {
+      "id": "c1",
+      "label": "C1",
+      "x": 0.12,
+      "y": 0.32,
+      "w": 0.1,
+      "shape": "round",
+      "color": "green"
+     },
+     {
+      "id": "c2",
+      "label": "C2",
+      "x": 0.3,
+      "y": 0.32,
+      "w": 0.1,
+      "shape": "round",
+      "color": "green"
+     },
+     {
+      "id": "c3",
+      "label": "C3",
+      "x": 0.5,
+      "y": 0.32,
+      "w": 0.1,
+      "shape": "round",
+      "color": "green"
+     },
+     {
+      "id": "f1",
+      "label": "F1",
+      "x": 0.5,
+      "y": 0.72,
+      "w": 0.1,
+      "shape": "round",
+      "color": "cyan"
+     },
+     {
+      "id": "f2",
+      "label": "F2",
+      "x": 0.68,
+      "y": 0.72,
+      "w": 0.1,
+      "shape": "round",
+      "color": "cyan"
+     },
+     {
+      "id": "m",
+      "label": "M",
+      "x": 0.86,
+      "y": 0.32,
+      "w": 0.1,
+      "shape": "round",
+      "color": "green"
+     },
+     {
+      "id": "main",
+      "label": "main",
+      "x": 0.3,
+      "y": 0.1,
+      "w": 0.15,
+      "shape": "round",
+      "color": "amber"
+     },
+     {
+      "id": "feature",
+      "label": "feature",
+      "x": 0.3,
+      "y": 0.9,
+      "w": 0.18,
+      "shape": "round",
+      "color": "cyan"
+     }
+    ],
+    "edges": [
+     {
+      "from": "c1",
+      "to": "c2"
+     },
+     {
+      "from": "c2",
+      "to": "c3"
+     },
+     {
+      "from": "c2",
+      "to": "f1"
+     },
+     {
+      "from": "f1",
+      "to": "f2"
+     },
+     {
+      "from": "c3",
+      "to": "m"
+     },
+     {
+      "from": "f2",
+      "to": "m"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "A line of commits",
+     "sub": "The main branch",
+     "caption": "Commits form a chain. main is a label on the newest one.",
+     "show": [
+      "c1",
+      "c2",
+      "c1>c2",
+      "main"
+     ],
+     "hot": [
+      "main"
+     ],
+     "say": "Commits form a chain, each pointing back to the one before. The label called main just points at the newest commit. A branch is nothing more than a label like that. It is not a copy of your files, which is why branches are instant and cheap.",
+     "points": [
+      "Every commit points to its parent.",
+      "main is a label, not a folder."
+     ],
+     "mistake": "Thinking a branch copies all the files. It only adds a pointer."
+    },
+    {
+     "title": "Create a branch",
+     "sub": "git switch -c feature",
+     "caption": "A new label, feature, starts at the same commit. Now we can work separately.",
+     "show": [
+      "feature"
+     ],
+     "hot": [
+      "c2",
+      "feature"
+     ],
+     "say": "Now we create a branch with git switch dash c feature. A second label appears on the same commit. Nothing has changed in your files yet, but from now on, new commits will move only the feature label, and main stays safe.",
+     "points": [
+      "git switch -c creates and moves to the branch.",
+      "HEAD tells Git which branch you are on."
+     ],
+     "mistake": "Committing experiments straight to main."
+    },
+    {
+     "title": "Work in parallel",
+     "sub": "Both lines grow",
+     "caption": "You commit on feature while a teammate adds a commit to main.",
+     "show": [
+      "f1",
+      "f2",
+      "c3",
+      "c2>f1",
+      "f1>f2",
+      "c2>c3"
+     ],
+     "moves": {
+      "main": [
+       0.5,
+       0.1
+      ],
+      "feature": [
+       0.68,
+       0.9
+      ]
+     },
+     "flow": [
+      "c2>f1",
+      "f1>f2",
+      "c2>c3"
+     ],
+     "say": "Now both lines of history grow. You make two commits on the feature branch. Meanwhile a teammate adds a commit to main. The two histories have split apart, and neither blocks the other. That is the real power of branching.",
+     "points": [
+      "Each branch grows independently.",
+      "Small, frequent commits make merging easier."
+     ],
+     "mistake": "Letting a branch live for weeks. The longer it lives, the harder it is to merge."
+    },
+    {
+     "title": "Merge",
+     "sub": "git merge feature",
+     "caption": "Git joins both lines with a new merge commit that has two parents.",
+     "show": [
+      "m",
+      "c3>m",
+      "f2>m"
+     ],
+     "moves": {
+      "main": [
+       0.86,
+       0.1
+      ]
+     },
+     "tints": {
+      "m": "amber"
+     },
+     "hot": [
+      "m"
+     ],
+     "flow": [
+      "c3>m",
+      "f2>m"
+     ],
+     "say": "When the feature is ready, you switch to main and run git merge feature. Git combines both lines of work in a new merge commit, which has two parents. If both sides changed the same lines, Git stops and asks you to resolve a conflict. Otherwise it just works.",
+     "points": [
+      "A merge commit has two parents.",
+      "Conflicts only appear when the same lines changed."
+     ],
+     "mistake": "Panicking at a conflict. Open the file, choose the right lines, then commit."
+    },
+    {
+     "title": "The result",
+     "sub": "History is preserved",
+     "caption": "main now has everything. The feature branch can be deleted.",
+     "hot": [
+      "m",
+      "main"
+     ],
+     "tints": {
+      "f1": "faint",
+      "f2": "faint",
+      "feature": "faint"
+     },
+     "say": "After the merge, main contains the work from both lines, and the full history is preserved. The feature label is no longer needed, so you can delete it. The commits stay, only the label goes away. That is the whole life of a branch: create, work, merge, delete.",
+     "points": [
+      "Delete merged branches to keep things tidy.",
+      "git log --graph shows this picture in your terminal."
+     ],
+     "mistake": "Deleting a branch before it is merged, which loses its commits."
+    }
+   ]
+  },
+  {
+   "id": "git-undo",
+   "title": "Undo: Restore, Revert, Reset",
+   "emoji": "03",
+   "accent": "amber",
+   "hook": "Pick the right undo for how far your mistake has travelled.",
+   "intro": "Welcome. Everyone makes mistakes in Git, and there are three main ways to undo them. The right one depends on one question: how far has the mistake travelled? Let us go through them from safest to most dangerous.",
+   "keyPoints": [
+    "restore discards uncommitted edits.",
+    "revert adds a new commit that cancels an old one: safe for shared branches.",
+    "reset moves the branch back: use only on private history."
+   ],
+   "quiz": {
+    "q": "A bad commit is already pushed and shared. Which undo is the safe choice?",
+    "options": [
+     "git revert",
+     "git reset --hard",
+     "git restore",
+     "Delete the repository"
+    ],
+    "answer": 0,
+    "why": "Revert adds a new commit that cancels the bad one, so nobody's history gets rewritten."
+   },
+   "scene": {
+    "title": "GIT  ·  UNDO",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "A",
+      "x": 0.12,
+      "y": 0.42,
+      "w": 0.1,
+      "shape": "round",
+      "color": "green"
+     },
+     {
+      "id": "b",
+      "label": "B",
+      "x": 0.32,
+      "y": 0.42,
+      "w": 0.1,
+      "shape": "round",
+      "color": "green"
+     },
+     {
+      "id": "c",
+      "label": "C",
+      "x": 0.52,
+      "y": 0.42,
+      "w": 0.1,
+      "shape": "round",
+      "color": "green"
+     },
+     {
+      "id": "r",
+      "label": "R",
+      "x": 0.74,
+      "y": 0.42,
+      "w": 0.1,
+      "shape": "round",
+      "color": "cyan"
+     },
+     {
+      "id": "main",
+      "label": "main",
+      "x": 0.52,
+      "y": 0.14,
+      "w": 0.15,
+      "shape": "round",
+      "color": "amber"
+     },
+     {
+      "id": "wd",
+      "label": "Working dir",
+      "x": 0.3,
+      "y": 0.84,
+      "w": 0.24,
+      "sub": "edits not saved",
+      "color": "dim"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b"
+     },
+     {
+      "from": "b",
+      "to": "c"
+     },
+     {
+      "from": "c",
+      "to": "r",
+      "label": "undoes C"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Three kinds of undo",
+     "sub": "How far did it go?",
+     "caption": "Uncommitted, committed but private, or already shared. Each has its own tool.",
+     "show": [
+      "a",
+      "b",
+      "c",
+      "a>b",
+      "b>c",
+      "main"
+     ],
+     "say": "There are three situations. Either the mistake is only in your files and not committed. Or it is committed but still private on your machine. Or it has already been pushed and shared. Each situation has its own tool, and choosing the right one is what keeps you safe.",
+     "points": [
+      "Ask: is it committed? Is it shared?",
+      "The more shared it is, the gentler the undo must be."
+     ],
+     "mistake": "Using the most powerful command first."
+    },
+    {
+     "title": "Uncommitted: restore",
+     "sub": "git restore notes.txt",
+     "caption": "Throw away edits you have not committed. The file goes back to the last commit.",
+     "show": [
+      "wd"
+     ],
+     "hot": [
+      "wd"
+     ],
+     "tints": {
+      "wd": "green"
+     },
+     "vals": {
+      "wd": "Clean again"
+     },
+     "say": "If you have edited a file and simply want the old version back, use git restore followed by the file name. The file returns to how it was in the last commit. Be careful: those edits were never saved, so they cannot be recovered.",
+     "points": [
+      "git restore <file> discards working changes.",
+      "git restore --staged <file> only unstages."
+     ],
+     "mistake": "Restoring a file you still needed. Uncommitted work has no backup."
+    },
+    {
+     "title": "Shared: revert",
+     "sub": "git revert C",
+     "caption": "Add a new commit R that does the opposite of C. History stays intact.",
+     "show": [
+      "r",
+      "c>r"
+     ],
+     "moves": {
+      "main": [
+       0.74,
+       0.14
+      ]
+     },
+     "tints": {
+      "c": "red",
+      "r": "cyan"
+     },
+     "hot": [
+      "r"
+     ],
+     "flow": [
+      "c>r"
+     ],
+     "say": "If the bad commit is already pushed, use git revert. It creates a brand new commit, here called R, which does exactly the opposite of commit C. Nothing in the old history changes, so teammates who already have C are not affected. This is the safe choice for shared branches.",
+     "points": [
+      "Revert adds history instead of rewriting it.",
+      "Safe on main and any shared branch."
+     ],
+     "mistake": "Resetting a shared branch and force pushing, which breaks everyone else's copy."
+    },
+    {
+     "title": "Private: reset",
+     "sub": "git reset --hard B",
+     "caption": "Move the branch label back to B. C and R are abandoned.",
+     "moves": {
+      "main": [
+       0.32,
+       0.14
+      ]
+     },
+     "tints": {
+      "c": "faint",
+      "r": "faint"
+     },
+     "hot": [
+      "main"
+     ],
+     "say": "If the commits are still only on your machine, you can use git reset. It moves the branch label back to an earlier commit, here B. The later commits are abandoned. With the hard option it also resets your files. This rewrites history, so use it only on work nobody else has.",
+     "points": [
+      "reset moves the branch pointer.",
+      "--hard also discards your file changes."
+     ],
+     "mistake": "Running reset --hard with uncommitted work you wanted to keep."
+    },
+    {
+     "title": "The safety net",
+     "sub": "git reflog",
+     "caption": "Git remembers where branches used to point. reflog can bring a lost commit back.",
+     "moves": {
+      "main": [
+       0.74,
+       0.14
+      ]
+     },
+     "tints": {
+      "c": "green",
+      "r": "cyan"
+     },
+     "hot": [
+      "main"
+     ],
+     "say": "Even after a hard reset, the commits are not gone right away. Git keeps a private log of where your branches used to point, called the reflog. Find the old commit there and reset back to it, and your work returns. So almost nothing in Git is truly lost, as long as it was committed.",
+     "points": [
+      "git reflog lists every place HEAD has been.",
+      "Committed work can nearly always be recovered."
+     ],
+     "mistake": "Assuming a reset is permanent. Look in the reflog before giving up."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+import 'dart:math' as math;
+
+import 'package:flutter/material.dart';
+
+import '../core/theme.dart';
+import 'models.dart';
+
+/// Endless trading practice: every drill is a freshly generated chart whose
+/// answer is correct by construction. Scenarios are built in one direction
+/// (liquidity above / bullish) and mirrored half the time, so both sides get
+/// practised with the same code.
+
+enum DrillKind { structure, orderBlock, fvg, premium, spot, sweep, target, stop }
+
+/// Drills for one lesson topic (shown as "Practice this" after the lesson).
+const lessonDrills = <String, List<DrillKind>>{
+  'structure': [DrillKind.structure],
+  'liquidity': [DrillKind.spot, DrillKind.sweep],
+  'orderblock': [DrillKind.orderBlock],
+  'fvg': [DrillKind.fvg],
+  'premium': [DrillKind.premium],
+  'which-ob': [DrillKind.orderBlock, DrillKind.structure],
+  'strat-sweep': [DrillKind.sweep, DrillKind.target, DrillKind.stop],
+  'strat-pullback': [DrillKind.orderBlock, DrillKind.fvg, DrillKind.premium],
+  'risk': [DrillKind.stop, DrillKind.premium],
+  'liq-pools': [DrillKind.spot, DrillKind.target],
+  'liq-sweep-break': [DrillKind.sweep],
+  'liq-trendline': [DrillKind.sweep, DrillKind.spot],
+  'liq-inducement': [DrillKind.orderBlock, DrillKind.stop],
+  'liq-int-ext': [DrillKind.target, DrillKind.fvg],
+  'liq-sessions': [DrillKind.sweep, DrillKind.target],
+};
+
+/// Drill sets for a course's practice card.
+const courseDrills = <String, List<DrillKind>>{
+  'smc': [DrillKind.structure, DrillKind.spot, DrillKind.sweep, DrillKind.orderBlock, DrillKind.fvg, DrillKind.premium],
+  'smc-liq': [DrillKind.spot, DrillKind.sweep, DrillKind.target, DrillKind.stop],
+  'smc-strat': DrillKind.values,
+};
+
+extension DrillKindInfo on DrillKind {
+  String get label => switch (this) {
+    DrillKind.structure => 'BOS or CHoCH',
+    DrillKind.orderBlock => 'Find the OB',
+    DrillKind.fvg => 'Find the FVG',
+    DrillKind.premium => 'Premium / discount',
+    DrillKind.spot => 'Spot the pool',
+    DrillKind.sweep => 'Sweep or breakout',
+    DrillKind.target => 'Next target',
+    DrillKind.stop => 'Stop placement',
+  };
+  IconData get icon => switch (this) {
+    DrillKind.structure => Icons.stacked_line_chart_rounded,
+    DrillKind.orderBlock => Icons.view_agenda_rounded,
+    DrillKind.fvg => Icons.unfold_more_rounded,
+    DrillKind.premium => Icons.balance_rounded,
+    DrillKind.spot => Icons.ads_click_rounded,
+    DrillKind.sweep => Icons.call_split_rounded,
+    DrillKind.target => Icons.flag_rounded,
+    DrillKind.stop => Icons.shield_rounded,
+  };
+}
+
+class Drill {
+  final DrillKind kind;
+  final String prompt;
+
+  /// Step 0 = the question, step 1 = the answer: more candles and overlays.
+  final Lesson chart;
+
+  /// Empty = answer by tapping a price on the chart.
+  final List<String> options;
+  final int answer;
+
+  /// Tap drills: the price band (and candle index range) that counts as correct.
+  final double bandLo, bandHi;
+  final double xLo, xHi;
+  final String why;
+  const Drill({
+    required this.kind,
+    required this.prompt,
+    required this.chart,
+    this.options = const [],
+    this.answer = 0,
+    this.bandLo = 0,
+    this.bandHi = 0,
+    this.xLo = -1e9,
+    this.xHi = 1e9,
+    required this.why,
+  });
+
+  bool get tap => options.isEmpty;
+  bool hit(double price, [double index = 0]) =>
+      price >= bandLo && price <= bandHi && index >= xLo && index <= xHi;
+}
+
+/// Mirror frame: [flip] turns a "highs / buy-side" scenario into "lows / sell-side".
+class _F {
+  final bool flip;
+  const _F(this.flip);
+  double p(double v) => flip ? 100 - v : v;
+  String w(String up, String down) => flip ? down : up;
+  Candle c(Candle k) => flip ? Candle(100 - k.o, 100 - k.l, 100 - k.h, 100 - k.c) : k;
+
+  Ann zone(double x1, double x2, double a, double b, Color col,
+          {String text = '', double start = .2, double end = .6, bool glow = false, double dim = 1}) =>
+      Ann.zone(x1, x2, math.max(p(a), p(b)), math.min(p(a), p(b)), col,
+          text: text, start: start, end: end, glow: glow, dim: dim);
+  Ann hline(double x1, double x2, double y, Color col,
+          {String text = '', double start = .2, double end = .6, String id = ''}) =>
+      Ann.hline(x1, x2, p(y), col, text: text, start: start, end: end, id: id);
+  Ann tag(double x, double y, String text, Color col, {double start = .3, double end = .5}) =>
+      Ann.tag(x, p(y), text, col, start: start, end: end);
+  Ann ring(double x, double y, Color col, {double start = .1, double end = .4}) =>
+      Ann.ring(x, p(y), col, start: start, end: end);
+  Ann arrow(double x1, double y1, double x2, double y2, Color col, {double start = .3, double end = .8}) =>
+      Ann.arrow(x1, p(y1), x2, p(y2), col, start: start, end: end);
+
+  Lesson chart(List<Candle> cs, int n0, List<Ann> q, List<Ann> a, {List<CheckItem> checks = const []}) => Lesson(
+    id: 'drill',
+    title: 'Liquidity drill',
+    hook: '',
+    emoji: '',
+    accent: C.amber,
+    candles: [for (final k in cs) c(k)],
+    steps: [
+      LessonStep(title: 'Question', sub: '', caption: '', visible: n0, overlays: q),
+      LessonStep(title: 'Answer', sub: '', caption: '', visible: cs.length, overlays: a, checks: checks),
+    ],
+    keyPoints: const [],
+    quiz: const QuizQ('', [], 0, ''),
+  );
+}
+
+class TradingDrills {
+  static Drill make(DrillKind k, math.Random r) {
+    final f = _F(r.nextBool());
+    return switch (k) {
+      DrillKind.spot => _spot(f, r),
+      DrillKind.sweep => _sweep(f, r),
+      DrillKind.target => _target(f, r),
+      DrillKind.stop => _stop(f, r),
+      DrillKind.structure => _structure(f, r),
+      DrillKind.orderBlock => _orderBlock(f, r),
+      DrillKind.fvg => _fvg(f, r),
+      DrillKind.premium => _premium(f, r),
+    };
+  }
+
+  static double _j(math.Random r, double a, double b) => a + r.nextDouble() * (b - a);
+  static double _n(math.Random r, int a, int b) => (a + r.nextInt(b - a + 1)).toDouble();
+
+  static double _hi(List<Candle> cs, int a, int b) =>
+      [for (var i = a; i <= b; i++) cs[i].h].reduce(math.max);
+  static double _lo(List<Candle> cs, int a, int b) =>
+      [for (var i = a; i <= b; i++) cs[i].l].reduce(math.min);
+  static int _argLo(List<Candle> cs, int a, int b) {
+    var k = a;
+    for (var i = a; i <= b; i++) {
+      if (cs[i].l < cs[k].l) k = i;
+    }
+    return k;
+  }
+
+
+  // ── BOS or CHoCH: an uptrend (mirrored: downtrend), then a close beyond a level.
+  static Drill _structure(_F f, math.Random r) {
+    final b = buildLegs(40 + _j(r, -2, 2), [
+      [52 + _j(r, -1, 1), _n(r, 4, 5)],
+      [46 + _j(r, -1, 1), 3],
+      [60 + _j(r, -1, 1), _n(r, 3, 4)],
+      [54 + _j(r, -1, 1), 3],
+      [68 + _j(r, -1, 1), _n(r, 3, 4)],
+      [61 + _j(r, -1, 1), 3],
+    ], amp: 1.0);
+    final cs = <Candle>[...b.candles];
+    final hhI = b.ends[4];
+    final hh = _hi(cs, 0, cs.length - 1);
+    final hlI = _argLo(cs, hhI, cs.length - 1);
+    final hl = cs[hlI].l;
+    final bos = r.nextBool();
+    int kI;
+    if (bos) {
+      cs.addAll(buildLegs(cs.last.c, [[hh - _j(r, 1.5, 2.5), _n(r, 2, 3)]], amp: .9).candles);
+      kI = cs.length;
+      final o = cs.last.c, c = hh + _j(r, 2.2, 3.5);
+      cs.add(Candle(o, c + .4, o - .4, c));
+      cs.addAll(buildLegs(c, [
+        [hh + _j(r, .8, 1.4), 2],
+        [hh + _j(r, 8, 11), _n(r, 4, 5)],
+      ], amp: .9).candles);
+    } else {
+      cs.addAll(buildLegs(cs.last.c, [[hl + _j(r, 2.5, 4), _n(r, 2, 3)]], amp: .9).candles);
+      kI = cs.length;
+      final o = cs.last.c, c = hl - _j(r, 2.2, 3.5);
+      cs.add(Candle(o, o + .4, c - .4, c));
+      cs.addAll(buildLegs(c, [
+        [hl - _j(r, .8, 1.4), 2],
+        [hl - _j(r, 8, 11), _n(r, 4, 5)],
+      ], amp: .9).candles);
+    }
+    final n0 = kI + 1, end = cs.length + 1.0, kx = kI.toDouble();
+    return Drill(
+      kind: DrillKind.structure,
+      prompt:
+          'The trend was ${f.w('up (higher highs, higher lows)', 'down (lower lows, lower highs)')}. The last candle closed beyond a level. Is it a BOS or a CHoCH?',
+      chart: f.chart(cs, n0, [
+        f.hline(hhI.toDouble(), end, hh, C.green, text: f.w('last high', 'last low'), id: 'hh', start: .1, end: .4),
+        f.hline(hlI.toDouble(), end, hl, C.amber, text: f.w('last higher low', 'last lower high'), id: 'hl', start: .2, end: .5),
+        Ann.candleHL(kx, C.cyan, start: .7, end: .9),
+      ], [
+        bos
+            ? f.tag(kx, hh + 6, 'BOS', C.green, start: .05, end: .25)
+            : f.tag(kx, hl - 6, 'CHoCH', C.red, start: .05, end: .25),
+        bos
+            ? f.arrow(kx + 2, hh + 2, end - 3, hh + 9, C.green, start: .4, end: .85)
+            : f.arrow(kx + 2, hl - 2, end - 3, hl - 9, C.red, start: .4, end: .85),
+      ]),
+      options: const ['BOS: the trend continues', 'CHoCH: the trend may be turning'],
+      answer: bos ? 0 : 1,
+      why: bos
+          ? 'The candle closed beyond the last ${f.w('high', 'low')}, in the direction of the trend. That is a break of structure: the trend continues.'
+          : 'The candle closed beyond the last ${f.w('higher low', 'lower high')}, against the trend. That is a change of character: the first sign of a reversal.',
+    );
+  }
+
+  // ── Find the order block: tap the last opposite candle before the displacement.
+  static Drill _orderBlock(_F f, math.Random r) {
+    final top = 70 + _j(r, -2, 2);
+    final b = buildLegs(60 + _j(r, -2, 2), [
+      [top, _n(r, 3, 4)],
+      [top - _j(r, 7, 9), 3],
+      [top - _j(r, 3, 5), 2],
+      [top - _j(r, 13, 16), _n(r, 3, 4)],
+    ], amp: 1.0);
+    final cs = <Candle>[...b.candles];
+    final obI = cs.length - 1; // last down candle of the drop
+    final ob = cs[obI];
+    final prevHi = _hi(cs, 0, obI);
+    final m = ob.c + _j(r, 5, 7);
+    cs.add(Candle(ob.c, m + .5, ob.c - .3, m));
+    final c2 = prevHi + _j(r, 2, 4);
+    cs.add(Candle(m, c2 + .5, m - .4, c2));
+    cs.addAll(buildLegs(c2, [[c2 - _j(r, 2, 3), 2]], amp: .8).candles);
+    final n0 = cs.length;
+    cs.addAll(buildLegs(cs.last.c, [
+      [(ob.h + ob.o) / 2, _n(r, 4, 5)],
+      [prevHi + _j(r, 9, 12), _n(r, 5, 6)],
+    ], amp: .9).candles);
+    final ox = obI.toDouble(), end = cs.length + 1.0;
+    final lo = f.p(ob.l - 1), hi = f.p(ob.h + 1);
+    return Drill(
+      kind: DrillKind.orderBlock,
+      prompt:
+          'Price displaced ${f.w('up', 'down')} and broke structure. Tap the ${f.w('bullish', 'bearish')} order block that started the move.',
+      chart: f.chart(cs, n0, [
+        f.hline(_argHiI(cs, 0, obI).toDouble(), n0 + 1.0, prevHi, C.faint, start: .1, end: .4),
+      ], [
+        Ann.candleHL(ox, C.green, start: .02, end: .2),
+        f.zone(ox, end, ob.h, ob.l, C.green,
+            text: f.w('BULLISH OB', 'BEARISH OB'), glow: true, start: .1, end: .4),
+        f.tag(ox + 1, ob.l - 4, f.w('LAST DOWN CANDLE', 'LAST UP CANDLE'), C.green, start: .3, end: .5),
+      ]),
+      bandLo: math.min(lo, hi),
+      bandHi: math.max(lo, hi),
+      xLo: ox - 1.5,
+      xHi: ox + 1.5,
+      why:
+          'The order block is the last ${f.w('down', 'up')} candle before the strong move that broke structure. Price came back to it and ${f.w('rallied', 'dropped')} again.',
+    );
+  }
+
+  // ── Find the FVG: tap the gap between candle 1's wick and candle 3's wick.
+  static Drill _fvg(_F f, math.Random r) {
+    final base = 52 + _j(r, -2, 2);
+    final b = buildLegs(base - 4, [
+      [base + _j(r, 4, 6), _n(r, 3, 4)],
+      [base, _n(r, 3, 4)],
+    ], amp: 1.0);
+    final cs = <Candle>[...b.candles];
+    final o = cs.last.c;
+    final a = Candle(o, o + 1.2, o - .5, o + 1); // candle 1
+    final big = _j(r, 7, 10);
+    final mI = cs.length + 1;
+    final bm = Candle(a.c, a.c + big + .4, a.c - .2, a.c + big); // candle 2
+    final gapTop = a.h + _j(r, 3, 5);
+    final c3 = Candle(bm.c, bm.c + 2, gapTop, bm.c + 1.6); // candle 3
+    cs.addAll([a, bm, c3]);
+    cs.addAll(buildLegs(c3.c, [[c3.c + _j(r, 2, 4), 3]], amp: .8).candles);
+    final n0 = cs.length;
+    cs.addAll(buildLegs(cs.last.c, [
+      [(a.h + gapTop) / 2, _n(r, 3, 4)],
+      [c3.h + _j(r, 6, 9), _n(r, 4, 6)],
+    ], amp: .8).candles);
+    final mx = mI.toDouble(), end = cs.length + 1.0;
+    final lo = f.p(a.h - .8), hi = f.p(gapTop + .8);
+    return Drill(
+      kind: DrillKind.fvg,
+      prompt: 'Price shot ${f.w('up', 'down')} fast. Tap the fair value gap it left behind.',
+      chart: f.chart(cs, n0, const [], [
+        Ann.candleHL(mx - 1, C.dim, start: .02, end: .15),
+        Ann.candleHL(mx + 1, C.dim, start: .08, end: .2),
+        f.zone(mx - 1, end, gapTop, a.h, C.violet, text: 'FVG', glow: true, start: .15, end: .4),
+      ]),
+      bandLo: math.min(lo, hi),
+      bandHi: math.max(lo, hi),
+      xLo: mx - 2.5,
+      xHi: mx + 2.5,
+      why:
+          'A fair value gap is the space between the ${f.w('high', 'low')} of candle 1 and the ${f.w('low', 'high')} of candle 3 around a big candle. Price traded through it too fast, then came back to fill it.',
+    );
+  }
+
+  // ── Premium or discount: is the pullback in the right half of the leg?
+  static Drill _premium(_F f, math.Random r) {
+    final low = 42 + _j(r, -2, 2), high = 72 + _j(r, -2, 2);
+    final b = buildLegs(52 + _j(r, -2, 2), [
+      [low, _n(r, 3, 4)],
+      [high, _n(r, 6, 7)],
+    ], amp: 1.0);
+    final cs = <Candle>[...b.candles];
+    final lI = _argLo(cs, 0, b.ends[0] + 1), hI = _argHiI(cs, 0, cs.length - 1);
+    final l = cs[lI].l, h = cs[hI].h, eq = (l + h) / 2;
+    final disc = r.nextBool();
+    final p = disc ? l + (h - l) * _j(r, .2, .36) : l + (h - l) * _j(r, .64, .8);
+    cs.addAll(buildLegs(cs.last.c, [[p, _n(r, 3, 5)]], amp: .9).candles);
+    final n0 = cs.length;
+    final px = n0 - 1.0;
+    if (disc) {
+      cs.addAll(buildLegs(p, [[h + _j(r, 3, 5), _n(r, 6, 7)]], amp: .9).candles);
+    } else {
+      cs.addAll(buildLegs(p, [
+        [l + (h - l) * .3, _n(r, 4, 5)],
+        [h + _j(r, 3, 5), _n(r, 6, 7)],
+      ], amp: .9).candles);
+    }
+    final end = cs.length + 1.0, x0 = lI.toDouble();
+    return Drill(
+      kind: DrillKind.premium,
+      prompt:
+          'This is a ${f.w('bullish', 'bearish')} leg from swing ${f.w('low', 'high')} to swing ${f.w('high', 'low')}. Price has pulled back to the marked candle. What do you do?',
+      chart: f.chart(cs, n0, [
+        f.ring(px, cs[n0 - 1].c, C.cyan, start: .7, end: .9),
+        f.tag(px, cs[n0 - 1].c - 5, 'PRICE', C.cyan, start: .75, end: .95),
+      ], [
+        f.zone(x0, end, h, eq, C.red, text: f.w('PREMIUM', 'DISCOUNT'), dim: .7, start: .02, end: .25),
+        f.zone(x0, end, eq, l, C.green, text: f.w('DISCOUNT', 'PREMIUM'), dim: .7, start: .08, end: .3),
+        f.hline(x0, end, eq, C.text, text: 'EQ 50%', start: .1, end: .35),
+      ]),
+      options: [
+        f.w('Discount: a good area to buy', 'Premium: a good area to sell'),
+        f.w('Premium: too expensive, wait for a deeper pullback', 'Discount: too cheap to sell, wait for a higher pullback'),
+      ],
+      answer: disc ? 0 : 1,
+      why: disc
+          ? 'Price is ${f.w('below', 'above')} the 50% level of the leg, in ${f.w('discount', 'premium')}. In a ${f.w('bullish', 'bearish')} leg that is where you look to ${f.w('buy', 'sell')}.'
+          : 'Price has not reached the 50% level yet, so it is still in ${f.w('premium', 'discount')}. ${f.w('Buying', 'Selling')} here gives a poor price; it went deeper first.',
+    );
+  }
+
+  static int _argHiI(List<Candle> cs, int a, int b) {
+    var k = a;
+    for (var i = a; i <= b; i++) {
+      if (cs[i].h > cs[k].h) k = i;
+    }
+    return k;
+  }
+
+  // ── Spot the pool: a range with equal highs and lows; tap where the asked pool rests.
+  static Drill _spot(_F f, math.Random r) {
+    final top = _j(r, 66, 72), bot = top - _j(r, 10, 14), mid = (top + bot) / 2;
+    final b = buildLegs(mid - _j(r, 2, 4), [
+      [top, _n(r, 4, 5)],
+      [bot, _n(r, 3, 4)],
+      [top + _j(r, -.3, .3), _n(r, 3, 4)],
+      [bot + _j(r, -.3, .3), _n(r, 3, 4)],
+      [top + _j(r, -.3, .3), _n(r, 3, 4)],
+      [mid, 3],
+    ], amp: 1.1);
+    final cs = <Candle>[...b.candles];
+    final first = b.ends.first;
+    final n0 = cs.length;
+    final level = _hi(cs, 0, n0 - 1), floor = _lo(cs, first, n0 - 1);
+    cs.addAll(buildLegs(mid, [[level - 1.2, 3]], amp: 1.0).candles);
+    final sI = cs.length;
+    cs.add(Candle(cs.last.c, level + _j(r, 3, 4.5), cs.last.c - .6, level - 1.8));
+    cs.addAll(buildLegs(level - 1.8, [[mid - 2, 3]], amp: 1.0).candles);
+    final end = cs.length + 1.0;
+    final lo = f.p(level - 1.2), hi = f.p(level + 9);
+    return Drill(
+      kind: DrillKind.spot,
+      prompt: 'Tap the chart where the ${f.w('BUY-SIDE', 'SELL-SIDE')} liquidity rests.',
+      chart: f.chart(cs, n0, const [], [
+        f.zone(first.toDouble(), end, level + 3.2, level + .2, C.amber,
+            text: f.w('BUY-SIDE LIQUIDITY', 'SELL-SIDE LIQUIDITY'), glow: true, start: .05, end: .35),
+        f.zone(first.toDouble(), end, floor - .2, floor - 3.2, C.cyan,
+            text: f.w('SELL-SIDE LIQUIDITY', 'BUY-SIDE LIQUIDITY'), dim: .45, start: .1, end: .4),
+        f.ring(sI.toDouble(), cs[sI].h, C.red, start: .6, end: .8),
+        f.tag(sI.toDouble(), cs[sI].h + 4, 'SWEPT', C.red, start: .7, end: .9),
+      ]),
+      bandLo: math.min(lo, hi),
+      bandHi: math.max(lo, hi),
+      why: f.w(
+        'Buy-side liquidity rests just ABOVE the equal highs: sellers\' stop losses and breakout buy orders. Price ran up to collect it, then turned.',
+        'Sell-side liquidity rests just BELOW the equal lows: buyers\' stop losses and breakdown sell orders. Price ran down to collect it, then turned.',
+      ),
+    );
+  }
+
+  /// Equal highs (2 or 3 touches) followed by a pullback. Returns candles,
+  /// the index of the first touch and the highest high.
+  static (List<Candle>, int, double) _equalHighs(math.Random r) {
+    final top = _j(r, 66, 72);
+    final touches = 2 + r.nextInt(2);
+    final legs = <List<double>>[[top, _n(r, 4, 6)]];
+    for (var t = 1; t < touches; t++) {
+      legs.add([top - _j(r, 7, 10), _n(r, 3, 4)]);
+      legs.add([top + _j(r, -.3, .3), _n(r, 3, 4)]);
+    }
+    legs.add([top - _j(r, 6, 8), _n(r, 3, 4)]);
+    final b = buildLegs(top - _j(r, 16, 20), legs, amp: 1.1);
+    return (b.candles, b.ends.first, _hi(b.candles, 0, b.candles.length - 1));
+  }
+
+  // ── Sweep or breakout: the last candle pierces the equal highs. Read its close.
+  static Drill _sweep(_F f, math.Random r) {
+    final (base, first, level) = _equalHighs(r);
+    final cs = <Candle>[...base];
+    cs.addAll(buildLegs(cs.last.c, [[level - _j(r, 1.6, 2.4), 2]], amp: .9).candles);
+    final pI = cs.length;
+    final o = cs.last.c;
+    final isSweep = r.nextBool();
+    if (isSweep) {
+      final c = level - _j(r, 1, 2.2);
+      cs.add(Candle(o, level + _j(r, 2.5, 4.5), math.min(o, c) - _j(r, .3, .8), c));
+      cs.addAll(buildLegs(c, [[level - _j(r, 11, 14), _n(r, 5, 6)]], amp: 1.0).candles);
+    } else {
+      final c = level + _j(r, 2.5, 3.8);
+      cs.add(Candle(o, c + _j(r, .3, .7), o - .4, c));
+      cs.addAll(buildLegs(c, [
+        [level + _j(r, 1.1, 1.6), _n(r, 2, 3)],
+        [level + _j(r, 9, 13), _n(r, 4, 5)],
+      ], amp: .8).candles);
+    }
+    final n0 = pI + 1, end = cs.length + 1.0, px = pI.toDouble();
+    final line = f.hline(first.toDouble(), end, level, C.amber,
+        text: f.w('equal highs', 'equal lows'), start: .1, end: .4);
+    return Drill(
+      kind: DrillKind.sweep,
+      prompt: 'The last candle pushed through the equal ${f.w('highs', 'lows')}. Sweep or breakout?',
+      chart: f.chart(
+        cs,
+        n0,
+        [line, Ann.candleHL(px, C.cyan, start: .7, end: .9)],
+        isSweep
+            ? [
+                f.tag(px, cs[pI].h + 4, 'SWEEP', C.red, start: .05, end: .25),
+                f.arrow(px + 1, level - 2, px + 5, level - 10, C.red, start: .3, end: .8),
+              ]
+            : [
+                f.tag(px, cs[pI].h + 4, 'BREAKOUT', C.green, start: .05, end: .25),
+                f.arrow(px + 3, level + 2, end - 3, level + 9, C.green, start: .4, end: .85),
+              ],
+        checks: isSweep
+            ? [
+                const CheckItem('Wick beyond', CheckState.pass),
+                const CheckItem('Closed back inside', CheckState.pass),
+              ]
+            : [
+                const CheckItem('Body closed beyond', CheckState.pass),
+                const CheckItem('Retest held', CheckState.pass),
+              ],
+      ),
+      options: const ['Sweep: expect a reversal', 'Breakout: expect continuation'],
+      answer: isSweep ? 0 : 1,
+      why: isSweep
+          ? 'Only the wick got through. The candle closed back ${f.w('below', 'above')} the level: the stops were taken and price reversed.'
+          : 'The body closed ${f.w('above', 'below')} the level and the retest held. That is acceptance, not a sweep, so price continued.',
+    );
+  }
+
+  /// Old swing low, equal highs, a sweep of them and a displacement candle
+  /// through the last pullback (CHoCH). Shared by the target and stop drills.
+  static ({List<Candle> cs, int first, double level, int sI, int slI, double sl, double pl})
+      _sweepSetup(math.Random r) {
+    final top = _j(r, 66, 72);
+    final legs = <List<double>>[
+      [top - _j(r, 20, 24), _n(r, 4, 5)], // old swing low
+      [top, _n(r, 5, 6)],
+      [top - _j(r, 7, 9), 3],
+      [top + _j(r, -.3, .3), _n(r, 3, 4)],
+      [top - _j(r, 6, 7.5), 3],
+      [top - 1.5, 2],
+    ];
+    final b = buildLegs(top - _j(r, 10, 14), legs, amp: 1.0);
+    final cs = <Candle>[...b.candles];
+    final first = b.ends[1];
+    final level = _hi(cs, 0, cs.length - 1);
+    final slI = _argLo(cs, 0, first);
+    final sl = cs[slI].l;
+    final pl = _lo(cs, first, cs.length - 1);
+    final sI = cs.length;
+    final sc = level - 1.5;
+    cs.add(Candle(cs.last.c, level + _j(r, 3, 4.5), cs.last.c - .5, sc));
+    cs.add(Candle(sc, sc + .4, pl - 3, pl - 2.4)); // displacement through the pullback
+    return (cs: cs, first: first, level: level, sI: sI, slI: slI, sl: sl, pl: pl);
+  }
+
+  // ── Next target: after the sweep and displacement, where is price drawn?
+  static Drill _target(_F f, math.Random r) {
+    final s = _sweepSetup(r);
+    final cs = s.cs;
+    final n0 = cs.length;
+    cs.addAll(buildLegs(cs.last.c, [
+      [s.pl, 2],
+      [s.sl - _j(r, 2, 3.5), _n(r, 5, 7)],
+    ], amp: 1.0).candles);
+    final tI = _argLo(cs, n0, cs.length - 1);
+    final end = cs.length + 1.0;
+    final right = '${f.w('Sell', 'Buy')}-side liquidity ${f.w('below', 'above')} the old swing ${f.w('low', 'high')}';
+    final opts = [
+      right,
+      f.w('Back above the swept highs', 'Back below the swept lows'),
+      'Into a range: liquidity no longer matters',
+    ]..shuffle(r);
+    return Drill(
+      kind: DrillKind.target,
+      prompt:
+          'The equal ${f.w('highs', 'lows')} were swept and price displaced ${f.w('down', 'up')}. Where is price drawn next?',
+      chart: f.chart(cs, n0, [
+        f.hline(s.first.toDouble(), n0 + 2.0, s.level, C.amber,
+            text: f.w('swept highs', 'swept lows'), start: .1, end: .4),
+        f.tag(s.sI.toDouble(), cs[s.sI].h + 4, 'SWEEP', C.red, start: .6, end: .85),
+      ], [
+        f.hline(s.slI.toDouble(), end, s.sl, C.cyan,
+            text: f.w('sell-side liquidity', 'buy-side liquidity'), start: .05, end: .35),
+        f.ring(tI.toDouble(), cs[tI].l, C.cyan, start: .7, end: .9),
+        f.tag(tI.toDouble(), cs[tI].l - 5, 'TARGET', C.cyan, start: .8, end: .95),
+      ]),
+      options: opts,
+      answer: opts.indexOf(right),
+      why: f.w(
+        'Buy-side liquidity was just used up. The draw flips to the opposite pool: the sell stops below the old swing low.',
+        'Sell-side liquidity was just used up. The draw flips to the opposite pool: the buy stops above the old swing high.',
+      ),
+    );
+  }
+
+  // ── Stop placement: which stop survives the retest after a sweep entry?
+  static Drill _stop(_F f, math.Random r) {
+    final s = _sweepSetup(r);
+    final cs = s.cs;
+    final n0 = cs.length;
+    final e = cs.last.c; // entry at the displacement close
+    final w = cs[s.sI].h; // sweep wick
+    final crowd = s.level + .5, safe = w + 1.2, tight = e + 2;
+    final hit = (crowd + w) / 2; // retest wick: beyond crowd + tight, short of safe
+    cs.add(Candle(e, e + 4.4, e - .3, e + 4));
+    cs.add(Candle(e + 4, hit, e + 3.6, s.level - 2.4));
+    cs.addAll(buildLegs(s.level - 2.4, [[s.sl - _j(r, 1, 3), _n(r, 6, 8)]], amp: 1.0).candles);
+    final labels = ['A', 'B', 'C']..shuffle(r);
+    final levels = [tight, crowd, safe]; // labels[i] names levels[i]
+    final x0 = s.sI - 3.0;
+    Ann line(int i, Color col, {double st = .2, double en = .5}) => f.hline(
+      x0, n0 + 3.0 + 2 * i, levels[i], col, text: labels[i], id: 'stop$i', start: st, end: en);
+    final hx = n0 + 1.0;
+    final dir = f.w('sell', 'buy');
+    return Drill(
+      kind: DrillKind.stop,
+      prompt:
+          'The equal ${f.w('highs', 'lows')} were swept and price broke ${f.w('down', 'up')}. You $dir at the last close. Where is the safest stop?',
+      chart: f.chart(cs, n0, [
+        f.hline(s.first.toDouble(), n0 - 1.0, s.level, C.faint, start: .1, end: .3),
+        f.tag(n0 - 1.0, e - 4, 'ENTRY', C.violet, start: .55, end: .7),
+        line(0, C.dim, st: .6, en: .8),
+        line(1, C.dim, st: .65, en: .85),
+        line(2, C.dim, st: .7, en: .9),
+      ], [
+        line(0, C.red, st: .05, en: .25),
+        line(1, C.red, st: .05, en: .25),
+        line(2, C.green, st: .05, en: .25),
+        f.ring(hx, hit, C.red, start: .35, end: .55),
+        f.tag(hx + 3, hit + 5, 'RETEST', C.red, start: .45, end: .65),
+      ]),
+      options: [for (final l in const ['A', 'B', 'C']) 'Stop at $l'],
+      answer: const ['A', 'B', 'C'].indexOf(labels[2]),
+      why:
+          'Stop ${labels[2]} sits beyond the sweep wick: the only place where the $dir idea is truly wrong. '
+          'Stop ${labels[0]} (tight) and stop ${labels[1]} (just beyond the old ${f.w('highs', 'lows')}, with the crowd) both got hit when price came back to retest.',
+    );
+  }
+}

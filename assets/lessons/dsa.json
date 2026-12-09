@@ -1,0 +1,678 @@
+{
+ "lessons": [
+  {
+   "id": "dsa-reverse",
+   "title": "Reverse a String",
+   "emoji": "01",
+   "accent": "green",
+   "hook": "Two pointers swap letters from both ends and meet in the middle.",
+   "intro": "Welcome. This lesson is about one of the most useful tricks in programming: the two pointer technique. We will use it to reverse a string without making a copy. Take your time, and press the button when you are ready for the next step.",
+   "keyPoints": [
+    "Two pointers start at opposite ends.",
+    "Swap, then move both inward.",
+    "Stop when the pointers meet: O(n) time, O(1) extra space."
+   ],
+   "quiz": {
+    "q": "When do the two pointers stop while reversing a string?",
+    "options": [
+     "When they meet or cross in the middle",
+     "When the left pointer reaches the end",
+     "After exactly n swaps",
+     "When the letters are equal"
+    ],
+    "answer": 0,
+    "why": "Each swap fixes two letters, so the pointers only need to travel until they meet."
+   },
+   "scene": {
+    "title": "ARRAY  ·  TWO POINTERS",
+    "nodes": [
+     {
+      "id": "goal",
+      "label": "reverse  HELLO  to  OLLEH",
+      "x": 0.5,
+      "y": 0.1,
+      "w": 0.62,
+      "shape": "round",
+      "color": "dim"
+     },
+     {
+      "id": "c0",
+      "label": "H",
+      "x": 0.2,
+      "y": 0.42,
+      "w": 0.11,
+      "h": 0.17
+     },
+     {
+      "id": "c1",
+      "label": "E",
+      "x": 0.35,
+      "y": 0.42,
+      "w": 0.11,
+      "h": 0.17
+     },
+     {
+      "id": "c2",
+      "label": "L",
+      "x": 0.5,
+      "y": 0.42,
+      "w": 0.11,
+      "h": 0.17
+     },
+     {
+      "id": "c3",
+      "label": "L",
+      "x": 0.65,
+      "y": 0.42,
+      "w": 0.11,
+      "h": 0.17
+     },
+     {
+      "id": "c4",
+      "label": "O",
+      "x": 0.8,
+      "y": 0.42,
+      "w": 0.11,
+      "h": 0.17
+     },
+     {
+      "id": "L",
+      "label": "L",
+      "x": 0.2,
+      "y": 0.76,
+      "w": 0.09,
+      "shape": "round",
+      "color": "green"
+     },
+     {
+      "id": "R",
+      "label": "R",
+      "x": 0.8,
+      "y": 0.76,
+      "w": 0.09,
+      "shape": "round",
+      "color": "amber"
+     }
+    ],
+    "edges": []
+   },
+   "steps": [
+    {
+     "title": "The goal",
+     "sub": "Reverse in place",
+     "caption": "Turn HELLO into OLLEH without building a second string.",
+     "show": [
+      "goal",
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "say": "We want to reverse the word hello, so that it reads o l l e h. The easy way is to build a new string backwards, but that uses extra memory. A smarter way is to reverse the letters right where they sit, in place.",
+     "points": [
+      "In place means no second array or string.",
+      "A string is just a row of letters we can index."
+     ],
+     "mistake": "Reaching for a built-in reverse in an interview. They want to see the technique."
+    },
+    {
+     "title": "Two pointers",
+     "sub": "One at each end",
+     "caption": "Put a pointer L on the first letter and R on the last one.",
+     "show": [
+      "L",
+      "R"
+     ],
+     "hot": [
+      "L",
+      "R"
+     ],
+     "say": "Now place two pointers. L, for left, points at the first letter. R, for right, points at the last one. These are just two index numbers, zero and four. Everything the algorithm does is move these two numbers towards each other.",
+     "points": [
+      "L starts at index 0, R starts at the last index.",
+      "Two small variables replace a whole extra array."
+     ],
+     "mistake": "Starting R at the length instead of length minus one. That is one past the end."
+    },
+    {
+     "title": "Swap the ends",
+     "sub": "H and O trade places",
+     "caption": "Swap the letters under L and R. The outer pair is now correct.",
+     "hot": [
+      "c0",
+      "c4"
+     ],
+     "vals": {
+      "c0": "O",
+      "c4": "H"
+     },
+     "tints": {
+      "c0": "green",
+      "c4": "green"
+     },
+     "say": "First swap. The letter under L, which is h, trades places with the letter under R, which is o. Watch both cells light up. The outermost pair is now exactly where it belongs, and we never need to touch it again.",
+     "points": [
+      "One swap fixes two positions at once.",
+      "Fixed letters stay fixed. We never revisit them."
+     ],
+     "mistake": "Overwriting one letter before saving it. A swap needs a temporary variable, or a simultaneous assignment."
+    },
+    {
+     "title": "Move inward",
+     "sub": "Next pair",
+     "caption": "Move L right and R left, then swap again. E and L trade places.",
+     "moves": {
+      "L": [
+       0.35,
+       0.76
+      ],
+      "R": [
+       0.65,
+       0.76
+      ]
+     },
+     "hot": [
+      "c1",
+      "c3"
+     ],
+     "vals": {
+      "c1": "L",
+      "c3": "E"
+     },
+     "tints": {
+      "c1": "green",
+      "c3": "green"
+     },
+     "say": "Now move both pointers one step inward. L goes right, R goes left. They now point at e and l. Swap them. The second pair is done. Notice how the unsorted part of the word keeps shrinking from both sides.",
+     "points": [
+      "Each round: swap, then L plus one, R minus one.",
+      "The untouched middle gets smaller every round."
+     ],
+     "mistake": "Moving only one pointer. Both must move, or the loop never finishes."
+    },
+    {
+     "title": "Meet in the middle",
+     "sub": "Time to stop",
+     "caption": "L and R meet at the middle letter. Nothing left to swap: done.",
+     "moves": {
+      "L": [
+       0.45,
+       0.76
+      ],
+      "R": [
+       0.55,
+       0.76
+      ]
+     },
+     "hot": [
+      "c2"
+     ],
+     "tints": {
+      "c2": "green"
+     },
+     "vals": {
+      "goal": "done:  OLLEH  in  O(n)  time,  O(1)  space"
+     },
+     "say": "The pointers have met on the middle letter. A single letter has nothing to swap with, so we stop. The word now reads o l l e h. We touched each letter once, so the time is big O of n, and we used no extra memory, which is big O of one.",
+     "points": [
+      "Loop while L is less than R.",
+      "Time O(n), extra space O(1)."
+     ],
+     "mistake": "Looping until L equals R, or past it. For an odd length that swaps the middle with itself, and for an even length it undoes your work."
+    }
+   ]
+  },
+  {
+   "id": "dsa-binary",
+   "title": "Binary Search",
+   "emoji": "02",
+   "accent": "green",
+   "hook": "Find anything in a sorted list by throwing away half of it each time.",
+   "intro": "Welcome. In this lesson you will learn binary search, the reason a sorted list can be searched almost instantly. The idea is simple, and once you see it you will notice it everywhere.",
+   "keyPoints": [
+    "Only works on sorted data.",
+    "Check the middle, discard the wrong half.",
+    "About log n steps: 1,000,000 items need roughly 20 looks."
+   ],
+   "quiz": {
+    "q": "Roughly how many looks does binary search need for one million sorted items?",
+    "options": [
+     "About 20",
+     "About 1,000",
+     "About 500,000",
+     "1,000,000"
+    ],
+    "answer": 0,
+    "why": "Each look halves the list. Halving a million about twenty times leaves one item."
+   },
+   "scene": {
+    "title": "SORTED ARRAY  ·  BINARY SEARCH",
+    "nodes": [
+     {
+      "id": "goal",
+      "label": "find  23  in  this  sorted  list",
+      "x": 0.5,
+      "y": 0.1,
+      "w": 0.6,
+      "shape": "round",
+      "color": "dim"
+     },
+     {
+      "id": "c0",
+      "label": "2",
+      "x": 0.12,
+      "y": 0.42,
+      "w": 0.1,
+      "h": 0.17
+     },
+     {
+      "id": "c1",
+      "label": "5",
+      "x": 0.246,
+      "y": 0.42,
+      "w": 0.1,
+      "h": 0.17
+     },
+     {
+      "id": "c2",
+      "label": "8",
+      "x": 0.372,
+      "y": 0.42,
+      "w": 0.1,
+      "h": 0.17
+     },
+     {
+      "id": "c3",
+      "label": "12",
+      "x": 0.5,
+      "y": 0.42,
+      "w": 0.1,
+      "h": 0.17
+     },
+     {
+      "id": "c4",
+      "label": "16",
+      "x": 0.626,
+      "y": 0.42,
+      "w": 0.1,
+      "h": 0.17
+     },
+     {
+      "id": "c5",
+      "label": "23",
+      "x": 0.754,
+      "y": 0.42,
+      "w": 0.1,
+      "h": 0.17
+     },
+     {
+      "id": "c6",
+      "label": "38",
+      "x": 0.88,
+      "y": 0.42,
+      "w": 0.1,
+      "h": 0.17
+     },
+     {
+      "id": "L",
+      "label": "L",
+      "x": 0.12,
+      "y": 0.74,
+      "w": 0.09,
+      "shape": "round",
+      "color": "green"
+     },
+     {
+      "id": "M",
+      "label": "M",
+      "x": 0.5,
+      "y": 0.74,
+      "w": 0.09,
+      "shape": "round",
+      "color": "cyan"
+     },
+     {
+      "id": "R",
+      "label": "R",
+      "x": 0.88,
+      "y": 0.74,
+      "w": 0.09,
+      "shape": "round",
+      "color": "amber"
+     },
+     {
+      "id": "big",
+      "label": "1,000,000 items  ->  about 20 looks",
+      "x": 0.5,
+      "y": 0.93,
+      "w": 0.7,
+      "shape": "round",
+      "color": "violet"
+     }
+    ],
+    "edges": []
+   },
+   "steps": [
+    {
+     "title": "A sorted list",
+     "sub": "The one requirement",
+     "caption": "We want to find 23. The list is sorted, smallest to largest.",
+     "show": [
+      "goal",
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6"
+     ],
+     "say": "Here is a sorted list of seven numbers, and we want to know where the number twenty three is. We could check every item from the left, but that is slow for a big list. Because the list is sorted, we can do far better.",
+     "points": [
+      "Sorted order is the whole trick.",
+      "Checking every item is called linear search."
+     ],
+     "mistake": "Trying binary search on unsorted data. It silently gives wrong answers."
+    },
+    {
+     "title": "Look in the middle",
+     "sub": "Compare with the target",
+     "caption": "The middle is 12. Our target 23 is bigger, so it must be to the right.",
+     "show": [
+      "L",
+      "M",
+      "R"
+     ],
+     "hot": [
+      "c3",
+      "M"
+     ],
+     "tints": {
+      "c3": "amber"
+     },
+     "say": "Put one pointer at each end and look at the middle. The middle value is twelve. We are looking for twenty three, which is bigger. Since the list is sorted, everything to the left of twelve is smaller still. So the answer cannot be there.",
+     "points": [
+      "Middle index = (L + R) / 2.",
+      "One comparison rules out half the list."
+     ],
+     "mistake": "Computing the middle as L + R divided by two in languages where that can overflow. Use L + (R - L) / 2."
+    },
+    {
+     "title": "Throw away half",
+     "sub": "Left side is gone",
+     "caption": "Everything up to 12 is impossible. Move L just past the middle.",
+     "moves": {
+      "L": [
+       0.626,
+       0.74
+      ]
+     },
+     "tints": {
+      "c0": "faint",
+      "c1": "faint",
+      "c2": "faint",
+      "c3": "faint"
+     },
+     "say": "So we throw the whole left half away. We move L to just after the middle. Four numbers are gone in a single step, without ever looking at them. The search area is now only three items.",
+     "points": [
+      "New L = middle + 1, because the middle was already checked.",
+      "The search range halves every time."
+     ],
+     "mistake": "Setting L to the middle instead of middle plus one. That can loop forever."
+    },
+    {
+     "title": "Check the new middle",
+     "sub": "Found it",
+     "caption": "The new middle is 23. That is our target, found at index 5.",
+     "moves": {
+      "M": [
+       0.754,
+       0.74
+      ]
+     },
+     "hot": [
+      "c5",
+      "M"
+     ],
+     "tints": {
+      "c5": "green"
+     },
+     "vals": {
+      "goal": "found  23  at  index  5"
+     },
+     "say": "Now look at the middle of what is left. It is twenty three. That is our target, found at index five, after only two looks. If it had been smaller, we would have thrown away the right half instead.",
+     "points": [
+      "Equal: return the index.",
+      "Smaller: move R. Bigger: move L."
+     ],
+     "mistake": "Forgetting the not found case. Stop when L passes R and return minus one."
+    },
+    {
+     "title": "Why it is fast",
+     "sub": "Halving adds up",
+     "caption": "A million items need only about 20 looks. That is O(log n).",
+     "show": [
+      "big"
+     ],
+     "hot": [
+      "big"
+     ],
+     "say": "Here is why this matters. Each look halves the list. Start with one million items and halve them twenty times, and only one is left. So a million items need about twenty looks, not a million. That growth rate is called big O of log n.",
+     "points": [
+      "Doubling the list adds just one more look.",
+      "Log n is dramatically smaller than n."
+     ],
+     "mistake": "Sorting just to search once. Sorting costs more than a single linear search."
+    }
+   ]
+  },
+  {
+   "id": "dsa-stack",
+   "title": "Stack: Valid Brackets",
+   "emoji": "03",
+   "accent": "green",
+   "hook": "Last in, first out: how a stack checks that every bracket is closed.",
+   "intro": "Welcome. A stack is one of the simplest data structures, and one of the most useful. In this lesson we use it to check whether brackets in a piece of code are balanced.",
+   "keyPoints": [
+    "A stack is last in, first out.",
+    "Push every opener; pop when a closer arrives.",
+    "Valid only if the stack ends empty."
+   ],
+   "quiz": {
+    "q": "What does the stack hold when the input is a valid bracket string, once every character is read?",
+    "options": [
+     "Nothing, it is empty",
+     "The last opener",
+     "All the closers",
+     "The first opener"
+    ],
+    "answer": 0,
+    "why": "Every opener was matched and popped by its closer, so nothing is left."
+   },
+   "scene": {
+    "title": "STACK  ·  LAST IN, FIRST OUT",
+    "nodes": [
+     {
+      "id": "goal",
+      "label": "is   ( [ ] )   valid?",
+      "x": 0.3,
+      "y": 0.1,
+      "w": 0.46,
+      "shape": "round",
+      "color": "dim"
+     },
+     {
+      "id": "t0",
+      "label": "(",
+      "x": 0.1,
+      "y": 0.4,
+      "w": 0.09,
+      "h": 0.17
+     },
+     {
+      "id": "t1",
+      "label": "[",
+      "x": 0.22,
+      "y": 0.4,
+      "w": 0.09,
+      "h": 0.17
+     },
+     {
+      "id": "t2",
+      "label": "]",
+      "x": 0.34,
+      "y": 0.4,
+      "w": 0.09,
+      "h": 0.17
+     },
+     {
+      "id": "t3",
+      "label": ")",
+      "x": 0.46,
+      "y": 0.4,
+      "w": 0.09,
+      "h": 0.17
+     },
+     {
+      "id": "frame",
+      "label": "",
+      "x": 0.78,
+      "y": 0.6,
+      "w": 0.26,
+      "h": 0.64,
+      "color": "dim"
+     },
+     {
+      "id": "stk",
+      "label": "STACK",
+      "x": 0.78,
+      "y": 0.1,
+      "w": 0.2,
+      "shape": "round",
+      "color": "cyan"
+     },
+     {
+      "id": "s0",
+      "label": "(",
+      "x": 0.78,
+      "y": 0.8,
+      "w": 0.18,
+      "h": 0.14
+     },
+     {
+      "id": "s1",
+      "label": "[",
+      "x": 0.78,
+      "y": 0.62,
+      "w": 0.18,
+      "h": 0.14,
+      "color": "violet"
+     }
+    ],
+    "edges": []
+   },
+   "steps": [
+    {
+     "title": "What is a stack?",
+     "sub": "Like a pile of plates",
+     "caption": "You can only add or remove at the top. The last plate in is the first out.",
+     "show": [
+      "goal",
+      "t0",
+      "t1",
+      "t2",
+      "t3",
+      "frame",
+      "stk"
+     ],
+     "say": "A stack is like a pile of plates. You can only put a plate on top, and you can only take a plate from the top. So the last plate you added is always the first one you remove. We will read these four brackets one by one and use the stack to remember what is still open.",
+     "points": [
+      "Push adds to the top. Pop removes from the top.",
+      "Peek looks at the top without removing it."
+     ],
+     "mistake": "Reaching into the middle of a stack. If you need that, a stack is the wrong tool."
+    },
+    {
+     "title": "Read an opener",
+     "sub": "( goes on the stack",
+     "caption": "An opening bracket is a promise. Push it so we remember it needs closing.",
+     "show": [
+      "s0"
+     ],
+     "hot": [
+      "t0"
+     ],
+     "say": "The first character is an opening round bracket. An opener is a promise that a matching closer must come later. So we push it onto the stack, to remember that something is still open.",
+     "points": [
+      "Every opener gets pushed.",
+      "The stack always shows what is still waiting to close."
+     ],
+     "mistake": "Pushing closers too. Only openers are waiting for a partner."
+    },
+    {
+     "title": "Another opener",
+     "sub": "[ goes on top",
+     "caption": "Push the square bracket. It sits on top of the round one.",
+     "show": [
+      "s1"
+     ],
+     "hot": [
+      "t1"
+     ],
+     "say": "Next comes an opening square bracket. We push it too. Now the square bracket sits on top of the round one, which means it must be closed first. That is exactly the last in, first out rule at work.",
+     "points": [
+      "Inner brackets must close before outer ones.",
+      "The top of the stack is always the next expected closer."
+     ],
+     "mistake": "Counting brackets instead of using a stack. Counts cannot tell that ( ] is wrong."
+    },
+    {
+     "title": "Read a closer",
+     "sub": "] must match the top",
+     "caption": "A closing square bracket arrives. The top is [, so they match. Pop it.",
+     "hot": [
+      "t2"
+     ],
+     "gone": [
+      "s1"
+     ],
+     "tints": {
+      "t1": "green",
+      "t2": "green"
+     },
+     "say": "Now a closing square bracket arrives. We look at the top of the stack. It is an opening square bracket, a perfect match. So we pop it off, and both brackets are settled. If the top had been a different bracket, the string would be invalid right here.",
+     "points": [
+      "Closer arrives: compare it with the top.",
+      "Match: pop. Mismatch or empty stack: invalid."
+     ],
+     "mistake": "Popping without checking, which crashes on an empty stack."
+    },
+    {
+     "title": "Finish",
+     "sub": "Empty stack = valid",
+     "caption": ") matches (, pop it. The stack is empty, so the string is valid.",
+     "hot": [
+      "t3"
+     ],
+     "gone": [
+      "s0"
+     ],
+     "tints": {
+      "t0": "green",
+      "t3": "green"
+     },
+     "vals": {
+      "goal": "valid:  the  stack  is  empty"
+     },
+     "say": "The last character is a closing round bracket. The top of the stack is the matching opener, so we pop it. The input is finished and the stack is empty, which means every opener found its closer. The string is valid. Remember that last check, because leftover openers also make a string invalid.",
+     "points": [
+      "Always check that the stack is empty at the end.",
+      "Time O(n): each character is pushed and popped at most once."
+     ],
+     "mistake": "Returning true as soon as the input ends. ( ( ) leaves an opener behind."
+    }
+   ]
+  }
+ ]
+}

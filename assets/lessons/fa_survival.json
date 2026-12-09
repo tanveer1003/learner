@@ -1,0 +1,595 @@
+{
+ "lessons": [
+  {
+   "id": "fa-lost",
+   "lang": "fa",
+   "title": "When You Don't Understand",
+   "emoji": "01",
+   "accent": "pink",
+   "hook": "Five sentences that rescue any conversation.",
+   "intro": "Welcome. You will not understand everything, and that is normal. This lesson gives you five sentences that rescue any conversation: I do not understand, please repeat, speak slowly, I am learning Persian, and what does this mean.",
+   "keyPoints": [
+    "Nemifahmam = I do not understand.",
+    "Lotfan tekrār konid = please repeat.",
+    "Āheste-tar sohbat konid = speak more slowly."
+   ],
+   "quiz": {
+    "q": "Which phrase means \"I do not understand\"?",
+    "options": [
+     "Nemifahmam",
+     "Nemidānam",
+     "Mamnun",
+     "Kojāst?"
+    ],
+    "answer": 0,
+    "why": "Nemifahmam: I do not understand. Nemidānam means I do not know."
+   },
+   "steps": [
+    {
+     "title": "I don't understand",
+     "sub": "The first rescue",
+     "caption": "Nemifahmam.",
+     "say": "The first sentence to learn is nemifahmam, I do not understand. Fahmidan is to understand, and nemi in front makes it negative. Say it calmly with a smile and people will slow down.",
+     "points": [
+      "Mifahmam = I understand. Nemifahmam = I do not.",
+      "Say it with a smile."
+     ],
+     "mistake": "Nodding and pretending. Say it.",
+     "phrase": {
+      "ar": "نمی‌فهمم",
+      "tr": "nemifahmam",
+      "en": "I do not understand",
+      "parts": [
+       {
+        "ar": "می‌فهمم",
+        "tr": "mifahmam",
+        "en": "I understand"
+       },
+       {
+        "ar": "نمی‌فهمم",
+        "tr": "nemifahmam",
+        "en": "I do not understand"
+       }
+      ],
+      "arSay": "نمی‌فهمم."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Please repeat",
+     "sub": "One more time",
+     "caption": "Lotfan tekrār konid.",
+     "say": "Next, ask for it again: lotfan tekraar koneed, please repeat. Tekraar means repetition. You can also say dobaare, again.",
+     "points": [
+      "Tekrār kardan = to repeat.",
+      "Dobāre = again."
+     ],
+     "mistake": "Saying what? in English.",
+     "phrase": {
+      "ar": "لطفاً تکرار کنید",
+      "tr": "lotfan tekrār konid",
+      "en": "Please repeat",
+      "parts": [
+       {
+        "ar": "لطفاً",
+        "tr": "lotfan",
+        "en": "please"
+       },
+       {
+        "ar": "تکرار کنید",
+        "tr": "tekrār konid",
+        "en": "repeat"
+       },
+       {
+        "ar": "دوباره",
+        "tr": "dobāre",
+        "en": "again"
+       }
+      ],
+      "arSay": "لطفاً تکرار کنید. دوباره."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Speak slowly",
+     "sub": "Give yourself time",
+     "caption": "Āheste-tar sohbat konid.",
+     "say": "Now ask them to slow down: aahestetar sohbat koneed, speak more slowly. Aaheste is slow, and tar is more. Native speakers talk fast, so this helps a lot.",
+     "points": [
+      "Āheste = slow. -tar = more.",
+      "Sohbat kardan = to talk."
+     ],
+     "mistake": "Asking them to speak louder. They need to speak slower.",
+     "phrase": {
+      "ar": "آهسته‌تر صحبت کنید",
+      "tr": "āheste-tar sohbat konid",
+      "en": "Please speak more slowly",
+      "parts": [
+       {
+        "ar": "آهسته‌تر",
+        "tr": "āheste-tar",
+        "en": "more slowly"
+       },
+       {
+        "ar": "صحبت کنید",
+        "tr": "sohbat konid",
+        "en": "speak"
+       }
+      ],
+      "arSay": "آهسته‌تر صحبت کنید."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I am learning",
+     "sub": "Show goodwill",
+     "caption": "Man fārsi yād migiram.",
+     "say": "Tell them you are learning: man faarsi yaad migiram, I am learning Persian. People are usually delighted. You can also ask engelisi baladeed, do you know English.",
+     "points": [
+      "Yād gereftan = to learn.",
+      "Engelisi balad-id? = do you know English?"
+     ],
+     "mistake": "Apologising too much. Trying is respected.",
+     "phrase": {
+      "ar": "من فارسی یاد می‌گیرم",
+      "tr": "man fārsi yād migiram",
+      "en": "I am learning Persian",
+      "parts": [
+       {
+        "ar": "من",
+        "tr": "man",
+        "en": "I"
+       },
+       {
+        "ar": "فارسی",
+        "tr": "fārsi",
+        "en": "Persian"
+       },
+       {
+        "ar": "یاد می‌گیرم",
+        "tr": "yād migiram",
+        "en": "I am learning"
+       },
+       {
+        "ar": "انگلیسی بلدید؟",
+        "tr": "engelisi balad-id?",
+        "en": "do you know English?"
+       }
+      ],
+      "arSay": "من فارسی یاد می‌گیرم. انگلیسی بلدید؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "What does it mean?",
+     "sub": "Learn new words",
+     "caption": "In yaʿni chi?",
+     "say": "Finally, learn words by asking: in yaani chi, what does this mean. Point at something and ask. Each answer is a free lesson.",
+     "points": [
+      "Yaʿni = means.",
+      "In = this. Chi = what."
+     ],
+     "mistake": "Never asking.",
+     "phrase": {
+      "ar": "این یعنی چی؟",
+      "tr": "in yaʿni chi?",
+      "en": "What does this mean?",
+      "parts": [
+       {
+        "ar": "این",
+        "tr": "in",
+        "en": "this"
+       },
+       {
+        "ar": "یعنی",
+        "tr": "yaʿni",
+        "en": "means"
+       },
+       {
+        "ar": "چی",
+        "tr": "chi",
+        "en": "what"
+       }
+      ],
+      "arSay": "این یعنی چی؟"
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-help",
+   "lang": "fa",
+   "title": "Help and Emergencies",
+   "emoji": "02",
+   "accent": "pink",
+   "hook": "Ask for help, say you are lost or unwell, and ask someone to call the police or ambulance.",
+   "intro": "Welcome. We hope you never need these phrases, but it is much better to know them. In this lesson: asking for help, saying you are lost, saying you are unwell, and calling emergency services. In Iran the police number is one one zero and emergency medical is one one five, but always check the number for where you are.",
+   "keyPoints": [
+    "Komak! = help!",
+    "Gom shodam = I am lost.",
+    "Doktor lāzem dāram = I need a doctor."
+   ],
+   "quiz": {
+    "q": "What does \"gom shodam\" mean?",
+    "options": [
+     "I am lost",
+     "I am hungry",
+     "I am tired",
+     "I am happy"
+    ],
+    "answer": 0,
+    "why": "Gom shodan is to get lost. Gom shodam is I am lost."
+   },
+   "steps": [
+    {
+     "title": "Help me",
+     "sub": "Ask for help",
+     "caption": "Komak! Komakam konid.",
+     "say": "To ask for help, say komakam koneed, help me, or just shout komak, which means help. Say it loudly and clearly. People will come.",
+     "points": [
+      "Komak = help.",
+      "Komakam konid = please help me."
+     ],
+     "mistake": "Waiting too long to ask.",
+     "phrase": {
+      "ar": "کمکم کنید",
+      "tr": "komakam konid",
+      "en": "Help me",
+      "parts": [
+       {
+        "ar": "کمک",
+        "tr": "komak",
+        "en": "help"
+       },
+       {
+        "ar": "کمکم کنید",
+        "tr": "komakam konid",
+        "en": "please help me"
+       }
+      ],
+      "arSay": "کمک! کمکم کنید."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I am lost",
+     "sub": "Where am I?",
+     "caption": "Gom shodam.",
+     "say": "If you are lost, say gom shodam, I am lost. Persian has no gender, so it is the same for everyone. Add man kojaam, where am I. Show an address on your phone too.",
+     "points": [
+      "Gom shodam = I am lost.",
+      "Man kojām? = where am I?"
+     ],
+     "mistake": "Not showing an address.",
+     "phrase": {
+      "ar": "گم شدم",
+      "tr": "gom shodam",
+      "en": "I am lost",
+      "parts": [
+       {
+        "ar": "گم شدم",
+        "tr": "gom shodam",
+        "en": "I am lost"
+       },
+       {
+        "ar": "من کجام؟",
+        "tr": "man kojām?",
+        "en": "where am I?"
+       }
+      ],
+      "arSay": "گم شدم. من کجام؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I am unwell",
+     "sub": "Need a doctor",
+     "caption": "Hālam khub nist. Doktor lāzem dāram.",
+     "say": "If you feel unwell, say haalam khoob neest, I do not feel well, or mareezam, I am sick. Then say doktor laazem daaram, I need a doctor. Bimaarestaan is hospital.",
+     "points": [
+      "Hālam khub nist = I do not feel well.",
+      "Doktor lāzem dāram = I need a doctor."
+     ],
+     "mistake": "Waiting to see if it passes.",
+     "phrase": {
+      "ar": "دکتر لازم دارم",
+      "tr": "doktor lāzem dāram",
+      "en": "I need a doctor",
+      "parts": [
+       {
+        "ar": "حالم خوب نیست",
+        "tr": "hālam khub nist",
+        "en": "I do not feel well"
+       },
+       {
+        "ar": "مریضم",
+        "tr": "marizam",
+        "en": "I am sick"
+       },
+       {
+        "ar": "دکتر",
+        "tr": "doktor",
+        "en": "doctor"
+       },
+       {
+        "ar": "بیمارستان",
+        "tr": "bimārestān",
+        "en": "hospital"
+       }
+      ],
+      "arSay": "حالم خوب نیست. دکتر لازم دارم."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Call for help",
+     "sub": "Ask someone to call",
+     "caption": "Be orzhāns zang bezanid.",
+     "say": "Ask someone to call: be orzhaans zang bezaneed, call the emergency services, or be polis zang bezaneed, call the police. Zang is a call, and zadan is to hit, so zang zadan is to phone. Check the local numbers before you travel.",
+     "points": [
+      "Zang zadan = to phone.",
+      "Orzhāns = emergency. Polis = police."
+     ],
+     "mistake": "Assuming the number is the same in every country.",
+     "phrase": {
+      "ar": "به اورژانس زنگ بزنید",
+      "tr": "be orzhāns zang bezanid",
+      "en": "Call the emergency services",
+      "parts": [
+       {
+        "ar": "زنگ بزنید",
+        "tr": "zang bezanid",
+        "en": "call"
+       },
+       {
+        "ar": "اورژانس",
+        "tr": "orzhāns",
+        "en": "emergency"
+       },
+       {
+        "ar": "پلیس",
+        "tr": "polis",
+        "en": "police"
+       }
+      ],
+      "arSay": "به اورژانس زنگ بزنید. به پلیس زنگ بزنید."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-money",
+   "lang": "fa",
+   "title": "Money and Numbers",
+   "emoji": "03",
+   "accent": "pink",
+   "hook": "Tens, hundreds, thousands, prices, and paying.",
+   "intro": "Welcome. You know one to ten. In this lesson you go further: the tens, a hundred, a thousand, the teens, and the phrases for price and payment. A useful warning: prices in Iran are spoken in tomans, but many tags show rials, ten times larger.",
+   "keyPoints": [
+    "Bist = 20, panjāh = 50, sad = 100, hezār = 1000.",
+    "Gheymat = price. Gerun = expensive.",
+    "1 toman = 10 rials."
+   ],
+   "quiz": {
+    "q": "What is \"sad\"?",
+    "options": [
+     "100",
+     "10",
+     "1000",
+     "50"
+    ],
+    "answer": 0,
+    "why": "Sad is one hundred and hezār is one thousand."
+   },
+   "steps": [
+    {
+     "title": "Twenty to fifty",
+     "sub": "The tens",
+     "caption": "Bist, si, chehel, panjāh.",
+     "say": "The tens. Bist is twenty. Si is thirty. Chehel is forty. Panjaah is fifty. Panj is five, and aah is a ten ending, so panjaah is five tens.",
+     "points": [
+      "Bist = 20. Si = 30.",
+      "Chehel = 40. Panjāh = 50."
+     ],
+     "mistake": "Mixing panj (5) and panjāh (50).",
+     "phrase": {
+      "ar": "۲۰  ۳۰  ۴۰  ۵۰",
+      "tr": "bist · si · chehel · panjāh",
+      "en": "20 · 30 · 40 · 50",
+      "parts": [
+       {
+        "ar": "بیست",
+        "tr": "bist",
+        "en": "20"
+       },
+       {
+        "ar": "سی",
+        "tr": "si",
+        "en": "30"
+       },
+       {
+        "ar": "چهل",
+        "tr": "chehel",
+        "en": "40"
+       },
+       {
+        "ar": "پنجاه",
+        "tr": "panjāh",
+        "en": "50"
+       }
+      ],
+      "arSay": "بیست. سی. چهل. پنجاه."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Sixty to a thousand",
+     "sub": "Keep going",
+     "caption": "Shast, haftād, hashtād, navad, sad, hezār.",
+     "say": "Continue. Shast is sixty. Haftaad is seventy. Hashtaad is eighty. Navad is ninety. Sad is a hundred. And hezaar is a thousand. With these you can read almost any price.",
+     "points": [
+      "Sad = 100. Hezār = 1000.",
+      "Tens end in -ād from 70."
+     ],
+     "mistake": "Confusing hasht (8) and hashtād (80).",
+     "phrase": {
+      "ar": "۶۰  ۷۰  ۸۰  ۹۰  ۱۰۰",
+      "tr": "shast · haftād · hashtād · navad · sad",
+      "en": "60 · 70 · 80 · 90 · 100",
+      "parts": [
+       {
+        "ar": "شصت",
+        "tr": "shast",
+        "en": "60"
+       },
+       {
+        "ar": "هفتاد",
+        "tr": "haftād",
+        "en": "70"
+       },
+       {
+        "ar": "هشتاد",
+        "tr": "hashtād",
+        "en": "80"
+       },
+       {
+        "ar": "نود",
+        "tr": "navad",
+        "en": "90"
+       },
+       {
+        "ar": "صد",
+        "tr": "sad",
+        "en": "100"
+       },
+       {
+        "ar": "هزار",
+        "tr": "hezār",
+        "en": "1000"
+       }
+      ],
+      "arSay": "شصت. هفتاد. هشتاد. نود. صد. هزار."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Eleven to nineteen",
+     "sub": "The teens",
+     "caption": "Yāzdah, davāzdah, pānzdah, nuzdah.",
+     "say": "The teens have their own words. Yaazdah is eleven. Davaazdah is twelve. Paanzdah is fifteen, as the seller said. Nuzdah is nineteen. They are built from the unit and dah, ten.",
+     "points": [
+      "Yāzdah = 11. Davāzdah = 12.",
+      "Pānzdah = 15. Nuzdah = 19."
+     ],
+     "mistake": "Expecting a simple pattern. A few are irregular.",
+     "phrase": {
+      "ar": "۱۱  ۱۲  ۱۵  ۱۹",
+      "tr": "yāzdah · davāzdah · pānzdah · nuzdah",
+      "en": "11 · 12 · 15 · 19",
+      "parts": [
+       {
+        "ar": "یازده",
+        "tr": "yāzdah",
+        "en": "11"
+       },
+       {
+        "ar": "دوازده",
+        "tr": "davāzdah",
+        "en": "12"
+       },
+       {
+        "ar": "پانزده",
+        "tr": "pānzdah",
+        "en": "15"
+       },
+       {
+        "ar": "نوزده",
+        "tr": "nuzdah",
+        "en": "19"
+       }
+      ],
+      "arSay": "یازده. دوازده. پانزده. نوزده."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Prices",
+     "sub": "Cheap and expensive",
+     "caption": "Gheymat, gerun, ārzun, takhfif.",
+     "say": "To ask the price, say gheymatesh chande, what is its price, or just chande. Gerun is expensive, aarzoon is cheap. Takhfif is discount. You can ask takhfif daareed, is there a discount.",
+     "points": [
+      "Gheymat = price. Takhfif = discount.",
+      "Gerun = expensive. Ārzun = cheap."
+     ],
+     "mistake": "Not asking for a discount in a bazaar.",
+     "phrase": {
+      "ar": "قیمتش چنده؟",
+      "tr": "gheymatesh chande?",
+      "en": "What is its price?",
+      "parts": [
+       {
+        "ar": "قیمت",
+        "tr": "gheymat",
+        "en": "price"
+       },
+       {
+        "ar": "گرون",
+        "tr": "gerun",
+        "en": "expensive"
+       },
+       {
+        "ar": "ارزون",
+        "tr": "ārzun",
+        "en": "cheap"
+       },
+       {
+        "ar": "تخفیف",
+        "tr": "takhfif",
+        "en": "discount"
+       }
+      ],
+      "arSay": "قیمتش چنده؟ گرون. ارزون. تخفیف."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Paying",
+     "sub": "Cash or card",
+     "caption": "Kārt ghabul mikonid?",
+     "say": "To pay, ask kaart ghabool mikoneed, do you accept a card. Naghd means cash. Foreign bank cards often do not work in Iran, so ask first and carry cash in the local currency.",
+     "points": [
+      "Kārt = card. Naghd = cash.",
+      "Ghabul mikonid? = do you accept?"
+     ],
+     "mistake": "Relying on a foreign card. Ask first and carry cash.",
+     "phrase": {
+      "ar": "کارت قبول می‌کنید؟",
+      "tr": "kārt ghabul mikonid?",
+      "en": "Do you accept a card?",
+      "parts": [
+       {
+        "ar": "کارت",
+        "tr": "kārt",
+        "en": "card"
+       },
+       {
+        "ar": "قبول می‌کنید",
+        "tr": "ghabul mikonid",
+        "en": "you accept"
+       },
+       {
+        "ar": "نقد",
+        "tr": "naghd",
+        "en": "cash"
+       }
+      ],
+      "arSay": "کارت قبول می‌کنید؟ نقد."
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

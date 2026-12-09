@@ -1,0 +1,2138 @@
+{
+ "lessons": [
+  {
+   "id": "en-t-pres-simple",
+   "title": "Present Simple",
+   "lang": "en",
+   "emoji": "01",
+   "accent": "amber",
+   "hook": "عادتیں اور روزمرہ کی باتیں: علی کرکٹ کھیلتا ہے۔ (Present Indefinite)",
+   "intro": "اس سبق میں فعل حال مطلق سیکھیں گے، جسے انگریزی میں Present Simple کہتے ہیں۔ اردو میں اس کی پہچان ہے: تا ہے، تی ہے، تے ہیں۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "He، she، اور ایک شخص کے ساتھ فعل پر s: plays۔",
+    "منفی: does not / do not + فعل، بغیر s کے۔",
+    "سوال: Does / Do سے شروع کریں۔"
+   ],
+   "quiz": {
+    "q": "He ___ cricket every day. خالی جگہ میں کیا آئے گا؟",
+    "options": [
+     "play",
+     "plays",
+     "playing",
+     "played"
+    ],
+    "answer": 1,
+    "why": "He کے ساتھ Present Simple میں فعل پر s لگتا ہے: He plays۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + فعل (+s / es)  ·  Ali plays cricket.",
+     "say": "اردو میں جب جملے کے آخر میں تا ہے، تی ہے یا تے ہیں آئے، تو یہ Present Simple ہے۔ علی کرکٹ کھیلتا ہے: Ali plays cricket۔ دھیان دیں، he، she، it یا ایک شخص کے نام کے ساتھ فعل پر s لگتا ہے: plays۔ مگر I، you، we اور they کے ساتھ نہیں: I play، they play۔",
+     "points": [
+      "He / She / Ali + plays۔",
+      "I / You / We / They + play۔"
+     ],
+     "mistake": "He play کہنا۔ ایک شخص کے ساتھ s ضروری ہے: He plays۔",
+     "phrase": {
+      "ar": "Ali plays cricket.",
+      "tr": "علی پلیز کرکٹ۔",
+      "en": "علی کرکٹ کھیلتا ہے۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "plays",
+        "tr": "پلیز",
+        "en": "کھیلتا ہے"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali plays cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + does not / do not + فعل  ·  Ali does not play cricket.",
+     "say": "منفی جملے میں تا نہیں ہے: علی کرکٹ نہیں کھیلتا۔ انگریزی میں he اور she کے ساتھ does not، اور باقیوں کے ساتھ do not لگتا ہے۔ اہم بات: does آ جائے تو فعل سے s ہٹ جاتا ہے۔ Ali does not play cricket۔ بولنے میں چھوٹا روپ: doesn't اور don't۔",
+     "points": [
+      "Does not = doesn't، do not = don't۔",
+      "Does کے بعد فعل سادہ: play، plays نہیں۔"
+     ],
+     "mistake": "Ali does not plays کہنا۔ s صرف ایک جگہ آتا ہے، does میں۔",
+     "phrase": {
+      "ar": "Ali does not play cricket.",
+      "tr": "علی ڈز ناٹ پلے کرکٹ۔",
+      "en": "علی کرکٹ نہیں کھیلتا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "does not",
+        "tr": "ڈز ناٹ",
+        "en": "نہیں"
+       },
+       {
+        "ar": "play",
+        "tr": "پلے",
+        "en": "کھیلتا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali does not play cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "Does / Do + subject + فعل?  ·  Does Ali play cricket?",
+     "say": "سوال بنانے کے لیے does یا do جملے کے شروع میں لے آئیں: Does Ali play cricket? کیا علی کرکٹ کھیلتا ہے؟ یہاں بھی فعل سادہ رہتا ہے۔ جواب: Yes, he does یا No, he doesn't۔",
+     "points": [
+      "Does he / she ...? Do I / you / we / they ...?",
+      "جواب: Yes, he does. No, he doesn't."
+     ],
+     "mistake": "Ali plays cricket? صرف آواز اونچی کر کے پوچھنا۔ Does سے شروع کریں۔",
+     "phrase": {
+      "ar": "Does Ali play cricket?",
+      "tr": "ڈز علی پلے کرکٹ؟",
+      "en": "کیا علی کرکٹ کھیلتا ہے؟",
+      "parts": [
+       {
+        "ar": "Does",
+        "tr": "ڈز",
+        "en": "کیا"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "play",
+        "tr": "پلے",
+        "en": "کھیلتا ہے"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Does Ali play cricket?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "عادت، روٹین، ہمیشہ کی سچائی  ·  every day, always, usually",
+     "say": "Present Simple عادتوں اور روٹین کے لیے ہے، یعنی جو کام بار بار ہوتا ہے۔ اس کے ساتھ اکثر یہ الفاظ آتے ہیں: every day ہر روز، always ہمیشہ، usually عموماً، sometimes کبھی کبھی۔ سنیں: I play cricket every Sunday، میں ہر اتوار کرکٹ کھیلتا ہوں۔",
+     "points": [
+      "Every day، always، usually، never۔",
+      "ہمیشہ کی سچائی: The sun rises in the east۔"
+     ],
+     "mistake": "ابھی ہونے والے کام کے لیے Present Simple۔ ابھی کے لیے Present Continuous ہے۔",
+     "phrase": {
+      "ar": "I play cricket every Sunday.",
+      "tr": "آئی پلے کرکٹ ایوری سنڈے۔",
+      "en": "میں ہر اتوار کرکٹ کھیلتا ہوں۔",
+      "parts": [
+       {
+        "ar": "I play",
+        "tr": "آئی پلے",
+        "en": "میں کھیلتا ہوں"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       },
+       {
+        "ar": "every Sunday",
+        "tr": "ایوری سنڈے",
+        "en": "ہر اتوار"
+       }
+      ],
+      "arSay": "I play cricket every Sunday."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-pres-cont",
+   "title": "Present Continuous",
+   "lang": "en",
+   "emoji": "02",
+   "accent": "amber",
+   "hook": "ابھی ہو رہا کام: علی کرکٹ کھیل رہا ہے۔",
+   "intro": "اس سبق میں فعل حال جاری سیکھیں گے، جسے انگریزی میں Present Continuous کہتے ہیں۔ اردو میں اس کی پہچان ہے: رہا ہے، رہی ہے، رہے ہیں۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "am / is / are + فعل + ing۔",
+    "منفی: is not playing۔ سوال: Is Ali playing?",
+    "ابھی، اس وقت: now، right now، at the moment۔"
+   ],
+   "quiz": {
+    "q": "They ___ cricket now.",
+    "options": [
+     "is playing",
+     "are playing",
+     "plays",
+     "am playing"
+    ],
+    "answer": 1,
+    "why": "They کے ساتھ are آتا ہے: They are playing۔ I کے ساتھ am، اور he اور she کے ساتھ is۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + am / is / are + فعل-ing  ·  Ali is playing cricket.",
+     "say": "جب اردو میں رہا ہے، رہی ہے یا رہے ہیں آئے، تو یہ Present Continuous ہے۔ علی کرکٹ کھیل رہا ہے: Ali is playing cricket۔ بناوٹ: am، is یا are، پھر فعل کے ساتھ ing۔ I کے ساتھ am، he اور she کے ساتھ is، اور you، we، they کے ساتھ are۔",
+     "points": [
+      "I am، He / She is، You / We / They are۔",
+      "فعل + ing: play → playing۔"
+     ],
+     "mistake": "Ali playing cricket کہنا۔ is ضروری ہے۔",
+     "phrase": {
+      "ar": "Ali is playing cricket.",
+      "tr": "علی اِز پلیئنگ کرکٹ۔",
+      "en": "علی کرکٹ کھیل رہا ہے۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "is playing",
+        "tr": "اِز پلیئنگ",
+        "en": "کھیل رہا ہے"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali is playing cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + am / is / are + not + فعل-ing  ·  Ali is not playing.",
+     "say": "منفی کے لیے is کے بعد not لگائیں: Ali is not playing cricket، علی کرکٹ نہیں کھیل رہا۔ بولنے میں isn't اور aren't، مگر I am not کا چھوٹا روپ I'm not ہے۔",
+     "points": [
+      "Is not = isn't، are not = aren't۔",
+      "I am not = I'm not۔"
+     ],
+     "mistake": "Ali not playing کہنا۔ is not دونوں ضروری ہیں۔",
+     "phrase": {
+      "ar": "Ali is not playing cricket.",
+      "tr": "علی اِز ناٹ پلیئنگ کرکٹ۔",
+      "en": "علی کرکٹ نہیں کھیل رہا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "is not",
+        "tr": "اِز ناٹ",
+        "en": "نہیں ہے"
+       },
+       {
+        "ar": "playing",
+        "tr": "پلیئنگ",
+        "en": "کھیل رہا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali is not playing cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "Am / Is / Are + subject + فعل-ing?  ·  Is Ali playing cricket?",
+     "say": "سوال کے لیے is کو شروع میں لے آئیں: Is Ali playing cricket? کیا علی کرکٹ کھیل رہا ہے؟ جواب: Yes, he is یا No, he isn't۔ کہاں پوچھنا ہو تو: Where is Ali playing?",
+     "points": [
+      "Is he ...? Are they ...? Am I ...?",
+      "Where / What + is + subject + ing؟"
+     ],
+     "mistake": "Ali is playing? صرف لہجے سے پوچھنا۔ is پہلے لائیں۔",
+     "phrase": {
+      "ar": "Is Ali playing cricket?",
+      "tr": "اِز علی پلیئنگ کرکٹ؟",
+      "en": "کیا علی کرکٹ کھیل رہا ہے؟",
+      "parts": [
+       {
+        "ar": "Is",
+        "tr": "اِز",
+        "en": "کیا"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "playing",
+        "tr": "پلیئنگ",
+        "en": "کھیل رہا ہے"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Is Ali playing cricket?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "ابھی اس وقت  ·  now, right now, at the moment",
+     "say": "Present Continuous اس کام کے لیے ہے جو ابھی، بولتے وقت ہو رہا ہو۔ ساتھ اکثر now، right now یا at the moment آتا ہے۔ سنیں: I am learning English now، میں ابھی انگریزی سیکھ رہا ہوں۔ فون پر بہت کام آتا ہے: I am driving، میں گاڑی چلا رہا ہوں۔",
+     "points": [
+      "Now، right now، at the moment = ابھی۔",
+      "Look! اور Listen! کے بعد بھی یہی زمانہ۔"
+     ],
+     "mistake": "I am knowing کہنا۔ know، like، want جیسے فعل ing کے ساتھ نہیں آتے۔",
+     "phrase": {
+      "ar": "I am learning English now.",
+      "tr": "آئی ایم لرننگ انگلش ناؤ۔",
+      "en": "میں ابھی انگریزی سیکھ رہا ہوں۔",
+      "parts": [
+       {
+        "ar": "I am learning",
+        "tr": "آئی ایم لرننگ",
+        "en": "میں سیکھ رہا ہوں"
+       },
+       {
+        "ar": "English",
+        "tr": "انگلش",
+        "en": "انگریزی"
+       },
+       {
+        "ar": "now",
+        "tr": "ناؤ",
+        "en": "ابھی"
+       }
+      ],
+      "arSay": "I am learning English now."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-pres-perf",
+   "title": "Present Perfect",
+   "lang": "en",
+   "emoji": "03",
+   "accent": "amber",
+   "hook": "کام ابھی ابھی مکمل ہوا: علی کرکٹ کھیل چکا ہے۔",
+   "intro": "اس سبق میں فعل حال تمام سیکھیں گے، جسے انگریزی میں Present Perfect کہتے ہیں۔ اردو میں اس کی پہچان ہے: چکا ہے، چکی ہے، چکے ہیں۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "has / have + فعل کی تیسری شکل: played، eaten، gone۔",
+    "منفی: has not played۔ سوال: Has Ali played?",
+    "Just، already، yet، ever، never اسی زمانے کے ساتھ۔"
+   ],
+   "quiz": {
+    "q": "I ___ my homework. (میں اپنا ہوم ورک کر چکا ہوں)",
+    "options": [
+     "has done",
+     "have done",
+     "did done",
+     "am doing"
+    ],
+    "answer": 1,
+    "why": "I کے ساتھ have آتا ہے، اور پھر تیسری شکل done: I have done۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + has / have + فعل کی تیسری شکل  ·  Ali has played cricket.",
+     "say": "جب اردو میں چکا ہے، چکی ہے یا چکے ہیں آئے، یا کام ابھی ابھی ختم ہوا ہو، تو Present Perfect۔ علی کرکٹ کھیل چکا ہے: Ali has played cricket۔ He اور she کے ساتھ has، باقیوں کے ساتھ have۔ پھر فعل کی تیسری شکل: play سے played، eat سے eaten، go سے gone۔",
+     "points": [
+      "He / She has، I / You / We / They have۔",
+      "تیسری شکل: played، eaten، gone، written۔"
+     ],
+     "mistake": "Ali has play کہنا۔ تیسری شکل ضروری ہے: has played۔",
+     "phrase": {
+      "ar": "Ali has played cricket.",
+      "tr": "علی ہیز پلیڈ کرکٹ۔",
+      "en": "علی کرکٹ کھیل چکا ہے۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "has played",
+        "tr": "ہیز پلیڈ",
+        "en": "کھیل چکا ہے"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali has played cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + has / have + not + تیسری شکل  ·  Ali has not played.",
+     "say": "منفی کے لیے has کے بعد not: Ali has not played cricket، علی نے کرکٹ نہیں کھیلی۔ اکثر آخر میں yet لگتا ہے، یعنی ابھی تک: He hasn't played yet۔",
+     "points": [
+      "Has not = hasn't، have not = haven't۔",
+      "Yet = ابھی تک (منفی اور سوال میں)۔"
+     ],
+     "mistake": "Ali has not play کہنا۔ تیسری شکل: played۔",
+     "phrase": {
+      "ar": "Ali has not played cricket yet.",
+      "tr": "علی ہیز ناٹ پلیڈ کرکٹ یٹ۔",
+      "en": "علی نے ابھی تک کرکٹ نہیں کھیلی۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "has not played",
+        "tr": "ہیز ناٹ پلیڈ",
+        "en": "نہیں کھیلی"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       },
+       {
+        "ar": "yet",
+        "tr": "یٹ",
+        "en": "ابھی تک"
+       }
+      ],
+      "arSay": "Ali has not played cricket yet."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "Has / Have + subject + تیسری شکل?  ·  Has Ali played cricket?",
+     "say": "سوال کے لیے has شروع میں: Has Ali played cricket? کیا علی کرکٹ کھیل چکا ہے؟ زندگی کے تجربے کے لیے ever لگائیں: Have you ever been to London? کیا آپ کبھی لندن گئے ہیں؟",
+     "points": [
+      "Has he ...? Have you ...?",
+      "Ever = کبھی (سوال میں)۔"
+     ],
+     "mistake": "Did you ever...? اور Have you ever...? کو ملا دینا۔ تجربے کے لیے Have you ever۔",
+     "phrase": {
+      "ar": "Has Ali played cricket?",
+      "tr": "ہیز علی پلیڈ کرکٹ؟",
+      "en": "کیا علی کرکٹ کھیل چکا ہے؟",
+      "parts": [
+       {
+        "ar": "Has",
+        "tr": "ہیز",
+        "en": "کیا"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "played",
+        "tr": "پلیڈ",
+        "en": "کھیل چکا ہے"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Has Ali played cricket?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "ابھی مکمل ہوا، اثر ابھی تک  ·  just, already, yet, ever",
+     "say": "Present Perfect اس کام کے لیے ہے جو ہو چکا ہو مگر اس کا اثر ابھی باقی ہو، اور وقت نہ بتایا گیا ہو۔ ساتھ اکثر just ابھی ابھی، already پہلے ہی، اور yet آتا ہے۔ سنیں: I have already eaten، میں پہلے ہی کھا چکا ہوں۔",
+     "points": [
+      "Just = ابھی ابھی، already = پہلے ہی۔",
+      "وقت بتانا ہو (yesterday) تو Past Simple۔"
+     ],
+     "mistake": "I have eaten yesterday کہنا۔ yesterday کے ساتھ Past Simple: I ate yesterday۔",
+     "phrase": {
+      "ar": "I have already eaten.",
+      "tr": "آئی ہیو آلریڈی ایٹن۔",
+      "en": "میں پہلے ہی کھانا کھا چکا ہوں۔",
+      "parts": [
+       {
+        "ar": "I have",
+        "tr": "آئی ہیو",
+        "en": "میں چکا ہوں"
+       },
+       {
+        "ar": "already",
+        "tr": "آلریڈی",
+        "en": "پہلے ہی"
+       },
+       {
+        "ar": "eaten",
+        "tr": "ایٹن",
+        "en": "کھا"
+       }
+      ],
+      "arSay": "I have already eaten."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-pres-perf-cont",
+   "title": "Present Perfect Continuous",
+   "lang": "en",
+   "emoji": "04",
+   "accent": "amber",
+   "hook": "کام پہلے شروع ہوا اور ابھی تک جاری ہے: علی دو گھنٹے سے کرکٹ کھیل رہا ہے۔",
+   "intro": "اس سبق میں فعل حال تمام جاری سیکھیں گے، جسے انگریزی میں Present Perfect Continuous کہتے ہیں۔ اردو میں اس کی پہچان ہے: سے ... رہا ہے (وقت کے ساتھ)۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "has / have been + فعل-ing۔",
+    "For + مدت: for two hours۔ Since + شروع کا وقت: since morning۔",
+    "How long have you been ...? = کب سے ...؟"
+   ],
+   "quiz": {
+    "q": "I have been living here ___ 2020.",
+    "options": [
+     "for",
+     "since",
+     "from",
+     "at"
+    ],
+    "answer": 1,
+    "why": "شروع کا وقت (2020) ہو تو since۔ مدت ہو (five years) تو for۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + has / have been + فعل-ing + for / since  ·  Ali has been playing for two hours.",
+     "say": "جب اردو میں سے ... رہا ہے آئے، جیسے دو گھنٹے سے کھیل رہا ہے، تو یہ Present Perfect Continuous ہے۔ Ali has been playing cricket for two hours۔ بناوٹ: has یا have، پھر been، پھر فعل کے ساتھ ing، اور آخر میں وقت۔",
+     "points": [
+      "He / She has been، I / They have been۔",
+      "آخر میں وقت: for two hours۔"
+     ],
+     "mistake": "Ali is playing since two hours کہنا۔ یہ عام غلطی ہے، صحیح: has been playing for two hours۔",
+     "phrase": {
+      "ar": "Ali has been playing cricket for two hours.",
+      "tr": "علی ہیز بِن پلیئنگ کرکٹ فار ٹُو آورز۔",
+      "en": "علی دو گھنٹے سے کرکٹ کھیل رہا ہے۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "has been playing",
+        "tr": "ہیز بِن پلیئنگ",
+        "en": "کھیل رہا ہے"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       },
+       {
+        "ar": "for two hours",
+        "tr": "فار ٹُو آورز",
+        "en": "دو گھنٹے سے"
+       }
+      ],
+      "arSay": "Ali has been playing cricket for two hours."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + has / have not been + فعل-ing  ·  Ali has not been playing.",
+     "say": "منفی کے لیے has کے بعد not: Ali has not been playing cricket recently، علی آج کل کرکٹ نہیں کھیل رہا۔ Recently یعنی حال ہی میں، آج کل۔",
+     "points": [
+      "Hasn't been / haven't been۔",
+      "Recently = آج کل، حال ہی میں۔"
+     ],
+     "mistake": "Ali has not being playing کہنا۔ صحیح لفظ been ہے، being نہیں۔",
+     "phrase": {
+      "ar": "Ali has not been playing cricket recently.",
+      "tr": "علی ہیز ناٹ بِن پلیئنگ کرکٹ ریسنٹلی۔",
+      "en": "علی آج کل کرکٹ نہیں کھیل رہا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "has not been playing",
+        "tr": "ہیز ناٹ بِن پلیئنگ",
+        "en": "نہیں کھیل رہا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       },
+       {
+        "ar": "recently",
+        "tr": "ریسنٹلی",
+        "en": "آج کل"
+       }
+      ],
+      "arSay": "Ali has not been playing cricket recently."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "How long + has / have + subject + been + فعل-ing?",
+     "say": "اس زمانے کا سب سے عام سوال ہے How long، یعنی کب سے: How long has Ali been playing cricket? علی کب سے کرکٹ کھیل رہا ہے؟ جواب: For two hours یا Since ten o'clock۔",
+     "points": [
+      "How long = کب سے، کتنی دیر سے۔",
+      "جواب: for + مدت یا since + وقت۔"
+     ],
+     "mistake": "Since when you are playing? کہنا۔ صحیح: How long have you been playing?",
+     "phrase": {
+      "ar": "How long has Ali been playing cricket?",
+      "tr": "ہاؤ لانگ ہیز علی بِن پلیئنگ کرکٹ؟",
+      "en": "علی کب سے کرکٹ کھیل رہا ہے؟",
+      "parts": [
+       {
+        "ar": "How long",
+        "tr": "ہاؤ لانگ",
+        "en": "کب سے"
+       },
+       {
+        "ar": "has Ali been",
+        "tr": "ہیز علی بِن",
+        "en": "علی"
+       },
+       {
+        "ar": "playing",
+        "tr": "پلیئنگ",
+        "en": "کھیل رہا ہے"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "How long has Ali been playing cricket?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "For اور since کا فرق  ·  for three months / since January",
+     "say": "یہ زمانہ اس کام کے لیے ہے جو ماضی میں شروع ہوا اور ابھی تک جاری ہے۔ For کے بعد مدت آتی ہے: for three months، تین مہینے سے۔ Since کے بعد شروع کا وقت: since January، جنوری سے۔ سنیں: I have been learning English for three months۔",
+     "points": [
+      "For + مدت: for ten years۔",
+      "Since + نقطۂ آغاز: since 2020، since Monday۔"
+     ],
+     "mistake": "From three months کہنا۔ for یا since، from نہیں۔",
+     "phrase": {
+      "ar": "I have been learning English for three months.",
+      "tr": "آئی ہیو بِن لرننگ انگلش فار تھری منتھس۔",
+      "en": "میں تین مہینے سے انگریزی سیکھ رہا ہوں۔",
+      "parts": [
+       {
+        "ar": "I have been learning",
+        "tr": "آئی ہیو بِن لرننگ",
+        "en": "میں سیکھ رہا ہوں"
+       },
+       {
+        "ar": "English",
+        "tr": "انگلش",
+        "en": "انگریزی"
+       },
+       {
+        "ar": "for three months",
+        "tr": "فار تھری منتھس",
+        "en": "تین مہینے سے"
+       }
+      ],
+      "arSay": "I have been learning English for three months."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-past-simple",
+   "title": "Past Simple",
+   "lang": "en",
+   "emoji": "05",
+   "accent": "amber",
+   "hook": "ماضی میں ختم ہو چکا کام: علی نے کل کرکٹ کھیلی۔ (Past Indefinite)",
+   "intro": "اس سبق میں فعل ماضی مطلق سیکھیں گے، جسے انگریزی میں Past Simple کہتے ہیں۔ اردو میں اس کی پہچان ہے: ا، ی، ے (کھیلا، گیا)۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "فعل کی دوسری شکل: played، went، ate۔",
+    "منفی: did not + سادہ فعل: did not play۔",
+    "سوال: Did Ali play ...?"
+   ],
+   "quiz": {
+    "q": "Go کی دوسری شکل کیا ہے؟",
+    "options": [
+     "goed",
+     "gone",
+     "went",
+     "going"
+    ],
+    "answer": 2,
+    "why": "Go بے قاعدہ فعل ہے: go، went، gone۔ Past Simple میں went۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + فعل کی دوسری شکل  ·  Ali played cricket yesterday.",
+     "say": "جب اردو میں فعل ماضی ہو، جیسے کھیلا، گیا، کھایا، تو Past Simple۔ علی نے کل کرکٹ کھیلی: Ali played cricket yesterday۔ عام فعلوں پر ed لگتا ہے: play سے played۔ مگر کچھ فعل بے قاعدہ ہیں، انہیں یاد کرنا پڑتا ہے: go سے went، eat سے ate، see سے saw۔",
+     "points": [
+      "عام فعل + ed: played، worked، cooked۔",
+      "بے قاعدہ: went، ate، saw، came، bought۔"
+     ],
+     "mistake": "I goed کہنا۔ Go کا ماضی went ہے۔",
+     "phrase": {
+      "ar": "Ali played cricket yesterday.",
+      "tr": "علی پلیڈ کرکٹ یسٹرڈے۔",
+      "en": "علی نے کل کرکٹ کھیلی۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "played",
+        "tr": "پلیڈ",
+        "en": "کھیلی"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       },
+       {
+        "ar": "yesterday",
+        "tr": "یسٹرڈے",
+        "en": "کل"
+       }
+      ],
+      "arSay": "Ali played cricket yesterday."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + did not + سادہ فعل  ·  Ali did not play cricket.",
+     "say": "منفی میں did not لگتا ہے، سب کے لیے ایک جیسا۔ اہم بات: did آ جائے تو فعل واپس سادہ ہو جاتا ہے۔ Ali did not play cricket، play، played نہیں۔ بولنے میں didn't۔",
+     "points": [
+      "Did not = didn't، ہر subject کے ساتھ۔",
+      "Did کے بعد فعل سادہ: did not go، went نہیں۔"
+     ],
+     "mistake": "I did not went کہنا۔ صحیح: I did not go۔",
+     "phrase": {
+      "ar": "Ali did not play cricket.",
+      "tr": "علی ڈِڈ ناٹ پلے کرکٹ۔",
+      "en": "علی نے کرکٹ نہیں کھیلی۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "did not",
+        "tr": "ڈِڈ ناٹ",
+        "en": "نہیں"
+       },
+       {
+        "ar": "play",
+        "tr": "پلے",
+        "en": "کھیلی"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali did not play cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "Did + subject + سادہ فعل?  ·  Did Ali play cricket?",
+     "say": "سوال کے لیے did شروع میں: Did Ali play cricket? کیا علی نے کرکٹ کھیلی؟ فعل یہاں بھی سادہ۔ جواب: Yes, he did یا No, he didn't۔ کہاں گیا؟ Where did he go?",
+     "points": [
+      "Did you ...? Did she ...?",
+      "جواب: Yes, I did. No, I didn't."
+     ],
+     "mistake": "Did you went? کہنا۔ صحیح: Did you go?",
+     "phrase": {
+      "ar": "Did Ali play cricket?",
+      "tr": "ڈِڈ علی پلے کرکٹ؟",
+      "en": "کیا علی نے کرکٹ کھیلی؟",
+      "parts": [
+       {
+        "ar": "Did",
+        "tr": "ڈِڈ",
+        "en": "کیا"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "play",
+        "tr": "پلے",
+        "en": "کھیلی"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Did Ali play cricket?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "ماضی کا خاص وقت  ·  yesterday, last week, ago, in 2020",
+     "say": "Past Simple اس کام کے لیے ہے جو ماضی میں ایک خاص وقت پر ختم ہو گیا۔ ساتھ اکثر yesterday کل، last week پچھلے ہفتے، two days ago دو دن پہلے آتے ہیں۔ سنیں: I went to Lahore last week، میں پچھلے ہفتے لاہور گیا۔",
+     "points": [
+      "Last week = پچھلے ہفتے، ago = پہلے۔",
+      "Two days ago = دو دن پہلے۔"
+     ],
+     "mistake": "Before two days کہنا۔ صحیح: two days ago۔",
+     "phrase": {
+      "ar": "I went to Lahore last week.",
+      "tr": "آئی وینٹ ٹو لاہور لاسٹ ویک۔",
+      "en": "میں پچھلے ہفتے لاہور گیا۔",
+      "parts": [
+       {
+        "ar": "I went",
+        "tr": "آئی وینٹ",
+        "en": "میں گیا"
+       },
+       {
+        "ar": "to Lahore",
+        "tr": "ٹو لاہور",
+        "en": "لاہور"
+       },
+       {
+        "ar": "last week",
+        "tr": "لاسٹ ویک",
+        "en": "پچھلے ہفتے"
+       }
+      ],
+      "arSay": "I went to Lahore last week."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-past-cont",
+   "title": "Past Continuous",
+   "lang": "en",
+   "emoji": "06",
+   "accent": "amber",
+   "hook": "ماضی میں جاری کام: علی کرکٹ کھیل رہا تھا۔",
+   "intro": "اس سبق میں فعل ماضی جاری سیکھیں گے، جسے انگریزی میں Past Continuous کہتے ہیں۔ اردو میں اس کی پہچان ہے: رہا تھا، رہی تھی، رہے تھے۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "was / were + فعل-ing۔",
+    "منفی: was not playing۔ سوال: Was Ali playing?",
+    "ایک کام جاری تھا جب دوسرا ہوا: I was sleeping when you called۔"
+   ],
+   "quiz": {
+    "q": "They ___ cricket at 5 pm yesterday.",
+    "options": [
+     "was playing",
+     "were playing",
+     "are playing",
+     "played playing"
+    ],
+    "answer": 1,
+    "why": "They کے ساتھ were: They were playing۔ I، he اور she کے ساتھ was۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + was / were + فعل-ing  ·  Ali was playing cricket.",
+     "say": "جب اردو میں رہا تھا، رہی تھی یا رہے تھے آئے، تو Past Continuous۔ علی کرکٹ کھیل رہا تھا: Ali was playing cricket۔ I، he، she کے ساتھ was، اور you، we، they کے ساتھ were۔",
+     "points": [
+      "I / He / She was، You / We / They were۔",
+      "فعل + ing: playing۔"
+     ],
+     "mistake": "They was playing کہنا۔ They کے ساتھ were۔",
+     "phrase": {
+      "ar": "Ali was playing cricket.",
+      "tr": "علی واز پلیئنگ کرکٹ۔",
+      "en": "علی کرکٹ کھیل رہا تھا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "was playing",
+        "tr": "واز پلیئنگ",
+        "en": "کھیل رہا تھا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali was playing cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + was / were not + فعل-ing  ·  Ali was not playing.",
+     "say": "منفی کے لیے was کے بعد not: Ali was not playing cricket، علی کرکٹ نہیں کھیل رہا تھا۔ بولنے میں wasn't اور weren't۔",
+     "points": [
+      "Was not = wasn't، were not = weren't۔",
+      "فعل ing کے ساتھ ہی رہتا ہے۔"
+     ],
+     "mistake": "Ali did not playing کہنا۔ صحیح: was not playing۔",
+     "phrase": {
+      "ar": "Ali was not playing cricket.",
+      "tr": "علی واز ناٹ پلیئنگ کرکٹ۔",
+      "en": "علی کرکٹ نہیں کھیل رہا تھا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "was not",
+        "tr": "واز ناٹ",
+        "en": "نہیں تھا"
+       },
+       {
+        "ar": "playing",
+        "tr": "پلیئنگ",
+        "en": "کھیل رہا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali was not playing cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "Was / Were + subject + فعل-ing?  ·  Was Ali playing cricket?",
+     "say": "سوال کے لیے was شروع میں: Was Ali playing cricket? کیا علی کرکٹ کھیل رہا تھا؟ جواب: Yes, he was یا No, he wasn't۔ What were you doing? آپ کیا کر رہے تھے؟",
+     "points": [
+      "Was he ...? Were you ...?",
+      "What were you doing? = آپ کیا کر رہے تھے؟"
+     ],
+     "mistake": "What you were doing? کہنا۔ were پہلے: What were you doing?",
+     "phrase": {
+      "ar": "Was Ali playing cricket?",
+      "tr": "واز علی پلیئنگ کرکٹ؟",
+      "en": "کیا علی کرکٹ کھیل رہا تھا؟",
+      "parts": [
+       {
+        "ar": "Was",
+        "tr": "واز",
+        "en": "کیا تھا"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "playing",
+        "tr": "پلیئنگ",
+        "en": "کھیل رہا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Was Ali playing cricket?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "ایک کام جاری تھا، دوسرا ہو گیا  ·  when, while",
+     "say": "یہ زمانہ اکثر Past Simple کے ساتھ آتا ہے۔ لمبا کام Past Continuous میں، اور جو کام بیچ میں ہوا وہ Past Simple میں۔ سنیں: I was sleeping when you called، جب آپ نے فون کیا میں سو رہا تھا۔ While یعنی جب تک، دوران۔",
+     "points": [
+      "لمبا کام: was sleeping۔ بیچ کا کام: called۔",
+      "While = دوران: while I was cooking۔"
+     ],
+     "mistake": "I was sleep when you called کہنا۔ ing ضروری ہے: sleeping۔",
+     "phrase": {
+      "ar": "I was sleeping when you called.",
+      "tr": "آئی واز سلیپنگ وین یو کالڈ۔",
+      "en": "جب آپ نے فون کیا تو میں سو رہا تھا۔",
+      "parts": [
+       {
+        "ar": "I was sleeping",
+        "tr": "آئی واز سلیپنگ",
+        "en": "میں سو رہا تھا"
+       },
+       {
+        "ar": "when",
+        "tr": "وین",
+        "en": "جب"
+       },
+       {
+        "ar": "you called",
+        "tr": "یو کالڈ",
+        "en": "آپ نے فون کیا"
+       }
+      ],
+      "arSay": "I was sleeping when you called."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-past-perf",
+   "title": "Past Perfect",
+   "lang": "en",
+   "emoji": "07",
+   "accent": "amber",
+   "hook": "ماضی میں ایک کام دوسرے سے پہلے ختم: علی کرکٹ کھیل چکا تھا۔",
+   "intro": "اس سبق میں فعل ماضی تمام سیکھیں گے، جسے انگریزی میں Past Perfect کہتے ہیں۔ اردو میں اس کی پہچان ہے: چکا تھا، چکی تھی، چکے تھے۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "had + فعل کی تیسری شکل، سب کے لیے۔",
+    "منفی: had not played۔ سوال: Had Ali played?",
+    "دو ماضی کے کاموں میں جو پہلے ہوا: had۔"
+   ],
+   "quiz": {
+    "q": "When I reached the station, the train ___.",
+    "options": [
+     "has left",
+     "had left",
+     "leaves",
+     "was leave"
+    ],
+    "answer": 1,
+    "why": "ٹرین پہلے جا چکی تھی، پھر میں پہنچا۔ پہلے والا کام Past Perfect: had left۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + had + فعل کی تیسری شکل  ·  Ali had played cricket.",
+     "say": "جب اردو میں چکا تھا، چکی تھی یا چکے تھے آئے، تو Past Perfect۔ علی کرکٹ کھیل چکا تھا: Ali had played cricket۔ یہ آسان ہے، کیونکہ سب کے ساتھ had ہی آتا ہے، پھر فعل کی تیسری شکل۔",
+     "points": [
+      "ہر subject کے ساتھ had۔",
+      "Had + played، eaten، gone، left۔"
+     ],
+     "mistake": "Ali had play کہنا۔ تیسری شکل: had played۔",
+     "phrase": {
+      "ar": "Ali had played cricket.",
+      "tr": "علی ہیڈ پلیڈ کرکٹ۔",
+      "en": "علی کرکٹ کھیل چکا تھا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "had played",
+        "tr": "ہیڈ پلیڈ",
+        "en": "کھیل چکا تھا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali had played cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + had not + تیسری شکل  ·  Ali had not played.",
+     "say": "منفی کے لیے had not: Ali had not played cricket before، علی نے پہلے کبھی کرکٹ نہیں کھیلی تھی۔ بولنے میں hadn't۔ Before یعنی پہلے۔",
+     "points": [
+      "Had not = hadn't۔",
+      "Before = پہلے۔"
+     ],
+     "mistake": "Ali did not had played کہنا۔ صرف had not۔",
+     "phrase": {
+      "ar": "Ali had not played cricket before.",
+      "tr": "علی ہیڈ ناٹ پلیڈ کرکٹ بیفور۔",
+      "en": "علی نے پہلے کبھی کرکٹ نہیں کھیلی تھی۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "had not played",
+        "tr": "ہیڈ ناٹ پلیڈ",
+        "en": "نہیں کھیلی تھی"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       },
+       {
+        "ar": "before",
+        "tr": "بیفور",
+        "en": "پہلے"
+       }
+      ],
+      "arSay": "Ali had not played cricket before."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "Had + subject + تیسری شکل?  ·  Had Ali played cricket?",
+     "say": "سوال کے لیے had شروع میں: Had Ali played cricket before? کیا علی پہلے کرکٹ کھیل چکا تھا؟ جواب: Yes, he had یا No, he hadn't۔",
+     "points": [
+      "Had you ...? Had they ...?",
+      "جواب: Yes, he had. No, he hadn't."
+     ],
+     "mistake": "Did Ali had played? کہنا۔ صرف Had Ali played?",
+     "phrase": {
+      "ar": "Had Ali played cricket before?",
+      "tr": "ہیڈ علی پلیڈ کرکٹ بیفور؟",
+      "en": "کیا علی پہلے کرکٹ کھیل چکا تھا؟",
+      "parts": [
+       {
+        "ar": "Had",
+        "tr": "ہیڈ",
+        "en": "کیا"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "played",
+        "tr": "پلیڈ",
+        "en": "کھیل چکا تھا"
+       },
+       {
+        "ar": "before",
+        "tr": "بیفور",
+        "en": "پہلے"
+       }
+      ],
+      "arSay": "Had Ali played cricket before?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "ماضی کے دو کام: پہلے والا had  ·  when, before, after",
+     "say": "Past Perfect تب استعمال ہوتا ہے جب ماضی میں دو کام ہوں اور یہ بتانا ہو کہ کون سا پہلے ہوا۔ پہلے والا کام had کے ساتھ۔ سنیں: The train had left when I reached the station، جب میں سٹیشن پہنچا تو ٹرین جا چکی تھی۔",
+     "points": [
+      "پہلا کام: had left۔ بعد والا: reached۔",
+      "اکیلے ماضی کے کام کے لیے Past Simple کافی ہے۔"
+     ],
+     "mistake": "ہر ماضی کے جملے میں had لگانا۔ صرف تب جب دو کاموں کی ترتیب بتانی ہو۔",
+     "phrase": {
+      "ar": "The train had left when I reached the station.",
+      "tr": "دا ٹرین ہیڈ لیفٹ وین آئی ریچڈ دا سٹیشن۔",
+      "en": "جب میں سٹیشن پہنچا تو ٹرین جا چکی تھی۔",
+      "parts": [
+       {
+        "ar": "The train",
+        "tr": "دا ٹرین",
+        "en": "ٹرین"
+       },
+       {
+        "ar": "had left",
+        "tr": "ہیڈ لیفٹ",
+        "en": "جا چکی تھی"
+       },
+       {
+        "ar": "when I reached",
+        "tr": "وین آئی ریچڈ",
+        "en": "جب میں پہنچا"
+       },
+       {
+        "ar": "the station",
+        "tr": "دا سٹیشن",
+        "en": "سٹیشن"
+       }
+      ],
+      "arSay": "The train had left when I reached the station."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-past-perf-cont",
+   "title": "Past Perfect Continuous",
+   "lang": "en",
+   "emoji": "08",
+   "accent": "amber",
+   "hook": "ماضی میں کچھ دیر سے جاری کام: علی دو گھنٹے سے کرکٹ کھیل رہا تھا۔",
+   "intro": "اس سبق میں فعل ماضی تمام جاری سیکھیں گے، جسے انگریزی میں Past Perfect Continuous کہتے ہیں۔ اردو میں اس کی پہچان ہے: سے ... رہا تھا (وقت کے ساتھ)۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "had been + فعل-ing، سب کے لیے۔",
+    "For + مدت یا since + وقت۔",
+    "ماضی کے کسی لمحے تک کتنی دیر سے جاری تھا۔"
+   ],
+   "quiz": {
+    "q": "She ___ for an hour when the bus came.",
+    "options": [
+     "has been waiting",
+     "had been waiting",
+     "is waiting",
+     "waits"
+    ],
+    "answer": 1,
+    "why": "بس آنے کے لمحے تک وہ ایک گھنٹے سے انتظار کر رہی تھی: had been waiting۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + had been + فعل-ing + for / since  ·  Ali had been playing for two hours.",
+     "say": "جب اردو میں سے ... رہا تھا آئے، جیسے دو گھنٹے سے کھیل رہا تھا، تو Past Perfect Continuous۔ Ali had been playing cricket for two hours۔ سب کے ساتھ had been، پھر فعل کے ساتھ ing۔",
+     "points": [
+      "ہر subject کے ساتھ had been۔",
+      "آخر میں مدت: for two hours۔"
+     ],
+     "mistake": "Ali was playing since two hours کہنا۔ صحیح: had been playing for two hours۔",
+     "phrase": {
+      "ar": "Ali had been playing cricket for two hours.",
+      "tr": "علی ہیڈ بِن پلیئنگ کرکٹ فار ٹُو آورز۔",
+      "en": "علی دو گھنٹے سے کرکٹ کھیل رہا تھا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "had been playing",
+        "tr": "ہیڈ بِن پلیئنگ",
+        "en": "کھیل رہا تھا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       },
+       {
+        "ar": "for two hours",
+        "tr": "فار ٹُو آورز",
+        "en": "دو گھنٹے سے"
+       }
+      ],
+      "arSay": "Ali had been playing cricket for two hours."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + had not been + فعل-ing  ·  Ali had not been playing.",
+     "say": "منفی کے لیے had not been: Ali had not been playing cricket for long، علی کو کرکٹ کھیلتے زیادہ دیر نہیں ہوئی تھی۔ For long یعنی زیادہ دیر سے۔",
+     "points": [
+      "Hadn't been + ing۔",
+      "For long = زیادہ دیر سے۔"
+     ],
+     "mistake": "Had not being کہنا۔ been، being نہیں۔",
+     "phrase": {
+      "ar": "Ali had not been playing cricket for long.",
+      "tr": "علی ہیڈ ناٹ بِن پلیئنگ کرکٹ فار لانگ۔",
+      "en": "علی کو کرکٹ کھیلتے زیادہ دیر نہیں ہوئی تھی۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "had not been playing",
+        "tr": "ہیڈ ناٹ بِن پلیئنگ",
+        "en": "نہیں کھیل رہا تھا"
+       },
+       {
+        "ar": "for long",
+        "tr": "فار لانگ",
+        "en": "زیادہ دیر سے"
+       }
+      ],
+      "arSay": "Ali had not been playing cricket for long."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "How long + had + subject + been + فعل-ing?",
+     "say": "سوال: How long had Ali been playing cricket? علی کب سے کرکٹ کھیل رہا تھا؟ یعنی ماضی کے کسی لمحے تک کتنی دیر ہو چکی تھی۔",
+     "points": [
+      "How long had you been ...?",
+      "Had he been ...? سے ہاں یا ناں والا سوال۔"
+     ],
+     "mistake": "How long you had been? کہنا۔ had پہلے: How long had you been ...?",
+     "phrase": {
+      "ar": "How long had Ali been playing cricket?",
+      "tr": "ہاؤ لانگ ہیڈ علی بِن پلیئنگ کرکٹ؟",
+      "en": "علی کب سے کرکٹ کھیل رہا تھا؟",
+      "parts": [
+       {
+        "ar": "How long",
+        "tr": "ہاؤ لانگ",
+        "en": "کب سے"
+       },
+       {
+        "ar": "had Ali been",
+        "tr": "ہیڈ علی بِن",
+        "en": "علی"
+       },
+       {
+        "ar": "playing",
+        "tr": "پلیئنگ",
+        "en": "کھیل رہا تھا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "How long had Ali been playing cricket?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "ماضی کے ایک لمحے تک کتنی دیر  ·  for an hour when ...",
+     "say": "یہ زمانہ بتاتا ہے کہ ماضی میں کوئی کام کسی لمحے تک کتنی دیر سے جاری تھا۔ سنیں: She had been waiting for an hour when the bus came، جب بس آئی تو وہ ایک گھنٹے سے انتظار کر رہی تھی۔ یہ زمانہ روزمرہ بات چیت میں کم آتا ہے، مگر امتحان میں بہت۔",
+     "points": [
+      "کام کا جاری رہنا + ماضی کا لمحہ۔",
+      "Waiting، working، living کے ساتھ عام۔"
+     ],
+     "mistake": "She was waiting since one hour کہنا۔ صحیح: had been waiting for an hour۔",
+     "phrase": {
+      "ar": "She had been waiting for an hour when the bus came.",
+      "tr": "شی ہیڈ بِن ویٹنگ فار این آور وین دا بس کیم۔",
+      "en": "جب بس آئی تو وہ ایک گھنٹے سے انتظار کر رہی تھی۔",
+      "parts": [
+       {
+        "ar": "She had been waiting",
+        "tr": "شی ہیڈ بِن ویٹنگ",
+        "en": "وہ انتظار کر رہی تھی"
+       },
+       {
+        "ar": "for an hour",
+        "tr": "فار این آور",
+        "en": "ایک گھنٹے سے"
+       },
+       {
+        "ar": "when the bus came",
+        "tr": "وین دا بس کیم",
+        "en": "جب بس آئی"
+       }
+      ],
+      "arSay": "She had been waiting for an hour when the bus came."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-fut-simple",
+   "title": "Future Simple",
+   "lang": "en",
+   "emoji": "09",
+   "accent": "amber",
+   "hook": "آنے والا کام: علی کل کرکٹ کھیلے گا۔ (Future Indefinite)",
+   "intro": "اس سبق میں فعل مستقبل مطلق سیکھیں گے، جسے انگریزی میں Future Simple کہتے ہیں۔ اردو میں اس کی پہچان ہے: گا، گی، گے۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "will + سادہ فعل، سب کے لیے۔",
+    "منفی: will not = won't۔ سوال: Will Ali play?",
+    "پہلے سے طے شدہ ارادہ: going to۔"
+   ],
+   "quiz": {
+    "q": "Won't کا مطلب کیا ہے؟",
+    "options": [
+     "will not",
+     "want not",
+     "was not",
+     "would"
+    ],
+    "answer": 0,
+    "why": "Won't یعنی will not، یعنی نہیں کرے گا۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + will + سادہ فعل  ·  Ali will play cricket tomorrow.",
+     "say": "جب اردو میں گا، گی یا گے آئے، تو Future Simple۔ علی کل کرکٹ کھیلے گا: Ali will play cricket tomorrow۔ سب کے ساتھ will، اور فعل سادہ۔ بولنے میں I'll، he'll، we'll۔",
+     "points": [
+      "ہر subject کے ساتھ will۔",
+      "I will = I'll، he will = he'll۔"
+     ],
+     "mistake": "Ali will plays کہنا۔ will کے بعد فعل سادہ: will play۔",
+     "phrase": {
+      "ar": "Ali will play cricket tomorrow.",
+      "tr": "علی وِل پلے کرکٹ ٹومارو۔",
+      "en": "علی کل کرکٹ کھیلے گا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "will play",
+        "tr": "وِل پلے",
+        "en": "کھیلے گا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       },
+       {
+        "ar": "tomorrow",
+        "tr": "ٹومارو",
+        "en": "کل"
+       }
+      ],
+      "arSay": "Ali will play cricket tomorrow."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + will not (won't) + سادہ فعل  ·  Ali will not play.",
+     "say": "منفی کے لیے will not، جس کا چھوٹا روپ won't ہے، ووؤنٹ۔ Ali will not play cricket tomorrow، علی کل کرکٹ نہیں کھیلے گا۔ Want اور won't کو ملائیں نہیں۔",
+     "points": [
+      "Will not = won't (ووؤنٹ)۔",
+      "Want = چاہنا، won't = نہیں کرے گا۔"
+     ],
+     "mistake": "Won't کو want بولنا۔ مطلب بالکل بدل جاتا ہے۔",
+     "phrase": {
+      "ar": "Ali will not play cricket tomorrow.",
+      "tr": "علی وِل ناٹ پلے کرکٹ ٹومارو۔",
+      "en": "علی کل کرکٹ نہیں کھیلے گا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "will not",
+        "tr": "وِل ناٹ",
+        "en": "نہیں"
+       },
+       {
+        "ar": "play",
+        "tr": "پلے",
+        "en": "کھیلے گا"
+       },
+       {
+        "ar": "tomorrow",
+        "tr": "ٹومارو",
+        "en": "کل"
+       }
+      ],
+      "arSay": "Ali will not play cricket tomorrow."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "Will + subject + سادہ فعل?  ·  Will Ali play cricket?",
+     "say": "سوال کے لیے will شروع میں: Will Ali play cricket tomorrow? کیا علی کل کرکٹ کھیلے گا؟ جواب: Yes, he will یا No, he won't۔ درخواست بھی will سے: Will you help me? کیا آپ میری مدد کریں گے؟",
+     "points": [
+      "Will you ...? = کیا آپ ... کریں گے؟",
+      "جواب: Yes, I will. No, I won't."
+     ],
+     "mistake": "Ali will play? صرف لہجے سے۔ will پہلے لائیں۔",
+     "phrase": {
+      "ar": "Will Ali play cricket tomorrow?",
+      "tr": "وِل علی پلے کرکٹ ٹومارو؟",
+      "en": "کیا علی کل کرکٹ کھیلے گا؟",
+      "parts": [
+       {
+        "ar": "Will",
+        "tr": "وِل",
+        "en": "کیا"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "play",
+        "tr": "پلے",
+        "en": "کھیلے گا"
+       },
+       {
+        "ar": "tomorrow",
+        "tr": "ٹومارو",
+        "en": "کل"
+       }
+      ],
+      "arSay": "Will Ali play cricket tomorrow?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "Will یا going to  ·  tomorrow, next week, soon",
+     "say": "Will فوری فیصلے، وعدے اور اندازے کے لیے ہے: I will call you، میں آپ کو فون کروں گا۔ مگر جو منصوبہ پہلے سے طے ہو اس کے لیے going to زیادہ عام ہے۔ سنیں: I am going to visit my uncle next week، میں اگلے ہفتے چچا سے ملنے جا رہا ہوں۔",
+     "points": [
+      "Will = فیصلہ ابھی، وعدہ، اندازہ۔",
+      "Going to = پہلے سے طے شدہ ارادہ۔"
+     ],
+     "mistake": "Next week کو last week سمجھنا۔ next = اگلا، last = پچھلا۔",
+     "phrase": {
+      "ar": "I am going to visit my uncle next week.",
+      "tr": "آئی ایم گوئنگ ٹو وِزِٹ مائی انکل نیکسٹ ویک۔",
+      "en": "میں اگلے ہفتے اپنے چچا سے ملنے جاؤں گا۔",
+      "parts": [
+       {
+        "ar": "I am going to",
+        "tr": "آئی ایم گوئنگ ٹو",
+        "en": "میرا ارادہ ہے"
+       },
+       {
+        "ar": "visit",
+        "tr": "وِزِٹ",
+        "en": "ملنے جانا"
+       },
+       {
+        "ar": "my uncle",
+        "tr": "مائی انکل",
+        "en": "میرے چچا"
+       },
+       {
+        "ar": "next week",
+        "tr": "نیکسٹ ویک",
+        "en": "اگلے ہفتے"
+       }
+      ],
+      "arSay": "I am going to visit my uncle next week."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-fut-cont",
+   "title": "Future Continuous",
+   "lang": "en",
+   "emoji": "10",
+   "accent": "amber",
+   "hook": "مستقبل کے کسی وقت جاری کام: علی کرکٹ کھیل رہا ہوگا۔",
+   "intro": "اس سبق میں فعل مستقبل جاری سیکھیں گے، جسے انگریزی میں Future Continuous کہتے ہیں۔ اردو میں اس کی پہچان ہے: رہا ہوگا، رہی ہوگی، رہے ہوں گے۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "will be + فعل-ing، سب کے لیے۔",
+    "منفی: will not be playing۔ سوال: Will Ali be playing?",
+    "This time tomorrow = کل اس وقت۔"
+   ],
+   "quiz": {
+    "q": "This time tomorrow, I ___ to Dubai.",
+    "options": [
+     "will fly",
+     "will be flying",
+     "am fly",
+     "flew"
+    ],
+    "answer": 1,
+    "why": "کل اس وقت پرواز جاری ہوگی: will be flying۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + will be + فعل-ing  ·  Ali will be playing cricket.",
+     "say": "جب اردو میں رہا ہوگا، رہی ہوگی یا رہے ہوں گے آئے، تو Future Continuous۔ علی کرکٹ کھیل رہا ہوگا: Ali will be playing cricket۔ سب کے ساتھ will be، پھر فعل کے ساتھ ing۔",
+     "points": [
+      "ہر subject کے ساتھ will be۔",
+      "فعل + ing: playing۔"
+     ],
+     "mistake": "Ali will playing کہنا۔ be ضروری ہے: will be playing۔",
+     "phrase": {
+      "ar": "Ali will be playing cricket.",
+      "tr": "علی وِل بی پلیئنگ کرکٹ۔",
+      "en": "علی کرکٹ کھیل رہا ہوگا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "will be playing",
+        "tr": "وِل بی پلیئنگ",
+        "en": "کھیل رہا ہوگا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali will be playing cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + will not be + فعل-ing  ·  Ali will not be playing.",
+     "say": "منفی کے لیے will not be: Ali will not be playing cricket at five، علی پانچ بجے کرکٹ نہیں کھیل رہا ہوگا۔ چھوٹا روپ: won't be۔",
+     "points": [
+      "Won't be + ing۔",
+      "At five = پانچ بجے۔"
+     ],
+     "mistake": "Will not playing کہنا۔ be مت بھولیں۔",
+     "phrase": {
+      "ar": "Ali will not be playing cricket at five.",
+      "tr": "علی وِل ناٹ بی پلیئنگ کرکٹ ایٹ فائیو۔",
+      "en": "علی پانچ بجے کرکٹ نہیں کھیل رہا ہوگا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "will not be playing",
+        "tr": "وِل ناٹ بی پلیئنگ",
+        "en": "نہیں کھیل رہا ہوگا"
+       },
+       {
+        "ar": "at five",
+        "tr": "ایٹ فائیو",
+        "en": "پانچ بجے"
+       }
+      ],
+      "arSay": "Ali will not be playing cricket at five."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "Will + subject + be + فعل-ing?  ·  Will Ali be playing cricket?",
+     "say": "سوال کے لیے will شروع میں: Will Ali be playing cricket at five? کیا علی پانچ بجے کرکٹ کھیل رہا ہوگا؟ یہ کسی کے منصوبے کے بارے میں نرمی سے پوچھنے کا بھی طریقہ ہے: Will you be using the car? کیا آپ گاڑی استعمال کر رہے ہوں گے؟",
+     "points": [
+      "Will you be ...? = کیا آپ ... رہے ہوں گے؟",
+      "نرم اور شائستہ سوال۔"
+     ],
+     "mistake": "Will Ali playing? کہنا۔ be کے ساتھ: Will Ali be playing?",
+     "phrase": {
+      "ar": "Will Ali be playing cricket at five?",
+      "tr": "وِل علی بی پلیئنگ کرکٹ ایٹ فائیو؟",
+      "en": "کیا علی پانچ بجے کرکٹ کھیل رہا ہوگا؟",
+      "parts": [
+       {
+        "ar": "Will",
+        "tr": "وِل",
+        "en": "کیا"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "be playing",
+        "tr": "بی پلیئنگ",
+        "en": "کھیل رہا ہوگا"
+       },
+       {
+        "ar": "at five",
+        "tr": "ایٹ فائیو",
+        "en": "پانچ بجے"
+       }
+      ],
+      "arSay": "Will Ali be playing cricket at five?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "مستقبل کا ایک لمحہ  ·  this time tomorrow, at 8 pm tonight",
+     "say": "یہ زمانہ بتاتا ہے کہ مستقبل کے کسی خاص لمحے پر کوئی کام جاری ہوگا۔ سنیں: This time tomorrow, I will be flying to Dubai، کل اس وقت میں دبئی کی پرواز میں ہوں گا۔",
+     "points": [
+      "This time tomorrow = کل اس وقت۔",
+      "At 8 pm tonight = آج رات آٹھ بجے۔"
+     ],
+     "mistake": "Tomorrow this time کہنا۔ عام ترتیب: this time tomorrow۔",
+     "phrase": {
+      "ar": "This time tomorrow, I will be flying to Dubai.",
+      "tr": "دِس ٹائم ٹومارو، آئی وِل بی فلائنگ ٹو دبئی۔",
+      "en": "کل اس وقت میں دبئی کے لیے پرواز کر رہا ہوں گا۔",
+      "parts": [
+       {
+        "ar": "This time tomorrow",
+        "tr": "دِس ٹائم ٹومارو",
+        "en": "کل اس وقت"
+       },
+       {
+        "ar": "I will be flying",
+        "tr": "آئی وِل بی فلائنگ",
+        "en": "میں پرواز کر رہا ہوں گا"
+       },
+       {
+        "ar": "to Dubai",
+        "tr": "ٹو دبئی",
+        "en": "دبئی کے لیے"
+       }
+      ],
+      "arSay": "This time tomorrow, I will be flying to Dubai."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-fut-perf",
+   "title": "Future Perfect",
+   "lang": "en",
+   "emoji": "11",
+   "accent": "amber",
+   "hook": "مستقبل کے کسی وقت تک مکمل: علی کرکٹ کھیل چکا ہوگا۔",
+   "intro": "اس سبق میں فعل مستقبل تمام سیکھیں گے، جسے انگریزی میں Future Perfect کہتے ہیں۔ اردو میں اس کی پہچان ہے: چکا ہوگا، چکی ہوگی، چکے ہوں گے۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "will have + فعل کی تیسری شکل۔",
+    "منفی: will not have played۔ سوال: Will Ali have played?",
+    "By + وقت = اس وقت تک۔"
+   ],
+   "quiz": {
+    "q": "By 5 o'clock, I ___ my work.",
+    "options": [
+     "will finish",
+     "will have finished",
+     "have finished",
+     "finished"
+    ],
+    "answer": 1,
+    "why": "پانچ بجے تک کام مکمل ہو چکا ہوگا: will have finished۔ By کے ساتھ یہی زمانہ۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + will have + فعل کی تیسری شکل  ·  Ali will have played cricket.",
+     "say": "جب اردو میں چکا ہوگا، چکی ہوگی یا چکے ہوں گے آئے، تو Future Perfect۔ علی کرکٹ کھیل چکا ہوگا: Ali will have played cricket۔ سب کے ساتھ will have، پھر تیسری شکل۔",
+     "points": [
+      "ہر subject کے ساتھ will have۔",
+      "Will have + played، finished، gone۔"
+     ],
+     "mistake": "Ali will has played کہنا۔ will کے بعد ہمیشہ have۔",
+     "phrase": {
+      "ar": "Ali will have played cricket.",
+      "tr": "علی وِل ہیو پلیڈ کرکٹ۔",
+      "en": "علی کرکٹ کھیل چکا ہوگا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "will have played",
+        "tr": "وِل ہیو پلیڈ",
+        "en": "کھیل چکا ہوگا"
+       },
+       {
+        "ar": "cricket",
+        "tr": "کرکٹ",
+        "en": "کرکٹ"
+       }
+      ],
+      "arSay": "Ali will have played cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + will not have + تیسری شکل  ·  Ali will not have played.",
+     "say": "منفی کے لیے will not have: Ali will not have played cricket by then، علی تب تک کرکٹ نہیں کھیل چکا ہوگا۔ By then یعنی تب تک۔ چھوٹا روپ: won't have۔",
+     "points": [
+      "Won't have + تیسری شکل۔",
+      "By then = تب تک۔"
+     ],
+     "mistake": "Will not have play کہنا۔ تیسری شکل: played۔",
+     "phrase": {
+      "ar": "Ali will not have played cricket by then.",
+      "tr": "علی وِل ناٹ ہیو پلیڈ کرکٹ بائے دَین۔",
+      "en": "علی تب تک کرکٹ نہیں کھیل چکا ہوگا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "will not have played",
+        "tr": "وِل ناٹ ہیو پلیڈ",
+        "en": "نہیں کھیل چکا ہوگا"
+       },
+       {
+        "ar": "by then",
+        "tr": "بائے دَین",
+        "en": "تب تک"
+       }
+      ],
+      "arSay": "Ali will not have played cricket by then."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "Will + subject + have + تیسری شکل?  ·  Will Ali have played cricket?",
+     "say": "سوال کے لیے will شروع میں: Will Ali have played cricket by evening? کیا علی شام تک کرکٹ کھیل چکا ہوگا؟",
+     "points": [
+      "Will you have ...? = کیا آپ ... چکے ہوں گے؟",
+      "By evening = شام تک۔"
+     ],
+     "mistake": "Will Ali has played? کہنا۔ صحیح: Will Ali have played?",
+     "phrase": {
+      "ar": "Will Ali have played cricket by evening?",
+      "tr": "وِل علی ہیو پلیڈ کرکٹ بائے ایوننگ؟",
+      "en": "کیا علی شام تک کرکٹ کھیل چکا ہوگا؟",
+      "parts": [
+       {
+        "ar": "Will",
+        "tr": "وِل",
+        "en": "کیا"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "have played",
+        "tr": "ہیو پلیڈ",
+        "en": "کھیل چکا ہوگا"
+       },
+       {
+        "ar": "by evening",
+        "tr": "بائے ایوننگ",
+        "en": "شام تک"
+       }
+      ],
+      "arSay": "Will Ali have played cricket by evening?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "کسی وقت تک مکمل  ·  by 5 o'clock, by next year",
+     "say": "یہ زمانہ بتاتا ہے کہ مستقبل کے کسی وقت تک کام مکمل ہو چکا ہوگا۔ اس کے ساتھ by آتا ہے، یعنی تک۔ سنیں: By five o'clock, I will have finished my work، پانچ بجے تک میں اپنا کام ختم کر چکا ہوں گا۔",
+     "points": [
+      "By = تک (ڈیڈ لائن)۔",
+      "By next year = اگلے سال تک۔"
+     ],
+     "mistake": "Till five o'clock کہنا۔ ڈیڈ لائن کے لیے by۔",
+     "phrase": {
+      "ar": "By five o'clock, I will have finished my work.",
+      "tr": "بائے فائیو او کلاک، آئی وِل ہیو فِنشڈ مائی ورک۔",
+      "en": "پانچ بجے تک میں اپنا کام ختم کر چکا ہوں گا۔",
+      "parts": [
+       {
+        "ar": "By five o'clock",
+        "tr": "بائے فائیو او کلاک",
+        "en": "پانچ بجے تک"
+       },
+       {
+        "ar": "I will have finished",
+        "tr": "آئی وِل ہیو فِنشڈ",
+        "en": "میں ختم کر چکا ہوں گا"
+       },
+       {
+        "ar": "my work",
+        "tr": "مائی ورک",
+        "en": "اپنا کام"
+       }
+      ],
+      "arSay": "By five o'clock, I will have finished my work."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-t-fut-perf-cont",
+   "title": "Future Perfect Continuous",
+   "lang": "en",
+   "emoji": "12",
+   "accent": "amber",
+   "hook": "مستقبل کے کسی وقت تک کتنی دیر سے جاری: علی دو گھنٹے سے کرکٹ کھیل رہا ہوگا۔",
+   "intro": "اس سبق میں فعل مستقبل تمام جاری سیکھیں گے، جسے انگریزی میں Future Perfect Continuous کہتے ہیں۔ اردو میں اس کی پہچان ہے: سے ... رہا ہوگا (وقت کے ساتھ)۔ ہم ہر جملہ ایک ہی مثال سے بنائیں گے، علی کرکٹ کھیلتا ہے، تاکہ آپ دیکھ سکیں کہ صرف زمانہ بدلنے سے جملہ کیسے بدلتا ہے۔ پہلے مثبت جملہ، پھر منفی، پھر سوال، اور آخر میں یہ کہ یہ زمانہ کب استعمال ہوتا ہے۔",
+   "keyPoints": [
+    "will have been + فعل-ing۔",
+    "For + مدت، by + وقت۔",
+    "بارہ زمانوں میں سب سے لمبا، مگر بناوٹ آسان۔"
+   ],
+   "quiz": {
+    "q": "By June, I ___ here for five years.",
+    "options": [
+     "will work",
+     "will have been working",
+     "am working",
+     "have worked"
+    ],
+    "answer": 1,
+    "why": "جون تک پانچ سال سے کام جاری ہوگا: will have been working۔"
+   },
+   "steps": [
+    {
+     "title": "Positive",
+     "sub": "مثبت جملہ",
+     "caption": "Subject + will have been + فعل-ing + for  ·  Ali will have been playing for two hours.",
+     "say": "جب اردو میں مستقبل کے لیے سے ... رہا ہوگا آئے، تو Future Perfect Continuous۔ Ali will have been playing cricket for two hours، علی دو گھنٹے سے کرکٹ کھیل رہا ہوگا۔ بناوٹ: will have been، پھر فعل کے ساتھ ing، اور مدت۔",
+     "points": [
+      "ہر subject کے ساتھ will have been۔",
+      "آخر میں مدت: for two hours۔"
+     ],
+     "mistake": "Will be playing since two hours کہنا۔ صحیح: will have been playing for two hours۔",
+     "phrase": {
+      "ar": "Ali will have been playing cricket for two hours.",
+      "tr": "علی وِل ہیو بِن پلیئنگ کرکٹ فار ٹُو آورز۔",
+      "en": "علی دو گھنٹے سے کرکٹ کھیل رہا ہوگا۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "will have been playing",
+        "tr": "وِل ہیو بِن پلیئنگ",
+        "en": "کھیل رہا ہوگا"
+       },
+       {
+        "ar": "for two hours",
+        "tr": "فار ٹُو آورز",
+        "en": "دو گھنٹے سے"
+       }
+      ],
+      "arSay": "Ali will have been playing cricket for two hours."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Negative",
+     "sub": "منفی جملہ",
+     "caption": "Subject + will not have been + فعل-ing",
+     "say": "منفی کے لیے will not have been: Ali will not have been playing for long، علی کو کھیلتے زیادہ دیر نہیں ہوئی ہوگی۔ چھوٹا روپ: won't have been۔",
+     "points": [
+      "Won't have been + ing۔",
+      "For long = زیادہ دیر سے۔"
+     ],
+     "mistake": "Will not been playing کہنا۔ have ضروری ہے۔",
+     "phrase": {
+      "ar": "Ali will not have been playing for long.",
+      "tr": "علی وِل ناٹ ہیو بِن پلیئنگ فار لانگ۔",
+      "en": "علی کو کھیلتے زیادہ دیر نہیں ہوئی ہوگی۔",
+      "parts": [
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       },
+       {
+        "ar": "will not have been playing",
+        "tr": "وِل ناٹ ہیو بِن پلیئنگ",
+        "en": "نہیں کھیل رہا ہوگا"
+       },
+       {
+        "ar": "for long",
+        "tr": "فار لانگ",
+        "en": "زیادہ دیر سے"
+       }
+      ],
+      "arSay": "Ali will not have been playing for long."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Question",
+     "sub": "سوالیہ جملہ",
+     "caption": "How long + will + subject + have been + فعل-ing?",
+     "say": "سوال: How long will Ali have been playing by six? چھ بجے تک علی کو کھیلتے کتنی دیر ہو چکی ہوگی؟ یہ سوال روزمرہ میں کم مگر امتحان میں عام ہے۔",
+     "points": [
+      "How long will you have been ...?",
+      "By six = چھ بجے تک۔"
+     ],
+     "mistake": "How long Ali will have been? کہنا۔ will پہلے لائیں۔",
+     "phrase": {
+      "ar": "How long will Ali have been playing by six?",
+      "tr": "ہاؤ لانگ وِل علی ہیو بِن پلیئنگ بائے سِکس؟",
+      "en": "چھ بجے تک علی کو کھیلتے کتنی دیر ہو چکی ہوگی؟",
+      "parts": [
+       {
+        "ar": "How long",
+        "tr": "ہاؤ لانگ",
+        "en": "کتنی دیر"
+       },
+       {
+        "ar": "will Ali have been playing",
+        "tr": "وِل علی ہیو بِن پلیئنگ",
+        "en": "علی کھیل رہا ہوگا"
+       },
+       {
+        "ar": "by six",
+        "tr": "بائے سِکس",
+        "en": "چھ بجے تک"
+       }
+      ],
+      "arSay": "How long will Ali have been playing by six?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When to use",
+     "sub": "کب استعمال کریں",
+     "caption": "مستقبل کے وقت تک کتنا عرصہ  ·  by June ... for five years",
+     "say": "یہ زمانہ بتاتا ہے کہ مستقبل کے کسی وقت تک کوئی کام کتنے عرصے سے جاری ہوگا۔ سنیں: By June, I will have been working here for five years، جون تک مجھے یہاں کام کرتے پانچ سال ہو جائیں گے۔ مبارک ہو، اب آپ بارہ کے بارہ زمانے جانتے ہیں!",
+     "points": [
+      "By + وقت، for + مدت۔",
+      "بارہ زمانے مکمل!"
+     ],
+     "mistake": "جملے میں by اور for دونوں بھول جانا۔ دونوں ضروری ہیں۔",
+     "phrase": {
+      "ar": "By June, I will have been working here for five years.",
+      "tr": "بائے جون، آئی وِل ہیو بِن ورکنگ ہیئر فار فائیو ایئرز۔",
+      "en": "جون تک مجھے یہاں کام کرتے پانچ سال ہو جائیں گے۔",
+      "parts": [
+       {
+        "ar": "By June",
+        "tr": "بائے جون",
+        "en": "جون تک"
+       },
+       {
+        "ar": "I will have been working",
+        "tr": "آئی وِل ہیو بِن ورکنگ",
+        "en": "میں کام کر رہا ہوں گا"
+       },
+       {
+        "ar": "here",
+        "tr": "ہیئر",
+        "en": "یہاں"
+       },
+       {
+        "ar": "for five years",
+        "tr": "فار فائیو ایئرز",
+        "en": "پانچ سال سے"
+       }
+      ],
+      "arSay": "By June, I will have been working here for five years."
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

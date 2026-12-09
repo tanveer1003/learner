@@ -1,0 +1,3735 @@
+{
+ "lessons": [
+  {
+   "id": "en-meet",
+   "title": "Meeting Someone",
+   "lang": "en",
+   "emoji": "01",
+   "accent": "amber",
+   "arTitle": "تعارف",
+   "role": "Tom",
+   "icon": "people",
+   "hook": "کسی نئے شخص سے ملیں، اپنا نام اور شہر بتائیں، اور خوش اسلوبی سے رخصت ہوں۔",
+   "intro": "خوش آمدید۔ فرض کریں آپ کی ملاقات ایک خوش مزاج لڑکے، Tom سے ہوئی ہے۔ اس منظر میں آپ اسے سلام کریں گے، حال پوچھیں گے، اپنا نام اور شہر بتائیں گے اور رخصت ہوں گے۔ پہلے سنیں، پھر جواب چنیں۔ ہر جواب کو چننے سے پہلے چھو کر سن بھی سکتے ہیں۔",
+   "keyPoints": [
+    "Hi, I am ... سے اپنا تعارف کرائیں۔",
+    "Nice to meet you کا جواب: Nice to meet you too۔",
+    "I am from Pakistan سے اپنا ملک بتائیں۔"
+   ],
+   "quiz": {
+    "q": "Tom کہتا ہے Nice to meet you۔ صحیح جواب کیا ہے؟",
+    "options": [
+     "Nice to meet you too.",
+     "Thank you.",
+     "You're welcome.",
+     "Goodbye."
+    ],
+    "answer": 0,
+    "why": "Nice to meet you کا جواب اسی جملے کے آخر میں too لگا کر دیا جاتا ہے، یعنی آپ سے مل کر بھی خوشی ہوئی۔"
+   },
+   "steps": [
+    {
+     "title": "Hello",
+     "sub": "Tom سلام کرتا ہے",
+     "caption": "Tom سلام کرتا ہے اور اپنا نام بتاتا ہے۔ آپ بھی سلام کریں اور نام بتائیں۔",
+     "say": "Tom کہتا ہے Hi, I am Tom، ہائے، میں ٹام ہوں۔ جواب میں آپ بھی سلام کریں اور اپنا نام بتائیں: Hello, I am Ali۔ ہر جواب کو چھو کر سنیں، پھر صحیح جواب چنیں۔",
+     "points": [
+      "I am ... = میں ... ہوں۔",
+      "My name is Ali بھی بالکل صحیح ہے۔"
+     ],
+     "mistake": "جواب میں صرف Ali کہنا۔ پورا جملہ بولیں: I am Ali۔",
+     "convo": {
+      "them": {
+       "ar": "Hi! I am Tom.",
+       "tr": "ہائے! آئی ایم ٹام۔",
+       "en": "ہائے! میں ٹام ہوں۔",
+       "parts": [
+        {
+         "ar": "Hi",
+         "tr": "ہائے",
+         "en": "سلام"
+        },
+        {
+         "ar": "I am",
+         "tr": "آئی ایم",
+         "en": "میں ہوں"
+        },
+        {
+         "ar": "Tom",
+         "tr": "ٹام",
+         "en": "ٹام"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Hello! I am Ali.",
+       "tr": "ہیلو! آئی ایم علی۔",
+       "en": "ہیلو! میں علی ہوں۔",
+       "parts": [
+        {
+         "ar": "Hello",
+         "tr": "ہیلو",
+         "en": "سلام"
+        },
+        {
+         "ar": "I am",
+         "tr": "آئی ایم",
+         "en": "میں ہوں"
+        },
+        {
+         "ar": "Ali",
+         "tr": "علی",
+         "en": "علی"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Hello! I am Ali.",
+        "tr": "ہیلو! آئی ایم علی۔",
+        "en": "ہیلو! میں علی ہوں۔"
+       },
+       {
+        "ar": "Goodbye, Tom.",
+        "tr": "گُڈ بائے، ٹام۔",
+        "en": "خدا حافظ، ٹام۔"
+       },
+       {
+        "ar": "You're welcome.",
+        "tr": "یور ویلکم۔",
+        "en": "کوئی بات نہیں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How are you?",
+     "sub": "حال احوال",
+     "caption": "Tom حال پوچھتا ہے۔ بتائیں کہ آپ ٹھیک ہیں، اور اس کا حال بھی پوچھیں۔",
+     "say": "Tom پوچھتا ہے How are you? یعنی آپ کیسے ہیں۔ سب سے اچھا جواب ہے I am fine, thanks. And you? یعنی میں ٹھیک ہوں، شکریہ، اور آپ؟ Thanks دراصل thank you کا چھوٹا اور دوستانہ روپ ہے۔",
+     "points": [
+      "Thanks = شکریہ (دوستانہ)۔",
+      "And you? = اور آپ؟"
+     ],
+     "mistake": "پورے دن کی کہانی سنانا۔ مختصر جواب شائستہ ہوتا ہے۔",
+     "convo": {
+      "them": {
+       "ar": "How are you?",
+       "tr": "ہاؤ آر یو؟",
+       "en": "آپ کیسے ہیں؟",
+       "parts": [
+        {
+         "ar": "How",
+         "tr": "ہاؤ",
+         "en": "کیسے"
+        },
+        {
+         "ar": "are you",
+         "tr": "آر یو",
+         "en": "ہیں آپ"
+        }
+       ]
+      },
+      "you": {
+       "ar": "I'm fine, thanks. And you?",
+       "tr": "آئم فائن، تھینکس۔ اینڈ یو؟",
+       "en": "میں ٹھیک ہوں، شکریہ۔ اور آپ؟",
+       "parts": [
+        {
+         "ar": "I'm fine",
+         "tr": "آئم فائن",
+         "en": "میں ٹھیک ہوں"
+        },
+        {
+         "ar": "thanks",
+         "tr": "تھینکس",
+         "en": "شکریہ"
+        },
+        {
+         "ar": "And you?",
+         "tr": "اینڈ یو؟",
+         "en": "اور آپ؟"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "I'm fine, thanks. And you?",
+        "tr": "آئم فائن، تھینکس۔ اینڈ یو؟",
+        "en": "میں ٹھیک ہوں، شکریہ۔ اور آپ؟"
+       },
+       {
+        "ar": "Yes, please.",
+        "tr": "یس، پلیز۔",
+        "en": "جی ہاں، مہربانی۔"
+       },
+       {
+        "ar": "I am Ali.",
+        "tr": "آئی ایم علی۔",
+        "en": "میں علی ہوں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Where from?",
+     "sub": "آپ کہاں سے ہیں",
+     "caption": "Tom پوچھتا ہے آپ کہاں سے ہیں۔ اپنا ملک بتائیں۔",
+     "say": "Tom پوچھتا ہے Where are you from? یعنی آپ کہاں سے ہیں۔ جواب ہے I am from Pakistan، میں پاکستان سے ہوں۔ چاہیں تو شہر بھی بتا دیں: I am from Lahore۔",
+     "points": [
+      "From = سے۔",
+      "I am from + ملک یا شہر۔"
+     ],
+     "mistake": "I am Pakistan کہنا۔ from ضروری ہے، ورنہ مطلب بنتا ہے میں پاکستان ہوں۔",
+     "convo": {
+      "them": {
+       "ar": "Where are you from?",
+       "tr": "وئیر آر یو فرام؟",
+       "en": "آپ کہاں سے ہیں؟",
+       "parts": [
+        {
+         "ar": "Where",
+         "tr": "وئیر",
+         "en": "کہاں"
+        },
+        {
+         "ar": "are you",
+         "tr": "آر یو",
+         "en": "ہیں آپ"
+        },
+        {
+         "ar": "from",
+         "tr": "فرام",
+         "en": "سے"
+        }
+       ]
+      },
+      "you": {
+       "ar": "I am from Pakistan.",
+       "tr": "آئی ایم فرام پاکستان۔",
+       "en": "میں پاکستان سے ہوں۔",
+       "parts": [
+        {
+         "ar": "I am",
+         "tr": "آئی ایم",
+         "en": "میں ہوں"
+        },
+        {
+         "ar": "from",
+         "tr": "فرام",
+         "en": "سے"
+        },
+        {
+         "ar": "Pakistan",
+         "tr": "پاکستان",
+         "en": "پاکستان"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "I am from Pakistan.",
+        "tr": "آئی ایم فرام پاکستان۔",
+        "en": "میں پاکستان سے ہوں۔"
+       },
+       {
+        "ar": "I am fine.",
+        "tr": "آئی ایم فائن۔",
+        "en": "میں ٹھیک ہوں۔"
+       },
+       {
+        "ar": "I am Pakistan.",
+        "tr": "آئی ایم پاکستان۔",
+        "en": "میں پاکستان ہوں (غلط)۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "What do you do?",
+     "sub": "آپ کیا کرتے ہیں",
+     "caption": "Tom آپ کا کام پوچھتا ہے۔ سن کر بولیں: I am a student۔",
+     "say": "Tom پوچھتا ہے What do you do? اس کا مطلب ہے آپ کیا کام کرتے ہیں۔ جواب: I am a student، میں طالب علم ہوں۔ کام کے نام سے پہلے a لگتا ہے: a teacher، a doctor، an engineer۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "A student، a teacher، a driver۔",
+      "A، E، I، O، U کی آواز سے پہلے an: an engineer۔"
+     ],
+     "mistake": "I am student کہنا۔ a مت بھولیں: I am a student۔",
+     "convo": {
+      "them": {
+       "ar": "What do you do?",
+       "tr": "واٹ ڈُو یو ڈُو؟",
+       "en": "آپ کیا کام کرتے ہیں؟",
+       "parts": [
+        {
+         "ar": "What",
+         "tr": "واٹ",
+         "en": "کیا"
+        },
+        {
+         "ar": "do you",
+         "tr": "ڈُو یو",
+         "en": "آپ"
+        },
+        {
+         "ar": "do",
+         "tr": "ڈُو",
+         "en": "کرتے ہیں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "I am a student.",
+       "tr": "آئی ایم اے سٹوڈنٹ۔",
+       "en": "میں طالب علم ہوں۔",
+       "parts": [
+        {
+         "ar": "I am",
+         "tr": "آئی ایم",
+         "en": "میں ہوں"
+        },
+        {
+         "ar": "a",
+         "tr": "اے",
+         "en": "ایک"
+        },
+        {
+         "ar": "student",
+         "tr": "سٹوڈنٹ",
+         "en": "طالب علم"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Nice to meet you",
+     "sub": "مل کر خوشی ہوئی",
+     "caption": "Tom کہتا ہے آپ سے مل کر خوشی ہوئی۔ جواب میں too لگائیں۔",
+     "say": "Tom کہتا ہے Nice to meet you، آپ سے مل کر خوشی ہوئی۔ جواب میں یہی جملہ دہرائیں اور آخر میں too لگائیں: Nice to meet you too، مجھے بھی۔ Too یعنی بھی۔",
+     "points": [
+      "Too = بھی۔",
+      "یہ جملہ صرف پہلی ملاقات میں کہا جاتا ہے۔"
+     ],
+     "mistake": "جواب میں Thank you کہنا۔ Nice to meet you too بہتر ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Nice to meet you.",
+       "tr": "نائس ٹو میٹ یو۔",
+       "en": "آپ سے مل کر خوشی ہوئی۔",
+       "parts": [
+        {
+         "ar": "Nice",
+         "tr": "نائس",
+         "en": "اچھا"
+        },
+        {
+         "ar": "to meet",
+         "tr": "ٹو میٹ",
+         "en": "ملنا"
+        },
+        {
+         "ar": "you",
+         "tr": "یو",
+         "en": "آپ سے"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Nice to meet you too.",
+       "tr": "نائس ٹو میٹ یو ٹُو۔",
+       "en": "مجھے بھی آپ سے مل کر خوشی ہوئی۔",
+       "parts": [
+        {
+         "ar": "Nice to meet you",
+         "tr": "نائس ٹو میٹ یو",
+         "en": "آپ سے مل کر خوشی"
+        },
+        {
+         "ar": "too",
+         "tr": "ٹُو",
+         "en": "بھی"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Nice to meet you too.",
+        "tr": "نائس ٹو میٹ یو ٹُو۔",
+        "en": "مجھے بھی آپ سے مل کر خوشی ہوئی۔"
+       },
+       {
+        "ar": "Where are you from?",
+        "tr": "وئیر آر یو فرام؟",
+        "en": "آپ کہاں سے ہیں؟"
+       },
+       {
+        "ar": "I am fine.",
+        "tr": "آئی ایم فائن۔",
+        "en": "میں ٹھیک ہوں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Goodbye",
+     "sub": "رخصت",
+     "caption": "Tom رخصت ہو رہا ہے۔ آپ بھی خدا حافظ کہیں۔",
+     "say": "Tom کہتا ہے See you later! یعنی پھر ملیں گے۔ جواب میں Bye! See you! کہیں، یعنی خدا حافظ، پھر ملیں گے۔ دوستوں میں یہ سب سے عام رخصتی ہے۔",
+     "points": [
+      "Bye = خدا حافظ (دوستانہ)۔",
+      "See you = پھر ملیں گے۔"
+     ],
+     "mistake": "جاتے وقت Hello کہنا۔",
+     "convo": {
+      "them": {
+       "ar": "See you later!",
+       "tr": "سی یو لیٹر!",
+       "en": "پھر ملیں گے!",
+       "parts": [
+        {
+         "ar": "See you",
+         "tr": "سی یو",
+         "en": "ملیں گے"
+        },
+        {
+         "ar": "later",
+         "tr": "لیٹر",
+         "en": "بعد میں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Bye! See you!",
+       "tr": "بائے! سی یو!",
+       "en": "خدا حافظ! پھر ملیں گے!",
+       "parts": [
+        {
+         "ar": "Bye",
+         "tr": "بائے",
+         "en": "خدا حافظ"
+        },
+        {
+         "ar": "See you",
+         "tr": "سی یو",
+         "en": "پھر ملیں گے"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Bye! See you!",
+        "tr": "بائے! سی یو!",
+        "en": "خدا حافظ! پھر ملیں گے!"
+       },
+       {
+        "ar": "Hello!",
+        "tr": "ہیلو!",
+        "en": "سلام!"
+       },
+       {
+        "ar": "Nice to meet you.",
+        "tr": "نائس ٹو میٹ یو۔",
+        "en": "آپ سے مل کر خوشی ہوئی۔"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-airport",
+   "title": "At the Airport",
+   "lang": "en",
+   "emoji": "02",
+   "accent": "amber",
+   "arTitle": "ایئرپورٹ",
+   "role": "Officer",
+   "icon": "airport",
+   "hook": "امیگریشن سے گزریں: پاسپورٹ، سفر کی وجہ، کتنے دن، اور کہاں ٹھہریں گے۔",
+   "intro": "آپ ابھی جہاز سے اترے ہیں اور امیگریشن کاؤنٹر پر کھڑے ہیں۔ افسر آپ سے چند سیدھے سوال پوچھے گا۔ گھبرائیں نہیں، چھوٹے اور صاف جواب دیں۔",
+   "keyPoints": [
+    "Here you are کہہ کر کوئی چیز دیں۔",
+    "I am here for work یا on holiday سے وجہ بتائیں۔",
+    "For five days سے مدت بتائیں۔"
+   ],
+   "quiz": {
+    "q": "افسر پوچھتا ہے How long will you stay? اس کا مطلب کیا ہے؟",
+    "options": [
+     "آپ کہاں ٹھہریں گے؟",
+     "آپ کتنے دن رہیں گے؟",
+     "آپ کیوں آئے ہیں؟",
+     "آپ کا پاسپورٹ؟"
+    ],
+    "answer": 1,
+    "why": "How long یعنی کتنی دیر۔ جواب: For five days، پانچ دن کے لیے۔"
+   },
+   "steps": [
+    {
+     "title": "Passport",
+     "sub": "پاسپورٹ دکھائیں",
+     "caption": "افسر پاسپورٹ مانگتا ہے۔ دیتے ہوئے کہیں Here you are۔",
+     "say": "افسر کہتا ہے Passport, please، پاسپورٹ دیجیے۔ کوئی چیز دیتے وقت انگریزی میں کہتے ہیں Here you are، یعنی یہ لیجیے۔ یہ بہت شائستہ اور عام جملہ ہے۔",
+     "points": [
+      "Here you are = یہ لیجیے۔",
+      "کسی کو بھی کچھ دیتے وقت یہی کہیں۔"
+     ],
+     "mistake": "خاموشی سے پاسپورٹ دے دینا۔ ساتھ Here you are کہیں۔",
+     "convo": {
+      "them": {
+       "ar": "Passport, please.",
+       "tr": "پاسپورٹ، پلیز۔",
+       "en": "پاسپورٹ دیجیے۔",
+       "parts": [
+        {
+         "ar": "Passport",
+         "tr": "پاسپورٹ",
+         "en": "پاسپورٹ"
+        },
+        {
+         "ar": "please",
+         "tr": "پلیز",
+         "en": "مہربانی"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Here you are.",
+       "tr": "ہیئر یو آر۔",
+       "en": "یہ لیجیے۔",
+       "parts": [
+        {
+         "ar": "Here",
+         "tr": "ہیئر",
+         "en": "یہاں"
+        },
+        {
+         "ar": "you are",
+         "tr": "یو آر",
+         "en": "آپ کے لیے"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Here you are.",
+        "tr": "ہیئر یو آر۔",
+        "en": "یہ لیجیے۔"
+       },
+       {
+        "ar": "No, thank you.",
+        "tr": "نو، تھینک یو۔",
+        "en": "جی نہیں، شکریہ۔"
+       },
+       {
+        "ar": "Nice to meet you.",
+        "tr": "نائس ٹو میٹ یو۔",
+        "en": "آپ سے مل کر خوشی ہوئی۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Reason for visit",
+     "sub": "آنے کی وجہ",
+     "caption": "افسر پوچھتا ہے آپ کیوں آئے ہیں۔ بتائیں کہ کام کے لیے۔",
+     "say": "افسر پوچھتا ہے What is the purpose of your visit? یعنی آپ کے آنے کا مقصد کیا ہے۔ جواب: I am here for work، میں کام کے لیے آیا ہوں۔ چھٹی پر ہوں تو کہیں I am on holiday۔",
+     "points": [
+      "For work = کام کے لیے۔",
+      "On holiday = چھٹی پر۔ To study = پڑھنے کے لیے۔"
+     ],
+     "mistake": "لمبی کہانی سنانا۔ ایک چھوٹا جملہ کافی ہے۔",
+     "convo": {
+      "them": {
+       "ar": "What is the purpose of your visit?",
+       "tr": "واٹ اِز دا پرپز آف یور وِزِٹ؟",
+       "en": "آپ کے آنے کا مقصد کیا ہے؟",
+       "parts": [
+        {
+         "ar": "What is",
+         "tr": "واٹ اِز",
+         "en": "کیا ہے"
+        },
+        {
+         "ar": "the purpose",
+         "tr": "دا پرپز",
+         "en": "مقصد"
+        },
+        {
+         "ar": "of your visit",
+         "tr": "آف یور وِزِٹ",
+         "en": "آپ کے آنے کا"
+        }
+       ]
+      },
+      "you": {
+       "ar": "I am here for work.",
+       "tr": "آئی ایم ہیئر فار ورک۔",
+       "en": "میں کام کے لیے آیا ہوں۔",
+       "parts": [
+        {
+         "ar": "I am here",
+         "tr": "آئی ایم ہیئر",
+         "en": "میں یہاں ہوں"
+        },
+        {
+         "ar": "for",
+         "tr": "فار",
+         "en": "کے لیے"
+        },
+        {
+         "ar": "work",
+         "tr": "ورک",
+         "en": "کام"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "I am here for work.",
+        "tr": "آئی ایم ہیئر فار ورک۔",
+        "en": "میں کام کے لیے آیا ہوں۔"
+       },
+       {
+        "ar": "I am from Pakistan.",
+        "tr": "آئی ایم فرام پاکستان۔",
+        "en": "میں پاکستان سے ہوں۔"
+       },
+       {
+        "ar": "For five days.",
+        "tr": "فار فائیو ڈیز۔",
+        "en": "پانچ دن کے لیے۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How long?",
+     "sub": "کتنے دن",
+     "caption": "افسر پوچھتا ہے آپ کتنے دن رہیں گے۔",
+     "say": "اگلا سوال: How long will you stay? یعنی آپ کتنی دیر رہیں گے۔ How long یعنی کتنا عرصہ۔ جواب: For five days، پانچ دن کے لیے۔ ہفتے کے لیے for one week، اور مہینے کے لیے for one month۔",
+     "points": [
+      "How long = کتنی دیر۔",
+      "For + مدت: for two weeks۔"
+     ],
+     "mistake": "In five days کہنا۔ اس کا مطلب ہے پانچ دن بعد۔ مدت کے لیے for۔",
+     "convo": {
+      "them": {
+       "ar": "How long will you stay?",
+       "tr": "ہاؤ لانگ وِل یو سٹے؟",
+       "en": "آپ کتنے دن رہیں گے؟",
+       "parts": [
+        {
+         "ar": "How long",
+         "tr": "ہاؤ لانگ",
+         "en": "کتنی دیر"
+        },
+        {
+         "ar": "will you",
+         "tr": "وِل یو",
+         "en": "آپ"
+        },
+        {
+         "ar": "stay",
+         "tr": "سٹے",
+         "en": "رہیں گے"
+        }
+       ]
+      },
+      "you": {
+       "ar": "For five days.",
+       "tr": "فار فائیو ڈیز۔",
+       "en": "پانچ دن کے لیے۔",
+       "parts": [
+        {
+         "ar": "For",
+         "tr": "فار",
+         "en": "کے لیے"
+        },
+        {
+         "ar": "five",
+         "tr": "فائیو",
+         "en": "پانچ"
+        },
+        {
+         "ar": "days",
+         "tr": "ڈیز",
+         "en": "دن"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "For five days.",
+        "tr": "فار فائیو ڈیز۔",
+        "en": "پانچ دن کے لیے۔"
+       },
+       {
+        "ar": "In a hotel.",
+        "tr": "اِن اے ہوٹل۔",
+        "en": "ایک ہوٹل میں۔"
+       },
+       {
+        "ar": "I am here for work.",
+        "tr": "آئی ایم ہیئر فار ورک۔",
+        "en": "میں کام کے لیے آیا ہوں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Where will you stay?",
+     "sub": "رہائش",
+     "caption": "افسر پوچھتا ہے آپ کہاں ٹھہریں گے۔",
+     "say": "پھر سوال آتا ہے Where will you stay? یعنی آپ کہاں ٹھہریں گے۔ جواب: In a hotel، ایک ہوٹل میں۔ کسی رشتہ دار کے گھر ہوں تو کہیں With my brother، اپنے بھائی کے ساتھ۔",
+     "points": [
+      "In a hotel = ہوٹل میں۔",
+      "With my family = اپنے گھر والوں کے ساتھ۔"
+     ],
+     "mistake": "For five days کہنا۔ سوال جگہ کا ہے، مدت کا نہیں۔",
+     "convo": {
+      "them": {
+       "ar": "Where will you stay?",
+       "tr": "وئیر وِل یو سٹے؟",
+       "en": "آپ کہاں ٹھہریں گے؟",
+       "parts": [
+        {
+         "ar": "Where",
+         "tr": "وئیر",
+         "en": "کہاں"
+        },
+        {
+         "ar": "will you",
+         "tr": "وِل یو",
+         "en": "آپ"
+        },
+        {
+         "ar": "stay",
+         "tr": "سٹے",
+         "en": "ٹھہریں گے"
+        }
+       ]
+      },
+      "you": {
+       "ar": "In a hotel.",
+       "tr": "اِن اے ہوٹل۔",
+       "en": "ایک ہوٹل میں۔",
+       "parts": [
+        {
+         "ar": "In",
+         "tr": "اِن",
+         "en": "میں"
+        },
+        {
+         "ar": "a hotel",
+         "tr": "اے ہوٹل",
+         "en": "ایک ہوٹل"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "In a hotel.",
+        "tr": "اِن اے ہوٹل۔",
+        "en": "ایک ہوٹل میں۔"
+       },
+       {
+        "ar": "For five days.",
+        "tr": "فار فائیو ڈیز۔",
+        "en": "پانچ دن کے لیے۔"
+       },
+       {
+        "ar": "Here you are.",
+        "tr": "ہیئر یو آر۔",
+        "en": "یہ لیجیے۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Welcome",
+     "sub": "خوش آمدید",
+     "caption": "افسر خوش آمدید کہتا ہے۔ شکریہ ادا کریں۔",
+     "say": "آخر میں افسر کہتا ہے Welcome to London، لندن میں خوش آمدید۔ جواب میں Thank you very much کہیں۔ آواز کے بعد خود اونچا بولیں۔",
+     "points": [
+      "Welcome to ... = ... میں خوش آمدید۔",
+      "Thank you very much = بہت شکریہ۔"
+     ],
+     "mistake": "جواب میں You are welcome کہنا۔ یہاں صرف شکریہ کافی ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Welcome to London.",
+       "tr": "ویلکم ٹو لنڈن۔",
+       "en": "لندن میں خوش آمدید۔",
+       "parts": [
+        {
+         "ar": "Welcome",
+         "tr": "ویلکم",
+         "en": "خوش آمدید"
+        },
+        {
+         "ar": "to London",
+         "tr": "ٹو لنڈن",
+         "en": "لندن میں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Thank you very much.",
+       "tr": "تھینک یو ویری مچ۔",
+       "en": "آپ کا بہت شکریہ۔",
+       "parts": [
+        {
+         "ar": "Thank you",
+         "tr": "تھینک یو",
+         "en": "شکریہ"
+        },
+        {
+         "ar": "very much",
+         "tr": "ویری مچ",
+         "en": "بہت"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-hotel",
+   "title": "At the Hotel",
+   "lang": "en",
+   "emoji": "03",
+   "accent": "amber",
+   "arTitle": "ہوٹل",
+   "role": "Receptionist",
+   "icon": "hotel",
+   "hook": "ہوٹل میں چیک اِن: بکنگ، نام، کتنی راتیں، چابی، اور ناشتے کا سوال۔",
+   "intro": "آپ ہوٹل پہنچ گئے ہیں اور ریسیپشن پر کھڑے ہیں۔ آپ کی بکنگ پہلے سے ہے۔ آئیے چیک اِن کرتے ہیں اور ناشتے اور لفٹ کے بارے میں پوچھتے ہیں۔",
+   "keyPoints": [
+    "I have a reservation = میری بکنگ ہے۔",
+    "Is breakfast included? = کیا ناشتہ شامل ہے؟",
+    "Where is the lift? = لفٹ کہاں ہے؟"
+   ],
+   "quiz": {
+    "q": "Is breakfast included? کا مطلب کیا ہے؟",
+    "options": [
+     "ناشتہ کب ہے؟",
+     "کیا ناشتہ شامل ہے؟",
+     "ناشتہ کہاں ہے؟",
+     "مجھے ناشتہ چاہیے۔"
+    ],
+    "answer": 1,
+    "why": "Included یعنی شامل۔ پوچھ رہے ہیں کہ کیا ناشتہ کرائے میں شامل ہے۔"
+   },
+   "steps": [
+    {
+     "title": "Check in",
+     "sub": "ریسیپشن",
+     "caption": "ریسیپشنسٹ مدد پیش کرتی ہے۔ بتائیں کہ آپ کی بکنگ ہے۔",
+     "say": "ریسیپشنسٹ کہتی ہے Good evening. How can I help you? شام بخیر، میں آپ کی کیا مدد کر سکتی ہوں۔ جواب: I have a reservation، میری بکنگ ہے۔ Reservation اور booking دونوں کا مطلب ایک ہے۔",
+     "points": [
+      "Reservation = booking = بکنگ۔",
+      "How can I help you? = میں کیا مدد کروں؟"
+     ],
+     "mistake": "I want room کہنا۔ پہلے سے بکنگ ہو تو I have a reservation۔",
+     "convo": {
+      "them": {
+       "ar": "Good evening. How can I help you?",
+       "tr": "گُڈ ایوننگ۔ ہاؤ کین آئی ہیلپ یو؟",
+       "en": "شام بخیر۔ میں آپ کی کیا مدد کروں؟",
+       "parts": [
+        {
+         "ar": "Good evening",
+         "tr": "گُڈ ایوننگ",
+         "en": "شام بخیر"
+        },
+        {
+         "ar": "How can I",
+         "tr": "ہاؤ کین آئی",
+         "en": "میں کیسے"
+        },
+        {
+         "ar": "help you",
+         "tr": "ہیلپ یو",
+         "en": "آپ کی مدد کروں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "I have a reservation.",
+       "tr": "آئی ہیو اے ریزرویشن۔",
+       "en": "میری بکنگ ہے۔",
+       "parts": [
+        {
+         "ar": "I have",
+         "tr": "آئی ہیو",
+         "en": "میرے پاس ہے"
+        },
+        {
+         "ar": "a reservation",
+         "tr": "اے ریزرویشن",
+         "en": "ایک بکنگ"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "I have a reservation.",
+        "tr": "آئی ہیو اے ریزرویشن۔",
+        "en": "میری بکنگ ہے۔"
+       },
+       {
+        "ar": "Good night.",
+        "tr": "گُڈ نائٹ۔",
+        "en": "شب بخیر۔"
+       },
+       {
+        "ar": "Three nights.",
+        "tr": "تھری نائٹس۔",
+        "en": "تین راتیں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your name",
+     "sub": "اپنا نام",
+     "caption": "وہ نام پوچھتی ہے۔ سن کر بولیں: My name is Ali Khan۔",
+     "say": "ریسیپشنسٹ پوچھتی ہے What is your name, please? آپ کا نام کیا ہے۔ جواب: My name is Ali Khan۔ مغربی ملکوں میں خاندانی نام کو surname کہتے ہیں۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "Surname = خاندانی نام۔",
+      "First name = پہلا نام۔"
+     ],
+     "mistake": "صرف Ali کہنا۔ ہوٹل میں پورا نام بتائیں۔",
+     "convo": {
+      "them": {
+       "ar": "What is your name, please?",
+       "tr": "واٹ اِز یور نیم، پلیز؟",
+       "en": "آپ کا نام کیا ہے؟",
+       "parts": [
+        {
+         "ar": "What is",
+         "tr": "واٹ اِز",
+         "en": "کیا ہے"
+        },
+        {
+         "ar": "your name",
+         "tr": "یور نیم",
+         "en": "آپ کا نام"
+        }
+       ]
+      },
+      "you": {
+       "ar": "My name is Ali Khan.",
+       "tr": "مائی نیم اِز علی خان۔",
+       "en": "میرا نام علی خان ہے۔",
+       "parts": [
+        {
+         "ar": "My name",
+         "tr": "مائی نیم",
+         "en": "میرا نام"
+        },
+        {
+         "ar": "is",
+         "tr": "اِز",
+         "en": "ہے"
+        },
+        {
+         "ar": "Ali Khan",
+         "tr": "علی خان",
+         "en": "علی خان"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How many nights?",
+     "sub": "کتنی راتیں",
+     "caption": "وہ پوچھتی ہے کتنی راتیں۔ بتائیں: تین راتیں۔",
+     "say": "اگلا سوال: How many nights? یعنی کتنی راتیں۔ ہوٹل میں دن نہیں، راتیں گنی جاتی ہیں۔ جواب: Three nights، تین راتیں۔ How many گنتی والی چیزوں کے لیے ہے۔",
+     "points": [
+      "How many = کتنے (گنتی)۔",
+      "Nights = راتیں، ایک سے زیادہ کے لیے s۔"
+     ],
+     "mistake": "Three night کہنا۔ ایک سے زیادہ ہوں تو nights۔",
+     "convo": {
+      "them": {
+       "ar": "How many nights?",
+       "tr": "ہاؤ مینی نائٹس؟",
+       "en": "کتنی راتیں؟",
+       "parts": [
+        {
+         "ar": "How many",
+         "tr": "ہاؤ مینی",
+         "en": "کتنی"
+        },
+        {
+         "ar": "nights",
+         "tr": "نائٹس",
+         "en": "راتیں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Three nights.",
+       "tr": "تھری نائٹس۔",
+       "en": "تین راتیں۔",
+       "parts": [
+        {
+         "ar": "Three",
+         "tr": "تھری",
+         "en": "تین"
+        },
+        {
+         "ar": "nights",
+         "tr": "نائٹس",
+         "en": "راتیں"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Three nights.",
+        "tr": "تھری نائٹس۔",
+        "en": "تین راتیں۔"
+       },
+       {
+        "ar": "Good night.",
+        "tr": "گُڈ نائٹ۔",
+        "en": "شب بخیر۔"
+       },
+       {
+        "ar": "In a hotel.",
+        "tr": "اِن اے ہوٹل۔",
+        "en": "ایک ہوٹل میں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Room key",
+     "sub": "کمرے کی چابی",
+     "caption": "وہ چابی دیتی ہے اور کمرہ نمبر بتاتی ہے۔ شکریہ کہیں۔",
+     "say": "ریسیپشنسٹ کہتی ہے Here is your key. Room two oh five۔ یہ رہی آپ کی چابی، کمرہ نمبر دو سو پانچ۔ کمرہ نمبر میں صفر کو اکثر oh کہتے ہیں۔ جواب: Thank you very much۔",
+     "points": [
+      "Room 205 = two oh five۔",
+      "Key = چابی۔ آج کل اکثر کارڈ ہوتا ہے۔"
+     ],
+     "mistake": "Room two hundred five کہنا۔ عام طور پر two oh five۔",
+     "convo": {
+      "them": {
+       "ar": "Here is your key. Room 205.",
+       "tr": "ہیئر اِز یور کی۔ روم ٹُو او فائیو۔",
+       "en": "یہ رہی آپ کی چابی۔ کمرہ ۲۰۵۔",
+       "parts": [
+        {
+         "ar": "Here is",
+         "tr": "ہیئر اِز",
+         "en": "یہ رہی"
+        },
+        {
+         "ar": "your key",
+         "tr": "یور کی",
+         "en": "آپ کی چابی"
+        },
+        {
+         "ar": "Room 205",
+         "tr": "روم ٹُو او فائیو",
+         "en": "کمرہ ۲۰۵"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Thank you very much.",
+       "tr": "تھینک یو ویری مچ۔",
+       "en": "آپ کا بہت شکریہ۔",
+       "parts": [
+        {
+         "ar": "Thank you",
+         "tr": "تھینک یو",
+         "en": "شکریہ"
+        },
+        {
+         "ar": "very much",
+         "tr": "ویری مچ",
+         "en": "بہت"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Thank you very much.",
+        "tr": "تھینک یو ویری مچ۔",
+        "en": "آپ کا بہت شکریہ۔"
+       },
+       {
+        "ar": "You're welcome.",
+        "tr": "یور ویلکم۔",
+        "en": "کوئی بات نہیں۔"
+       },
+       {
+        "ar": "Here you are.",
+        "tr": "ہیئر یو آر۔",
+        "en": "یہ لیجیے۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Breakfast?",
+     "sub": "ناشتہ",
+     "caption": "پوچھیں کہ کیا ناشتہ کرائے میں شامل ہے۔",
+     "say": "اب آپ کا سوال۔ ریسیپشنسٹ پوچھتی ہے Anything else? کچھ اور؟ آپ پوچھیں Is breakfast included? کیا ناشتہ شامل ہے؟ Included یعنی شامل۔ وہ جواب دے گی Yes, from seven to ten، جی ہاں، سات سے دس بجے تک۔",
+     "points": [
+      "Included = شامل۔",
+      "Anything else? = کچھ اور؟"
+     ],
+     "mistake": "Breakfast is free? کہنا۔ Is breakfast included? زیادہ صاف اور شائستہ ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Anything else?",
+       "tr": "اینی تھنگ ایلس؟",
+       "en": "کچھ اور؟",
+       "parts": [
+        {
+         "ar": "Anything",
+         "tr": "اینی تھنگ",
+         "en": "کچھ"
+        },
+        {
+         "ar": "else",
+         "tr": "ایلس",
+         "en": "اور"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Is breakfast included?",
+       "tr": "اِز بریک فاسٹ اِنکلوڈڈ؟",
+       "en": "کیا ناشتہ شامل ہے؟",
+       "parts": [
+        {
+         "ar": "Is",
+         "tr": "اِز",
+         "en": "کیا ہے"
+        },
+        {
+         "ar": "breakfast",
+         "tr": "بریک فاسٹ",
+         "en": "ناشتہ"
+        },
+        {
+         "ar": "included",
+         "tr": "اِنکلوڈڈ",
+         "en": "شامل"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Is breakfast included?",
+        "tr": "اِز بریک فاسٹ اِنکلوڈڈ؟",
+        "en": "کیا ناشتہ شامل ہے؟"
+       },
+       {
+        "ar": "I have a reservation.",
+        "tr": "آئی ہیو اے ریزرویشن۔",
+        "en": "میری بکنگ ہے۔"
+       },
+       {
+        "ar": "Good morning.",
+        "tr": "گُڈ مارننگ۔",
+        "en": "صبح بخیر۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Find the lift",
+     "sub": "لفٹ",
+     "caption": "وہ بتاتی ہے ناشتہ کب ہے۔ اب پوچھیں لفٹ کہاں ہے۔",
+     "say": "وہ کہتی ہے Breakfast is from seven to ten، ناشتہ سات سے دس بجے تک ہے۔ اب کمرے میں جانا ہے، تو پوچھیں Where is the lift? لفٹ کہاں ہے؟ امریکہ میں لفٹ کو elevator کہتے ہیں۔",
+     "points": [
+      "Lift (برطانیہ) = elevator (امریکہ)۔",
+      "From seven to ten = سات سے دس تک۔"
+     ],
+     "mistake": "Lift where? کہنا۔ سوال where سے شروع کریں۔",
+     "convo": {
+      "them": {
+       "ar": "Breakfast is from seven to ten.",
+       "tr": "بریک فاسٹ اِز فرام سیون ٹو ٹین۔",
+       "en": "ناشتہ سات سے دس بجے تک ہے۔",
+       "parts": [
+        {
+         "ar": "Breakfast",
+         "tr": "بریک فاسٹ",
+         "en": "ناشتہ"
+        },
+        {
+         "ar": "from seven",
+         "tr": "فرام سیون",
+         "en": "سات سے"
+        },
+        {
+         "ar": "to ten",
+         "tr": "ٹو ٹین",
+         "en": "دس تک"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Where is the lift?",
+       "tr": "وئیر اِز دا لِفٹ؟",
+       "en": "لفٹ کہاں ہے؟",
+       "parts": [
+        {
+         "ar": "Where is",
+         "tr": "وئیر اِز",
+         "en": "کہاں ہے"
+        },
+        {
+         "ar": "the lift",
+         "tr": "دا لِفٹ",
+         "en": "لفٹ"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Where is the lift?",
+        "tr": "وئیر اِز دا لِفٹ؟",
+        "en": "لفٹ کہاں ہے؟"
+       },
+       {
+        "ar": "How many nights?",
+        "tr": "ہاؤ مینی نائٹس؟",
+        "en": "کتنی راتیں؟"
+       },
+       {
+        "ar": "See you later.",
+        "tr": "سی یو لیٹر۔",
+        "en": "پھر ملیں گے۔"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-restaurant",
+   "title": "At the Restaurant",
+   "lang": "en",
+   "emoji": "04",
+   "accent": "amber",
+   "arTitle": "ریسٹورنٹ",
+   "role": "Waiter",
+   "icon": "food",
+   "hook": "میز لیں، مشروب اور کھانا آرڈر کریں، کھانے کی تعریف کریں اور بل مانگیں۔",
+   "intro": "آپ ایک ریسٹورنٹ میں داخل ہوئے ہیں۔ ویٹر آپ کو میز دے گا، مینو لائے گا اور آرڈر لے گا۔ ہر قدم پر صحیح جملہ چنیں۔",
+   "keyPoints": [
+    "A table for two, please = دو لوگوں کے لیے میز۔",
+    "I'd like ... سے آرڈر کریں۔",
+    "Can I have the bill, please? = بل دے دیں۔"
+   ],
+   "quiz": {
+    "q": "بل مانگنے کا شائستہ طریقہ کون سا ہے؟",
+    "options": [
+     "Give me bill.",
+     "Can I have the bill, please?",
+     "Bill now.",
+     "Where is the bill?"
+    ],
+    "answer": 1,
+    "why": "Can I have the bill, please? شائستہ ہے۔ امریکہ میں check بھی کہتے ہیں۔"
+   },
+   "steps": [
+    {
+     "title": "A table",
+     "sub": "میز",
+     "caption": "ویٹر پوچھتا ہے کتنے لوگ ہیں۔ بتائیں: دو لوگوں کے لیے میز۔",
+     "say": "ویٹر پوچھتا ہے How many people? کتنے لوگ ہیں؟ جواب: A table for two, please، دو لوگوں کے لیے میز۔ اکیلے ہوں تو A table for one۔",
+     "points": [
+      "A table for two = دو کے لیے میز۔",
+      "People = لوگ۔"
+     ],
+     "mistake": "Two table کہنا۔ اس کا مطلب دو میزیں ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Hello! How many people?",
+       "tr": "ہیلو! ہاؤ مینی پیپل؟",
+       "en": "سلام! کتنے لوگ ہیں؟",
+       "parts": [
+        {
+         "ar": "How many",
+         "tr": "ہاؤ مینی",
+         "en": "کتنے"
+        },
+        {
+         "ar": "people",
+         "tr": "پیپل",
+         "en": "لوگ"
+        }
+       ]
+      },
+      "you": {
+       "ar": "A table for two, please.",
+       "tr": "اے ٹیبل فار ٹُو، پلیز۔",
+       "en": "دو لوگوں کے لیے میز، مہربانی۔",
+       "parts": [
+        {
+         "ar": "A table",
+         "tr": "اے ٹیبل",
+         "en": "ایک میز"
+        },
+        {
+         "ar": "for two",
+         "tr": "فار ٹُو",
+         "en": "دو کے لیے"
+        },
+        {
+         "ar": "please",
+         "tr": "پلیز",
+         "en": "مہربانی"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "A table for two, please.",
+        "tr": "اے ٹیبل فار ٹُو، پلیز۔",
+        "en": "دو لوگوں کے لیے میز، مہربانی۔"
+       },
+       {
+        "ar": "Two tables.",
+        "tr": "ٹُو ٹیبلز۔",
+        "en": "دو میزیں۔"
+       },
+       {
+        "ar": "I am fine.",
+        "tr": "آئی ایم فائن۔",
+        "en": "میں ٹھیک ہوں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The menu",
+     "sub": "مینو",
+     "caption": "ویٹر مینو دیتا ہے۔ سن کر بولیں: Thank you۔",
+     "say": "ویٹر کہتا ہے Here is the menu، یہ رہا مینو۔ بس Thank you کہیں۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "Menu = کھانوں کی فہرست۔",
+      "Thank you ہر بار کہنا اچھا لگتا ہے۔"
+     ],
+     "mistake": "کچھ نہ کہنا۔ چھوٹا سا Thank you بہت اچھا تاثر دیتا ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Here is the menu.",
+       "tr": "ہیئر اِز دا مینیو۔",
+       "en": "یہ رہا مینو۔",
+       "parts": [
+        {
+         "ar": "Here is",
+         "tr": "ہیئر اِز",
+         "en": "یہ رہا"
+        },
+        {
+         "ar": "the menu",
+         "tr": "دا مینیو",
+         "en": "مینو"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Thank you.",
+       "tr": "تھینک یو۔",
+       "en": "شکریہ۔",
+       "parts": [
+        {
+         "ar": "Thank you",
+         "tr": "تھینک یو",
+         "en": "شکریہ"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Something to drink",
+     "sub": "مشروب",
+     "caption": "ویٹر مشروب کا پوچھتا ہے۔ پانی مانگیں۔",
+     "say": "ویٹر پوچھتا ہے What would you like to drink? آپ کیا پینا چاہیں گے؟ جواب: I'd like some water, please، مجھے پانی چاہیے۔ جوس کے لیے orange juice اور چائے کے لیے tea۔",
+     "points": [
+      "I'd like = مجھے چاہیے۔",
+      "To drink = پینے کے لیے۔"
+     ],
+     "mistake": "Water! کہنا۔ پورا جملہ please کے ساتھ بولیں۔",
+     "convo": {
+      "them": {
+       "ar": "What would you like to drink?",
+       "tr": "واٹ وُڈ یو لائک ٹو ڈرنک؟",
+       "en": "آپ کیا پینا چاہیں گے؟",
+       "parts": [
+        {
+         "ar": "What",
+         "tr": "واٹ",
+         "en": "کیا"
+        },
+        {
+         "ar": "would you like",
+         "tr": "وُڈ یو لائک",
+         "en": "آپ چاہیں گے"
+        },
+        {
+         "ar": "to drink",
+         "tr": "ٹو ڈرنک",
+         "en": "پینا"
+        }
+       ]
+      },
+      "you": {
+       "ar": "I'd like some water, please.",
+       "tr": "آئیڈ لائک سم واٹر، پلیز۔",
+       "en": "مجھے تھوڑا پانی چاہیے، مہربانی۔",
+       "parts": [
+        {
+         "ar": "I'd like",
+         "tr": "آئیڈ لائک",
+         "en": "مجھے چاہیے"
+        },
+        {
+         "ar": "some water",
+         "tr": "سم واٹر",
+         "en": "تھوڑا پانی"
+        },
+        {
+         "ar": "please",
+         "tr": "پلیز",
+         "en": "مہربانی"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "I'd like some water, please.",
+        "tr": "آئیڈ لائک سم واٹر، پلیز۔",
+        "en": "مجھے تھوڑا پانی چاہیے، مہربانی۔"
+       },
+       {
+        "ar": "A table for two.",
+        "tr": "اے ٹیبل فار ٹُو۔",
+        "en": "دو کے لیے میز۔"
+       },
+       {
+        "ar": "The bill, please.",
+        "tr": "دا بِل، پلیز۔",
+        "en": "بل دے دیں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your meal",
+     "sub": "کھانا",
+     "caption": "ویٹر آرڈر پوچھتا ہے۔ چکن اور چاول مانگیں۔",
+     "say": "ویٹر پوچھتا ہے Are you ready to order? کیا آپ آرڈر کے لیے تیار ہیں؟ جواب: Yes. I'd like chicken and rice، جی ہاں، مجھے چکن اور چاول چاہیے۔ چاول کو rice کہتے ہیں۔",
+     "points": [
+      "Ready to order = آرڈر کے لیے تیار۔",
+      "Rice = چاول۔"
+     ],
+     "mistake": "Yes, I order کہنا۔ کھانے کا نام I'd like کے ساتھ بتائیں۔",
+     "convo": {
+      "them": {
+       "ar": "Are you ready to order?",
+       "tr": "آر یو ریڈی ٹو آرڈر؟",
+       "en": "کیا آپ آرڈر کے لیے تیار ہیں؟",
+       "parts": [
+        {
+         "ar": "Are you",
+         "tr": "آر یو",
+         "en": "کیا آپ"
+        },
+        {
+         "ar": "ready",
+         "tr": "ریڈی",
+         "en": "تیار"
+        },
+        {
+         "ar": "to order",
+         "tr": "ٹو آرڈر",
+         "en": "آرڈر کے لیے"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Yes. I'd like chicken and rice.",
+       "tr": "یس۔ آئیڈ لائک چکن اینڈ رائس۔",
+       "en": "جی ہاں۔ مجھے چکن اور چاول چاہیے۔",
+       "parts": [
+        {
+         "ar": "Yes",
+         "tr": "یس",
+         "en": "جی ہاں"
+        },
+        {
+         "ar": "I'd like",
+         "tr": "آئیڈ لائک",
+         "en": "مجھے چاہیے"
+        },
+        {
+         "ar": "chicken and rice",
+         "tr": "چکن اینڈ رائس",
+         "en": "چکن اور چاول"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Yes. I'd like chicken and rice.",
+        "tr": "یس۔ آئیڈ لائک چکن اینڈ رائس۔",
+        "en": "جی ہاں۔ مجھے چکن اور چاول چاہیے۔"
+       },
+       {
+        "ar": "No, thank you.",
+        "tr": "نو، تھینک یو۔",
+        "en": "جی نہیں، شکریہ۔"
+       },
+       {
+        "ar": "Here you are.",
+        "tr": "ہیئر یو آر۔",
+        "en": "یہ لیجیے۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Compliment",
+     "sub": "تعریف",
+     "caption": "ویٹر پوچھتا ہے کھانا کیسا ہے۔ تعریف کریں۔",
+     "say": "ویٹر پوچھتا ہے How is everything? سب کیسا ہے؟ جواب: It is delicious! بہت مزیدار ہے۔ Delicious یعنی مزیدار۔ Very good بھی کہہ سکتے ہیں۔",
+     "points": [
+      "Delicious = مزیدار۔",
+      "How is everything? = سب ٹھیک ہے؟"
+     ],
+     "mistake": "It is very delicious کہنا۔ Delicious پہلے ہی بہت مزیدار ہے، very نہ لگائیں۔",
+     "convo": {
+      "them": {
+       "ar": "How is everything?",
+       "tr": "ہاؤ اِز ایوری تھنگ؟",
+       "en": "سب کیسا ہے؟",
+       "parts": [
+        {
+         "ar": "How is",
+         "tr": "ہاؤ اِز",
+         "en": "کیسا ہے"
+        },
+        {
+         "ar": "everything",
+         "tr": "ایوری تھنگ",
+         "en": "سب کچھ"
+        }
+       ]
+      },
+      "you": {
+       "ar": "It is delicious!",
+       "tr": "اِٹ اِز ڈیلیشس!",
+       "en": "بہت مزیدار ہے!",
+       "parts": [
+        {
+         "ar": "It is",
+         "tr": "اِٹ اِز",
+         "en": "یہ ہے"
+        },
+        {
+         "ar": "delicious",
+         "tr": "ڈیلیشس",
+         "en": "مزیدار"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "It is delicious!",
+        "tr": "اِٹ اِز ڈیلیشس!",
+        "en": "بہت مزیدار ہے!"
+       },
+       {
+        "ar": "How much is this?",
+        "tr": "ہاؤ مچ اِز دِس؟",
+        "en": "یہ کتنے کا ہے؟"
+       },
+       {
+        "ar": "Nice to meet you.",
+        "tr": "نائس ٹو میٹ یو۔",
+        "en": "آپ سے مل کر خوشی ہوئی۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The bill",
+     "sub": "بل",
+     "caption": "ویٹر میٹھے کا پوچھتا ہے۔ منع کریں اور بل مانگیں۔",
+     "say": "ویٹر پوچھتا ہے Anything else? Dessert? کچھ اور؟ میٹھا؟ جواب: No, thank you. Can I have the bill, please? جی نہیں شکریہ، بل دے دیں۔ Can I have ...? کچھ بھی مانگنے کا شائستہ طریقہ ہے۔",
+     "points": [
+      "Can I have ...? = کیا مجھے ... مل سکتا ہے؟",
+      "Bill (برطانیہ) = check (امریکہ)۔"
+     ],
+     "mistake": "Bill! کہہ کر ہاتھ ہلانا۔ پورا شائستہ جملہ بولیں۔",
+     "convo": {
+      "them": {
+       "ar": "Anything else? Dessert?",
+       "tr": "اینی تھنگ ایلس؟ ڈیزرٹ؟",
+       "en": "کچھ اور؟ میٹھا؟",
+       "parts": [
+        {
+         "ar": "Anything else",
+         "tr": "اینی تھنگ ایلس",
+         "en": "کچھ اور"
+        },
+        {
+         "ar": "Dessert",
+         "tr": "ڈیزرٹ",
+         "en": "میٹھا"
+        }
+       ]
+      },
+      "you": {
+       "ar": "No, thank you. Can I have the bill, please?",
+       "tr": "نو، تھینک یو۔ کین آئی ہیو دا بِل، پلیز؟",
+       "en": "جی نہیں، شکریہ۔ بل دے دیں؟",
+       "parts": [
+        {
+         "ar": "No, thank you",
+         "tr": "نو، تھینک یو",
+         "en": "جی نہیں، شکریہ"
+        },
+        {
+         "ar": "Can I have",
+         "tr": "کین آئی ہیو",
+         "en": "کیا مجھے ملے گا"
+        },
+        {
+         "ar": "the bill",
+         "tr": "دا بِل",
+         "en": "بل"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "No, thank you. Can I have the bill, please?",
+        "tr": "نو، تھینک یو۔ کین آئی ہیو دا بِل، پلیز؟",
+        "en": "جی نہیں، شکریہ۔ بل دے دیں؟"
+       },
+       {
+        "ar": "Yes, chicken and rice.",
+        "tr": "یس، چکن اینڈ رائس۔",
+        "en": "جی ہاں، چکن اور چاول۔"
+       },
+       {
+        "ar": "A table for two.",
+        "tr": "اے ٹیبل فار ٹُو۔",
+        "en": "دو کے لیے میز۔"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-taxi",
+   "title": "In a Taxi",
+   "lang": "en",
+   "emoji": "05",
+   "accent": "amber",
+   "arTitle": "ٹیکسی",
+   "role": "Driver",
+   "icon": "taxi",
+   "hook": "بتائیں کہاں جانا ہے، فاصلہ اور کرایہ پوچھیں، اور ڈرائیور کو رکنے کو کہیں۔",
+   "intro": "آپ ٹیکسی میں بیٹھ گئے ہیں۔ ڈرائیور کو منزل بتائیں، کرایہ پوچھیں اور صحیح جگہ پر رکوائیں۔",
+   "keyPoints": [
+    "To the ..., please = ... لے چلیں۔",
+    "How much will it cost? = کتنا کرایہ ہوگا؟",
+    "Stop here, please = یہاں روک دیں۔"
+   ],
+   "quiz": {
+    "q": "ڈرائیور کو یہاں رکنے کو کیسے کہیں گے؟",
+    "options": [
+     "Go straight.",
+     "Stop here, please.",
+     "Is it far?",
+     "Turn left."
+    ],
+    "answer": 1,
+    "why": "Stop here, please یعنی یہاں روک دیں۔ Go straight سیدھا چلنے کو کہتے ہیں۔"
+   },
+   "steps": [
+    {
+     "title": "Destination",
+     "sub": "منزل",
+     "caption": "ڈرائیور پوچھتا ہے کہاں جانا ہے۔ ہوٹل کا نام بتائیں۔",
+     "say": "ڈرائیور پوچھتا ہے Where to? کہاں جانا ہے؟ جواب: To the City Hotel, please، سٹی ہوٹل لے چلیں۔ To the کے بعد جگہ کا نام لگا دیں۔",
+     "points": [
+      "Where to? = کہاں جانا ہے؟",
+      "To the airport = ایئرپورٹ۔"
+     ],
+     "mistake": "Hotel go کہنا۔ To the hotel, please کہیں۔",
+     "convo": {
+      "them": {
+       "ar": "Where to?",
+       "tr": "وئیر ٹو؟",
+       "en": "کہاں جانا ہے؟",
+       "parts": [
+        {
+         "ar": "Where",
+         "tr": "وئیر",
+         "en": "کہاں"
+        },
+        {
+         "ar": "to",
+         "tr": "ٹو",
+         "en": "کو"
+        }
+       ]
+      },
+      "you": {
+       "ar": "To the City Hotel, please.",
+       "tr": "ٹو دا سٹی ہوٹل، پلیز۔",
+       "en": "سٹی ہوٹل لے چلیں۔",
+       "parts": [
+        {
+         "ar": "To",
+         "tr": "ٹو",
+         "en": "کو"
+        },
+        {
+         "ar": "the City Hotel",
+         "tr": "دا سٹی ہوٹل",
+         "en": "سٹی ہوٹل"
+        },
+        {
+         "ar": "please",
+         "tr": "پلیز",
+         "en": "مہربانی"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "To the City Hotel, please.",
+        "tr": "ٹو دا سٹی ہوٹل، پلیز۔",
+        "en": "سٹی ہوٹل لے چلیں۔"
+       },
+       {
+        "ar": "In a hotel.",
+        "tr": "اِن اے ہوٹل۔",
+        "en": "ایک ہوٹل میں۔"
+       },
+       {
+        "ar": "I am from Pakistan.",
+        "tr": "آئی ایم فرام پاکستان۔",
+        "en": "میں پاکستان سے ہوں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Is it far?",
+     "sub": "فاصلہ",
+     "caption": "ڈرائیور ٹھیک کہتا ہے۔ پوچھیں کیا دور ہے۔",
+     "say": "ڈرائیور کہتا ہے OK، ٹھیک ہے۔ آپ پوچھیں Is it far? کیا یہ دور ہے؟ Far یعنی دور اور near یعنی قریب۔",
+     "points": [
+      "Far = دور، near = قریب۔",
+      "How far? = کتنا دور؟"
+     ],
+     "mistake": "It is far? کہنا۔ سوال میں Is پہلے: Is it far?",
+     "convo": {
+      "them": {
+       "ar": "OK, no problem.",
+       "tr": "اوکے، نو پرابلم۔",
+       "en": "ٹھیک ہے، کوئی مسئلہ نہیں۔",
+       "parts": [
+        {
+         "ar": "OK",
+         "tr": "اوکے",
+         "en": "ٹھیک ہے"
+        },
+        {
+         "ar": "no problem",
+         "tr": "نو پرابلم",
+         "en": "کوئی مسئلہ نہیں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Is it far?",
+       "tr": "اِز اِٹ فار؟",
+       "en": "کیا یہ دور ہے؟",
+       "parts": [
+        {
+         "ar": "Is it",
+         "tr": "اِز اِٹ",
+         "en": "کیا یہ ہے"
+        },
+        {
+         "ar": "far",
+         "tr": "فار",
+         "en": "دور"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Is it far?",
+        "tr": "اِز اِٹ فار؟",
+        "en": "کیا یہ دور ہے؟"
+       },
+       {
+        "ar": "Stop here, please.",
+        "tr": "سٹاپ ہیئر، پلیز۔",
+        "en": "یہاں روک دیں۔"
+       },
+       {
+        "ar": "Thank you very much.",
+        "tr": "تھینک یو ویری مچ۔",
+        "en": "بہت شکریہ۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The fare",
+     "sub": "کرایہ",
+     "caption": "ڈرائیور بتاتا ہے بیس منٹ لگیں گے۔ کرایہ پوچھیں۔",
+     "say": "ڈرائیور کہتا ہے No, about twenty minutes، نہیں، تقریباً بیس منٹ۔ اب کرایہ پوچھیں: How much will it cost? کتنا خرچ آئے گا؟ Cost یعنی قیمت یا خرچ۔ ٹیکسی میں بیٹھتے ہی کرایہ پوچھ لینا اچھا ہے۔",
+     "points": [
+      "About = تقریباً۔",
+      "How much will it cost? = کتنا خرچ آئے گا؟"
+     ],
+     "mistake": "آخر میں کرایہ پوچھنا۔ پہلے پوچھیں۔",
+     "convo": {
+      "them": {
+       "ar": "No, about twenty minutes.",
+       "tr": "نو، اباؤٹ ٹوینٹی مِنٹس۔",
+       "en": "نہیں، تقریباً بیس منٹ۔",
+       "parts": [
+        {
+         "ar": "No",
+         "tr": "نو",
+         "en": "نہیں"
+        },
+        {
+         "ar": "about",
+         "tr": "اباؤٹ",
+         "en": "تقریباً"
+        },
+        {
+         "ar": "twenty minutes",
+         "tr": "ٹوینٹی مِنٹس",
+         "en": "بیس منٹ"
+        }
+       ]
+      },
+      "you": {
+       "ar": "How much will it cost?",
+       "tr": "ہاؤ مچ وِل اِٹ کاسٹ؟",
+       "en": "کتنا کرایہ ہوگا؟",
+       "parts": [
+        {
+         "ar": "How much",
+         "tr": "ہاؤ مچ",
+         "en": "کتنا"
+        },
+        {
+         "ar": "will it",
+         "tr": "وِل اِٹ",
+         "en": "یہ"
+        },
+        {
+         "ar": "cost",
+         "tr": "کاسٹ",
+         "en": "خرچ آئے گا"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "How much will it cost?",
+        "tr": "ہاؤ مچ وِل اِٹ کاسٹ؟",
+        "en": "کتنا کرایہ ہوگا؟"
+       },
+       {
+        "ar": "Where to?",
+        "tr": "وئیر ٹو؟",
+        "en": "کہاں جانا ہے؟"
+       },
+       {
+        "ar": "It is delicious!",
+        "tr": "اِٹ اِز ڈیلیشس!",
+        "en": "بہت مزیدار ہے!"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The price",
+     "sub": "قیمت",
+     "caption": "ڈرائیور پندرہ ڈالر بتاتا ہے۔ سن کر بولیں: OK, let's go۔",
+     "say": "ڈرائیور کہتا ہے About fifteen dollars، تقریباً پندرہ ڈالر۔ Fifteen میں زور آخر پر ہے، یعنی پندرہ، پچاس نہیں۔ ٹھیک لگے تو کہیں OK, let's go، ٹھیک ہے، چلیں۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "Let's go = چلیں۔",
+      "Fifteen = 15، fifty = 50۔ زور سنیں۔"
+     ],
+     "mistake": "Fifteen اور fifty میں الجھنا۔ شک ہو تو پوچھیں: One five?",
+     "convo": {
+      "them": {
+       "ar": "About fifteen dollars.",
+       "tr": "اباؤٹ فِفٹین ڈالرز۔",
+       "en": "تقریباً پندرہ ڈالر۔",
+       "parts": [
+        {
+         "ar": "About",
+         "tr": "اباؤٹ",
+         "en": "تقریباً"
+        },
+        {
+         "ar": "fifteen",
+         "tr": "فِفٹین",
+         "en": "پندرہ"
+        },
+        {
+         "ar": "dollars",
+         "tr": "ڈالرز",
+         "en": "ڈالر"
+        }
+       ]
+      },
+      "you": {
+       "ar": "OK, let's go.",
+       "tr": "اوکے، لیٹس گو۔",
+       "en": "ٹھیک ہے، چلیں۔",
+       "parts": [
+        {
+         "ar": "OK",
+         "tr": "اوکے",
+         "en": "ٹھیک ہے"
+        },
+        {
+         "ar": "let's go",
+         "tr": "لیٹس گو",
+         "en": "چلیں"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Stop here",
+     "sub": "یہاں روکیں",
+     "caption": "ڈرائیور پوچھتا ہے یہاں روکوں؟ ہاں کہیں۔",
+     "say": "ہوٹل آ گیا۔ ڈرائیور پوچھتا ہے This one? یہ والا؟ جواب: Yes, stop here, please، جی ہاں، یہاں روک دیں۔ آگے رکوانا ہو تو کہیں A little further, please، تھوڑا آگے۔",
+     "points": [
+      "Stop here = یہاں روکیں۔",
+      "A little further = تھوڑا آگے۔"
+     ],
+     "mistake": "Stop! زور سے کہنا۔ please لگائیں۔",
+     "convo": {
+      "them": {
+       "ar": "This one?",
+       "tr": "دِس وَن؟",
+       "en": "یہ والا؟",
+       "parts": [
+        {
+         "ar": "This one",
+         "tr": "دِس وَن",
+         "en": "یہ والا"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Yes, stop here, please.",
+       "tr": "یس، سٹاپ ہیئر، پلیز۔",
+       "en": "جی ہاں، یہاں روک دیں۔",
+       "parts": [
+        {
+         "ar": "Yes",
+         "tr": "یس",
+         "en": "جی ہاں"
+        },
+        {
+         "ar": "stop",
+         "tr": "سٹاپ",
+         "en": "روکیں"
+        },
+        {
+         "ar": "here",
+         "tr": "ہیئر",
+         "en": "یہاں"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Yes, stop here, please.",
+        "tr": "یس، سٹاپ ہیئر، پلیز۔",
+        "en": "جی ہاں، یہاں روک دیں۔"
+       },
+       {
+        "ar": "Is it far?",
+        "tr": "اِز اِٹ فار؟",
+        "en": "کیا یہ دور ہے؟"
+       },
+       {
+        "ar": "To the airport.",
+        "tr": "ٹو دا ایئرپورٹ۔",
+        "en": "ایئرپورٹ چلیں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Goodbye",
+     "sub": "رخصت",
+     "caption": "پیسے دیں اور خدا حافظ کہیں۔ سن کر بولیں۔",
+     "say": "کرایہ دیتے ہوئے کہیں Here you are. Keep the change، یہ لیجیے، بقایا رکھ لیں۔ Change یعنی بقایا پیسے۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "Change = بقایا، کھلے پیسے۔",
+      "Keep the change = بقایا رکھ لیں۔"
+     ],
+     "mistake": "بغیر کچھ کہے اتر جانا۔ Thank you, goodbye کہیں۔",
+     "convo": {
+      "them": {
+       "ar": "Here we are.",
+       "tr": "ہیئر وی آر۔",
+       "en": "ہم پہنچ گئے۔",
+       "parts": [
+        {
+         "ar": "Here we are",
+         "tr": "ہیئر وی آر",
+         "en": "ہم پہنچ گئے"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Here you are. Keep the change.",
+       "tr": "ہیئر یو آر۔ کیپ دا چینج۔",
+       "en": "یہ لیجیے۔ بقایا رکھ لیں۔",
+       "parts": [
+        {
+         "ar": "Here you are",
+         "tr": "ہیئر یو آر",
+         "en": "یہ لیجیے"
+        },
+        {
+         "ar": "Keep",
+         "tr": "کیپ",
+         "en": "رکھ لیں"
+        },
+        {
+         "ar": "the change",
+         "tr": "دا چینج",
+         "en": "بقایا"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-shop",
+   "title": "At the Shop",
+   "lang": "en",
+   "emoji": "06",
+   "accent": "amber",
+   "arTitle": "دکان",
+   "role": "Shopkeeper",
+   "icon": "shop",
+   "hook": "قیمت پوچھیں، دوسرا سائز مانگیں، اور خریداری کریں۔",
+   "intro": "آپ کپڑوں کی دکان پر ہیں اور ایک شرٹ پسند آئی ہے۔ قیمت پوچھیں، صحیح سائز مانگیں اور خرید لیں۔ انگریزی ملکوں میں بڑی دکانوں پر قیمت پر بحث نہیں ہوتی۔",
+   "keyPoints": [
+    "How much is this shirt? = یہ شرٹ کتنے کی ہے؟",
+    "Do you have a bigger size? = بڑا سائز ہے؟",
+    "I'll take it = میں لے لوں گا۔"
+   ],
+   "quiz": {
+    "q": "I'll take it کا مطلب کیا ہے؟",
+    "options": [
+     "میں دیکھ رہا ہوں",
+     "میں لے لوں گا",
+     "یہ مہنگا ہے",
+     "مجھے نہیں چاہیے"
+    ],
+    "answer": 1,
+    "why": "I'll take it یعنی میں یہ لے لوں گا، یعنی خریدنے کا فیصلہ۔"
+   },
+   "steps": [
+    {
+     "title": "Can I help you?",
+     "sub": "دکاندار",
+     "caption": "دکاندار مدد پیش کرتا ہے۔ بتائیں کہ آپ بس دیکھ رہے ہیں۔",
+     "say": "دکاندار پوچھتا ہے Can I help you? کیا میں مدد کروں؟ اگر آپ ابھی صرف دیکھ رہے ہیں تو کہیں I'm just looking, thanks، میں بس دیکھ رہا ہوں، شکریہ۔ یہ بالکل شائستہ ہے۔",
+     "points": [
+      "Just looking = بس دیکھ رہا ہوں۔",
+      "Can I help you? = کیا مدد کروں؟"
+     ],
+     "mistake": "No! کہہ دینا۔ I'm just looking, thanks زیادہ نرم ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Can I help you?",
+       "tr": "کین آئی ہیلپ یو؟",
+       "en": "کیا میں آپ کی مدد کروں؟",
+       "parts": [
+        {
+         "ar": "Can I",
+         "tr": "کین آئی",
+         "en": "کیا میں"
+        },
+        {
+         "ar": "help you",
+         "tr": "ہیلپ یو",
+         "en": "آپ کی مدد کروں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "I'm just looking, thanks.",
+       "tr": "آئم جسٹ لُکنگ، تھینکس۔",
+       "en": "میں بس دیکھ رہا ہوں، شکریہ۔",
+       "parts": [
+        {
+         "ar": "I'm",
+         "tr": "آئم",
+         "en": "میں ہوں"
+        },
+        {
+         "ar": "just looking",
+         "tr": "جسٹ لُکنگ",
+         "en": "بس دیکھ رہا"
+        },
+        {
+         "ar": "thanks",
+         "tr": "تھینکس",
+         "en": "شکریہ"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "I'm just looking, thanks.",
+        "tr": "آئم جسٹ لُکنگ، تھینکس۔",
+        "en": "میں بس دیکھ رہا ہوں، شکریہ۔"
+       },
+       {
+        "ar": "You're welcome.",
+        "tr": "یور ویلکم۔",
+        "en": "کوئی بات نہیں۔"
+       },
+       {
+        "ar": "Goodbye.",
+        "tr": "گُڈ بائے۔",
+        "en": "خدا حافظ۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How much?",
+     "sub": "قیمت",
+     "caption": "ایک شرٹ پسند آئی۔ قیمت پوچھیں۔",
+     "say": "دکاندار کہتا ہے Let me know if you need anything، کچھ چاہیے ہو تو بتائیں۔ آپ شرٹ اٹھا کر پوچھیں Excuse me, how much is this shirt? معاف کیجیے، یہ شرٹ کتنے کی ہے؟",
+     "points": [
+      "Excuse me = معاف کیجیے، توجہ کے لیے۔",
+      "Shirt = قمیض، شرٹ۔"
+     ],
+     "mistake": "How much shirt? کہنا۔ is this ضروری ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Let me know if you need anything.",
+       "tr": "لیٹ می نو اِف یو نیڈ اینی تھنگ۔",
+       "en": "کچھ چاہیے ہو تو بتائیے گا۔",
+       "parts": [
+        {
+         "ar": "Let me know",
+         "tr": "لیٹ می نو",
+         "en": "مجھے بتائیں"
+        },
+        {
+         "ar": "if you need",
+         "tr": "اِف یو نیڈ",
+         "en": "اگر آپ کو چاہیے"
+        },
+        {
+         "ar": "anything",
+         "tr": "اینی تھنگ",
+         "en": "کچھ بھی"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Excuse me, how much is this shirt?",
+       "tr": "ایکسکیوز می، ہاؤ مچ اِز دِس شرٹ؟",
+       "en": "معاف کیجیے، یہ شرٹ کتنے کی ہے؟",
+       "parts": [
+        {
+         "ar": "Excuse me",
+         "tr": "ایکسکیوز می",
+         "en": "معاف کیجیے"
+        },
+        {
+         "ar": "how much",
+         "tr": "ہاؤ مچ",
+         "en": "کتنے کی"
+        },
+        {
+         "ar": "this shirt",
+         "tr": "دِس شرٹ",
+         "en": "یہ شرٹ"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Excuse me, how much is this shirt?",
+        "tr": "ایکسکیوز می، ہاؤ مچ اِز دِس شرٹ؟",
+        "en": "معاف کیجیے، یہ شرٹ کتنے کی ہے؟"
+       },
+       {
+        "ar": "Where is the shirt?",
+        "tr": "وئیر اِز دا شرٹ؟",
+        "en": "شرٹ کہاں ہے؟"
+       },
+       {
+        "ar": "I am a student.",
+        "tr": "آئی ایم اے سٹوڈنٹ۔",
+        "en": "میں طالب علم ہوں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Another size",
+     "sub": "سائز",
+     "caption": "قیمت بیس پاؤنڈ ہے، مگر شرٹ چھوٹی ہے۔ بڑا سائز مانگیں۔",
+     "say": "دکاندار کہتا ہے It is twenty pounds، یہ بیس پاؤنڈ کی ہے۔ مگر یہ آپ کو چھوٹی ہے۔ پوچھیں Do you have a bigger size? کیا آپ کے پاس بڑا سائز ہے؟ Bigger یعنی زیادہ بڑا، اور smaller یعنی زیادہ چھوٹا۔",
+     "points": [
+      "Bigger = بڑا، smaller = چھوٹا۔",
+      "Do you have ...? = کیا آپ کے پاس ... ہے؟"
+     ],
+     "mistake": "More big کہنا۔ صحیح لفظ bigger ہے۔",
+     "convo": {
+      "them": {
+       "ar": "It is twenty pounds.",
+       "tr": "اِٹ اِز ٹوینٹی پاؤنڈز۔",
+       "en": "یہ بیس پاؤنڈ کی ہے۔",
+       "parts": [
+        {
+         "ar": "It is",
+         "tr": "اِٹ اِز",
+         "en": "یہ ہے"
+        },
+        {
+         "ar": "twenty",
+         "tr": "ٹوینٹی",
+         "en": "بیس"
+        },
+        {
+         "ar": "pounds",
+         "tr": "پاؤنڈز",
+         "en": "پاؤنڈ"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Do you have a bigger size?",
+       "tr": "ڈُو یو ہیو اے بِگر سائز؟",
+       "en": "کیا آپ کے پاس بڑا سائز ہے؟",
+       "parts": [
+        {
+         "ar": "Do you have",
+         "tr": "ڈُو یو ہیو",
+         "en": "کیا آپ کے پاس ہے"
+        },
+        {
+         "ar": "a bigger",
+         "tr": "اے بِگر",
+         "en": "زیادہ بڑا"
+        },
+        {
+         "ar": "size",
+         "tr": "سائز",
+         "en": "سائز"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Do you have a bigger size?",
+        "tr": "ڈُو یو ہیو اے بِگر سائز؟",
+        "en": "کیا آپ کے پاس بڑا سائز ہے؟"
+       },
+       {
+        "ar": "It is delicious.",
+        "tr": "اِٹ اِز ڈیلیشس۔",
+        "en": "یہ مزیدار ہے۔"
+       },
+       {
+        "ar": "Stop here, please.",
+        "tr": "سٹاپ ہیئر، پلیز۔",
+        "en": "یہاں روک دیں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I'll take it",
+     "sub": "خرید لیں",
+     "caption": "دکاندار بڑا سائز لاتا ہے۔ کہیں میں لے لوں گا۔",
+     "say": "دکاندار کہتا ہے Here is a large، یہ رہا بڑا سائز۔ پسند آئے تو کہیں Perfect. I'll take it، بہترین، میں یہ لے لوں گا۔ I'll یعنی I will، میں کروں گا۔",
+     "points": [
+      "I'll take it = میں لے لوں گا۔",
+      "Large = بڑا، medium = درمیانہ، small = چھوٹا۔"
+     ],
+     "mistake": "I take کہنا۔ فیصلے کے لیے I'll take it۔",
+     "convo": {
+      "them": {
+       "ar": "Here is a large.",
+       "tr": "ہیئر اِز اے لارج۔",
+       "en": "یہ رہا بڑا سائز۔",
+       "parts": [
+        {
+         "ar": "Here is",
+         "tr": "ہیئر اِز",
+         "en": "یہ رہا"
+        },
+        {
+         "ar": "a large",
+         "tr": "اے لارج",
+         "en": "بڑا سائز"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Perfect. I'll take it.",
+       "tr": "پرفیکٹ۔ آئیل ٹیک اِٹ۔",
+       "en": "بہترین۔ میں یہ لے لوں گا۔",
+       "parts": [
+        {
+         "ar": "Perfect",
+         "tr": "پرفیکٹ",
+         "en": "بہترین"
+        },
+        {
+         "ar": "I'll take",
+         "tr": "آئیل ٹیک",
+         "en": "میں لوں گا"
+        },
+        {
+         "ar": "it",
+         "tr": "اِٹ",
+         "en": "اسے"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Perfect. I'll take it.",
+        "tr": "پرفیکٹ۔ آئیل ٹیک اِٹ۔",
+        "en": "بہترین۔ میں یہ لے لوں گا۔"
+       },
+       {
+        "ar": "I'm just looking.",
+        "tr": "آئم جسٹ لُکنگ۔",
+        "en": "میں بس دیکھ رہا ہوں۔"
+       },
+       {
+        "ar": "Is it far?",
+        "tr": "اِز اِٹ فار؟",
+        "en": "کیا یہ دور ہے؟"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Paying",
+     "sub": "ادائیگی",
+     "caption": "دکاندار پوچھتا ہے نقد یا کارڈ۔ سن کر بولیں: By card, please۔",
+     "say": "کاؤنٹر پر پوچھا جاتا ہے Cash or card? نقد یا کارڈ؟ جواب: By card, please، کارڈ سے۔ نقد دینا ہو تو Cash, please۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "Cash = نقد، card = کارڈ۔",
+      "By card = کارڈ سے۔"
+     ],
+     "mistake": "With card کہنا۔ عام طور پر by card کہتے ہیں۔",
+     "convo": {
+      "them": {
+       "ar": "Cash or card?",
+       "tr": "کیش آر کارڈ؟",
+       "en": "نقد یا کارڈ؟",
+       "parts": [
+        {
+         "ar": "Cash",
+         "tr": "کیش",
+         "en": "نقد"
+        },
+        {
+         "ar": "or",
+         "tr": "آر",
+         "en": "یا"
+        },
+        {
+         "ar": "card",
+         "tr": "کارڈ",
+         "en": "کارڈ"
+        }
+       ]
+      },
+      "you": {
+       "ar": "By card, please.",
+       "tr": "بائے کارڈ، پلیز۔",
+       "en": "کارڈ سے، مہربانی۔",
+       "parts": [
+        {
+         "ar": "By card",
+         "tr": "بائے کارڈ",
+         "en": "کارڈ سے"
+        },
+        {
+         "ar": "please",
+         "tr": "پلیز",
+         "en": "مہربانی"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-directions",
+   "title": "Asking Directions",
+   "lang": "en",
+   "emoji": "07",
+   "accent": "amber",
+   "arTitle": "راستہ",
+   "role": "Passer-by",
+   "icon": "map",
+   "hook": "کسی کو شائستگی سے روکیں، راستہ پوچھیں، اور straight، left، right سمجھیں۔",
+   "intro": "آپ شہر میں ہیں اور ریلوے سٹیشن ڈھونڈ رہے ہیں۔ کسی راہگیر کو روکیں اور راستہ پوچھیں۔ ہدایات غور سے سنیں: سیدھا، دائیں، بائیں۔",
+   "keyPoints": [
+    "Excuse me سے بات شروع کریں۔",
+    "Go straight = سیدھا جائیں۔ Turn left / right = بائیں / دائیں مڑیں۔",
+    "Next to = ساتھ، opposite = سامنے۔"
+   ],
+   "quiz": {
+    "q": "Turn right کا مطلب کیا ہے؟",
+    "options": [
+     "بائیں مڑیں",
+     "سیدھا جائیں",
+     "دائیں مڑیں",
+     "واپس جائیں"
+    ],
+    "answer": 2,
+    "why": "Right یعنی دایاں۔ Turn right یعنی دائیں مڑیں۔ Left بایاں ہے۔"
+   },
+   "steps": [
+    {
+     "title": "Excuse me",
+     "sub": "راستہ پوچھیں",
+     "caption": "راہگیر کو روکیں اور سٹیشن کا راستہ پوچھیں۔",
+     "say": "راہگیر آپ کو دیکھ کر کہتا ہے Yes? جی؟ آپ کہیں Excuse me, where is the train station? معاف کیجیے، ریلوے سٹیشن کہاں ہے؟ Excuse me کسی اجنبی سے بات شروع کرنے کا شائستہ طریقہ ہے۔",
+     "points": [
+      "Excuse me = معاف کیجیے۔",
+      "Train station = ریلوے سٹیشن۔"
+     ],
+     "mistake": "Hey you! کہنا۔ یہ بدتمیزی لگتی ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Yes? Can I help?",
+       "tr": "یس؟ کین آئی ہیلپ؟",
+       "en": "جی؟ کوئی مدد؟",
+       "parts": [
+        {
+         "ar": "Yes",
+         "tr": "یس",
+         "en": "جی"
+        },
+        {
+         "ar": "Can I help",
+         "tr": "کین آئی ہیلپ",
+         "en": "کیا مدد کروں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Excuse me, where is the train station?",
+       "tr": "ایکسکیوز می، وئیر اِز دا ٹرین سٹیشن؟",
+       "en": "معاف کیجیے، ریلوے سٹیشن کہاں ہے؟",
+       "parts": [
+        {
+         "ar": "Excuse me",
+         "tr": "ایکسکیوز می",
+         "en": "معاف کیجیے"
+        },
+        {
+         "ar": "where is",
+         "tr": "وئیر اِز",
+         "en": "کہاں ہے"
+        },
+        {
+         "ar": "the train station",
+         "tr": "دا ٹرین سٹیشن",
+         "en": "ریلوے سٹیشن"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Excuse me, where is the train station?",
+        "tr": "ایکسکیوز می، وئیر اِز دا ٹرین سٹیشن؟",
+        "en": "معاف کیجیے، ریلوے سٹیشن کہاں ہے؟"
+       },
+       {
+        "ar": "Where are you from?",
+        "tr": "وئیر آر یو فرام؟",
+        "en": "آپ کہاں سے ہیں؟"
+       },
+       {
+        "ar": "Nice to meet you.",
+        "tr": "نائس ٹو میٹ یو۔",
+        "en": "آپ سے مل کر خوشی ہوئی۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Go straight",
+     "sub": "سیدھا",
+     "caption": "وہ کہتا ہے سیدھا جائیں۔ پوچھیں کیا دور ہے۔",
+     "say": "راہگیر کہتا ہے Go straight on، سیدھا چلتے جائیں۔ Straight یعنی سیدھا۔ آپ پوچھیں Is it far? کیا دور ہے؟ پیدل جانا ہو تو یہ سوال ضرور پوچھیں۔",
+     "points": [
+      "Go straight on = سیدھا جائیں۔",
+      "On foot = پیدل۔"
+     ],
+     "mistake": "Straight اور street کو ملا دینا۔ Straight یعنی سیدھا، street یعنی گلی یا سڑک۔",
+     "convo": {
+      "them": {
+       "ar": "Go straight on.",
+       "tr": "گو سٹریٹ آن۔",
+       "en": "سیدھا چلتے جائیں۔",
+       "parts": [
+        {
+         "ar": "Go",
+         "tr": "گو",
+         "en": "جائیں"
+        },
+        {
+         "ar": "straight on",
+         "tr": "سٹریٹ آن",
+         "en": "سیدھا"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Is it far?",
+       "tr": "اِز اِٹ فار؟",
+       "en": "کیا یہ دور ہے؟",
+       "parts": [
+        {
+         "ar": "Is it",
+         "tr": "اِز اِٹ",
+         "en": "کیا یہ ہے"
+        },
+        {
+         "ar": "far",
+         "tr": "فار",
+         "en": "دور"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Is it far?",
+        "tr": "اِز اِٹ فار؟",
+        "en": "کیا یہ دور ہے؟"
+       },
+       {
+        "ar": "Stop here, please.",
+        "tr": "سٹاپ ہیئر، پلیز۔",
+        "en": "یہاں روک دیں۔"
+       },
+       {
+        "ar": "I'll take it.",
+        "tr": "آئیل ٹیک اِٹ۔",
+        "en": "میں لے لوں گا۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Right and left",
+     "sub": "دائیں اور بائیں",
+     "caption": "وہ کہتا ہے دائیں، پھر بائیں۔ سن کر دہرائیں۔",
+     "say": "راہگیر کہتا ہے No. Turn right, then turn left، نہیں، دائیں مڑیں، پھر بائیں۔ ہدایت دہرانا اچھی عادت ہے تاکہ غلطی نہ ہو: Right, then left. OK۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "Right = دایاں، left = بایاں۔",
+      "Then = پھر۔"
+     ],
+     "mistake": "Left اور right میں الجھنا۔ ہدایت دہرا کر پکا کر لیں۔",
+     "convo": {
+      "them": {
+       "ar": "No. Turn right, then turn left.",
+       "tr": "نو۔ ٹرن رائٹ، دَین ٹرن لیفٹ۔",
+       "en": "نہیں۔ دائیں مڑیں، پھر بائیں۔",
+       "parts": [
+        {
+         "ar": "Turn right",
+         "tr": "ٹرن رائٹ",
+         "en": "دائیں مڑیں"
+        },
+        {
+         "ar": "then",
+         "tr": "دَین",
+         "en": "پھر"
+        },
+        {
+         "ar": "turn left",
+         "tr": "ٹرن لیفٹ",
+         "en": "بائیں مڑیں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Right, then left. OK.",
+       "tr": "رائٹ، دَین لیفٹ۔ اوکے۔",
+       "en": "دائیں، پھر بائیں۔ ٹھیک ہے۔",
+       "parts": [
+        {
+         "ar": "Right",
+         "tr": "رائٹ",
+         "en": "دائیں"
+        },
+        {
+         "ar": "then left",
+         "tr": "دَین لیفٹ",
+         "en": "پھر بائیں"
+        },
+        {
+         "ar": "OK",
+         "tr": "اوکے",
+         "en": "ٹھیک ہے"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Landmarks",
+     "sub": "نشانی",
+     "caption": "وہ بتاتا ہے سٹیشن بینک کے سامنے ہے۔ شکریہ کہیں۔",
+     "say": "آخر میں وہ کہتا ہے It is opposite the bank، یہ بینک کے سامنے ہے۔ Opposite یعنی سامنے، اور next to یعنی ساتھ۔ اب شکریہ کہیں: Thank you very much۔",
+     "points": [
+      "Opposite = سامنے، next to = ساتھ۔",
+      "Behind = پیچھے۔"
+     ],
+     "mistake": "شکریہ کے بغیر چل دینا۔",
+     "convo": {
+      "them": {
+       "ar": "It is opposite the bank.",
+       "tr": "اِٹ اِز اپوزٹ دا بینک۔",
+       "en": "یہ بینک کے سامنے ہے۔",
+       "parts": [
+        {
+         "ar": "It is",
+         "tr": "اِٹ اِز",
+         "en": "یہ ہے"
+        },
+        {
+         "ar": "opposite",
+         "tr": "اپوزٹ",
+         "en": "سامنے"
+        },
+        {
+         "ar": "the bank",
+         "tr": "دا بینک",
+         "en": "بینک کے"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Thank you very much.",
+       "tr": "تھینک یو ویری مچ۔",
+       "en": "آپ کا بہت شکریہ۔",
+       "parts": [
+        {
+         "ar": "Thank you",
+         "tr": "تھینک یو",
+         "en": "شکریہ"
+        },
+        {
+         "ar": "very much",
+         "tr": "ویری مچ",
+         "en": "بہت"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Thank you very much.",
+        "tr": "تھینک یو ویری مچ۔",
+        "en": "آپ کا بہت شکریہ۔"
+       },
+       {
+        "ar": "Cash or card?",
+        "tr": "کیش آر کارڈ؟",
+        "en": "نقد یا کارڈ؟"
+       },
+       {
+        "ar": "Go straight on.",
+        "tr": "گو سٹریٹ آن۔",
+        "en": "سیدھا جائیں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-pharmacy",
+   "title": "At the Pharmacy",
+   "lang": "en",
+   "emoji": "08",
+   "accent": "amber",
+   "arTitle": "میڈیکل سٹور",
+   "role": "Pharmacist",
+   "icon": "pharmacy",
+   "hook": "بتائیں کیا تکلیف ہے، سادہ سوالوں کا جواب دیں، اور دوا لینے کا طریقہ سمجھیں۔",
+   "intro": "آپ کے سر میں درد ہے اور آپ میڈیکل سٹور پر ہیں۔ انگریزی میں اسے pharmacy کہتے ہیں۔ فارماسسٹ کو اپنی تکلیف بتائیں اور دوا کا طریقہ سمجھیں۔",
+   "keyPoints": [
+    "I have a headache = میرے سر میں درد ہے۔",
+    "Since yesterday = کل سے۔",
+    "Twice a day = دن میں دو بار۔"
+   ],
+   "quiz": {
+    "q": "Twice a day کا مطلب کیا ہے؟",
+    "options": [
+     "دن میں ایک بار",
+     "دن میں دو بار",
+     "دو دن بعد",
+     "ہر گھنٹے"
+    ],
+    "answer": 1,
+    "why": "Twice یعنی دو بار۔ Once ایک بار، اور three times تین بار۔"
+   },
+   "steps": [
+    {
+     "title": "What is wrong?",
+     "sub": "تکلیف",
+     "caption": "فارماسسٹ پوچھتی ہے کیا مسئلہ ہے۔ بتائیں سر میں درد ہے۔",
+     "say": "فارماسسٹ پوچھتی ہے What is the problem? کیا مسئلہ ہے؟ جواب: I have a headache، میرے سر میں درد ہے۔ Head یعنی سر اور ache یعنی درد۔ اسی طرح stomach ache پیٹ کا درد، اور toothache دانت کا درد۔",
+     "points": [
+      "Headache = سر درد۔",
+      "Stomach ache = پیٹ درد۔"
+     ],
+     "mistake": "My head is paining کہنا۔ صحیح: I have a headache۔",
+     "convo": {
+      "them": {
+       "ar": "Hello. What is the problem?",
+       "tr": "ہیلو۔ واٹ اِز دا پرابلم؟",
+       "en": "سلام۔ کیا مسئلہ ہے؟",
+       "parts": [
+        {
+         "ar": "What is",
+         "tr": "واٹ اِز",
+         "en": "کیا ہے"
+        },
+        {
+         "ar": "the problem",
+         "tr": "دا پرابلم",
+         "en": "مسئلہ"
+        }
+       ]
+      },
+      "you": {
+       "ar": "I have a headache.",
+       "tr": "آئی ہیو اے ہیڈ ایک۔",
+       "en": "میرے سر میں درد ہے۔",
+       "parts": [
+        {
+         "ar": "I have",
+         "tr": "آئی ہیو",
+         "en": "مجھے ہے"
+        },
+        {
+         "ar": "a headache",
+         "tr": "اے ہیڈ ایک",
+         "en": "سر درد"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "I have a headache.",
+        "tr": "آئی ہیو اے ہیڈ ایک۔",
+        "en": "میرے سر میں درد ہے۔"
+       },
+       {
+        "ar": "My head is paining.",
+        "tr": "مائی ہیڈ اِز پیننگ۔",
+        "en": "میرا سر درد کر رہا ہے (غلط انگریزی)۔"
+       },
+       {
+        "ar": "I am from Pakistan.",
+        "tr": "آئی ایم فرام پاکستان۔",
+        "en": "میں پاکستان سے ہوں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Since when?",
+     "sub": "کب سے",
+     "caption": "وہ پوچھتی ہے کب سے۔ بتائیں کل سے۔",
+     "say": "وہ پوچھتی ہے Since when? کب سے؟ جواب: Since yesterday، کل سے۔ Since کے بعد وہ وقت آتا ہے جب سے تکلیف شروع ہوئی: since Monday، since this morning۔",
+     "points": [
+      "Since = سے (شروع کا وقت)۔",
+      "Since this morning = آج صبح سے۔"
+     ],
+     "mistake": "From yesterday کہنا۔ انگریزی میں since yesterday۔",
+     "convo": {
+      "them": {
+       "ar": "Since when?",
+       "tr": "سِنس وین؟",
+       "en": "کب سے؟",
+       "parts": [
+        {
+         "ar": "Since",
+         "tr": "سِنس",
+         "en": "سے"
+        },
+        {
+         "ar": "when",
+         "tr": "وین",
+         "en": "کب"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Since yesterday.",
+       "tr": "سِنس یسٹرڈے۔",
+       "en": "کل سے۔",
+       "parts": [
+        {
+         "ar": "Since",
+         "tr": "سِنس",
+         "en": "سے"
+        },
+        {
+         "ar": "yesterday",
+         "tr": "یسٹرڈے",
+         "en": "گزرا کل"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Since yesterday.",
+        "tr": "سِنس یسٹرڈے۔",
+        "en": "کل سے۔"
+       },
+       {
+        "ar": "Since tomorrow.",
+        "tr": "سِنس ٹومارو۔",
+        "en": "آنے والے کل سے (غلط)۔"
+       },
+       {
+        "ar": "Twice a day.",
+        "tr": "ٹوائس اے ڈے۔",
+        "en": "دن میں دو بار۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Fever?",
+     "sub": "بخار",
+     "caption": "وہ پوچھتی ہے بخار ہے؟ بتائیں نہیں۔",
+     "say": "فارماسسٹ پوچھتی ہے Do you have a fever? کیا آپ کو بخار ہے؟ Fever یعنی بخار۔ جواب: No, I don't، جی نہیں۔ Don't یعنی do not۔",
+     "points": [
+      "Fever = بخار۔",
+      "No, I don't = جی نہیں۔"
+     ],
+     "mistake": "صرف No کہہ کر خاموش ہو جانا۔ No, I don't پورا جواب ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Do you have a fever?",
+       "tr": "ڈُو یو ہیو اے فیور؟",
+       "en": "کیا آپ کو بخار ہے؟",
+       "parts": [
+        {
+         "ar": "Do you have",
+         "tr": "ڈُو یو ہیو",
+         "en": "کیا آپ کو ہے"
+        },
+        {
+         "ar": "a fever",
+         "tr": "اے فیور",
+         "en": "بخار"
+        }
+       ]
+      },
+      "you": {
+       "ar": "No, I don't.",
+       "tr": "نو، آئی ڈونٹ۔",
+       "en": "جی نہیں۔",
+       "parts": [
+        {
+         "ar": "No",
+         "tr": "نو",
+         "en": "نہیں"
+        },
+        {
+         "ar": "I don't",
+         "tr": "آئی ڈونٹ",
+         "en": "مجھے نہیں ہے"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "No, I don't.",
+        "tr": "نو، آئی ڈونٹ۔",
+        "en": "جی نہیں۔"
+       },
+       {
+        "ar": "Since yesterday.",
+        "tr": "سِنس یسٹرڈے۔",
+        "en": "کل سے۔"
+       },
+       {
+        "ar": "I have a headache.",
+        "tr": "آئی ہیو اے ہیڈ ایک۔",
+        "en": "میرے سر میں درد ہے۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How to take it",
+     "sub": "دوا کا طریقہ",
+     "caption": "وہ بتاتی ہے دن میں دو گولیاں۔ سن کر دہرائیں۔",
+     "say": "وہ کہتی ہے Take one tablet twice a day، ایک گولی دن میں دو بار لیں۔ Tablet یعنی گولی اور twice یعنی دو بار۔ دہرا کر پکا کر لیں: Twice a day? OK۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "Tablet = گولی۔ Twice = دو بار۔",
+      "After food = کھانے کے بعد۔"
+     ],
+     "mistake": "دوا کی ہدایت سمجھے بغیر سر ہلا دینا۔ دہرا کر پوچھیں۔",
+     "convo": {
+      "them": {
+       "ar": "Take one tablet twice a day.",
+       "tr": "ٹیک وَن ٹیبلٹ ٹوائس اے ڈے۔",
+       "en": "ایک گولی دن میں دو بار لیں۔",
+       "parts": [
+        {
+         "ar": "Take",
+         "tr": "ٹیک",
+         "en": "لیں"
+        },
+        {
+         "ar": "one tablet",
+         "tr": "وَن ٹیبلٹ",
+         "en": "ایک گولی"
+        },
+        {
+         "ar": "twice a day",
+         "tr": "ٹوائس اے ڈے",
+         "en": "دن میں دو بار"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Twice a day? OK.",
+       "tr": "ٹوائس اے ڈے؟ اوکے۔",
+       "en": "دن میں دو بار؟ ٹھیک ہے۔",
+       "parts": [
+        {
+         "ar": "Twice a day",
+         "tr": "ٹوائس اے ڈے",
+         "en": "دن میں دو بار"
+        },
+        {
+         "ar": "OK",
+         "tr": "اوکے",
+         "en": "ٹھیک ہے"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Get well soon",
+     "sub": "جلدی ٹھیک ہو جائیں",
+     "caption": "وہ دعا دیتی ہے۔ شکریہ کہیں۔",
+     "say": "آخر میں فارماسسٹ کہتی ہے I hope you feel better soon، امید ہے آپ جلد ٹھیک ہو جائیں گے۔ جواب: Thank you. Goodbye۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "Feel better = بہتر محسوس کرنا۔",
+      "Soon = جلد۔"
+     ],
+     "mistake": "جواب میں Same to you کہنا۔ یہاں صرف شکریہ کافی ہے۔",
+     "convo": {
+      "them": {
+       "ar": "I hope you feel better soon.",
+       "tr": "آئی ہوپ یو فیل بیٹر سون۔",
+       "en": "امید ہے آپ جلد ٹھیک ہو جائیں گے۔",
+       "parts": [
+        {
+         "ar": "I hope",
+         "tr": "آئی ہوپ",
+         "en": "مجھے امید ہے"
+        },
+        {
+         "ar": "you feel better",
+         "tr": "یو فیل بیٹر",
+         "en": "آپ بہتر ہوں"
+        },
+        {
+         "ar": "soon",
+         "tr": "سون",
+         "en": "جلد"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Thank you. Goodbye.",
+       "tr": "تھینک یو۔ گُڈ بائے۔",
+       "en": "شکریہ۔ خدا حافظ۔",
+       "parts": [
+        {
+         "ar": "Thank you",
+         "tr": "تھینک یو",
+         "en": "شکریہ"
+        },
+        {
+         "ar": "Goodbye",
+         "tr": "گُڈ بائے",
+         "en": "خدا حافظ"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-cafe",
+   "title": "At the Cafe",
+   "lang": "en",
+   "emoji": "09",
+   "accent": "amber",
+   "arTitle": "کیفے",
+   "role": "Barista",
+   "icon": "cafe",
+   "hook": "چائے یا کافی آرڈر کریں، سائز اور دودھ چینی بتائیں، اور ادائیگی کریں۔",
+   "intro": "آپ ایک کیفے میں ہیں۔ یہاں کاؤنٹر پر آرڈر دیا جاتا ہے اور کافی کے کئی سائز ہوتے ہیں۔ آئیے ایک چائے آرڈر کرتے ہیں۔",
+   "keyPoints": [
+    "Can I get a tea, please? = ایک چائے مل سکتی ہے؟",
+    "With milk, no sugar = دودھ کے ساتھ، چینی کے بغیر۔",
+    "For here or to go? = یہاں پئیں گے یا ساتھ لے جائیں گے؟"
+   ],
+   "quiz": {
+    "q": "To go کا مطلب کیا ہے؟",
+    "options": [
+     "یہاں بیٹھ کر",
+     "ساتھ لے جانا",
+     "جلدی کرنا",
+     "واپس جانا"
+    ],
+    "answer": 1,
+    "why": "To go یعنی ساتھ لے جانے کے لیے۔ یہاں بیٹھ کر پینا ہو تو for here۔"
+   },
+   "steps": [
+    {
+     "title": "Your order",
+     "sub": "آرڈر",
+     "caption": "باریسٹا آرڈر پوچھتی ہے۔ ایک چائے مانگیں۔",
+     "say": "باریسٹا پوچھتی ہے Hi! What can I get you? آپ کو کیا دوں؟ جواب: Can I get a tea, please? کیا مجھے ایک چائے مل سکتی ہے؟ امریکہ اور برطانیہ میں کیفے پر Can I get ...? بہت عام ہے۔",
+     "points": [
+      "What can I get you? = آپ کو کیا دوں؟",
+      "Can I get ...? = کیا مجھے ... مل سکتا ہے؟"
+     ],
+     "mistake": "One tea give کہنا۔ Can I get a tea, please? کہیں۔",
+     "convo": {
+      "them": {
+       "ar": "Hi! What can I get you?",
+       "tr": "ہائے! واٹ کین آئی گیٹ یو؟",
+       "en": "سلام! آپ کو کیا دوں؟",
+       "parts": [
+        {
+         "ar": "What",
+         "tr": "واٹ",
+         "en": "کیا"
+        },
+        {
+         "ar": "can I get",
+         "tr": "کین آئی گیٹ",
+         "en": "میں لاؤں"
+        },
+        {
+         "ar": "you",
+         "tr": "یو",
+         "en": "آپ کے لیے"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Can I get a tea, please?",
+       "tr": "کین آئی گیٹ اے ٹی، پلیز؟",
+       "en": "کیا مجھے ایک چائے مل سکتی ہے؟",
+       "parts": [
+        {
+         "ar": "Can I get",
+         "tr": "کین آئی گیٹ",
+         "en": "کیا مجھے ملے گی"
+        },
+        {
+         "ar": "a tea",
+         "tr": "اے ٹی",
+         "en": "ایک چائے"
+        },
+        {
+         "ar": "please",
+         "tr": "پلیز",
+         "en": "مہربانی"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Can I get a tea, please?",
+        "tr": "کین آئی گیٹ اے ٹی، پلیز؟",
+        "en": "کیا مجھے ایک چائے مل سکتی ہے؟"
+       },
+       {
+        "ar": "I have a headache.",
+        "tr": "آئی ہیو اے ہیڈ ایک۔",
+        "en": "میرے سر میں درد ہے۔"
+       },
+       {
+        "ar": "Turn left.",
+        "tr": "ٹرن لیفٹ۔",
+        "en": "بائیں مڑیں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Milk and sugar",
+     "sub": "دودھ اور چینی",
+     "caption": "وہ پوچھتی ہے دودھ اور چینی؟ بتائیں دودھ ہاں، چینی نہیں۔",
+     "say": "باریسٹا پوچھتی ہے Milk and sugar? دودھ اور چینی؟ جواب: With milk, no sugar, please، دودھ کے ساتھ، چینی کے بغیر۔ With یعنی کے ساتھ۔ دھیان دیں، باہر کی چائے میں دودھ اکثر الگ سے ڈالا جاتا ہے۔",
+     "points": [
+      "With milk = دودھ کے ساتھ۔",
+      "No sugar = چینی نہیں۔"
+     ],
+     "mistake": "Milk yes, sugar no کہنا۔ With milk, no sugar زیادہ صاف ہے۔",
+     "convo": {
+      "them": {
+       "ar": "Milk and sugar?",
+       "tr": "مِلک اینڈ شوگر؟",
+       "en": "دودھ اور چینی؟",
+       "parts": [
+        {
+         "ar": "Milk",
+         "tr": "مِلک",
+         "en": "دودھ"
+        },
+        {
+         "ar": "and",
+         "tr": "اینڈ",
+         "en": "اور"
+        },
+        {
+         "ar": "sugar",
+         "tr": "شوگر",
+         "en": "چینی"
+        }
+       ]
+      },
+      "you": {
+       "ar": "With milk, no sugar, please.",
+       "tr": "وِد مِلک، نو شوگر، پلیز۔",
+       "en": "دودھ کے ساتھ، چینی کے بغیر۔",
+       "parts": [
+        {
+         "ar": "With milk",
+         "tr": "وِد مِلک",
+         "en": "دودھ کے ساتھ"
+        },
+        {
+         "ar": "no sugar",
+         "tr": "نو شوگر",
+         "en": "چینی نہیں"
+        },
+        {
+         "ar": "please",
+         "tr": "پلیز",
+         "en": "مہربانی"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "With milk, no sugar, please.",
+        "tr": "وِد مِلک، نو شوگر، پلیز۔",
+        "en": "دودھ کے ساتھ، چینی کے بغیر۔"
+       },
+       {
+        "ar": "By card, please.",
+        "tr": "بائے کارڈ، پلیز۔",
+        "en": "کارڈ سے۔"
+       },
+       {
+        "ar": "Three nights.",
+        "tr": "تھری نائٹس۔",
+        "en": "تین راتیں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Here or to go?",
+     "sub": "یہاں یا ساتھ",
+     "caption": "وہ پوچھتی ہے یہاں پئیں گے یا ساتھ لے جائیں گے۔ سن کر بولیں: For here, please۔",
+     "say": "اب سوال: For here or to go? یہاں پئیں گے یا ساتھ لے جائیں گے؟ یہاں بیٹھنا ہے تو For here, please۔ ساتھ لے جانا ہو تو To go, please۔ برطانیہ میں take away بھی کہتے ہیں۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "For here = یہاں کے لیے۔",
+      "To go = take away = ساتھ لے جانا۔"
+     ],
+     "mistake": "سوال سمجھے بغیر yes کہنا۔ یہ ہاں یا ناں کا سوال نہیں۔",
+     "convo": {
+      "them": {
+       "ar": "For here or to go?",
+       "tr": "فار ہیئر آر ٹو گو؟",
+       "en": "یہاں یا ساتھ لے جانے کے لیے؟",
+       "parts": [
+        {
+         "ar": "For here",
+         "tr": "فار ہیئر",
+         "en": "یہاں کے لیے"
+        },
+        {
+         "ar": "or",
+         "tr": "آر",
+         "en": "یا"
+        },
+        {
+         "ar": "to go",
+         "tr": "ٹو گو",
+         "en": "ساتھ لے جانے کے لیے"
+        }
+       ]
+      },
+      "you": {
+       "ar": "For here, please.",
+       "tr": "فار ہیئر، پلیز۔",
+       "en": "یہاں، مہربانی۔",
+       "parts": [
+        {
+         "ar": "For here",
+         "tr": "فار ہیئر",
+         "en": "یہاں کے لیے"
+        },
+        {
+         "ar": "please",
+         "tr": "پلیز",
+         "en": "مہربانی"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Enjoy",
+     "sub": "لطف اٹھائیں",
+     "caption": "وہ چائے دیتی ہے۔ شکریہ کہیں۔",
+     "say": "باریسٹا کہتی ہے Here you go. Enjoy! یہ لیجیے، مزے کریں۔ Here you go کا وہی مطلب ہے جو here you are کا۔ جواب: Thanks! Have a nice day، شکریہ، آپ کا دن اچھا گزرے۔",
+     "points": [
+      "Here you go = یہ لیجیے۔",
+      "Have a nice day = آپ کا دن اچھا گزرے۔"
+     ],
+     "mistake": "جواب میں Enjoy کہنا۔ Thanks کہیں۔",
+     "convo": {
+      "them": {
+       "ar": "Here you go. Enjoy!",
+       "tr": "ہیئر یو گو۔ اینجوائے!",
+       "en": "یہ لیجیے۔ مزے کریں!",
+       "parts": [
+        {
+         "ar": "Here you go",
+         "tr": "ہیئر یو گو",
+         "en": "یہ لیجیے"
+        },
+        {
+         "ar": "Enjoy",
+         "tr": "اینجوائے",
+         "en": "مزے کریں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Thanks! Have a nice day.",
+       "tr": "تھینکس! ہیو اے نائس ڈے۔",
+       "en": "شکریہ! آپ کا دن اچھا گزرے۔",
+       "parts": [
+        {
+         "ar": "Thanks",
+         "tr": "تھینکس",
+         "en": "شکریہ"
+        },
+        {
+         "ar": "Have a nice day",
+         "tr": "ہیو اے نائس ڈے",
+         "en": "آپ کا دن اچھا گزرے"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Thanks! Have a nice day.",
+        "tr": "تھینکس! ہیو اے نائس ڈے۔",
+        "en": "شکریہ! آپ کا دن اچھا گزرے۔"
+       },
+       {
+        "ar": "For here or to go?",
+        "tr": "فار ہیئر آر ٹو گو؟",
+        "en": "یہاں یا ساتھ؟"
+       },
+       {
+        "ar": "Since yesterday.",
+        "tr": "سِنس یسٹرڈے۔",
+        "en": "کل سے۔"
+       }
+      ]
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-visit",
+   "title": "Visiting a Friend's Home",
+   "lang": "en",
+   "emoji": "10",
+   "accent": "amber",
+   "arTitle": "دوست کا گھر",
+   "role": "James",
+   "icon": "home",
+   "hook": "دوست کے گھر جائیں، چائے قبول کریں، شائستگی سے مزید کھانے سے منع کریں اور شکریہ ادا کریں۔",
+   "intro": "آپ کے دوست James نے آپ کو گھر بلایا ہے۔ انگریزی ثقافت میں چیزیں قبول یا منع کرتے وقت please اور thank you بہت اہم ہیں۔ آئیے مہمان بنتے ہیں۔",
+   "keyPoints": [
+    "Thank you for inviting me = بلانے کا شکریہ۔",
+    "I'm full, thank you = میرا پیٹ بھر گیا، شکریہ۔",
+    "Thank you for having me = میزبانی کا شکریہ۔"
+   ],
+   "quiz": {
+    "q": "مزید کھانے سے شائستگی سے کیسے منع کریں گے؟",
+    "options": [
+     "No!",
+     "I'm full, thank you. It was lovely.",
+     "I don't like it.",
+     "Give me more."
+    ],
+    "answer": 1,
+    "why": "I'm full, thank you. It was lovely شائستہ انکار ہے اور تعریف بھی۔"
+   },
+   "steps": [
+    {
+     "title": "Come in",
+     "sub": "خوش آمدید",
+     "caption": "James دروازہ کھولتا ہے۔ بلانے کا شکریہ ادا کریں۔",
+     "say": "James کہتا ہے Hi! Come in, come in، ہائے، اندر آئیں۔ جواب: Thank you for inviting me، مجھے بلانے کا شکریہ۔ Invite یعنی دعوت دینا۔ انگلینڈ میں مہمان اکثر کوئی چھوٹا تحفہ بھی لاتے ہیں۔",
+     "points": [
+      "Come in = اندر آئیں۔",
+      "Thank you for ... = ... کا شکریہ۔"
+     ],
+     "mistake": "خاموشی سے اندر چلے جانا۔ پہلے شکریہ کہیں۔",
+     "convo": {
+      "them": {
+       "ar": "Hi! Come in, come in.",
+       "tr": "ہائے! کم اِن، کم اِن۔",
+       "en": "ہائے! اندر آئیں، اندر آئیں۔",
+       "parts": [
+        {
+         "ar": "Hi",
+         "tr": "ہائے",
+         "en": "سلام"
+        },
+        {
+         "ar": "Come in",
+         "tr": "کم اِن",
+         "en": "اندر آئیں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Thank you for inviting me.",
+       "tr": "تھینک یو فار اِنوائٹنگ می۔",
+       "en": "مجھے بلانے کا شکریہ۔",
+       "parts": [
+        {
+         "ar": "Thank you",
+         "tr": "تھینک یو",
+         "en": "شکریہ"
+        },
+        {
+         "ar": "for inviting",
+         "tr": "فار اِنوائٹنگ",
+         "en": "بلانے کا"
+        },
+        {
+         "ar": "me",
+         "tr": "می",
+         "en": "مجھے"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Thank you for inviting me.",
+        "tr": "تھینک یو فار اِنوائٹنگ می۔",
+        "en": "مجھے بلانے کا شکریہ۔"
+       },
+       {
+        "ar": "Goodbye.",
+        "tr": "گُڈ بائے۔",
+        "en": "خدا حافظ۔"
+       },
+       {
+        "ar": "Where is the lift?",
+        "tr": "وئیر اِز دا لِفٹ؟",
+        "en": "لفٹ کہاں ہے؟"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "A lovely home",
+     "sub": "گھر کی تعریف",
+     "caption": "James بیٹھنے کو کہتا ہے۔ گھر کی تعریف کریں۔",
+     "say": "James کہتا ہے Please, have a seat، تشریف رکھیں۔ گھر کی تعریف کرنا اچھا لگتا ہے: You have a lovely home، آپ کا گھر بہت خوبصورت ہے۔ Lovely انگریزی میں تعریف کا بہت عام لفظ ہے۔",
+     "points": [
+      "Have a seat = تشریف رکھیں۔",
+      "Lovely = بہت اچھا، خوبصورت۔"
+     ],
+     "mistake": "Your home is very costly کہنا۔ قیمت کی بات نہ کریں، خوبصورتی کی کریں۔",
+     "convo": {
+      "them": {
+       "ar": "Please, have a seat.",
+       "tr": "پلیز، ہیو اے سیٹ۔",
+       "en": "تشریف رکھیں۔",
+       "parts": [
+        {
+         "ar": "Please",
+         "tr": "پلیز",
+         "en": "مہربانی"
+        },
+        {
+         "ar": "have a seat",
+         "tr": "ہیو اے سیٹ",
+         "en": "بیٹھ جائیں"
+        }
+       ]
+      },
+      "you": {
+       "ar": "You have a lovely home.",
+       "tr": "یو ہیو اے لولی ہوم۔",
+       "en": "آپ کا گھر بہت خوبصورت ہے۔",
+       "parts": [
+        {
+         "ar": "You have",
+         "tr": "یو ہیو",
+         "en": "آپ کا ہے"
+        },
+        {
+         "ar": "a lovely",
+         "tr": "اے لولی",
+         "en": "بہت پیارا"
+        },
+        {
+         "ar": "home",
+         "tr": "ہوم",
+         "en": "گھر"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "You have a lovely home.",
+        "tr": "یو ہیو اے لولی ہوم۔",
+        "en": "آپ کا گھر بہت خوبصورت ہے۔"
+       },
+       {
+        "ar": "How much is this?",
+        "tr": "ہاؤ مچ اِز دِس؟",
+        "en": "یہ کتنے کا ہے؟"
+       },
+       {
+        "ar": "Stop here, please.",
+        "tr": "سٹاپ ہیئر، پلیز۔",
+        "en": "یہاں روک دیں۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Tea or coffee",
+     "sub": "چائے یا کافی",
+     "caption": "James چائے یا کافی پوچھتا ہے۔ چائے مانگیں۔",
+     "say": "James پوچھتا ہے Would you like tea or coffee? آپ چائے لیں گے یا کافی؟ جواب: Tea would be great, thanks، چائے بہترین رہے گی، شکریہ۔ یاد رکھیں، انگریز میزبان ایک بار پوچھتے ہیں، اور ہمارے ہاں کی طرح بار بار اصرار نہیں کرتے۔ اس لیے چاہیے تو پہلی بار ہی ہاں کہہ دیں۔",
+     "points": [
+      "Would you like ...? = کیا آپ ... لیں گے؟",
+      "پہلی بار ہی ہاں کہیں، دوبارہ نہیں پوچھا جائے گا۔"
+     ],
+     "mistake": "تکلف میں No کہنا اور انتظار کرنا کہ دوبارہ پوچھیں گے۔",
+     "convo": {
+      "them": {
+       "ar": "Would you like tea or coffee?",
+       "tr": "وُڈ یو لائک ٹی آر کافی؟",
+       "en": "آپ چائے لیں گے یا کافی؟",
+       "parts": [
+        {
+         "ar": "Would you like",
+         "tr": "وُڈ یو لائک",
+         "en": "کیا آپ لیں گے"
+        },
+        {
+         "ar": "tea",
+         "tr": "ٹی",
+         "en": "چائے"
+        },
+        {
+         "ar": "or coffee",
+         "tr": "آر کافی",
+         "en": "یا کافی"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Tea would be great, thanks.",
+       "tr": "ٹی وُڈ بی گریٹ، تھینکس۔",
+       "en": "چائے بہترین رہے گی، شکریہ۔",
+       "parts": [
+        {
+         "ar": "Tea",
+         "tr": "ٹی",
+         "en": "چائے"
+        },
+        {
+         "ar": "would be great",
+         "tr": "وُڈ بی گریٹ",
+         "en": "بہترین رہے گی"
+        },
+        {
+         "ar": "thanks",
+         "tr": "تھینکس",
+         "en": "شکریہ"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "Tea would be great, thanks.",
+        "tr": "ٹی وُڈ بی گریٹ، تھینکس۔",
+        "en": "چائے بہترین رہے گی، شکریہ۔"
+       },
+       {
+        "ar": "For here, please.",
+        "tr": "فار ہیئر، پلیز۔",
+        "en": "یہاں، مہربانی۔"
+       },
+       {
+        "ar": "Cash or card?",
+        "tr": "کیش آر کارڈ؟",
+        "en": "نقد یا کارڈ؟"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I'm full",
+     "sub": "بس، شکریہ",
+     "caption": "James اور کھانا پیش کرتا ہے۔ شائستگی سے منع کریں۔",
+     "say": "کھانے کے بعد James پوچھتا ہے Would you like some more? اور لیں گے؟ اگر پیٹ بھر گیا ہے تو کہیں No, thank you. I'm full. It was lovely، جی نہیں شکریہ، میرا پیٹ بھر گیا، کھانا بہت اچھا تھا۔ انکار کے ساتھ تعریف کرنا بہت شائستہ ہے۔",
+     "points": [
+      "I'm full = میرا پیٹ بھر گیا۔",
+      "It was lovely = بہت اچھا تھا۔"
+     ],
+     "mistake": "صرف No کہنا۔ ساتھ thank you اور تعریف لگائیں۔",
+     "convo": {
+      "them": {
+       "ar": "Would you like some more?",
+       "tr": "وُڈ یو لائک سم مور؟",
+       "en": "کیا آپ اور لیں گے؟",
+       "parts": [
+        {
+         "ar": "Would you like",
+         "tr": "وُڈ یو لائک",
+         "en": "کیا آپ لیں گے"
+        },
+        {
+         "ar": "some more",
+         "tr": "سم مور",
+         "en": "تھوڑا اور"
+        }
+       ]
+      },
+      "you": {
+       "ar": "No, thank you. I'm full. It was lovely.",
+       "tr": "نو، تھینک یو۔ آئم فُل۔ اِٹ واز لولی۔",
+       "en": "جی نہیں، شکریہ۔ میرا پیٹ بھر گیا۔ بہت اچھا تھا۔",
+       "parts": [
+        {
+         "ar": "No, thank you",
+         "tr": "نو، تھینک یو",
+         "en": "جی نہیں، شکریہ"
+        },
+        {
+         "ar": "I'm full",
+         "tr": "آئم فُل",
+         "en": "پیٹ بھر گیا"
+        },
+        {
+         "ar": "It was lovely",
+         "tr": "اِٹ واز لولی",
+         "en": "بہت اچھا تھا"
+        }
+       ]
+      },
+      "choices": [
+       {
+        "ar": "No, thank you. I'm full. It was lovely.",
+        "tr": "نو، تھینک یو۔ آئم فُل۔ اِٹ واز لولی۔",
+        "en": "جی نہیں، شکریہ۔ میرا پیٹ بھر گیا۔ بہت اچھا تھا۔"
+       },
+       {
+        "ar": "No. I don't like it.",
+        "tr": "نو۔ آئی ڈونٹ لائک اِٹ۔",
+        "en": "نہیں، مجھے یہ پسند نہیں۔"
+       },
+       {
+        "ar": "Give me more.",
+        "tr": "گِو می مور۔",
+        "en": "مجھے اور دو۔"
+       }
+      ]
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thank the host",
+     "sub": "میزبان کا شکریہ",
+     "caption": "جاتے وقت میزبانی کا شکریہ ادا کریں۔ سن کر بولیں۔",
+     "say": "رخصت ہوتے وقت James کہتا ہے Thanks for coming! آنے کا شکریہ۔ جواب: Thank you for having me. See you soon، میزبانی کا شکریہ، جلد ملیں گے۔ Thank you for having me مہمان کا سب سے شائستہ جملہ ہے۔ آواز کے بعد خود بولیں۔",
+     "points": [
+      "Thank you for having me = میزبانی کا شکریہ۔",
+      "See you soon = جلد ملیں گے۔"
+     ],
+     "mistake": "بغیر شکریہ کے نکل جانا۔",
+     "convo": {
+      "them": {
+       "ar": "Thanks for coming!",
+       "tr": "تھینکس فار کمنگ!",
+       "en": "آنے کا شکریہ!",
+       "parts": [
+        {
+         "ar": "Thanks",
+         "tr": "تھینکس",
+         "en": "شکریہ"
+        },
+        {
+         "ar": "for coming",
+         "tr": "فار کمنگ",
+         "en": "آنے کا"
+        }
+       ]
+      },
+      "you": {
+       "ar": "Thank you for having me. See you soon.",
+       "tr": "تھینک یو فار ہیونگ می۔ سی یو سون۔",
+       "en": "میزبانی کا شکریہ۔ جلد ملیں گے۔",
+       "parts": [
+        {
+         "ar": "Thank you",
+         "tr": "تھینک یو",
+         "en": "شکریہ"
+        },
+        {
+         "ar": "for having me",
+         "tr": "فار ہیونگ می",
+         "en": "میزبانی کا"
+        },
+        {
+         "ar": "See you soon",
+         "tr": "سی یو سون",
+         "en": "جلد ملیں گے"
+        }
+       ]
+      }
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

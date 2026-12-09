@@ -1,0 +1,197 @@
+{
+  "liq-pools": {
+    "intro": "Every chart has two kinds of fuel waiting for price: buy-side liquidity above the highs and sell-side liquidity below the lows. In this lesson you will learn where each one rests, who placed those orders, and why price travels from one pool to the next.",
+    "steps": [
+      {
+        "say": "Start by marking the obvious swing high and the obvious swing low. These are the levels every trader on the planet can see. And because everyone sees them, everyone puts orders around them.",
+        "points": ["Liquidity is built at levels the crowd can see.", "Obvious swing highs and lows come first."],
+        "mistake": "Marking every tiny wiggle. Only clear, obvious swings collect real liquidity."
+      },
+      {
+        "say": "Above the swing high sit two groups of orders. Traders who are short put their stop losses there, and a stop on a short is a buy order. Breakout traders also place buy orders above the high. Together this pool is called buy-side liquidity, or B S L.",
+        "points": ["Buy-side liquidity: buy orders resting above a high.", "Short sellers' stops plus breakout buys."],
+        "mistake": "Thinking buy-side means buyers are strong there. It just means buy orders are waiting there."
+      },
+      {
+        "say": "The mirror image sits below the swing low. Traders who are long put their stop losses there, and a stop on a long is a sell order. Breakdown traders sell there too. That pool is sell-side liquidity, or S S L.",
+        "points": ["Sell-side liquidity: sell orders resting below a low.", "Long traders' stops plus breakdown sells."],
+        "mistake": "Putting your own stop exactly at the swing low, right inside the pool."
+      },
+      {
+        "say": "Now watch. Price spikes above the high, all those buy stops fire, and the candle closes back below. A large seller needed buyers to fill a big sell order, and the stops above the high gave them exactly that.",
+        "points": ["Large orders need the opposite side to fill.", "Stops are guaranteed market orders: perfect fuel."],
+        "mistake": "Buying the spike above the high. That is exactly the order big sellers want to fill against."
+      },
+      {
+        "say": "With the buy-side used up, price turns and travels to the other pool, the sell-side liquidity below the old low. It runs through the low and takes those stops too.",
+        "points": ["After one pool is taken, look to the opposite pool.", "The untouched pool is the likely target."],
+        "mistake": "Expecting price to go back to a pool that was already taken."
+      },
+      {
+        "say": "This is the core idea of liquidity. Price moves from one pool of orders to the next. Before every trade, ask yourself one question: which pool is price drawn to right now? That pool is your target, and the pool behind you is where you should not put your stop.",
+        "points": ["Draw on liquidity: the pool price is heading for.", "Target the pool ahead, protect beyond the pool taken."],
+        "mistake": "Trading without knowing where the nearest pools are."
+      }
+    ]
+  },
+  "liq-sweep-break": {
+    "intro": "When price goes through a level, it is either a sweep or a breakout. One means reversal, the other means continuation. In this lesson you will learn to tell them apart by one thing only: where the candle closes.",
+    "steps": [
+      {
+        "say": "Here is a range. There is a clear range high and a clear range low. Stops rest above the high and below the low, so both edges hold liquidity.",
+        "points": ["A range has liquidity on both edges.", "Mark the high and low before price gets there."],
+        "mistake": "Deciding the direction before you see how price reacts at the edge."
+      },
+      {
+        "say": "A candle drops below the range low. The sell stops under the low get hit. At this moment, you do not know yet whether this is a sweep or a breakdown. Wait for the candle to close.",
+        "points": ["The wick tells you stops were hit.", "Only the close tells you what it means."],
+        "mistake": "Reacting while the candle is still open."
+      },
+      {
+        "say": "The candle closes back inside the range. Only the wick went through. That is a liquidity sweep: the stops were taken, but price was rejected. And look, price rallies away from the low.",
+        "points": ["Sweep: wick beyond, close back inside.", "A sweep often leads to a reversal."],
+        "mistake": "Selling the breakdown because the wick went lower."
+      },
+      {
+        "say": "Later, price reaches the range high. This time a candle closes with its whole body above the high. That is different. Price was accepted above the level. This is a breakout, not a sweep.",
+        "points": ["Breakout: the body closes beyond the level.", "A strong, full-bodied candle shows acceptance."],
+        "mistake": "Calling every move above a high a sweep and selling it."
+      },
+      {
+        "say": "Price pulls back to the old range high and holds above it. The level that was resistance is now support. A breakout that holds its retest is the confirmation you want.",
+        "points": ["Retest holds: old resistance becomes support.", "Failed retest: the breakout may become a trap."],
+        "mistake": "Chasing the breakout candle instead of waiting for the retest."
+      },
+      {
+        "say": "And price continues higher. Remember the rule. Sweep means wick through and close back inside, so expect a reversal. Breakout means body closes beyond and the retest holds, so expect continuation. You will practise this in the drills.",
+        "points": ["Judge the close, never the wick.", "Sweeps reverse. Breakouts continue."],
+        "mistake": "Using a lower timeframe to second-guess a clear close on your main timeframe."
+      }
+    ]
+  },
+  "liq-trendline": {
+    "intro": "A clean trendline looks like the safest thing on a chart. Smart money sees it differently: as a neat row of stop losses. In this lesson you will see how trendline liquidity is built and how it gets taken.",
+    "steps": [
+      {
+        "say": "Price is respecting a rising trendline. One touch, two touches, three touches. Every textbook says: buy the next touch. That is exactly why so many traders do.",
+        "points": ["More touches means more traders watching.", "A popular line is a crowded line."],
+        "mistake": "Believing a line gets stronger with every touch."
+      },
+      {
+        "say": "Every trader who bought a touch put a stop loss just under it. So under the trendline there is a growing row of sell stops. The cleaner the line, the more liquidity sits below it.",
+        "points": ["Trendline liquidity: stops just beyond each touch.", "It builds up with every new touch."],
+        "mistake": "Placing your stop just below the trendline, with everyone else."
+      },
+      {
+        "say": "Where is the real buying interest? Lower, at a demand zone below the trendline. Smart money would love to buy there, and the stops under the line give them the sell orders they need.",
+        "points": ["Find the real zone beyond the line: demand or an order block.", "That zone is where the reversal is likely."],
+        "mistake": "Ignoring the structure beyond the line."
+      },
+      {
+        "say": "Price breaks the trendline. The stops fire, one after another, and breakdown traders sell late. Price falls quickly into the demand zone. To the crowd this looks like the trend is over.",
+        "points": ["The break runs the stops under the touches.", "Fast moves into a zone are often liquidity runs."],
+        "mistake": "Selling the trendline break into a demand zone."
+      },
+      {
+        "say": "Inside demand, with all those stops filled, price reverses and rallies higher. The trade was never the touch of the line. The trade was the sweep of the trendline liquidity into the zone.",
+        "points": ["Trade the sweep into the zone, not the line.", "Wait for a reaction or a CHoCH inside the zone."],
+        "mistake": "Buying the third touch blindly and getting stopped right before the real move."
+      }
+    ]
+  },
+  "liq-inducement": {
+    "intro": "Inducement is the bait that comes before the real entry. In this lesson you will learn to spot the first tempting pullback, why it usually fails, and why the best order blocks are the ones that come after the bait is taken.",
+    "steps": [
+      {
+        "say": "Price breaks above the prior high. That is a break of structure, so the trend is up and we want to buy a pullback. The question is: which pullback?",
+        "points": ["Bias comes from structure first.", "Buy pullbacks in an uptrend."],
+        "mistake": "Buying immediately after the break of structure."
+      },
+      {
+        "say": "The last down candle before the strong rally is the bullish order block. That is where smart money bought. It is our planned entry.",
+        "points": ["Bullish OB: the last down candle before the move up.", "Plan the entry before price gets there."],
+        "mistake": "Picking any random candle as the order block."
+      },
+      {
+        "say": "But before reaching the order block, price makes a small pullback and bounces from a minor low. This minor low is the inducement, often written as I D M. It looks like a nice early entry.",
+        "points": ["IDM: the first minor pullback after a BOS.", "It sits between price and the real zone."],
+        "mistake": "Treating the first bounce as the real entry."
+      },
+      {
+        "say": "Impatient traders buy that bounce and put their stops just under the minor low. Now there is a small pool of sell stops right in front of our order block. That is the bait.",
+        "points": ["Early buyers' stops become liquidity.", "Liquidity in front of a zone is a magnet."],
+        "mistake": "Being one of the early buyers."
+      },
+      {
+        "say": "Price drops through the minor low, takes those stops, and taps the order block. The inducement is swept and the order block is reached. Now everything lines up.",
+        "points": ["IDM swept plus OB tapped: the setup is valid.", "The sweep supplies the orders for the reversal."],
+        "mistake": "Thinking the trend failed because the minor low broke."
+      },
+      {
+        "say": "Now buy in the order block, with the stop below it and the target at the highs above. The traders who bought early were stopped. You entered after the trap, at a better price, with a clear stop.",
+        "points": ["Entry after IDM gives a better price and a safer stop.", "No IDM swept yet? Be patient."],
+        "mistake": "Moving your entry up to the inducement because you are afraid of missing the move."
+      }
+    ]
+  },
+  "liq-int-ext": {
+    "intro": "Liquidity comes in two kinds: external, at the edges of the range, and internal, inside it. Price tends to swing between them. In this lesson you will learn this rhythm and use it to pick targets.",
+    "steps": [
+      {
+        "say": "Here is a dealing range. Its swing high holds external buy-side liquidity and its swing low holds external sell-side liquidity. These are the big pools at the edges.",
+        "points": ["External liquidity: beyond the range high and low.", "Usually the bigger targets."],
+        "mistake": "Looking only at the small swings inside the range."
+      },
+      {
+        "say": "Inside the range there is a fair value gap left by the fast drop. Gaps and minor swings inside the range are internal liquidity. Price likes to come back and rebalance them.",
+        "points": ["Internal liquidity: FVGs and minor highs and lows inside the range.", "Usually the nearer targets."],
+        "mistake": "Forgetting about the gaps left behind by fast moves."
+      },
+      {
+        "say": "Price sweeps the external low. The sell-side liquidity at the edge of the range is now collected. When external liquidity is taken, the draw usually flips.",
+        "points": ["External taken: look the other way.", "A sweep of the edge is a possible turning point."],
+        "mistake": "Selling the new low after the external pool was already taken."
+      },
+      {
+        "say": "From external liquidity, price tends to travel to internal liquidity first. Here it rallies into the fair value gap and fills it. That gap was the first target.",
+        "points": ["External to internal: the first target is often the FVG.", "Take partial profit at internal liquidity."],
+        "mistake": "Expecting a straight line to the opposite edge without any pause."
+      },
+      {
+        "say": "Then price continues to the opposite external pool and takes the buy-side liquidity above the range high. External, internal, external. Use this rhythm to plan where a trade should take profit.",
+        "points": ["Final target: the opposite external pool.", "Internal levels are stepping stones."],
+        "mistake": "Closing the whole trade at the first internal level."
+      }
+    ]
+  },
+  "liq-sessions": {
+    "intro": "Trading sessions create their own liquidity. The quiet Asian session leaves a range, and London often hunts one side of it before the real move of the day. In this lesson you will learn this daily pattern.",
+    "steps": [
+      {
+        "say": "During the Asian session, price is usually quiet and moves in a tight range. By the time London opens, that range has a clear high and a clear low.",
+        "points": ["The Asia range is the first map of the day.", "Mark its high and low before London opens."],
+        "mistake": "Trading inside the Asia range itself."
+      },
+      {
+        "say": "Stops rest above the Asia high and below the Asia low. Higher up there is a bigger pool: the previous day high. That is a level traders all over the world are watching.",
+        "points": ["Session highs and lows are liquidity pools.", "Previous day high and low are bigger pools."],
+        "mistake": "Forgetting the daily levels and focusing only on the session."
+      },
+      {
+        "say": "London opens and pushes price below the Asia low. Sell stops are triggered, and traders sell what looks like a breakdown. This early fake move is often called the Judas swing.",
+        "points": ["Judas swing: an early move against the day's direction.", "It usually takes one side of the Asia range."],
+        "mistake": "Selling the first London move just because it broke the Asia low."
+      },
+      {
+        "say": "Price closes back inside the range and rallies. The breakdown sellers are trapped, and their stops above will add fuel to the move up.",
+        "points": ["Close back inside the range confirms the sweep.", "Trapped traders fuel the move the other way."],
+        "mistake": "Holding the short after price is back inside the range."
+      },
+      {
+        "say": "New York carries price all the way to the bigger pool, the previous day high, and takes it. Session sweep first, then the daily target. Watch for this pattern every day.",
+        "points": ["Session sweep, then delivery to a daily pool.", "The opposite daily level is a common target."],
+        "mistake": "Taking profit at the Asia high when the daily level is still untouched."
+      }
+    ]
+  }
+}

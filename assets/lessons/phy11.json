@@ -1,0 +1,1067 @@
+{
+  "lessons": [
+    {
+      "id": "phy11-upthrust",
+      "title": "Upthrust and Archimedes' Principle",
+      "emoji": "01",
+      "accent": "cyan",
+      "hook": "Why a steel ship floats and a mug feels lighter under water.",
+      "intro": "Welcome to Unit 6, Fluid Mechanics. We start with a simple question: why do heavy ships float, and why does a mug full of water feel lighter while it is still under water? The answer is one force, called upthrust, and one famous rule, Archimedes' principle.",
+      "keyPoints": [
+        "Pressure grows with depth, so the bottom of an object is pushed harder than the top.",
+        "Upthrust = F2 - F1 = ρgV = weight of the liquid displaced.",
+        "Upthrust > weight: rises. Upthrust < weight: sinks. Equal: stays suspended."
+      ],
+      "quiz": {
+        "q": "According to Archimedes' principle, the upthrust on an object is equal to the:",
+        "options": [
+          "Weight of the displaced liquid",
+          "Volume of the displaced liquid",
+          "Mass of the displaced liquid",
+          "Density of the displaced liquid"
+        ],
+        "answer": 0,
+        "why": "Upthrust is a force, so it equals a weight: ρgV, the weight of the liquid pushed aside."
+      },
+      "scene": {
+        "title": "CYLINDER IN A LIQUID",
+        "nodes": [
+          {"id": "surf", "label": "Liquid surface", "sub": "density ρ", "x": 0.5, "y": 0.08, "w": 0.4, "color": "dim"},
+          {"id": "top", "label": "F₁ on top", "sub": "P₁A = ρgh₁A", "x": 0.5, "y": 0.3, "w": 0.24, "color": "red"},
+          {"id": "cyl", "label": "Cylinder", "sub": "area A, height h", "x": 0.5, "y": 0.55, "w": 0.22, "color": "violet"},
+          {"id": "bot", "label": "F₂ on bottom", "sub": "P₂A = ρgh₂A", "x": 0.5, "y": 0.85, "w": 0.24, "color": "green"},
+          {"id": "net", "label": "Upthrust", "sub": "F₂ − F₁", "x": 0.86, "y": 0.55, "w": 0.2, "color": "cyan"},
+          {"id": "wt", "label": "Weight W", "sub": "pulls down", "x": 0.14, "y": 0.55, "w": 0.18, "color": "amber"}
+        ],
+        "edges": [
+          {"from": "top", "to": "cyl", "label": "pushes down"},
+          {"from": "bot", "to": "cyl", "label": "pushes up"},
+          {"from": "cyl", "to": "net", "label": "net force"},
+          {"from": "wt", "to": "cyl", "label": "mg"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "Lighter under water",
+          "sub": "A puzzle",
+          "caption": "Ships float, balloons rise, a full mug feels lighter in water. Something pushes up.",
+          "show": ["surf", "cyl"],
+          "hot": ["cyl"],
+          "say": "Think of a mug full of water. Under the water it feels light, but the moment you lift it out it feels heavy. Ships made of steel float, and helium balloons fly away. In every case the fluid is pushing the object upward. That upward push is called the buoyant force, or upthrust.",
+          "points": [
+            "Liquids and gases are both fluids, so both give upthrust.",
+            "Upthrust is always present: floating, sinking or suspended."
+          ],
+          "mistake": "Thinking upthrust only acts on things that float. A sinking stone feels it too."
+        },
+        {
+          "title": "Pressure grows with depth",
+          "sub": "P = ρgh",
+          "caption": "The top is at depth h₁, the bottom at h₂. Deeper means more pressure, so F₂ > F₁.",
+          "show": ["top", "bot", "top>cyl", "bot>cyl"],
+          "hot": ["top", "bot"],
+          "flow": ["top>cyl", "bot>cyl"],
+          "say": "Put a solid cylinder of area A and height h into a liquid of density rho. Its top is at depth h one and its bottom at depth h two. Liquid pressure is rho g h, so it grows with depth. The force on the top is F one equals rho g h one A, pushing down. The force on the bottom is F two equals rho g h two A, pushing up. The bottom is deeper, so F two is bigger.",
+          "points": [
+            "P₁ = ρgh₁ and P₂ = ρgh₂.",
+            "Force = pressure × area, so F = PA."
+          ],
+          "mistake": "Forgetting the sideways forces cancel. Only top and bottom matter for the net push."
+        },
+        {
+          "title": "The net upward force",
+          "sub": "Upthrust = ρgV",
+          "caption": "F₂ − F₁ = ρgA(h₂ − h₁) = ρgAh = ρgV.",
+          "show": ["net", "cyl>net"],
+          "hot": ["net"],
+          "flow": ["cyl>net"],
+          "vals": {"net": "ρgV", "cyl>net": "ρgA(h₂ − h₁)"},
+          "say": "The net force is F two minus F one. That is rho g A times h two minus h one. But h two minus h one is just the height h, and A times h is the volume V. So upthrust equals rho g V. This is equation six point one.",
+          "points": [
+            "h₂ − h₁ = h and Ah = V.",
+            "Upthrust = ρgV   (6.1)"
+          ],
+          "mistake": "Using the density of the object. ρ here is the density of the liquid."
+        },
+        {
+          "title": "Archimedes' principle",
+          "sub": "Weight of liquid displaced",
+          "caption": "An object totally or partly immersed feels an upthrust equal to the weight of the liquid it displaces.",
+          "show": ["wt", "wt>cyl"],
+          "hot": ["net", "wt"],
+          "vals": {"net": "weight of liquid displaced"},
+          "say": "V is also the volume of liquid the cylinder pushes aside, so rho g V is the weight of that displaced liquid. This is Archimedes' principle: when an object is totally or partially immersed in a liquid, an upthrust acts on it equal to the weight of the liquid it displaces. Now compare it with the object's weight. If upthrust is bigger, it rises and floats. If smaller, it sinks. If equal, it stays suspended.",
+          "points": [
+            "Upthrust > W: rises to the surface.",
+            "Upthrust < W: sinks.",
+            "Upthrust = W: suspended at that depth."
+          ],
+          "mistake": "Saying upthrust equals the volume displaced. It is the weight of that volume."
+        },
+        {
+          "title": "Ships and submarines",
+          "sub": "Engineering with buoyancy",
+          "caption": "A hull displaces water equal to the ship's weight. A submarine floods tanks to sink, empties them to rise.",
+          "hot": ["cyl", "net"],
+          "vals": {"cyl": "Hull", "net": "F_b = ρVg = W", "wt": "Ship W"},
+          "tints": {"cyl": "cyan"},
+          "say": "Ships use exactly this idea. The hull is shaped to displace a large volume of water while keeping weight low, so the buoyant force equals the ship's weight. Ships also stay stable by keeping weight low with ballast tanks, and are built from strong light materials like steel and aluminium. A submarine has tanks it can fill with seawater. Full tanks make it heavier than the upthrust, so it sinks. To surface, it pumps the water out.",
+          "points": [
+            "Buoyancy, stability and structural strength are the three design goals.",
+            "Submarine: fill tanks to dive, empty tanks to surface."
+          ],
+          "mistake": "Thinking a ship floats because steel is light. It floats because its shape displaces a lot of water."
+        },
+        {
+          "title": "Example 6.1",
+          "sub": "Wooden cube, side 10 cm",
+          "caption": "V = (0.1 m)³ = 0.001 m³. Upthrust = 1000 × 9.8 × 0.001 = 9.8 N.",
+          "hot": ["net"],
+          "vals": {"cyl": "Cube L = 0.1 m", "net": "9.8 N", "cyl>net": "1000 × 9.8 × 0.1³"},
+          "tints": {"cyl": "amber"},
+          "say": "Let us try example six point one. A wooden cube with each side ten centimetres is completely under water. Convert first: ten centimetres is zero point one metres. The volume is L cubed, zero point zero zero one cubic metres. With water density one thousand, upthrust equals one thousand times nine point eight times zero point zero zero one, which is nine point eight newtons.",
+          "points": [
+            "Always convert cm to m before cubing.",
+            "Water: ρ = 1000 kg m⁻³."
+          ],
+          "mistake": "Cubing 10 cm and then forgetting the unit. 10 cm cubed is 1000 cm³, not 1000 m³."
+        }
+      ]
+    },
+    {
+      "id": "phy11-viscosity",
+      "title": "Viscosity and Stokes' Law",
+      "emoji": "02",
+      "accent": "amber",
+      "hook": "Why honey pours slowly and why your hand feels a push out of a car window.",
+      "intro": "In this lesson we meet friction inside fluids. It is called viscosity, and it decides how fast a fluid flows. Then we see the force a fluid puts on anything moving through it, called drag, and the formula for it, Stokes' law.",
+      "keyPoints": [
+        "Viscosity: resistance offered by layers of a fluid to flow. Unit Pa s (N s m⁻²).",
+        "Liquids: viscosity falls as temperature rises. Gases: it rises.",
+        "Stokes' law for a small sphere: F_d = 6πηrv."
+      ],
+      "quiz": {
+        "q": "A sphere of radius r moves with speed v through a fluid of viscosity η. The drag force is:",
+        "options": [
+          "Directly proportional to both r and v",
+          "Inversely proportional to r, directly to v",
+          "Inversely proportional to both r and v",
+          "Directly proportional to r, inversely to v"
+        ],
+        "answer": 0,
+        "why": "F_d = 6πηrv. Double r or double v and the drag doubles."
+      },
+      "scene": {
+        "title": "FRICTION INSIDE FLUIDS",
+        "nodes": [
+          {"id": "water", "label": "Water", "sub": "1.0 mPa s", "x": 0.15, "y": 0.18, "w": 0.2, "color": "cyan"},
+          {"id": "honey", "label": "Honey", "sub": "2000 to 10000 mPa s", "x": 0.15, "y": 0.5, "w": 0.24, "color": "amber"},
+          {"id": "temp", "label": "Temperature ↑", "sub": "liquids ↓  gases ↑", "x": 0.15, "y": 0.82, "w": 0.24, "color": "violet"},
+          {"id": "ball", "label": "Sphere", "sub": "radius r, speed v", "x": 0.55, "y": 0.5, "w": 0.2, "shape": "round", "color": "green"},
+          {"id": "drag", "label": "Drag F_d", "sub": "opposes motion", "x": 0.87, "y": 0.5, "w": 0.2, "color": "red"},
+          {"id": "law", "label": "Stokes' law", "sub": "F_d = 6πηrv", "x": 0.7, "y": 0.15, "w": 0.24, "color": "teal"}
+        ],
+        "edges": [
+          {"from": "drag", "to": "ball", "label": "resists"},
+          {"from": "law", "to": "drag", "label": "size of"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "What is viscosity?",
+          "sub": "Honey vs water",
+          "caption": "The resistance offered by different layers of a fluid to its flow is called viscosity.",
+          "show": ["water", "honey"],
+          "hot": ["honey"],
+          "say": "Imagine a foam cup with a hole in the bottom. Fill it with water and it drains quickly. Fill it with honey and it drains very slowly. Honey is much more viscous. Viscosity is the resistance that the layers of a fluid offer to sliding past each other, so it controls the rate of flow.",
+          "points": [
+            "Symbol η (eta). Unit N s m⁻², kg m⁻¹ s⁻¹ or Pa s.",
+            "Water ≈ 1.0 mPa s, glycerin 1410, honey 2000 to 10000."
+          ],
+          "mistake": "Confusing viscosity with density. Mercury is very dense but only slightly more viscous than water."
+        },
+        {
+          "title": "Temperature matters",
+          "sub": "Opposite trends",
+          "caption": "Heat a liquid and it flows more easily. Heat a gas and its viscosity goes up.",
+          "show": ["temp"],
+          "hot": ["temp"],
+          "say": "Temperature changes viscosity, and liquids and gases behave in opposite ways. Warm honey pours easily, so for most liquids viscosity decreases as temperature rises. For most gases, viscosity increases as temperature rises. That is why we always state the temperature when we quote a viscosity.",
+          "points": [
+            "Liquids: T ↑ → η ↓",
+            "Gases: T ↑ → η ↑"
+          ],
+          "mistake": "Assuming gases behave like liquids here. This is a favourite MCQ trap."
+        },
+        {
+          "title": "Drag force",
+          "sub": "Viscous drag",
+          "caption": "The retarding force on an object moving through a fluid is called drag force or viscous drag.",
+          "show": ["ball", "drag", "drag>ball"],
+          "hot": ["drag"],
+          "flow": ["drag>ball"],
+          "say": "Now move something through a fluid. Push your hand through water, or hold it out of a fast car window, and you feel a force holding it back. That retarding force is drag. In air it is called aerodynamic drag or air resistance. In water it is hydrodynamic drag. Tilt your hand and the drag gets smaller. Drive faster and it gets bigger.",
+          "points": [
+            "Air: aerodynamic drag. Water: hydrodynamic drag.",
+            "Drag always opposes the motion."
+          ],
+          "mistake": "Drawing drag in the direction of motion. It always points against it."
+        },
+        {
+          "title": "What drag depends on",
+          "sub": "Size, shape, speed",
+          "caption": "Size, shape and orientation of the object, the fluid's viscosity, and the relative speed.",
+          "hot": ["ball"],
+          "vals": {"ball": "size, shape, speed"},
+          "say": "Drag depends on the size, shape and orientation of the object, on the viscosity of the fluid, and on how fast the object moves relative to the fluid. Geese fly in a V formation to cut drag. Swimmers and skydivers stretch or tuck their arms and legs to control their speed using drag.",
+          "points": [
+            "Streamlined shapes reduce drag.",
+            "Skydivers change body shape to steer and slow down."
+          ],
+          "mistake": "Forgetting orientation. The same object can feel very different drag when turned."
+        },
+        {
+          "title": "Stokes' law",
+          "sub": "F_d = 6πηrv",
+          "caption": "For a small sphere, drag is directly proportional to radius r, speed v and viscosity η.",
+          "show": ["law", "law>drag"],
+          "hot": ["law"],
+          "vals": {"drag": "F_d = 6πηrv"},
+          "say": "For small spherical objects we have an exact formula, Stokes' law. The drag force equals six pi eta r v, where r is the radius, v the speed and eta the viscosity. Drag is directly proportional to each of them. Double the speed and the drag doubles.",
+          "points": [
+            "F_d = 6πηrv   (6.2)",
+            "Valid for small spheres moving slowly (streamline flow)."
+          ],
+          "mistake": "Using diameter for r. Stokes' law needs the radius."
+        },
+        {
+          "title": "Example 6.2",
+          "sub": "r = 2 mm, v = 2 m/s in air",
+          "caption": "F_d = 6 × 3.14 × 1.9×10⁻⁵ × 2×10⁻³ × 2 = 1.43×10⁻⁶ N.",
+          "hot": ["drag"],
+          "vals": {"ball": "r = 2×10⁻³ m, v = 2 m/s", "drag": "1.43×10⁻⁶ N", "law": "η air = 1.9×10⁻⁵"},
+          "say": "Example six point two. A sphere of radius two millimetres moves through air at two metres per second. The viscosity of air is one point nine times ten to the minus five. Put it into Stokes' law: six times three point one four times one point nine times ten to the minus five, times two times ten to the minus three, times two. The answer is about one point four three times ten to the minus six newtons. Tiny, because air has very low viscosity.",
+          "points": [
+            "Convert 2 mm → 2×10⁻³ m.",
+            "Book form: 143.2×10⁻⁸ N, the same number."
+          ],
+          "mistake": "Leaving the radius in millimetres, which makes the answer 1000 times too big."
+        }
+      ]
+    },
+    {
+      "id": "phy11-terminal",
+      "title": "Terminal Velocity",
+      "emoji": "03",
+      "accent": "green",
+      "hook": "Why raindrops do not hit like bullets, and how a parachute lands you safely.",
+      "intro": "Drop something through air and it does not speed up forever. Drag grows as it goes faster until it balances the weight. From then on, the speed stays constant. That speed is the terminal velocity, and in this lesson we derive its formula.",
+      "keyPoints": [
+        "Terminal velocity: the maximum constant velocity of a freely falling object in a viscous medium.",
+        "At terminal velocity, drag = weight, so net force and acceleration are zero.",
+        "v_t = 2ρgr² / 9η, so v_t ∝ r²."
+      ],
+      "quiz": {
+        "q": "Two raindrops reach the Earth with terminal velocities in the ratio 4 : 9. The ratio of their radii is:",
+        "options": ["2 : 3", "4 : 9", "3 : 2", "9 : 4"],
+        "answer": 0,
+        "why": "v_t ∝ r², so r ∝ √v_t. √4 : √9 = 2 : 3."
+      },
+      "scene": {
+        "title": "FALLING RAINDROP",
+        "nodes": [
+          {"id": "drag", "label": "Drag F_d", "sub": "6πηrv, grows with v", "x": 0.35, "y": 0.15, "w": 0.26, "color": "red"},
+          {"id": "drop", "label": "Raindrop", "sub": "radius r, density ρ", "x": 0.35, "y": 0.5, "w": 0.22, "shape": "round", "color": "cyan"},
+          {"id": "wt", "label": "Weight", "sub": "mg", "x": 0.35, "y": 0.85, "w": 0.2, "color": "amber"},
+          {"id": "net", "label": "Net force", "sub": "W − F_d", "x": 0.82, "y": 0.3, "w": 0.22, "color": "violet"},
+          {"id": "vt", "label": "Terminal v_t", "sub": "constant speed", "x": 0.82, "y": 0.72, "w": 0.22, "color": "green"}
+        ],
+        "edges": [
+          {"from": "drag", "to": "drop", "label": "up"},
+          {"from": "wt", "to": "drop", "label": "down"},
+          {"from": "drop", "to": "net"},
+          {"from": "net", "to": "vt", "label": "becomes 0"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "The drop starts to fall",
+          "sub": "Only gravity at first",
+          "caption": "At the start the speed is zero, so there is no drag. The drop accelerates.",
+          "show": ["drop", "wt", "wt>drop"],
+          "hot": ["wt"],
+          "flow": ["wt>drop"],
+          "say": "A raindrop starts falling from rest. At the very start its speed is zero, so there is no drag at all. Only its weight acts, and it accelerates downward because of gravity.",
+          "points": ["v = 0 means F_d = 0.", "Acceleration starts at g."],
+          "mistake": "Thinking drag acts at full strength from the start. It depends on speed."
+        },
+        {
+          "title": "Drag builds up",
+          "sub": "Faster means more drag",
+          "caption": "Net force = weight − drag. As v grows, drag grows and the acceleration shrinks.",
+          "show": ["drag", "drag>drop", "net", "drop>net"],
+          "hot": ["drag", "net"],
+          "flow": ["drag>drop", "wt>drop"],
+          "say": "As the drop speeds up, the drag force grows, because Stokes' law says drag is proportional to speed. The net force is weight minus drag, so it keeps getting smaller. The drop still speeds up, but more and more gently.",
+          "points": ["Net force = W − F_d", "Gravitational force > air resistance at this stage."],
+          "mistake": "Saying the drop slows down here. It still speeds up, just with less acceleration."
+        },
+        {
+          "title": "Balance: terminal velocity",
+          "sub": "F_d = W",
+          "caption": "When drag equals weight, net force is zero, acceleration is zero, and speed stays constant.",
+          "show": ["vt", "net>vt"],
+          "hot": ["vt"],
+          "vals": {"net": "0", "drag": "F_d = mg"},
+          "say": "Eventually the drag becomes equal to the weight. Now the net force is zero, so the acceleration is zero too. The drop keeps falling, but at a constant speed. This is the terminal velocity: the maximum constant velocity acquired by a freely falling object in a viscous medium.",
+          "points": ["0 = W − F_d, so F_d = W.", "Zero acceleration does not mean zero speed."],
+          "mistake": "Thinking the drop stops when forces balance. Balanced forces mean constant velocity."
+        },
+        {
+          "title": "Deriving v_t",
+          "sub": "Stokes' law = weight",
+          "caption": "6πηrv_t = mg → v_t = mg / 6πηr. With m = ρ(4/3)πr³: v_t = 2ρgr² / 9η.",
+          "hot": ["vt"],
+          "vals": {"vt": "v_t = 2ρgr² / 9η", "drop": "m = ρ × (4/3)πr³"},
+          "say": "Now the algebra. Set Stokes' drag equal to the weight: six pi eta r v t equals m g. So v t equals m g over six pi eta r. That is equation six point three. For a sphere of density rho, mass is rho times four thirds pi r cubed. Substitute and simplify, and you get v t equals two rho g r squared over nine eta. That is equation six point five.",
+          "points": [
+            "v_t = mg / 6πηr   (6.3)",
+            "v_t = 2ρgr² / 9η   (6.5)",
+            "v_t ∝ r² and v_t ∝ 1/η."
+          ],
+          "mistake": "Writing v_t ∝ r. The mass grows with r³ but drag only with r, leaving r²."
+        },
+        {
+          "title": "The paratrooper's jump",
+          "sub": "Two terminal velocities",
+          "caption": "Without parachute: v_t ≈ 50 m/s. Parachute opens at 42 s, drag jumps, speed falls to 8 m/s. Lands at 70 s.",
+          "hot": ["drag", "vt"],
+          "vals": {"drop": "Paratrooper", "vt": "50 m/s → 8 m/s", "drag": "parachute: huge area"},
+          "tints": {"drop": "violet"},
+          "say": "A paratrooper jumps at time zero and speeds up to a terminal speed of about fifty metres per second. At forty two seconds the parachute opens. Its huge area makes the drag much bigger than the weight, so he decelerates. Within about five seconds drag and weight balance again, at a new, safe terminal speed of about eight metres per second. He lands at seventy seconds.",
+          "points": [
+            "Bigger area → bigger drag → lower terminal speed.",
+            "Right after opening, drag > weight, so the jumper decelerates."
+          ],
+          "mistake": "Thinking the paratrooper moves upward when the chute opens. He only slows down."
+        }
+      ]
+    },
+    {
+      "id": "phy11-flow",
+      "title": "Streamline and Turbulent Flow",
+      "emoji": "04",
+      "accent": "violet",
+      "hook": "Smooth layers or chaotic swirls, and the ideal fluid we use to do the maths.",
+      "intro": "Fluids can flow in two very different ways: smoothly in layers, or chaotically in swirls. In this lesson we name both kinds and then list the simplifying assumptions that define an ideal fluid, the model behind the continuity equation and Bernoulli's equation.",
+      "keyPoints": [
+        "Streamline (laminar, steady): every particle at a point follows the same smooth path.",
+        "Turbulent: irregular flow with whirlpools, above a critical speed.",
+        "Ideal fluid: non-viscous, laminar, incompressible, irrotational."
+      ],
+      "quiz": {
+        "q": "Which is NOT an assumption of ideal fluid flow?",
+        "options": [
+          "The fluid is highly viscous",
+          "The flow is laminar",
+          "The fluid is incompressible",
+          "The flow is irrotational"
+        ],
+        "answer": 0,
+        "why": "An ideal fluid is non-viscous. Real fluids are the viscous ones."
+      },
+      "scene": {
+        "title": "TWO WAYS TO FLOW",
+        "nodes": [
+          {"id": "lam", "label": "Streamline", "sub": "smooth layers", "x": 0.2, "y": 0.18, "w": 0.24, "color": "green"},
+          {"id": "turb", "label": "Turbulent", "sub": "whirlpools", "x": 0.8, "y": 0.18, "w": 0.24, "color": "red"},
+          {"id": "ideal", "label": "Ideal fluid", "sub": "our model", "x": 0.5, "y": 0.5, "w": 0.22, "color": "violet"},
+          {"id": "nv", "label": "Non-viscous", "sub": "no internal friction", "x": 0.14, "y": 0.84, "w": 0.22, "color": "cyan"},
+          {"id": "st", "label": "Laminar", "sub": "same v at a point", "x": 0.38, "y": 0.84, "w": 0.2, "color": "cyan"},
+          {"id": "inc", "label": "Incompressible", "sub": "constant density", "x": 0.62, "y": 0.84, "w": 0.22, "color": "cyan"},
+          {"id": "irr", "label": "Irrotational", "sub": "no spinning", "x": 0.86, "y": 0.84, "w": 0.2, "color": "cyan"}
+        ],
+        "edges": [
+          {"from": "lam", "to": "turb", "label": "above critical speed"},
+          {"from": "ideal", "to": "nv"},
+          {"from": "ideal", "to": "st"},
+          {"from": "ideal", "to": "inc"},
+          {"from": "ideal", "to": "irr"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "Streamline flow",
+          "sub": "Also steady or laminar",
+          "caption": "Every particle passing a point follows exactly the same smooth path as the ones before it.",
+          "show": ["lam"],
+          "hot": ["lam"],
+          "say": "First, streamline flow, also called steady or laminar flow. If every particle passing a particular point follows exactly the same smooth path as the particles before it, the flow is streamline. These paths are called streamlines. They never cross, and every particle arriving at a given point has the same velocity. It happens at low speeds and around streamlined objects. In a pipe, the middle layer flows fastest.",
+          "points": [
+            "Streamlines never cross.",
+            "Low speed, smooth shapes."
+          ],
+          "mistake": "Thinking all layers move at the same speed in a pipe. The middle is fastest."
+        },
+        {
+          "title": "Turbulent flow",
+          "sub": "Irregular flow",
+          "caption": "Above a critical speed, or at sudden changes in the pipe, the flow becomes irregular with whirlpools.",
+          "show": ["turb", "lam>turb"],
+          "hot": ["turb"],
+          "flow": ["lam>turb"],
+          "say": "Above a certain critical speed, streamline flow breaks up into turbulent flow. Turbulent flow is irregular, with small whirlpool-like regions where paths mix and cross. It comes from high speed, or from sudden changes in the direction or size of the pipe, or from non-streamlined objects. Its definition is simple: irregular flow of a fluid is called turbulent flow.",
+          "points": [
+            "Also called non-laminar flow.",
+            "Causes: high speed, sharp bends, sudden widening or narrowing."
+          ],
+          "mistake": "Thinking turbulence only happens in water. Air around a car or plane is often turbulent."
+        },
+        {
+          "title": "The ideal fluid",
+          "sub": "Simplify to calculate",
+          "caption": "Real fluids are complex, so we use a simpler model with four assumptions.",
+          "show": ["ideal"],
+          "hot": ["ideal"],
+          "say": "Real fluid motion is very complicated and not fully understood. So, to do calculations, we use a model called an ideal fluid. It rests on four assumptions, which we will now add one by one.",
+          "points": ["The ideal fluid model underlies continuity and Bernoulli."],
+          "mistake": "Applying ideal-fluid results to very viscous or turbulent flows without care."
+        },
+        {
+          "title": "Four assumptions",
+          "sub": "Non-viscous, laminar, incompressible, irrotational",
+          "caption": "No internal friction. Same velocity at each point. Constant density. No rotation.",
+          "show": ["nv", "st", "inc", "irr", "ideal>nv", "ideal>st", "ideal>inc", "ideal>irr"],
+          "hot": ["nv", "st", "inc", "irr"],
+          "flow": ["ideal>nv", "ideal>st", "ideal>inc", "ideal>irr"],
+          "say": "One, the fluid is non-viscous, so internal friction is neglected. Two, the flow is laminar, so all particles passing a point have the same velocity. Three, the fluid is incompressible, so its density stays constant. Liquids are nearly incompressible, gases are not. Four, the flow is irrotational, meaning the fluid does not spin as it moves.",
+          "points": [
+            "Liquids ≈ incompressible; gases are compressible.",
+            "Real fluids are always viscous; ideal fluids have zero viscosity."
+          ],
+          "mistake": "Calling a gas incompressible. Only liquids are close to it."
+        },
+        {
+          "title": "Why real fluids are viscous",
+          "sub": "Streamlined design",
+          "caption": "Real fluids always have friction. Cars and dolphins are streamlined to reduce drag. Wind tunnels test shapes.",
+          "hot": ["lam"],
+          "vals": {"ideal": "Real fluid: viscous", "lam": "Streamlined bodies"},
+          "tints": {"ideal": "amber"},
+          "say": "In reality every fluid has some viscosity, some friction as it flows. Ideal fluids have none, so they feel no opposing force. Because drag grows strongly with speed, fast-moving objects are streamlined. Dolphins have smooth, streamlined bodies. Car engineers test shapes in a wind tunnel, where a visible stream of air flows across a model to show where the flow stays smooth.",
+          "points": [
+            "Streamlining keeps flow laminar and drag low.",
+            "Wind tunnels make the airflow visible."
+          ],
+          "mistake": "Thinking streamlining removes drag. It only reduces it."
+        }
+      ]
+    },
+    {
+      "id": "phy11-continuity",
+      "title": "Equation of Continuity",
+      "emoji": "05",
+      "accent": "teal",
+      "hook": "Squeeze a hose and the water shoots out faster. Here is why.",
+      "intro": "In this lesson we follow fluid through a pipe whose width changes. Because mass cannot appear or disappear, the fluid must speed up where the pipe is narrow. That simple idea gives us the equation of continuity.",
+      "keyPoints": [
+        "Continuity comes from conservation of mass: ρ₁A₁v₁ = ρ₂A₂v₂.",
+        "For an incompressible fluid: A₁v₁ = A₂v₂, so Av = constant = flow rate.",
+        "v ∝ 1/A: narrower pipe, faster flow."
+      ],
+      "quiz": {
+        "q": "A liquid flows through a pipe of diameter 10 cm at 9 cm/s. The pipe narrows to 6 cm. The new velocity is:",
+        "options": ["25 cm/s", "12 cm/s", "15 cm/s", "21 cm/s"],
+        "answer": 0,
+        "why": "A ∝ d², so v₂ = v₁(d₁/d₂)² = 9 × (10/6)² = 25 cm/s."
+      },
+      "scene": {
+        "title": "PIPE OF VARYING AREA",
+        "nodes": [
+          {"id": "in", "label": "Wide end A₁", "sub": "speed v₁", "x": 0.14, "y": 0.6, "w": 0.24, "h": 0.32, "color": "cyan"},
+          {"id": "out", "label": "Narrow end A₂", "sub": "speed v₂", "x": 0.86, "y": 0.6, "w": 0.2, "h": 0.16, "color": "green"},
+          {"id": "m1", "label": "Δm₁", "sub": "ρ₁A₁v₁Δt", "x": 0.14, "y": 0.15, "w": 0.2, "color": "dim"},
+          {"id": "m2", "label": "Δm₂", "sub": "ρ₂A₂v₂Δt", "x": 0.86, "y": 0.15, "w": 0.2, "color": "dim"},
+          {"id": "law", "label": "Mass conserved", "sub": "Δm₁ = Δm₂", "x": 0.5, "y": 0.15, "w": 0.24, "color": "violet"}
+        ],
+        "edges": [
+          {"from": "in", "to": "out", "label": "same mass per second"},
+          {"from": "m1", "to": "law"},
+          {"from": "m2", "to": "law"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "A pipe that narrows",
+          "sub": "One entry, one exit",
+          "caption": "Fluid enters at area A₁ with speed v₁ and leaves at area A₂ with speed v₂.",
+          "show": ["in", "out", "in>out"],
+          "hot": ["in", "out"],
+          "flow": ["in>out"],
+          "say": "Picture a tube with a single entry and a single exit. At the lower end the area is A one and the fluid moves at v one. At the upper end the area is A two and the speed is v two. Nothing leaks out and nothing is added in between.",
+          "points": ["No source or sink between the ends."],
+          "mistake": "Applying continuity when fluid leaks out of a side hole."
+        },
+        {
+          "title": "Mass in at the bottom",
+          "sub": "Δm₁ = ρ₁A₁v₁Δt",
+          "caption": "In time Δt the fluid moves Δx₁ = v₁Δt. Volume = A₁v₁Δt, mass = ρ₁A₁v₁Δt.",
+          "show": ["m1"],
+          "hot": ["m1", "in"],
+          "say": "In a short time delta t, fluid at the lower end moves a distance delta x one, which is v one delta t. The volume that enters is A one times that distance, A one v one delta t. Mass is density times volume, so the mass entering is rho one A one v one delta t. This is equation six point six.",
+          "points": ["Δx₁ = v₁Δt", "Δm₁ = ρ₁A₁v₁Δt   (6.6)"],
+          "mistake": "Forgetting that the volume is a cylinder: area times length."
+        },
+        {
+          "title": "Mass out at the top",
+          "sub": "Δm₂ = ρ₂A₂v₂Δt",
+          "caption": "The same reasoning at the exit. Mass is conserved, so Δm₁ = Δm₂ and ρ₁A₁v₁ = ρ₂A₂v₂.",
+          "show": ["m2", "law", "m1>law", "m2>law"],
+          "hot": ["law"],
+          "flow": ["m1>law", "m2>law"],
+          "say": "At the upper end, the mass leaving in the same time is rho two A two v two delta t. Mass cannot be created or destroyed, so what goes in must come out. Set them equal and cancel delta t: rho one A one v one equals rho two A two v two. Equation six point eight. This is why we say continuity is a form of the conservation of mass.",
+          "points": ["ρ₁A₁v₁ = ρ₂A₂v₂   (6.8)", "Continuity = conservation of mass."],
+          "mistake": "Linking continuity to conservation of energy. That is Bernoulli."
+        },
+        {
+          "title": "Incompressible fluid",
+          "sub": "A₁v₁ = A₂v₂",
+          "caption": "If density is constant, ρ cancels: A₁v₁ = A₂v₂, or Av = constant, the flow rate.",
+          "hot": ["in", "out"],
+          "vals": {"law": "A₁v₁ = A₂v₂", "in>out": "Av = constant"},
+          "say": "For an incompressible fluid, rho one equals rho two, so density cancels. We get A one v one equals A two v two, the equation of continuity. In general, A times v is constant along the pipe. That product is the volume flowing per second, the flow rate. It also tells us v is inversely proportional to A.",
+          "points": ["A₁v₁ = A₂v₂   (6.9)", "Av = constant   (6.10)", "v ∝ 1/A"],
+          "mistake": "Using diameter directly. A = πr², so speed scales with 1/d²."
+        },
+        {
+          "title": "Everyday continuity",
+          "sub": "Hose and tap",
+          "caption": "Squeeze a hose: A drops, v rises. Falling tap water speeds up, so the stream gets thinner.",
+          "hot": ["out"],
+          "vals": {"out": "squeezed end: fast", "in": "hose: slow"},
+          "tints": {"out": "amber"},
+          "say": "You can see this every day. Squeeze the end of a rubber pipe and its area shrinks, so the water comes out faster. Watch water falling from a tap: it speeds up as it falls, so the stream must get thinner. Rivers do the same: the water speeds up in narrow parts and slows down where the river is wide or deep.",
+          "points": [
+            "Squeezing a pipe end increases flow velocity.",
+            "Deep or wide river sections flow slowly."
+          ],
+          "mistake": "Thinking squeezing makes more water flow. The flow rate is the same; only the speed rises."
+        },
+        {
+          "title": "Example 6.3",
+          "sub": "Aorta into 30 arteries",
+          "caption": "πr₁²v₁ = 30πr₂²v₂ → v₂ = (1/30)(0.8/0.4)² × 0.33 = 0.044 m/s.",
+          "hot": ["out"],
+          "vals": {"in": "Aorta r = 0.8 cm", "out": "30 arteries r = 0.4 cm", "in>out": "v: 0.33 → 0.044 m/s", "law": "A₁v₁ = 30A₂v₂"},
+          "tints": {"in": "red", "out": "red"},
+          "say": "Example six point three. Blood leaves the aorta, radius zero point eight centimetres, at zero point three three metres per second. It splits into thirty arteries, each of radius zero point four centimetres. Continuity gives A one v one equals thirty A two v two. Areas are pi r squared, so v two equals one thirtieth times zero point eight over zero point four, squared, times zero point three three. That is about zero point zero four four metres per second. Thirty arteries together have more area than the aorta, so blood slows down, which helps the exchange of gases.",
+          "points": ["Multiply A₂ by the number of branches.", "Ratios: units cancel, so cm is fine here."],
+          "mistake": "Forgetting the factor of 30 for the branches."
+        }
+      ]
+    },
+    {
+      "id": "phy11-bernoulli",
+      "title": "Bernoulli's Equation",
+      "emoji": "06",
+      "accent": "violet",
+      "hook": "Fast fluid, low pressure. Energy conservation for flowing fluids.",
+      "intro": "In this lesson we derive Bernoulli's equation, which links pressure, speed and height in a flowing ideal fluid. It comes straight from conservation of energy: the work done by pressure changes the fluid's kinetic and potential energy.",
+      "keyPoints": [
+        "P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂",
+        "P + ½ρv² + ρgh = constant: pressure + KE per volume + PE per volume.",
+        "On a level pipe, where speed is higher, pressure is lower."
+      ],
+      "quiz": {
+        "q": "Bernoulli's equation is based on the conservation of:",
+        "options": ["Energy", "Mass", "Momentum", "Charge"],
+        "answer": 0,
+        "why": "Net work done by pressure equals ΔKE + ΔPE. Continuity is the one based on mass."
+      },
+      "scene": {
+        "title": "ENERGY IN A FLOWING FLUID",
+        "nodes": [
+          {"id": "p1", "label": "Point 1 (low)", "sub": "P₁, v₁, h₁", "x": 0.15, "y": 0.75, "w": 0.24, "color": "cyan"},
+          {"id": "p2", "label": "Point 2 (high)", "sub": "P₂, v₂, h₂", "x": 0.85, "y": 0.3, "w": 0.24, "color": "green"},
+          {"id": "work", "label": "Net work", "sub": "W = (P₁ − P₂)V", "x": 0.5, "y": 0.15, "w": 0.26, "color": "amber"},
+          {"id": "ke", "label": "ΔKE", "sub": "½mv₂² − ½mv₁²", "x": 0.38, "y": 0.55, "w": 0.2, "color": "red"},
+          {"id": "pe", "label": "ΔPE", "sub": "mgh₂ − mgh₁", "x": 0.62, "y": 0.78, "w": 0.2, "color": "violet"}
+        ],
+        "edges": [
+          {"from": "p1", "to": "p2", "label": "flow"},
+          {"from": "work", "to": "ke"},
+          {"from": "work", "to": "pe"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "Two points in a pipe",
+          "sub": "Different P, v and h",
+          "caption": "An ideal fluid flows from a low, narrow point 1 to a high, wide point 2.",
+          "show": ["p1", "p2", "p1>p2"],
+          "hot": ["p1", "p2"],
+          "flow": ["p1>p2"],
+          "say": "Consider an ideal fluid flowing through a pipe that rises and changes width. At point one the pressure is P one, the speed v one and the height h one. At point two we have P two, v two and h two. Bernoulli's equation connects these six quantities.",
+          "points": ["Ideal fluid: non-viscous, incompressible, steady."],
+          "mistake": "Applying Bernoulli to points on different, unconnected streams."
+        },
+        {
+          "title": "Work done by pressure",
+          "sub": "W = (P₁ − P₂)V",
+          "caption": "W₁ = P₁A₁Δx₁ pushes in, W₂ = −P₂A₂Δx₂ pushes back. With A₁Δx₁ = A₂Δx₂ = V: W = (P₁ − P₂)V.",
+          "show": ["work"],
+          "hot": ["work"],
+          "say": "Fluid behind point one pushes with force P one A one through a distance delta x one, doing work P one A one delta x one. At point two the fluid ahead pushes back, so that work is negative: minus P two A two delta x two. By continuity, both A delta x terms are the same volume V. So the net work is P one minus P two, times V. Since V is m over rho, the work is P one minus P two times m over rho.",
+          "points": ["W₁ = P₁A₁Δx₁   (6.14)", "W₂ = −P₂A₂Δx₂   (6.15)", "W = (P₁ − P₂)m/ρ   (6.19)"],
+          "mistake": "Making both works positive. F₂ opposes the motion, so W₂ is negative."
+        },
+        {
+          "title": "Work becomes energy",
+          "sub": "W = ΔKE + ΔPE",
+          "caption": "Part of the work changes kinetic energy, part changes potential energy.",
+          "show": ["ke", "pe", "work>ke", "work>pe"],
+          "hot": ["ke", "pe"],
+          "flow": ["work>ke", "work>pe"],
+          "say": "By conservation of energy, that work goes into the fluid. Part changes its kinetic energy, half m v two squared minus half m v one squared. Part changes its potential energy, m g h two minus m g h one. So P one minus P two times m over rho equals the change in kinetic energy plus the change in potential energy.",
+          "points": ["ΔKE = ½m(v₂² − v₁²)", "ΔPE = mg(h₂ − h₁)"],
+          "mistake": "Leaving out the height term when the pipe is not level."
+        },
+        {
+          "title": "Bernoulli's equation",
+          "sub": "Equation 6.20",
+          "caption": "Cancel m, multiply by ρ, rearrange: P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂.",
+          "hot": ["p1", "p2"],
+          "vals": {"p1>p2": "P + ½ρv² + ρgh = constant", "work": "Bernoulli 1738"},
+          "say": "Cancel the mass m, multiply through by rho, and gather each point's terms on its own side. You get P one plus half rho v one squared plus rho g h one equals P two plus half rho v two squared plus rho g h two. Since points one and two can be anywhere along the flow, P plus half rho v squared plus rho g h is constant. Daniel Bernoulli, a Swiss physicist, derived it in seventeen thirty eight.",
+          "points": [
+            "P + ½ρv² + ρgh = constant   (6.21)",
+            "½ρv² is KE per unit volume; ρgh is PE per unit volume."
+          ],
+          "mistake": "Thinking pressure has different units from the other terms. All three are energy per unit volume, J m⁻³ = Pa."
+        },
+        {
+          "title": "Fast flow, low pressure",
+          "sub": "The Bernoulli effect",
+          "caption": "On a level pipe ρgh cancels, so if v goes up, P must go down.",
+          "hot": ["ke"],
+          "vals": {"p1": "slow: high P", "p2": "fast: low P", "ke": "½ρv² ↑ → P ↓"},
+          "moves": {"p2": [0.85, 0.75]},
+          "say": "Now the most useful result. If the pipe is level, the height terms are equal and cancel. Then pressure plus half rho v squared stays constant. So wherever the fluid moves faster, the pressure must be lower. Slow flow, high pressure. Fast flow, low pressure. Blow between two hanging sheets of paper and they move together, pushed into the fast, low pressure gap.",
+          "points": ["Pressure differences can come purely from different flow speeds.", "Two sheets of paper move closer when you blow between them."],
+          "mistake": "Expecting the sheets to fly apart. The slower, higher-pressure air outside pushes them together."
+        },
+        {
+          "title": "Example 6.4",
+          "sub": "Find P at the lower point",
+          "caption": "P₂ = P₁ + ½ρ(v₁² − v₂²) + ρg(h₁ − h₂) = 47.1 + 3.5 + 29.4 = 80 kPa.",
+          "hot": ["p2"],
+          "vals": {"p1": "4 m/s, 47.1 kPa, 3 m up", "p2": "3 m/s, P₂ = 80 kPa", "ke": "+3.5 kPa", "pe": "+29.4 kPa"},
+          "moves": {"p1": [0.15, 0.3], "p2": [0.85, 0.75]},
+          "say": "Example six point four. Water at a high point moves at four metres per second with pressure forty seven point one kilopascals. At a point three metres lower, the speed is three metres per second. Rearrange Bernoulli: P two equals P one plus half rho times v one squared minus v two squared, plus rho g times h one minus h two. The speed term is half times one thousand times sixteen minus nine, which is three point five kilopascals. The height term is one thousand times nine point eight times three, twenty nine point four kilopascals. Add them up: eighty kilopascals.",
+          "points": ["Lower and slower both raise the pressure here.", "Keep everything in pascals, then convert."],
+          "mistake": "Mixing kPa and Pa in the same sum."
+        }
+      ]
+    },
+    {
+      "id": "phy11-torricelli",
+      "title": "Atomizer, Filter Pump and Torricelli",
+      "emoji": "07",
+      "accent": "cyan",
+      "hook": "Perfume sprays, lab pumps, and how fast water leaves a hole in a tank.",
+      "intro": "Now we put Bernoulli to work. First two devices that use fast moving fluid to create low pressure: the atomizer and the filter pump. Then Torricelli's theorem, which tells us how fast liquid squirts out of a hole in a tank.",
+      "keyPoints": [
+        "Atomizer: fast air over a tube lowers pressure, liquid is pushed up and sprayed.",
+        "Filter pump: fast water at a jet lowers pressure and drags air in.",
+        "Torricelli: efflux speed v = √(2gh), same as free fall through h."
+      ],
+      "quiz": {
+        "q": "A hole is drilled at the bottom of a full bucket of water of height h. The speed of the water leaving is:",
+        "options": ["√(2gh)", "2gh", "√(gh)", "gh/2"],
+        "answer": 0,
+        "why": "Torricelli's theorem: the efflux speed equals the free-fall speed from height h, √(2gh)."
+      },
+      "scene": {
+        "title": "BERNOULLI AT WORK",
+        "nodes": [
+          {"id": "air", "label": "Fast air", "sub": "from the bulb", "x": 0.14, "y": 0.15, "w": 0.2, "color": "cyan"},
+          {"id": "low", "label": "Low pressure", "sub": "above the tube", "x": 0.5, "y": 0.15, "w": 0.22, "color": "red"},
+          {"id": "liq", "label": "Liquid", "sub": "atmospheric P", "x": 0.5, "y": 0.5, "w": 0.2, "color": "teal"},
+          {"id": "spray", "label": "Fine spray", "sub": "out of the nozzle", "x": 0.86, "y": 0.15, "w": 0.22, "color": "green"},
+          {"id": "tank", "label": "Tank top", "sub": "P₁ = atm, v₁ ≈ 0", "x": 0.2, "y": 0.62, "w": 0.24, "color": "violet"},
+          {"id": "hole", "label": "Orifice", "sub": "depth h below top", "x": 0.2, "y": 0.9, "w": 0.22, "color": "amber"},
+          {"id": "jet", "label": "Efflux", "sub": "v = √(2gh)", "x": 0.75, "y": 0.9, "w": 0.22, "color": "green"}
+        ],
+        "edges": [
+          {"from": "air", "to": "low", "label": "speeds over"},
+          {"from": "liq", "to": "low", "label": "pushed up"},
+          {"from": "low", "to": "spray"},
+          {"from": "tank", "to": "hole", "label": "falls h"},
+          {"from": "hole", "to": "jet"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "The atomizer",
+          "sub": "Perfume, paint, carburettor",
+          "caption": "Squeeze the bulb: fast air over the vertical tube makes low pressure there.",
+          "show": ["air", "low", "air>low"],
+          "hot": ["low"],
+          "flow": ["air>low"],
+          "say": "An atomizer turns a liquid into a fine spray. Squeeze the rubber bulb and air rushes horizontally over the top of a thin vertical tube. Fast air means low pressure, so the pressure above the tube drops below the pressure inside the bottle.",
+          "points": ["Fast air over the tube → low pressure."],
+          "mistake": "Thinking the bulb pushes air into the liquid. It blows across the tube, not into it."
+        },
+        {
+          "title": "Liquid is pushed up",
+          "sub": "Pressure difference",
+          "caption": "Higher pressure in the bottle pushes liquid up the tube into the air stream, and the nozzle breaks it into drops.",
+          "show": ["liq", "spray", "liq>low", "low>spray"],
+          "hot": ["liq", "spray"],
+          "flow": ["liq>low", "low>spray"],
+          "say": "The higher pressure on the liquid in the bottle pushes it up the narrow tube into the moving stream of air. At the nozzle the liquid breaks into tiny drops, mixes with the air and is carried away as a spray. Perfume bottles, paint sprayers and engine carburettors all use this.",
+          "points": ["The liquid is pushed, not sucked.", "Used in perfume, paint sprays and carburettors."],
+          "mistake": "Saying low pressure pulls the liquid. The higher pressure below pushes it."
+        },
+        {
+          "title": "The filter pump",
+          "sub": "Water jet drags air",
+          "caption": "Tap water speeds up at a narrow jet, pressure drops, and air from the side tube is drawn in.",
+          "hot": ["low"],
+          "vals": {"air": "Tap water", "low": "Jet: fast, low P", "liq": "Side tube air", "spray": "Air + water out"},
+          "tints": {"air": "teal", "liq": "cyan"},
+          "say": "A filter pump works the same way, but with water. Water from the tap is forced through a narrow jet, so its speed rises and the pressure near the jet falls. Air from a side tube connected to a vessel is drawn into this low pressure region. The air and water together are forced out of the bottom, which pumps air out of the vessel.",
+          "points": ["Used in labs to speed up filtering."],
+          "mistake": "Thinking the pump needs a motor. The tap water does all the work."
+        },
+        {
+          "title": "Torricelli's theorem",
+          "sub": "A hole in a tank",
+          "caption": "The speed of efflux from an orifice at depth h equals the speed gained in free fall through h.",
+          "show": ["tank", "hole", "jet", "tank>hole", "hole>jet"],
+          "hot": ["jet"],
+          "flow": ["tank>hole", "hole>jet"],
+          "say": "Now a tank of liquid with a small hole near the bottom. Torricelli's theorem says the speed of fluid flowing out of an orifice at depth h below the top surface equals the speed the fluid would gain by falling freely through that height h.",
+          "points": ["Efflux means outflow."],
+          "mistake": "Measuring h from the ground. It is the depth below the liquid surface."
+        },
+        {
+          "title": "Deriving v = √(2gh)",
+          "sub": "Bernoulli on top and hole",
+          "caption": "P₁ = P₂ = atmospheric, v₁ ≈ 0 → ½ρv² = ρg(h₁ − h₂) → v = √(2gh).",
+          "hot": ["jet"],
+          "vals": {"jet": "v = √(2gh)", "tank>hole": "h = h₁ − h₂"},
+          "say": "Apply Bernoulli between the top surface and the hole. Both are open to the air, so P one equals P two and they cancel. The top surface comes down so slowly that v one is almost zero. What is left is half rho v squared equals rho g times h one minus h two. Cancel rho, and v equals the square root of two g h. That is exactly the free fall result from the third equation of motion, v f squared minus v i squared equals two g h.",
+          "points": ["v = √(2gh)   (6.24)", "Same as free fall: 2gh = v_f² − v_i²."],
+          "mistake": "Keeping v₁ in the equation. The surface speed is negligible compared with the jet."
+        }
+      ]
+    },
+    {
+      "id": "phy11-venturi",
+      "title": "The Venturi Meter",
+      "emoji": "08",
+      "accent": "amber",
+      "hook": "Measure flow speed using nothing but a narrow throat and two pressure tubes.",
+      "intro": "A venturi meter measures how fast a liquid flows through a pipe. It narrows the pipe into a throat, where the liquid speeds up and its pressure drops. By measuring that pressure drop, we can calculate the speed. We will combine continuity and Bernoulli to derive the formula.",
+      "keyPoints": [
+        "Throat: smaller area, higher speed, lower pressure.",
+        "P₁ − P₂ = ½ρv₁²(A₁²/A₂² − 1) and P₁ − P₂ = ρgh.",
+        "v₁ = √(2gh / (A₁²/A₂² − 1))"
+      ],
+      "quiz": {
+        "q": "Where does the Venturi effect specifically occur?",
+        "options": [
+          "Where a stream constricts",
+          "Where a stream is expanded",
+          "Where a stream flows downwards with gravity",
+          "In the exact centre of a flowing stream"
+        ],
+        "answer": 0,
+        "why": "At a constriction the area falls, so speed rises and pressure drops."
+      },
+      "scene": {
+        "title": "VENTURI METER",
+        "nodes": [
+          {"id": "wide", "label": "Wide section", "sub": "A₁, v₁, P₁", "x": 0.16, "y": 0.6, "w": 0.26, "h": 0.3, "color": "cyan"},
+          {"id": "throat", "label": "Throat", "sub": "A₂, v₂, P₂", "x": 0.55, "y": 0.6, "w": 0.2, "h": 0.14, "color": "green"},
+          {"id": "exit", "label": "Wide again", "sub": "slow, high P", "x": 0.88, "y": 0.6, "w": 0.2, "h": 0.3, "color": "cyan"},
+          {"id": "gauge", "label": "Height difference h", "sub": "P₁ − P₂ = ρgh", "x": 0.36, "y": 0.15, "w": 0.3, "color": "amber"},
+          {"id": "formula", "label": "Flow speed", "sub": "v₁ = √(2gh / (A₁²/A₂² − 1))", "x": 0.8, "y": 0.15, "w": 0.34, "color": "violet"}
+        ],
+        "edges": [
+          {"from": "wide", "to": "throat", "label": "speeds up"},
+          {"from": "throat", "to": "exit", "label": "slows down"},
+          {"from": "gauge", "to": "formula"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "The constriction",
+          "sub": "High P, low v → low P, high v",
+          "caption": "Liquid enters slow at high pressure, speeds up in the throat at low pressure, then slows again.",
+          "show": ["wide", "throat", "exit", "wide>throat", "throat>exit"],
+          "hot": ["throat"],
+          "flow": ["wide>throat", "throat>exit"],
+          "say": "A venturi meter is a pipe with a narrow section in the middle, called the throat. Liquid enters the wide part with low speed and high pressure. In the throat it speeds up and its pressure drops. Then it slows down again and the pressure recovers. The throat is where we take our measurement.",
+          "points": ["Continuity: smaller A → larger v.", "Bernoulli: larger v → smaller P."],
+          "mistake": "Thinking pressure is lost for good. It recovers when the pipe widens again."
+        },
+        {
+          "title": "Pressure shows as height",
+          "sub": "Two vertical tubes",
+          "caption": "Vertical tubes at the wide part and the throat show the pressure difference as a height difference h.",
+          "show": ["gauge"],
+          "hot": ["gauge"],
+          "say": "Two vertical tubes stand on the pipe, one over the wide section and one over the throat. The liquid rises higher where the pressure is higher. So the pressure difference between point one and point two appears as a height difference h, and P one minus P two equals rho g h.",
+          "points": ["P₁ − P₂ = ρgh   (6.28)"],
+          "mistake": "Expecting the throat tube to be higher. Lower pressure means a lower column."
+        },
+        {
+          "title": "Bernoulli on a level pipe",
+          "sub": "h₁ = h₂",
+          "caption": "The pipe is level, so ρgh cancels: P₁ − P₂ = ½ρ(v₂² − v₁²).",
+          "hot": ["wide", "throat"],
+          "vals": {"wide>throat": "P₁ − P₂ = ½ρ(v₂² − v₁²)"},
+          "say": "Apply Bernoulli between points one and two. The meter is horizontal, so the heights are equal and the rho g h terms cancel. Rearranging gives P one minus P two equals half rho times v two squared minus v one squared. Equation six point two five.",
+          "points": ["P₁ − P₂ = ½ρ(v₂² − v₁²)   (6.25)"],
+          "mistake": "Using the heights of the gauge tubes as h₁ and h₂ in Bernoulli. The pipe itself is level."
+        },
+        {
+          "title": "Bring in continuity",
+          "sub": "v₂ = (A₁/A₂)v₁",
+          "caption": "Substitute v₂: P₁ − P₂ = ½ρv₁²(A₁²/A₂² − 1).",
+          "hot": ["throat"],
+          "vals": {"throat": "v₂ = (A₁/A₂)v₁", "wide>throat": "P₁ − P₂ = ½ρv₁²(A₁²/A₂² − 1)"},
+          "say": "From continuity, A one v one equals A two v two, so v two equals A one over A two times v one. Substitute that into the pressure equation and factor out v one squared. You get P one minus P two equals half rho v one squared times, A one squared over A two squared, minus one. Equation six point two seven.",
+          "points": ["v₂ = (A₁/A₂)v₁   (6.26)", "Equation (6.27)"],
+          "mistake": "Squaring only A₁. Both areas are squared."
+        },
+        {
+          "title": "Solve for the flow speed",
+          "sub": "Equation 6.29",
+          "caption": "ρgh = ½ρv₁²(A₁²/A₂² − 1) → v₁ = √(2gh / (A₁²/A₂² − 1)).",
+          "show": ["formula", "gauge>formula"],
+          "hot": ["formula"],
+          "flow": ["gauge>formula"],
+          "say": "Now set the two expressions for the pressure difference equal. Rho g h equals half rho v one squared times A one squared over A two squared minus one. Rho cancels. So v one equals the square root of two g h divided by, A one squared over A two squared, minus one. If we know the two areas and read off h, we know the speed, and continuity then gives the flow rate.",
+          "points": ["Flow rate = A₁v₁.", "Only A₁, A₂ and h need to be measured."],
+          "mistake": "Forgetting the −1 inside the bracket."
+        },
+        {
+          "title": "The carburettor",
+          "sub": "A venturi in your engine",
+          "caption": "Fast air in the venturi throat lowers pressure; atmospheric pressure pushes petrol in to mix with air.",
+          "hot": ["throat"],
+          "vals": {"wide": "Air in", "throat": "Jet: low P, petrol enters", "exit": "Petrol + air to cylinder"},
+          "tints": {"throat": "red"},
+          "say": "Car engines with a carburettor use a venturi tube. When the engine runs, air is sucked through the tube. In the narrow throat it moves fast, so the pressure there is low. Higher atmospheric pressure in the petrol compartment pushes petrol out of a jet into the throat, where it mixes with air before entering the cylinder to burn.",
+          "points": ["Engineers adjust the throat to control the fuel mixture."],
+          "mistake": "Thinking a pump sprays the petrol. The pressure difference does it."
+        }
+      ]
+    },
+    {
+      "id": "phy11-lift",
+      "title": "Aerofoil Lift and the Magnus Effect",
+      "emoji": "09",
+      "accent": "green",
+      "hook": "How wings lift a plane and why a spinning cricket ball swings.",
+      "intro": "In this lesson we see Bernoulli in the air. First the aerofoil, the special shape of a wing that makes air above it move faster and creates lift. Then the Magnus effect, where a spinning ball drags air around with it and curves away from its path.",
+      "keyPoints": [
+        "Aerofoil: air over the top is faster, so pressure there is lower. The difference gives lift.",
+        "Magnus effect: a spinning ball makes one side's air faster, so it curves toward that side.",
+        "Lift = pressure difference × wing area."
+      ],
+      "quiz": {
+        "q": "Two balloons hang a little apart. Air is blown hard between them through a straw. The balloons will:",
+        "options": [
+          "Move closer to each other",
+          "Move far apart",
+          "Remain stationary",
+          "Burst"
+        ],
+        "answer": 0,
+        "why": "Fast air between them has low pressure; the higher pressure outside pushes them together."
+      },
+      "scene": {
+        "title": "AIRFLOW AROUND SHAPES",
+        "nodes": [
+          {"id": "top", "label": "Over the top", "sub": "fast, low P", "x": 0.3, "y": 0.15, "w": 0.24, "color": "red"},
+          {"id": "wing", "label": "Aerofoil", "sub": "wing cross-section", "x": 0.3, "y": 0.45, "w": 0.26, "color": "violet"},
+          {"id": "under", "label": "Underneath", "sub": "slow, high P", "x": 0.3, "y": 0.78, "w": 0.24, "color": "cyan"},
+          {"id": "lift", "label": "Lift", "sub": "ΔP × area", "x": 0.75, "y": 0.15, "w": 0.2, "color": "green"},
+          {"id": "ball", "label": "Spinning ball", "sub": "drags air round", "x": 0.75, "y": 0.6, "w": 0.22, "shape": "round", "color": "amber"}
+        ],
+        "edges": [
+          {"from": "under", "to": "wing", "label": "pushes up"},
+          {"from": "wing", "to": "lift"},
+          {"from": "ball", "to": "lift", "label": "sideways force"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "The aerofoil shape",
+          "sub": "Curved top, flatter bottom",
+          "caption": "An aerofoil is the cross-sectional shape of an object that creates lift when it moves through a fluid.",
+          "show": ["wing"],
+          "hot": ["wing"],
+          "say": "An aerofoil is the name for the cross-sectional shape of an object that creates lift when it moves through a fluid such as air. Aircraft wings are aerofoils. They are curved on top and flatter underneath, and they produce lift perpendicular to the airflow.",
+          "points": ["Wings, propeller blades and fan blades are aerofoils."],
+          "mistake": "Thinking lift is along the airflow. It is perpendicular to it."
+        },
+        {
+          "title": "Fast above, slow below",
+          "sub": "Pressure difference",
+          "caption": "Air over the top travels faster: low pressure. Air below is slower: higher pressure.",
+          "show": ["top", "under", "under>wing"],
+          "hot": ["top", "under"],
+          "flow": ["under>wing"],
+          "say": "As the wing moves, air flowing over the curved top travels faster, creating a region of low pressure. Air flowing underneath is slower, so its pressure is higher. The higher pressure below pushes up harder than the lower pressure above pushes down.",
+          "points": ["Faster air → lower pressure (Bernoulli)."],
+          "mistake": "Saying the low pressure above sucks the wing up. The bigger push from below does the work."
+        },
+        {
+          "title": "Lift and take-off",
+          "sub": "Lift = ΔP × A",
+          "caption": "The pressure difference over the wing area is a net upward force, lift, which lets the plane take off.",
+          "show": ["lift", "wing>lift"],
+          "hot": ["lift"],
+          "flow": ["wing>lift"],
+          "say": "The pressure difference between the upper and lower sides of the wing gives a net upward force called lift. Lift equals the pressure difference times the wing area. As the plane speeds up on the runway, the difference grows until lift beats the weight and the plane takes off.",
+          "points": [
+            "ΔP = ½ρ(v_top² − v_bottom²)",
+            "Lift = ΔP × A"
+          ],
+          "mistake": "Forgetting to multiply by the wing area to get a force."
+        },
+        {
+          "title": "Worked check",
+          "sub": "Numerical 6.10",
+          "caption": "v_top = 30 m/s, v_bottom = 20 m/s, ρ = 1.29: ΔP = ½ × 1.29 × (900 − 400) = 322.5 Pa.",
+          "hot": ["lift"],
+          "vals": {"top": "30 m/s", "under": "20 m/s", "lift": "ΔP = 322.5 Pa"},
+          "say": "Let us check one from the exercise. Air moves over the top of a small plane's wing at thirty metres per second and under it at twenty. Air density is one point two nine. The pressure difference is half times one point two nine times nine hundred minus four hundred, which is three hundred twenty two point five pascals. Multiply by the wing area and you have the lift.",
+          "points": ["Try Assignment 6.4 the same way: 450 and 410 m/s, wing 15 m × 3 m."],
+          "mistake": "Subtracting the speeds before squaring. Square first, then subtract."
+        },
+        {
+          "title": "The Magnus effect",
+          "sub": "Spinning balls curve",
+          "caption": "A spinning ball drags air around it. One side's air moves faster, so pressure there is lower, and the ball curves that way.",
+          "show": ["ball", "ball>lift"],
+          "hot": ["ball"],
+          "flow": ["ball>lift"],
+          "vals": {"lift": "Sideways force"},
+          "say": "The Magnus effect is about spinning objects moving through a fluid. A spinning ball drags some of the surrounding air with it. On one side, the spin adds to the airflow, making it faster and lowering the pressure. On the other side, the spin works against the flow, making it slower with higher pressure. The pressure difference pushes the ball sideways, so it curves away from its straight path. The faster it spins, the stronger the effect.",
+          "points": [
+            "Spinning cricket balls swing; spinning golf balls get extra lift.",
+            "No spin, no Magnus deflection."
+          ],
+          "mistake": "Thinking the ball curves toward the slow, high-pressure side. It moves toward the fast, low-pressure side."
+        }
+      ]
+    },
+    {
+      "id": "phy11-superfluid",
+      "title": "Superfluidity",
+      "emoji": "10",
+      "accent": "pink",
+      "hook": "A liquid with zero viscosity that climbs out of its own container.",
+      "intro": "We end the unit with one of the strangest states of matter. A superfluid has zero viscosity, so it flows with no friction at all. It can creep up and over the walls of its container, and once stirred, it keeps spinning forever. In this lesson we see what superfluids are, how they are made, and what they are used for. Afterwards we briefly see how fluid ideas help measure blood pressure.",
+      "keyPoints": [
+        "Superfluid: a liquid with zero viscosity, flowing without friction or loss of kinetic energy.",
+        "Helium-4 becomes superfluid below 2.17 K; helium-3 below 0.0025 K.",
+        "Superfluid rotation is quantized: only certain allowed vortices form."
+      ],
+      "quiz": {
+        "q": "What makes a superfluid different from a normal liquid?",
+        "options": [
+          "It has zero viscosity",
+          "It has infinite density",
+          "It cannot flow at all",
+          "It only exists above room temperature"
+        ],
+        "answer": 0,
+        "why": "Zero viscosity means no internal friction, so it flows forever without losing kinetic energy."
+      },
+      "scene": {
+        "title": "LIQUID HELIUM",
+        "nodes": [
+          {"id": "gas", "label": "Helium gas", "sub": "compressed", "x": 0.14, "y": 0.2, "w": 0.22, "color": "dim"},
+          {"id": "cool", "label": "Expand through nozzle", "sub": "rapid cooling", "x": 0.5, "y": 0.2, "w": 0.3, "color": "cyan"},
+          {"id": "sf", "label": "Superfluid", "sub": "η = 0", "x": 0.86, "y": 0.2, "w": 0.2, "color": "pink"},
+          {"id": "creep", "label": "Creeps up walls", "sub": "'empties' itself", "x": 0.7, "y": 0.55, "w": 0.24, "color": "violet"},
+          {"id": "vortex", "label": "Quantized vortices", "sub": "spin forever", "x": 0.7, "y": 0.86, "w": 0.26, "color": "teal"},
+          {"id": "use", "label": "Uses", "sub": "gyroscopes, slow light", "x": 0.25, "y": 0.7, "w": 0.24, "color": "green"}
+        ],
+        "edges": [
+          {"from": "gas", "to": "cool"},
+          {"from": "cool", "to": "sf", "label": "below 2.17 K"},
+          {"from": "sf", "to": "creep"},
+          {"from": "sf", "to": "vortex"},
+          {"from": "sf", "to": "use"}
+        ]
+      },
+      "steps": [
+        {
+          "title": "Zero viscosity",
+          "sub": "No friction at all",
+          "caption": "Superfluidity is a state in which a liquid experiences zero viscosity and flows without friction.",
+          "show": ["sf"],
+          "hot": ["sf"],
+          "say": "Superfluidity is a state in which a liquid has zero viscosity. With no internal friction, it flows past any surface without losing kinetic energy. It is seen in liquid helium near absolute zero, in electrons inside a superconductor, and perhaps in the neutron fluid inside neutron stars. This strange behaviour comes from quantum mechanics.",
+          "points": ["Helium-4: below 2.17 K.", "Helium-3: below 0.0025 K."],
+          "mistake": "Thinking a superfluid is a gas. It is a liquid, just with zero viscosity."
+        },
+        {
+          "title": "Making a superfluid",
+          "sub": "Compress, expand, cool",
+          "caption": "Compress helium gas, then let it expand through a small nozzle. Expanding gas cools rapidly.",
+          "show": ["gas", "cool", "gas>cool", "cool>sf"],
+          "hot": ["cool"],
+          "flow": ["gas>cool", "cool>sf"],
+          "say": "To make a superfluid, helium gas is cooled to just a few degrees above absolute zero. This is done by compressing the gas and then letting it expand through a small nozzle. As the gas expands, it cools rapidly. On the pressure temperature graph for helium, the superfluid region sits below about two kelvin.",
+          "points": ["Rapid expansion → rapid cooling."],
+          "mistake": "Thinking you can make a superfluid by freezing water. It needs temperatures near 0 K."
+        },
+        {
+          "title": "Climbing the walls",
+          "sub": "Self-emptying containers",
+          "caption": "With no friction, a superfluid creeps up and over the walls of its container to 'empty' itself.",
+          "show": ["creep", "sf>creep"],
+          "hot": ["creep"],
+          "flow": ["sf>creep"],
+          "say": "Because nothing holds it back, a superfluid forms a thin film that creeps up the inside walls of its container, over the rim and down the outside, until the container is empty. No ordinary liquid can do this.",
+          "points": ["Fig. 6.16: the film flows over the rim and drips off the bottom."],
+          "mistake": "Explaining it with evaporation. The liquid actually flows over the wall."
+        },
+        {
+          "title": "Vortices that never stop",
+          "sub": "Quantized rotation",
+          "caption": "Stirred, a superfluid forms vortices that spin forever. Only certain allowed spin rates exist.",
+          "show": ["vortex", "sf>vortex"],
+          "hot": ["vortex"],
+          "flow": ["sf>vortex"],
+          "say": "Stir a superfluid and the whirlpools, called vortices, keep spinning indefinitely. Put it in a rotating container and something stranger happens. Below a critical angular velocity, the liquid stays perfectly still. Above it, vortices appear, but only with certain allowed strengths. The rotation is quantized. Spin faster and more vortices form, arranging themselves in beautiful patterns. Ordinary water has no such rule.",
+          "points": ["Below critical angular velocity: no rotation at all.", "More spin → more quantized vortices."],
+          "mistake": "Thinking a superfluid rotates smoothly with its container like water."
+        },
+        {
+          "title": "Uses, and blood pressure",
+          "sub": "Fluids in technology",
+          "caption": "Superfluids power precision gyroscopes and have slowed light. A sphygmomanometer uses flow sounds to read blood pressure.",
+          "show": ["use", "sf>use"],
+          "hot": ["use"],
+          "flow": ["sf>use"],
+          "say": "Superfluids are used in high precision gyroscopes to test predicted gravitational effects, and have even been used to trap and slow down light. Fluid ideas also matter in medicine. A sphygmomanometer squeezes the arm until blood stops. As the cuff pressure is slowly released, blood squirts through the narrow vessel turbulently and the stethoscope hears it: that is the systolic pressure, about one hundred twenty torr. When the flow becomes smooth and laminar again, the sound stops: that is the diastolic pressure, about seventy five to eighty torr.",
+          "points": [
+            "Turbulent flow is noisy; laminar flow is silent.",
+            "Normal: about 120 / 80 torr, changes with age."
+          ],
+          "mistake": "Mixing up systolic and diastolic. Sound starts at systolic and stops at diastolic."
+        }
+      ]
+    }
+  ]
+}

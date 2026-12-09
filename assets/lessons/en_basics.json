@@ -1,0 +1,1370 @@
+{
+ "lessons": [
+  {
+   "id": "en-greet",
+   "title": "Greetings",
+   "lang": "en",
+   "emoji": "01",
+   "accent": "amber",
+   "hook": "انگریزی کی پہلی گفتگو کے روزمرہ سلام اور جواب۔",
+   "intro": "انگریزی سیکھنے میں خوش آمدید۔ اس سبق میں آپ چھ روزمرہ سلام سیکھیں گے۔ ہر جملہ آپ پہلے انگریزی آواز میں سنیں گے، پھر میں اردو میں سمجھاؤں گی، اور پھر آپ اسے دوبارہ سنیں گے۔ ہر بار آواز کے ساتھ اونچی آواز میں بولیں، بولنے سے ہی زبان یاد ہوتی ہے۔",
+   "keyPoints": [
+    "Hello ہر کسی کو کہا جا سکتا ہے، Hi صرف دوستوں کو۔",
+    "Good morning ملتے وقت، Good night صرف رخصت ہوتے وقت۔",
+    "How are you کا جواب: I am fine, thank you۔"
+   ],
+   "quiz": {
+    "q": "ملتے وقت شام کو کیا کہیں گے؟",
+    "options": [
+     "Good night",
+     "Good evening",
+     "Good morning",
+     "Goodbye"
+    ],
+    "answer": 1,
+    "why": "شام کو ملتے وقت Good evening کہتے ہیں۔ Good night صرف رخصت ہوتے یا سوتے وقت کہا جاتا ہے۔"
+   },
+   "steps": [
+    {
+     "title": "Hello",
+     "sub": "سب سے پہلا لفظ",
+     "caption": "Hello یعنی سلام۔ دوستوں میں Hi بھی چلتا ہے۔",
+     "say": "سب سے پہلا لفظ ہے Hello۔ یہ آپ کسی کو بھی، کبھی بھی کہہ سکتے ہیں، دکان پر، دفتر میں یا فون پر۔ دوستوں کے ساتھ اس سے بھی چھوٹا لفظ Hi چلتا ہے۔",
+     "points": [
+      "Hello ہر جگہ چلتا ہے، دفتر میں بھی۔",
+      "Hi غیر رسمی ہے، دوستوں اور ہم عمر لوگوں کے لیے۔"
+     ],
+     "mistake": "افسر یا انٹرویو میں Hi کہنا۔ وہاں Hello یا Good morning بہتر ہے۔",
+     "phrase": {
+      "ar": "Hello!",
+      "tr": "ہیلو!",
+      "en": "سلام! ہیلو!",
+      "parts": [],
+      "arSay": "Hello!"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Good morning",
+     "sub": "وقت کے مطابق سلام",
+     "caption": "صبح Good morning، دوپہر کے بعد Good afternoon، شام کو Good evening۔",
+     "say": "انگریزی میں سلام وقت کے ساتھ بدلتا ہے۔ صبح بارہ بجے تک Good morning، دوپہر کے بعد Good afternoon، اور شام کو Good evening۔ جواب میں بھی یہی الفاظ دہرا دیں۔",
+     "points": [
+      "Good = اچھا۔ Morning = صبح۔",
+      "جواب میں وہی سلام دہرائیں: Good morning!"
+     ],
+     "mistake": "ملتے وقت Good night کہنا۔ Good night صرف رخصت ہوتے یا سوتے وقت ہے۔",
+     "phrase": {
+      "ar": "Good morning!",
+      "tr": "گُڈ مارننگ!",
+      "en": "صبح بخیر!",
+      "parts": [
+       {
+        "ar": "Good",
+        "tr": "گُڈ",
+        "en": "اچھی"
+       },
+       {
+        "ar": "morning",
+        "tr": "مارننگ",
+        "en": "صبح"
+       }
+      ],
+      "arSay": "Good morning!"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How are you?",
+     "sub": "حال پوچھنا",
+     "caption": "How are you? یعنی آپ کیسے ہیں؟",
+     "say": "اب حال پوچھیں: How are you? اس کا مطلب ہے آپ کیسے ہیں۔ How یعنی کیسے، are یعنی ہیں، اور you یعنی آپ۔ یہ مرد اور عورت دونوں کے لیے ایک ہی جملہ ہے۔",
+     "points": [
+      "How = کیسے۔ You = آپ یا تم، دونوں۔",
+      "انگریزی میں آپ اور تم کا فرق نہیں ہوتا۔"
+     ],
+     "mistake": "How you are? کہنا۔ سوال میں are پہلے آتا ہے: How are you?",
+     "phrase": {
+      "ar": "How are you?",
+      "tr": "ہاؤ آر یو؟",
+      "en": "آپ کیسے ہیں؟",
+      "parts": [
+       {
+        "ar": "How",
+        "tr": "ہاؤ",
+        "en": "کیسے"
+       },
+       {
+        "ar": "are",
+        "tr": "آر",
+        "en": "ہیں"
+       },
+       {
+        "ar": "you",
+        "tr": "یو",
+        "en": "آپ"
+       }
+      ],
+      "arSay": "How are you?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I'm fine",
+     "sub": "حال کا جواب",
+     "caption": "I'm fine, thank you. یعنی میں ٹھیک ہوں، شکریہ۔",
+     "say": "جواب ہے I'm fine, thank you، میں ٹھیک ہوں، شکریہ۔ I'm دراصل I am کا چھوٹا روپ ہے۔ آخر میں And you? بھی پوچھ لیں، یعنی اور آپ؟ یہ بہت شائستہ لگتا ہے۔",
+     "points": [
+      "I'm = I am = میں ہوں۔",
+      "آخر میں And you? پوچھنا اچھا لگتا ہے۔"
+     ],
+     "mistake": "I fine کہنا۔ am ضروری ہے: I am fine یا I'm fine۔",
+     "phrase": {
+      "ar": "I'm fine, thank you.",
+      "tr": "آئم فائن، تھینک یو۔",
+      "en": "میں ٹھیک ہوں، شکریہ۔",
+      "parts": [
+       {
+        "ar": "I'm",
+        "tr": "آئم",
+        "en": "میں ہوں"
+       },
+       {
+        "ar": "fine",
+        "tr": "فائن",
+        "en": "ٹھیک"
+       },
+       {
+        "ar": "thank you",
+        "tr": "تھینک یو",
+        "en": "شکریہ"
+       }
+      ],
+      "arSay": "I'm fine, thank you."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thank you",
+     "sub": "شکریہ اور جواب",
+     "caption": "Thank you very much. جواب: You're welcome.",
+     "say": "شکریہ کے لیے Thank you، اور بہت شکریہ کے لیے Thank you very much۔ Thank میں th کی آواز نرم ہے: زبان کی نوک دانتوں کے بیچ رکھیں۔ کوئی آپ کا شکریہ ادا کرے تو جواب ہے You're welcome۔",
+     "points": [
+      "Very much = بہت زیادہ۔",
+      "جواب: You're welcome، یعنی کوئی بات نہیں۔"
+     ],
+     "mistake": "Thank کو ٹینک بولنا۔ زبان دانتوں کے بیچ رکھ کر نرم تھ بولیں۔",
+     "phrase": {
+      "ar": "Thank you very much.",
+      "tr": "تھینک یو ویری مچ۔",
+      "en": "آپ کا بہت شکریہ۔",
+      "parts": [
+       {
+        "ar": "Thank you",
+        "tr": "تھینک یو",
+        "en": "شکریہ"
+       },
+       {
+        "ar": "very",
+        "tr": "ویری",
+        "en": "بہت"
+       },
+       {
+        "ar": "much",
+        "tr": "مچ",
+        "en": "زیادہ"
+       }
+      ],
+      "arSay": "Thank you very much."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Goodbye",
+     "sub": "رخصت ہونا",
+     "caption": "Goodbye. See you later. یعنی خدا حافظ، پھر ملیں گے۔",
+     "say": "رخصت ہوتے وقت Goodbye کہیں، یا دوستوں کو صرف Bye۔ اس کے بعد See you later بہت عام ہے، یعنی پھر ملیں گے۔ رات کو جاتے وقت Good night بھی کہہ سکتے ہیں۔",
+     "points": [
+      "Bye دوستوں کے لیے، Goodbye ہر کسی کے لیے۔",
+      "See you later = بعد میں ملیں گے۔"
+     ],
+     "mistake": "جاتے وقت Hello کہنا۔ Hello صرف ملتے وقت ہے۔",
+     "phrase": {
+      "ar": "Goodbye. See you later.",
+      "tr": "گُڈ بائے۔ سی یو لیٹر۔",
+      "en": "خدا حافظ۔ پھر ملیں گے۔",
+      "parts": [
+       {
+        "ar": "Goodbye",
+        "tr": "گُڈ بائے",
+        "en": "خدا حافظ"
+       },
+       {
+        "ar": "See you",
+        "tr": "سی یو",
+        "en": "ملیں گے"
+       },
+       {
+        "ar": "later",
+        "tr": "لیٹر",
+        "en": "بعد میں"
+       }
+      ],
+      "arSay": "Goodbye. See you later."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-sounds",
+   "title": "Tricky Sounds",
+   "lang": "en",
+   "emoji": "02",
+   "accent": "amber",
+   "hook": "وہ آوازیں جو اردو بولنے والوں کو مشکل لگتی ہیں: V اور W، دو قسم کی TH، اور خاموش حروف۔",
+   "intro": "اس سبق میں ہم وہ آوازیں سیکھیں گے جو اردو میں نہیں ہوتیں یا مختلف ہوتی ہیں۔ انہیں ٹھیک بولنے سے آپ کی انگریزی فوراً صاف سنائی دے گی۔ آئینے کے سامنے مشق کریں اور اپنے ہونٹ اور زبان دیکھیں۔",
+   "keyPoints": [
+    "V میں دانت ہونٹ پر، W میں ہونٹ گول۔",
+    "TH کے لیے زبان کی نوک دانتوں کے بیچ۔",
+    "School سے پہلے اِ نہ لگائیں، اور know میں K خاموش ہے۔"
+   ],
+   "quiz": {
+    "q": "know میں کون سا حرف نہیں بولا جاتا؟",
+    "options": [
+     "N",
+     "W",
+     "K",
+     "O"
+    ],
+    "answer": 2,
+    "why": "know کو نو بولتے ہیں۔ K خاموش ہے، بالکل write میں W کی طرح۔"
+   },
+   "steps": [
+    {
+     "title": "Left to right",
+     "sub": "انگریزی کا رخ",
+     "caption": "انگریزی بائیں سے دائیں لکھی اور پڑھی جاتی ہے۔",
+     "say": "پہلی بات: انگریزی اردو کے الٹ، بائیں سے دائیں لکھی جاتی ہے۔ اس میں چھبیس حروف ہیں اور جملے کا پہلا حرف بڑا لکھا جاتا ہے۔ یہ جملہ سنیں: My name is Ali، میرا نام علی ہے۔",
+     "points": [
+      "انگریزی میں 26 حروف ہیں۔",
+      "جملہ اور نام ہمیشہ بڑے حرف سے شروع ہوتے ہیں۔"
+     ],
+     "mistake": "نام چھوٹے حرف سے لکھنا: ali نہیں، Ali۔",
+     "phrase": {
+      "ar": "My name is Ali.",
+      "tr": "مائی نیم اِز علی۔",
+      "en": "میرا نام علی ہے۔",
+      "parts": [
+       {
+        "ar": "My",
+        "tr": "مائی",
+        "en": "میرا"
+       },
+       {
+        "ar": "name",
+        "tr": "نیم",
+        "en": "نام"
+       },
+       {
+        "ar": "is",
+        "tr": "اِز",
+        "en": "ہے"
+       },
+       {
+        "ar": "Ali",
+        "tr": "علی",
+        "en": "علی"
+       }
+      ],
+      "arSay": "My name is Ali."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "V and W",
+     "sub": "دو الگ آوازیں",
+     "caption": "V: اوپر کے دانت نچلے ہونٹ پر۔ W: ہونٹ گول۔",
+     "say": "اردو میں واؤ ایک ہی ہے، مگر انگریزی میں دو آوازیں ہیں۔ V بولتے وقت اوپر کے دانت نچلے ہونٹ کو ہلکا سا چھوتے ہیں، جیسے very میں۔ W میں ہونٹ گول ہوتے ہیں اور دانت نہیں لگتے، جیسے well میں۔ سنیں: very well۔",
+     "points": [
+      "V: very, video, village۔",
+      "W: well, water, window۔"
+     ],
+     "mistake": "Very کو ویری کی جگہ وَیری بولنا، یعنی V کو W جیسا۔ دانت ہونٹ پر لگائیں۔",
+     "phrase": {
+      "ar": "Very well.",
+      "tr": "ویری ویل۔",
+      "en": "بہت اچھا۔",
+      "parts": [
+       {
+        "ar": "Very",
+        "tr": "ویری",
+        "en": "بہت"
+       },
+       {
+        "ar": "well",
+        "tr": "ویل",
+        "en": "اچھا"
+       }
+      ],
+      "arSay": "Very well."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "TH in think",
+     "sub": "نرم تھ",
+     "caption": "زبان کی نوک دانتوں کے بیچ، اور ہوا باہر۔",
+     "say": "یہ آواز اردو میں نہیں ہے۔ Think بولنے کے لیے زبان کی نوک کو اوپر اور نیچے کے دانتوں کے بیچ رکھیں اور ہلکی سی ہوا نکالیں۔ یہ نہ ٹ ہے نہ تھ۔ سنیں: Thank you, I think so، شکریہ، میرا خیال ہے ایسا ہی ہے۔",
+     "points": [
+      "Think, thank, three, Thursday میں یہی آواز ہے۔",
+      "زبان کو دانتوں کے بیچ سے ذرا سا باہر آنے دیں۔"
+     ],
+     "mistake": "Think کو ٹنک بولنا۔ اس سے think اور tink ایک جیسے سنائی دیتے ہیں۔",
+     "phrase": {
+      "ar": "I think so.",
+      "tr": "آئی تھِنک سو۔",
+      "en": "میرا خیال ہے ایسا ہی ہے۔",
+      "parts": [
+       {
+        "ar": "I",
+        "tr": "آئی",
+        "en": "میں"
+       },
+       {
+        "ar": "think",
+        "tr": "تھِنک",
+        "en": "سوچتا ہوں"
+       },
+       {
+        "ar": "so",
+        "tr": "سو",
+        "en": "ایسا"
+       }
+      ],
+      "arSay": "I think so."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "TH in this",
+     "sub": "آواز والی ذ",
+     "caption": "وہی جگہ، مگر آواز کے ساتھ: this، that۔",
+     "say": "اب دوسری TH۔ زبان پھر دانتوں کے بیچ ہی رہے گی، مگر اس بار گلے سے آواز بھی نکالیں، کچھ کچھ ذ جیسی۔ This, that, mother اور brother میں یہی آواز ہے۔ سنیں: this and that، یہ اور وہ۔",
+     "points": [
+      "This = یہ۔ That = وہ۔",
+      "گلے پر ہاتھ رکھیں، یہاں تھرتھراہٹ محسوس ہوگی۔"
+     ],
+     "mistake": "This کو ڈس بولنا۔ زبان دانتوں کے بیچ رکھیں، ڈ نہیں۔",
+     "phrase": {
+      "ar": "this and that",
+      "tr": "دِس اینڈ دیٹ",
+      "en": "یہ اور وہ",
+      "parts": [
+       {
+        "ar": "this",
+        "tr": "دِس",
+        "en": "یہ"
+       },
+       {
+        "ar": "and",
+        "tr": "اینڈ",
+        "en": "اور"
+       },
+       {
+        "ar": "that",
+        "tr": "دیٹ",
+        "en": "وہ"
+       }
+      ],
+      "arSay": "this and that"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "No extra sound",
+     "sub": "اضافی اِ نہیں",
+     "caption": "School، station، street: شروع میں اِ مت لگائیں۔",
+     "say": "اردو بولنے والے اکثر S سے شروع ہونے والے لفظوں سے پہلے اِ لگا دیتے ہیں، جیسے اِسکول۔ انگریزی میں سیدھا س سے شروع کریں: school, station, street۔ سنیں: I go to school، میں اسکول جاتا ہوں۔",
+     "points": [
+      "S کی آواز سے فوراً شروع کریں۔",
+      "یہی اصول speak, sport, Spain پر بھی۔"
+     ],
+     "mistake": "Station کو اِسٹیشن بولنا۔ صحیح: سٹیشن۔",
+     "phrase": {
+      "ar": "I go to school.",
+      "tr": "آئی گو ٹو سکول۔",
+      "en": "میں اسکول جاتا ہوں۔",
+      "parts": [
+       {
+        "ar": "I go",
+        "tr": "آئی گو",
+        "en": "میں جاتا ہوں"
+       },
+       {
+        "ar": "to",
+        "tr": "ٹو",
+        "en": "کو"
+       },
+       {
+        "ar": "school",
+        "tr": "سکول",
+        "en": "اسکول"
+       }
+      ],
+      "arSay": "I go to school."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Silent letters",
+     "sub": "لکھے مگر بولے نہیں",
+     "caption": "Know میں K، write میں W، hour میں H خاموش ہے۔",
+     "say": "انگریزی میں کچھ حروف لکھے جاتے ہیں مگر بولے نہیں جاتے۔ Know کو نو بولتے ہیں، write کو رائٹ، اور hour کو آور۔ سنیں: I know، میں جانتا ہوں۔ ایسے لفظ ایک ایک کر کے یاد کریں۔",
+     "points": [
+      "Know = جاننا، write = لکھنا، hour = گھنٹہ۔",
+      "Talk اور walk میں L بھی خاموش ہے۔"
+     ],
+     "mistake": "Know کو کنو بولنا۔ K کو بالکل چھوڑ دیں۔",
+     "phrase": {
+      "ar": "I know.",
+      "tr": "آئی نو۔",
+      "en": "میں جانتا ہوں۔",
+      "parts": [
+       {
+        "ar": "I",
+        "tr": "آئی",
+        "en": "میں"
+       },
+       {
+        "ar": "know",
+        "tr": "نو",
+        "en": "جانتا ہوں"
+       }
+      ],
+      "arSay": "I know."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Spell your name",
+     "sub": "ہجے کرنا",
+     "caption": "How do you spell that? یعنی اس کے ہجے کیا ہیں؟",
+     "say": "فون پر یا کسی دفتر میں لوگ اکثر پوچھتے ہیں How do you spell that? یعنی اس کے ہجے کیا ہیں۔ تب اپنا نام ایک ایک حرف کر کے بولیں، جیسے A, L, I، علی۔ اپنا نام انگریزی حروف میں بولنے کی مشق کریں۔",
+     "points": [
+      "Spell = ہجے کرنا۔",
+      "جواب: A, L, I. Ali."
+     ],
+     "mistake": "جواب میں نام دوبارہ تیز بول دینا۔ حرف حرف الگ الگ بولیں۔",
+     "phrase": {
+      "ar": "How do you spell that?",
+      "tr": "ہاؤ ڈُو یو سپیل دیٹ؟",
+      "en": "اس کے ہجے کیا ہیں؟",
+      "parts": [
+       {
+        "ar": "How do you",
+        "tr": "ہاؤ ڈُو یو",
+        "en": "آپ کیسے"
+       },
+       {
+        "ar": "spell",
+        "tr": "سپیل",
+        "en": "ہجے کرتے ہیں"
+       },
+       {
+        "ar": "that",
+        "tr": "دیٹ",
+        "en": "اسے"
+       }
+      ],
+      "arSay": "How do you spell that?"
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-numbers",
+   "title": "Numbers 1 to 12",
+   "lang": "en",
+   "emoji": "03",
+   "accent": "amber",
+   "hook": "ایک سے بارہ تک گنتی، اور thirteen اور thirty کا فرق۔",
+   "intro": "اب گنتی سیکھتے ہیں۔ نمبر ہر جگہ کام آتے ہیں: قیمت، وقت، فون نمبر اور کمرہ نمبر۔ ہر گروپ کو آواز کے ساتھ دہرائیں اور انگلیوں پر گنیں۔",
+   "keyPoints": [
+    "One, two, three سے twelve تک یاد کریں۔",
+    "Eight میں gh خاموش ہے: ایٹ۔",
+    "Thirteen میں زور آخر پر، thirty میں شروع پر۔"
+   ],
+   "quiz": {
+    "q": "بارہ کو انگریزی میں کیا کہتے ہیں؟",
+    "options": [
+     "Eleven",
+     "Twenty",
+     "Two",
+     "Twelve"
+    ],
+    "answer": 3,
+    "why": "Twelve یعنی بارہ۔ Eleven گیارہ ہے اور twenty بیس۔"
+   },
+   "steps": [
+    {
+     "title": "One, two, three",
+     "sub": "ایک، دو، تین",
+     "caption": "One، two، three۔",
+     "say": "شروع کرتے ہیں: one, two, three، یعنی ایک، دو، تین۔ Two کو ٹو بولیں، اور three میں وہی نرم تھ ہے جو think میں تھی۔",
+     "points": [
+      "One = 1، two = 2، three = 3۔",
+      "Three میں زبان دانتوں کے بیچ۔"
+     ],
+     "mistake": "Three کو ٹری بولنا۔",
+     "phrase": {
+      "ar": "one, two, three",
+      "tr": "وَن، ٹُو، تھری",
+      "en": "۱، ۲، ۳: ایک، دو، تین",
+      "parts": [
+       {
+        "ar": "one",
+        "tr": "وَن",
+        "en": "ایک"
+       },
+       {
+        "ar": "two",
+        "tr": "ٹُو",
+        "en": "دو"
+       },
+       {
+        "ar": "three",
+        "tr": "تھری",
+        "en": "تین"
+       }
+      ],
+      "arSay": "One. Two. Three."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Four, five, six",
+     "sub": "چار، پانچ، چھ",
+     "caption": "Four، five، six۔",
+     "say": "اگلے تین: four, five, six، یعنی چار، پانچ، چھ۔ Five میں V کی آواز ہے، دانت ہونٹ پر لگائیں۔",
+     "points": [
+      "Four = 4، five = 5، six = 6۔",
+      "Five کے آخر میں V۔"
+     ],
+     "mistake": "Five کو فائیو کی جگہ فائب بولنا۔",
+     "phrase": {
+      "ar": "four, five, six",
+      "tr": "فور، فائیو، سِکس",
+      "en": "۴، ۵، ۶: چار، پانچ، چھ",
+      "parts": [
+       {
+        "ar": "four",
+        "tr": "فور",
+        "en": "چار"
+       },
+       {
+        "ar": "five",
+        "tr": "فائیو",
+        "en": "پانچ"
+       },
+       {
+        "ar": "six",
+        "tr": "سِکس",
+        "en": "چھ"
+       }
+      ],
+      "arSay": "Four. Five. Six."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Seven, eight, nine",
+     "sub": "سات، آٹھ، نو",
+     "caption": "Seven، eight، nine۔",
+     "say": "پھر seven, eight, nine، یعنی سات، آٹھ، نو۔ Eight میں gh بالکل نہیں بولا جاتا، صرف ایٹ۔",
+     "points": [
+      "Seven = 7، eight = 8، nine = 9۔",
+      "Eight اور ate ایک جیسے بولے جاتے ہیں۔"
+     ],
+     "mistake": "Eight کو ایگٹ بولنا۔ صرف ایٹ۔",
+     "phrase": {
+      "ar": "seven, eight, nine",
+      "tr": "سیون، ایٹ، نائن",
+      "en": "۷، ۸، ۹: سات، آٹھ، نو",
+      "parts": [
+       {
+        "ar": "seven",
+        "tr": "سیون",
+        "en": "سات"
+       },
+       {
+        "ar": "eight",
+        "tr": "ایٹ",
+        "en": "آٹھ"
+       },
+       {
+        "ar": "nine",
+        "tr": "نائن",
+        "en": "نو"
+       }
+      ],
+      "arSay": "Seven. Eight. Nine."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Ten to twelve",
+     "sub": "دس، گیارہ، بارہ",
+     "caption": "Ten، eleven، twelve۔",
+     "say": "اب ten, eleven, twelve، یعنی دس، گیارہ، بارہ۔ یہ تینوں الگ الگ یاد کرنے پڑتے ہیں۔ گھڑی میں بارہ گھنٹے ہوتے ہیں، اس لیے وقت بتانے کے لیے یہ بہت ضروری ہیں۔",
+     "points": [
+      "Ten = 10، eleven = 11، twelve = 12۔",
+      "It's twelve o'clock = بارہ بجے ہیں۔"
+     ],
+     "mistake": "Twelve کو ٹویلب بولنا۔ آخر میں V کی آواز ہے۔",
+     "phrase": {
+      "ar": "ten, eleven, twelve",
+      "tr": "ٹین، اِلیون، ٹویلو",
+      "en": "۱۰، ۱۱، ۱۲: دس، گیارہ، بارہ",
+      "parts": [
+       {
+        "ar": "ten",
+        "tr": "ٹین",
+        "en": "دس"
+       },
+       {
+        "ar": "eleven",
+        "tr": "اِلیون",
+        "en": "گیارہ"
+       },
+       {
+        "ar": "twelve",
+        "tr": "ٹویلو",
+        "en": "بارہ"
+       }
+      ],
+      "arSay": "Ten. Eleven. Twelve."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thirteen or thirty?",
+     "sub": "زور کا فرق",
+     "caption": "thirTEEN = 13، THIRty = 30۔ فرق زور سے پتا چلتا ہے۔",
+     "say": "یہ بہت اہم ہے، خاص طور پر قیمت سنتے وقت۔ Thirteen یعنی تیرہ میں زور آخر پر ہے: thir-TEEN۔ Thirty یعنی تیس میں زور شروع پر ہے: THIR-ty۔ یہی فرق fourteen اور forty، اور fifteen اور fifty میں بھی ہے۔",
+     "points": [
+      "-teen = 13 سے 19، زور آخر پر۔",
+      "-ty = 20، 30، 40، زور شروع پر۔"
+     ],
+     "mistake": "قیمت سن کر اندازہ لگانا۔ شک ہو تو پوچھیں: One three or three zero?",
+     "phrase": {
+      "ar": "thirteen, thirty",
+      "tr": "تھرٹین، تھرٹی",
+      "en": "۱۳ اور ۳۰: تیرہ اور تیس",
+      "parts": [
+       {
+        "ar": "thirteen",
+        "tr": "تھرٹین",
+        "en": "تیرہ"
+       },
+       {
+        "ar": "thirty",
+        "tr": "تھرٹی",
+        "en": "تیس"
+       }
+      ],
+      "arSay": "Thirteen. Thirty."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-essential",
+   "title": "Essential Words",
+   "lang": "en",
+   "emoji": "04",
+   "accent": "amber",
+   "hook": "چھوٹے لفظ جن سے ہر جملہ بنتا ہے: yes، no، this، where، how much، I would like۔",
+   "intro": "اس سبق میں وہ چھوٹے چھوٹے لفظ ہیں جو آپ ہر روز سو بار بولیں گے۔ ہاں، نہیں، یہ، وہ، کہاں اور کتنا۔ انہی سے آپ اپنے پہلے پورے جملے بنائیں گے۔",
+   "keyPoints": [
+    "Yes, please اور No, thank you شائستہ جواب ہیں۔",
+    "Where is ...? سے کچھ بھی ڈھونڈیں۔",
+    "I want کی جگہ I'd like زیادہ شائستہ ہے۔"
+   ],
+   "quiz": {
+    "q": "کسی چیز کی قیمت کیسے پوچھیں گے؟",
+    "options": [
+     "Where is this?",
+     "How much is this?",
+     "What is this?",
+     "Who is this?"
+    ],
+    "answer": 1,
+    "why": "How much is this? یعنی یہ کتنے کا ہے؟ How much = کتنا۔"
+   },
+   "steps": [
+    {
+     "title": "Yes and no",
+     "sub": "ہاں اور نہیں",
+     "caption": "Yes, please. یعنی جی ہاں۔ No, thank you. یعنی جی نہیں، شکریہ۔",
+     "say": "ہاں کے لیے yes اور نہیں کے لیے no۔ مگر انگریزی میں صرف yes یا no کہنا کبھی کبھی روکھا لگتا ہے، اس لیے ساتھ please یا thank you لگائیں۔ کوئی چائے پوچھے تو Yes, please، اور نہ چاہیے تو No, thank you۔",
+     "points": [
+      "Please = مہربانی سے۔",
+      "No, thank you شائستہ انکار ہے۔"
+     ],
+     "mistake": "صرف No کہہ دینا۔ ساتھ thank you لگائیں۔",
+     "phrase": {
+      "ar": "Yes, please. No, thank you.",
+      "tr": "یس، پلیز۔ نو، تھینک یو۔",
+      "en": "جی ہاں، مہربانی۔ جی نہیں، شکریہ۔",
+      "parts": [
+       {
+        "ar": "Yes",
+        "tr": "یس",
+        "en": "ہاں"
+       },
+       {
+        "ar": "please",
+        "tr": "پلیز",
+        "en": "مہربانی سے"
+       },
+       {
+        "ar": "No",
+        "tr": "نو",
+        "en": "نہیں"
+       },
+       {
+        "ar": "thank you",
+        "tr": "تھینک یو",
+        "en": "شکریہ"
+       }
+      ],
+      "arSay": "Yes, please. No, thank you."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "This and that",
+     "sub": "یہ اور وہ",
+     "caption": "This is my bag. یعنی یہ میرا بیگ ہے۔",
+     "say": "پاس کی چیز کے لیے this یعنی یہ، اور دور کی چیز کے لیے that یعنی وہ۔ سنیں: This is my bag، یہ میرا بیگ ہے۔ یاد رکھیں کہ انگریزی میں is درمیان میں آتا ہے، آخر میں نہیں۔",
+     "points": [
+      "This = یہ (پاس)، that = وہ (دور)۔",
+      "ترتیب: This + is + my bag۔"
+     ],
+     "mistake": "This my bag کہنا۔ is ضروری ہے۔",
+     "phrase": {
+      "ar": "This is my bag.",
+      "tr": "دِس اِز مائی بیگ۔",
+      "en": "یہ میرا بیگ ہے۔",
+      "parts": [
+       {
+        "ar": "This",
+        "tr": "دِس",
+        "en": "یہ"
+       },
+       {
+        "ar": "is",
+        "tr": "اِز",
+        "en": "ہے"
+       },
+       {
+        "ar": "my",
+        "tr": "مائی",
+        "en": "میرا"
+       },
+       {
+        "ar": "bag",
+        "tr": "بیگ",
+        "en": "بیگ"
+       }
+      ],
+      "arSay": "This is my bag."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Here and there",
+     "sub": "یہاں اور وہاں",
+     "caption": "here یعنی یہاں، there یعنی وہاں۔",
+     "say": "Here یعنی یہاں اور there یعنی وہاں۔ کسی کو بلانا ہو تو Come here، یہاں آئیں۔ کوئی چیز دکھانی ہو تو It is over there، وہ وہاں ہے۔ there میں بھی وہی ذ والی TH ہے۔",
+     "points": [
+      "Come here = یہاں آئیں۔",
+      "Over there = وہاں، اُدھر۔"
+     ],
+     "mistake": "There کو ڈیئر بولنا۔ زبان دانتوں کے بیچ۔",
+     "phrase": {
+      "ar": "It's over there.",
+      "tr": "اِٹس اوور دیئر۔",
+      "en": "وہ وہاں ہے۔",
+      "parts": [
+       {
+        "ar": "It's",
+        "tr": "اِٹس",
+        "en": "وہ ہے"
+       },
+       {
+        "ar": "over there",
+        "tr": "اوور دیئر",
+        "en": "وہاں"
+       }
+      ],
+      "arSay": "It's over there."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Where is...?",
+     "sub": "کچھ ڈھونڈنا",
+     "caption": "Where is the bathroom? یعنی باتھ روم کہاں ہے؟",
+     "say": "Where یعنی کہاں۔ Where is کے بعد جو چیز چاہیے اس کا نام لگا دیں۔ سنیں: Where is the bathroom? باتھ روم کہاں ہے؟ بس bathroom کی جگہ hotel، station یا bank لگائیں اور جملہ تیار ہے۔",
+     "points": [
+      "Where is the ...? ہر جگہ کام آتا ہے۔",
+      "شروع میں Excuse me لگائیں تو اور شائستہ۔"
+     ],
+     "mistake": "The bathroom where? کہنا۔ سوال where سے شروع ہوتا ہے۔",
+     "phrase": {
+      "ar": "Where is the bathroom?",
+      "tr": "وئیر اِز دا باتھ روم؟",
+      "en": "باتھ روم کہاں ہے؟",
+      "parts": [
+       {
+        "ar": "Where",
+        "tr": "وئیر",
+        "en": "کہاں"
+       },
+       {
+        "ar": "is",
+        "tr": "اِز",
+        "en": "ہے"
+       },
+       {
+        "ar": "the bathroom",
+        "tr": "دا باتھ روم",
+        "en": "باتھ روم"
+       }
+      ],
+      "arSay": "Where is the bathroom?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How much?",
+     "sub": "قیمت پوچھنا",
+     "caption": "How much is this? یعنی یہ کتنے کا ہے؟",
+     "say": "دکان پر سب سے کام کا جملہ: How much is this? یعنی یہ کتنے کا ہے۔ How much یعنی کتنا۔ جواب میں قیمت آئے گی، جیسے It is ten dollars۔",
+     "points": [
+      "How much = کتنا، کتنے کا۔",
+      "How many = کتنے (گنتی والی چیزیں)۔"
+     ],
+     "mistake": "How much this? کہنا۔ is مت بھولیں۔",
+     "phrase": {
+      "ar": "How much is this?",
+      "tr": "ہاؤ مچ اِز دِس؟",
+      "en": "یہ کتنے کا ہے؟",
+      "parts": [
+       {
+        "ar": "How much",
+        "tr": "ہاؤ مچ",
+        "en": "کتنا"
+       },
+       {
+        "ar": "is",
+        "tr": "اِز",
+        "en": "ہے"
+       },
+       {
+        "ar": "this",
+        "tr": "دِس",
+        "en": "یہ"
+       }
+      ],
+      "arSay": "How much is this?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I, you, he, she",
+     "sub": "میں، آپ، وہ",
+     "caption": "He مرد کے لیے، she عورت کے لیے۔",
+     "say": "I یعنی میں، you یعنی آپ یا تم۔ اردو میں وہ ایک ہی ہے، مگر انگریزی میں مرد کے لیے he اور عورت کے لیے she۔ سنیں: He is my brother. She is my sister. وہ میرا بھائی ہے، وہ میری بہن ہے۔",
+     "points": [
+      "He = وہ (مرد)، she = وہ (عورت)۔",
+      "I ہمیشہ بڑا حرف لکھا جاتا ہے۔"
+     ],
+     "mistake": "بہن کے لیے he کہنا۔ عورت کے لیے ہمیشہ she۔",
+     "phrase": {
+      "ar": "He is my brother. She is my sister.",
+      "tr": "ہی اِز مائی برادر۔ شی اِز مائی سِسٹر۔",
+      "en": "وہ میرا بھائی ہے۔ وہ میری بہن ہے۔",
+      "parts": [
+       {
+        "ar": "He",
+        "tr": "ہی",
+        "en": "وہ (مرد)"
+       },
+       {
+        "ar": "my brother",
+        "tr": "مائی برادر",
+        "en": "میرا بھائی"
+       },
+       {
+        "ar": "She",
+        "tr": "شی",
+        "en": "وہ (عورت)"
+       },
+       {
+        "ar": "my sister",
+        "tr": "مائی سِسٹر",
+        "en": "میری بہن"
+       }
+      ],
+      "arSay": "He is my brother. She is my sister."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I'd like",
+     "sub": "شائستگی سے مانگنا",
+     "caption": "I'd like some water, please. یعنی مجھے تھوڑا پانی چاہیے۔",
+     "say": "کچھ مانگنا ہو تو I want کی جگہ I'd like کہیں، یہ زیادہ شائستہ ہے۔ I'd like یعنی I would like، مجھے چاہیے۔ سنیں: I'd like some water, please۔ آخر میں please ضرور لگائیں۔",
+     "points": [
+      "I'd like = مجھے چاہیے (شائستہ)۔",
+      "Some water = تھوڑا پانی۔"
+     ],
+     "mistake": "Give me water کہنا۔ یہ حکم لگتا ہے۔",
+     "phrase": {
+      "ar": "I'd like some water, please.",
+      "tr": "آئیڈ لائک سم واٹر، پلیز۔",
+      "en": "مجھے تھوڑا پانی چاہیے، مہربانی۔",
+      "parts": [
+       {
+        "ar": "I'd like",
+        "tr": "آئیڈ لائک",
+        "en": "مجھے چاہیے"
+       },
+       {
+        "ar": "some",
+        "tr": "سم",
+        "en": "تھوڑا"
+       },
+       {
+        "ar": "water",
+        "tr": "واٹر",
+        "en": "پانی"
+       },
+       {
+        "ar": "please",
+        "tr": "پلیز",
+        "en": "مہربانی"
+       }
+      ],
+      "arSay": "I'd like some water, please."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-days",
+   "title": "Days and Time",
+   "lang": "en",
+   "emoji": "05",
+   "accent": "amber",
+   "hook": "ہفتے کے دن، آج، کل، اور دن کے حصے۔",
+   "intro": "اس سبق میں ہفتے کے سات دن، آج اور کل، اور دن کے حصے سیکھیں گے۔ انگریزی میں ہفتہ Monday سے شروع ہوتا ہے، اور دنوں کے نام ہمیشہ بڑے حرف سے لکھے جاتے ہیں۔",
+   "keyPoints": [
+    "Wednesday کو وینزڈے بولتے ہیں، پہلا d خاموش۔",
+    "Yesterday = گزرا کل، tomorrow = آنے والا کل۔",
+    "In the morning، in the evening، مگر at night۔"
+   ],
+   "quiz": {
+    "q": "Tomorrow کا مطلب کیا ہے؟",
+    "options": [
+     "گزرا ہوا کل",
+     "آج",
+     "آنے والا کل",
+     "پرسوں"
+    ],
+    "answer": 2,
+    "why": "Tomorrow یعنی آنے والا کل۔ گزرا ہوا کل yesterday ہے۔"
+   },
+   "steps": [
+    {
+     "title": "Monday to Wednesday",
+     "sub": "پیر سے بدھ",
+     "caption": "Monday، Tuesday، Wednesday۔",
+     "say": "ہفتہ Monday سے شروع ہوتا ہے، یعنی پیر۔ پھر Tuesday منگل، اور Wednesday بدھ۔ Wednesday لکھنے میں لمبا ہے مگر بولنے میں صرف وینزڈے، پہلا d خاموش ہے۔",
+     "points": [
+      "Monday = پیر، Tuesday = منگل، Wednesday = بدھ۔",
+      "دنوں کے نام بڑے حرف سے۔"
+     ],
+     "mistake": "Wednesday کو وَیڈنس ڈے بولنا۔",
+     "phrase": {
+      "ar": "Monday, Tuesday, Wednesday",
+      "tr": "منڈے، ٹیوزڈے، وینزڈے",
+      "en": "پیر، منگل، بدھ",
+      "parts": [
+       {
+        "ar": "Monday",
+        "tr": "منڈے",
+        "en": "پیر"
+       },
+       {
+        "ar": "Tuesday",
+        "tr": "ٹیوزڈے",
+        "en": "منگل"
+       },
+       {
+        "ar": "Wednesday",
+        "tr": "وینزڈے",
+        "en": "بدھ"
+       }
+      ],
+      "arSay": "Monday. Tuesday. Wednesday."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thursday and Friday",
+     "sub": "جمعرات اور جمعہ",
+     "caption": "Thursday، Friday۔",
+     "say": "پھر Thursday یعنی جمعرات، اور Friday یعنی جمعہ۔ Thursday میں وہی نرم تھ ہے جو think میں تھی۔ جمعہ کی نماز کو انگریزی میں Friday prayer کہتے ہیں۔",
+     "points": [
+      "Thursday = جمعرات، Friday = جمعہ۔",
+      "Thursday میں زبان دانتوں کے بیچ۔"
+     ],
+     "mistake": "Thursday اور Tuesday کو ملا دینا۔ Th والا جمعرات ہے۔",
+     "phrase": {
+      "ar": "Thursday, Friday",
+      "tr": "تھرزڈے، فرائیڈے",
+      "en": "جمعرات، جمعہ",
+      "parts": [
+       {
+        "ar": "Thursday",
+        "tr": "تھرزڈے",
+        "en": "جمعرات"
+       },
+       {
+        "ar": "Friday",
+        "tr": "فرائیڈے",
+        "en": "جمعہ"
+       }
+      ],
+      "arSay": "Thursday. Friday."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The weekend",
+     "sub": "ہفتہ اور اتوار",
+     "caption": "Saturday، Sunday: the weekend۔",
+     "say": "آخر میں Saturday یعنی ہفتہ، اور Sunday یعنی اتوار۔ ان دونوں کو مل کر weekend کہتے ہیں، یعنی ہفتے کا آخر۔ سنیں: See you on Sunday، اتوار کو ملیں گے۔",
+     "points": [
+      "Saturday = ہفتہ، Sunday = اتوار۔",
+      "دن کے ساتھ on: on Monday، on Sunday۔"
+     ],
+     "mistake": "In Sunday کہنا۔ دن کے ساتھ on آتا ہے۔",
+     "phrase": {
+      "ar": "See you on Sunday.",
+      "tr": "سی یو آن سنڈے۔",
+      "en": "اتوار کو ملیں گے۔",
+      "parts": [
+       {
+        "ar": "See you",
+        "tr": "سی یو",
+        "en": "ملیں گے"
+       },
+       {
+        "ar": "on",
+        "tr": "آن",
+        "en": "کو"
+       },
+       {
+        "ar": "Sunday",
+        "tr": "سنڈے",
+        "en": "اتوار"
+       }
+      ],
+      "arSay": "See you on Sunday."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Today and tomorrow",
+     "sub": "آج اور کل",
+     "caption": "today = آج، tomorrow = آنے والا کل، yesterday = گزرا کل۔",
+     "say": "اردو میں کل دونوں طرف کے لیے ہے، مگر انگریزی میں الگ الگ۔ Yesterday یعنی گزرا ہوا کل، today یعنی آج، اور tomorrow یعنی آنے والا کل۔ سنیں: I am busy today، میں آج مصروف ہوں۔",
+     "points": [
+      "Yesterday ← today → tomorrow۔",
+      "The day after tomorrow = پرسوں۔"
+     ],
+     "mistake": "آنے والے کل کے لیے yesterday کہنا۔",
+     "phrase": {
+      "ar": "I am busy today.",
+      "tr": "آئی ایم بِزی ٹوڈے۔",
+      "en": "میں آج مصروف ہوں۔",
+      "parts": [
+       {
+        "ar": "I am",
+        "tr": "آئی ایم",
+        "en": "میں ہوں"
+       },
+       {
+        "ar": "busy",
+        "tr": "بِزی",
+        "en": "مصروف"
+       },
+       {
+        "ar": "today",
+        "tr": "ٹوڈے",
+        "en": "آج"
+       }
+      ],
+      "arSay": "I am busy today."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Parts of the day",
+     "sub": "صبح، دوپہر، رات",
+     "caption": "in the morning، in the afternoon، in the evening، at night۔",
+     "say": "دن کے حصے: in the morning صبح، in the afternoon دوپہر، in the evening شام، اور at night رات کو۔ دھیان دیں، رات کے ساتھ at آتا ہے، in نہیں۔ سنیں: See you tomorrow morning، کل صبح ملیں گے۔",
+     "points": [
+      "Morning، afternoon، evening کے ساتھ in the۔",
+      "Night کے ساتھ at: at night۔"
+     ],
+     "mistake": "In the night کہنا۔ عام طور پر at night کہتے ہیں۔",
+     "phrase": {
+      "ar": "See you tomorrow morning.",
+      "tr": "سی یو ٹومارو مارننگ۔",
+      "en": "کل صبح ملیں گے۔",
+      "parts": [
+       {
+        "ar": "See you",
+        "tr": "سی یو",
+        "en": "ملیں گے"
+       },
+       {
+        "ar": "tomorrow",
+        "tr": "ٹومارو",
+        "en": "کل"
+       },
+       {
+        "ar": "morning",
+        "tr": "مارننگ",
+        "en": "صبح"
+       }
+      ],
+      "arSay": "See you tomorrow morning."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-family",
+   "title": "Family and People",
+   "lang": "en",
+   "emoji": "06",
+   "accent": "amber",
+   "hook": "اپنے گھر والوں اور دوستوں کے بارے میں بات کریں۔",
+   "intro": "اس سبق میں گھر والوں کے نام سیکھیں گے: ماں باپ، بہن بھائی، بچے اور دوست۔ انگریزی میں چچا، ماموں، تایا سب کو uncle کہتے ہیں، اور خالہ، پھوپھی سب aunt ہیں، اس لیے یہ آسان ہے۔",
+   "keyPoints": [
+    "Father، mother، brother، sister، son، daughter۔",
+    "Uncle اور aunt سب رشتوں کے لیے ایک ہی لفظ۔",
+    "I have two brothers: ایک سے زیادہ ہوں تو آخر میں s۔"
+   ],
+   "quiz": {
+    "q": "Daughter کا مطلب کیا ہے؟",
+    "options": [
+     "بیٹا",
+     "بیٹی",
+     "بہن",
+     "ماں"
+    ],
+    "answer": 1,
+    "why": "Daughter یعنی بیٹی، اور son یعنی بیٹا۔ Daughter میں gh خاموش ہے: ڈاٹر۔"
+   },
+   "steps": [
+    {
+     "title": "Parents",
+     "sub": "ماں اور باپ",
+     "caption": "My father and my mother. یعنی میرے والد اور میری والدہ۔",
+     "say": "Father یعنی والد اور mother یعنی والدہ۔ دونوں کو مل کر parents کہتے ہیں۔ گھر میں بچے پیار سے dad اور mum یا mom کہتے ہیں۔ دونوں میں TH والی ذ کی آواز ہے۔",
+     "points": [
+      "Parents = والدین۔",
+      "Dad اور mum غیر رسمی ہیں۔"
+     ],
+     "mistake": "Parents کو رشتہ دار سمجھنا۔ Relatives رشتہ دار ہیں، parents صرف ماں باپ۔",
+     "phrase": {
+      "ar": "My father and my mother",
+      "tr": "مائی فادر اینڈ مائی مدر",
+      "en": "میرے والد اور میری والدہ",
+      "parts": [
+       {
+        "ar": "my father",
+        "tr": "مائی فادر",
+        "en": "میرے والد"
+       },
+       {
+        "ar": "and",
+        "tr": "اینڈ",
+        "en": "اور"
+       },
+       {
+        "ar": "my mother",
+        "tr": "مائی مدر",
+        "en": "میری والدہ"
+       }
+      ],
+      "arSay": "My father and my mother"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Brothers and sisters",
+     "sub": "بہن بھائی",
+     "caption": "My brother and my sister. یعنی میرا بھائی اور میری بہن۔",
+     "say": "Brother یعنی بھائی اور sister یعنی بہن۔ بڑا بھائی ہو تو older brother، اور چھوٹی بہن ہو تو younger sister۔ انگریزی میں my ہر ایک کے لیے ایک جیسا ہے، میرا اور میری کا فرق نہیں۔",
+     "points": [
+      "Older = بڑا، younger = چھوٹا۔",
+      "My = میرا، میری، میرے، سب کے لیے۔"
+     ],
+     "mistake": "Big brother کو ہر جگہ استعمال کرنا۔ رسمی بات میں older brother بہتر ہے۔",
+     "phrase": {
+      "ar": "My brother and my sister",
+      "tr": "مائی برادر اینڈ مائی سِسٹر",
+      "en": "میرا بھائی اور میری بہن",
+      "parts": [
+       {
+        "ar": "my brother",
+        "tr": "مائی برادر",
+        "en": "میرا بھائی"
+       },
+       {
+        "ar": "and",
+        "tr": "اینڈ",
+        "en": "اور"
+       },
+       {
+        "ar": "my sister",
+        "tr": "مائی سِسٹر",
+        "en": "میری بہن"
+       }
+      ],
+      "arSay": "My brother and my sister"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Children",
+     "sub": "بیٹا اور بیٹی",
+     "caption": "My son and my daughter. یعنی میرا بیٹا اور میری بیٹی۔",
+     "say": "Son یعنی بیٹا اور daughter یعنی بیٹی۔ Daughter میں gh خاموش ہے، اسے ڈاٹر بولیں۔ بچوں کو مل کر children کہتے ہیں۔ شوہر husband ہے اور بیوی wife۔",
+     "points": [
+      "Children = بچے۔ ایک بچہ = a child۔",
+      "Husband = شوہر، wife = بیوی۔"
+     ],
+     "mistake": "Childrens کہنا۔ Children پہلے ہی جمع ہے۔",
+     "phrase": {
+      "ar": "My son and my daughter",
+      "tr": "مائی سن اینڈ مائی ڈاٹر",
+      "en": "میرا بیٹا اور میری بیٹی",
+      "parts": [
+       {
+        "ar": "my son",
+        "tr": "مائی سن",
+        "en": "میرا بیٹا"
+       },
+       {
+        "ar": "and",
+        "tr": "اینڈ",
+        "en": "اور"
+       },
+       {
+        "ar": "my daughter",
+        "tr": "مائی ڈاٹر",
+        "en": "میری بیٹی"
+       }
+      ],
+      "arSay": "My son and my daughter"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Friends",
+     "sub": "دوست کا تعارف",
+     "caption": "This is my friend, Sara. یعنی یہ میری دوست سارہ ہیں۔",
+     "say": "کسی کا تعارف کرانا ہو تو This is کہیں: This is my friend, Sara، یہ میری دوست سارہ ہیں۔ انگریزی میں لوگوں کے لیے بھی this ہی استعمال ہوتا ہے، یہ بالکل شائستہ ہے۔ پڑوسی کو neighbour کہتے ہیں۔",
+     "points": [
+      "This is ... = یہ ... ہیں (تعارف)۔",
+      "Neighbour = پڑوسی۔"
+     ],
+     "mistake": "He is my friend کہہ کر تعارف کرانا۔ سامنے کھڑے شخص کے لیے This is بہتر ہے۔",
+     "phrase": {
+      "ar": "This is my friend, Sara.",
+      "tr": "دِس اِز مائی فرینڈ، سارہ۔",
+      "en": "یہ میری دوست سارہ ہیں۔",
+      "parts": [
+       {
+        "ar": "This is",
+        "tr": "دِس اِز",
+        "en": "یہ ہیں"
+       },
+       {
+        "ar": "my friend",
+        "tr": "مائی فرینڈ",
+        "en": "میری دوست"
+       },
+       {
+        "ar": "Sara",
+        "tr": "سارہ",
+        "en": "سارہ"
+       }
+      ],
+      "arSay": "This is my friend, Sara."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your family",
+     "sub": "اپنے خاندان کے بارے میں",
+     "caption": "I have two brothers and one sister.",
+     "say": "اب اپنے خاندان کے بارے میں بتائیں: I have two brothers and one sister، میرے دو بھائی اور ایک بہن ہیں۔ I have یعنی میرے پاس ہے یا میرے ہیں۔ ایک سے زیادہ ہوں تو لفظ کے آخر میں s لگتا ہے: brothers۔",
+     "points": [
+      "I have = میرے ہیں، میرے پاس ہے۔",
+      "Two brothers: جمع کے لیے s۔"
+     ],
+     "mistake": "I has کہنا۔ I کے ساتھ ہمیشہ have، صرف he اور she کے ساتھ has۔",
+     "phrase": {
+      "ar": "I have two brothers and one sister.",
+      "tr": "آئی ہیو ٹُو برادرز اینڈ وَن سِسٹر۔",
+      "en": "میرے دو بھائی اور ایک بہن ہیں۔",
+      "parts": [
+       {
+        "ar": "I have",
+        "tr": "آئی ہیو",
+        "en": "میرے ہیں"
+       },
+       {
+        "ar": "two brothers",
+        "tr": "ٹُو برادرز",
+        "en": "دو بھائی"
+       },
+       {
+        "ar": "one sister",
+        "tr": "وَن سِسٹر",
+        "en": "ایک بہن"
+       }
+      ],
+      "arSay": "I have two brothers and one sister."
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

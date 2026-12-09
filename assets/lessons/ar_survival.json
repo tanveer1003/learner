@@ -1,0 +1,607 @@
+{
+ "lessons": [
+  {
+   "id": "ar-lost",
+   "title": "When You Don't Understand",
+   "emoji": "01",
+   "accent": "teal",
+   "hook": "Five sentences that rescue any conversation.",
+   "intro": "Welcome. You will not understand everything, and that is completely normal. This lesson gives you five sentences that rescue any conversation: I do not understand, please repeat, speak slowly, I am learning Arabic, and what does this mean. Learn these first.",
+   "keyPoints": [
+    "Lā afham = I do not understand.",
+    "Min faḍlika, aʿid = please repeat.",
+    "Takallam bi-buṭʾ = speak slowly."
+   ],
+   "quiz": {
+    "q": "Which phrase means \"I do not understand\"?",
+    "options": [
+     "Lā afham",
+     "Lā aʿrif",
+     "Shukran",
+     "Ayna?"
+    ],
+    "answer": 0,
+    "why": "Lā afham: I do not understand. Lā aʿrif means I do not know."
+   },
+   "steps": [
+    {
+     "title": "I don't understand",
+     "sub": "The first rescue",
+     "caption": "Lā afham: no and understand.",
+     "say": "The first sentence to learn is laa afham, I do not understand. Laa means no or not, and afham means I understand. Say it calmly and with a smile. People will slow down and help you.",
+     "points": [
+      "Lā = not. Afham = I understand.",
+      "Say it with a smile."
+     ],
+     "mistake": "Staying silent and nodding. Say lā afham instead.",
+     "phrase": {
+      "ar": "لَا أَفْهَمُ",
+      "tr": "lā afham",
+      "en": "I do not understand",
+      "parts": [
+       {
+        "ar": "لَا",
+        "tr": "lā",
+        "en": "not"
+       },
+       {
+        "ar": "أَفْهَمُ",
+        "tr": "afham",
+        "en": "I understand"
+       }
+      ],
+      "arSay": "لَا أَفْهَمُ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Please repeat",
+     "sub": "One more time",
+     "caption": "Min faḍlika, aʿid.",
+     "say": "Next, ask for it again: min fadlika, aaid, please repeat. Aaid is a command meaning repeat. Often the second time you will catch more. You can also say marra ukhra, one more time.",
+     "points": [
+      "Aʿid = repeat (to a man).",
+      "Marra ukhrā = once more."
+     ],
+     "mistake": "Saying what? in English. Use aʿid.",
+     "phrase": {
+      "ar": "مِنْ فَضْلِكَ، أَعِدْ",
+      "tr": "min faḍlika, aʿid",
+      "en": "Please repeat",
+      "parts": [
+       {
+        "ar": "مِنْ فَضْلِكَ",
+        "tr": "min faḍlika",
+        "en": "please"
+       },
+       {
+        "ar": "أَعِدْ",
+        "tr": "aʿid",
+        "en": "repeat"
+       },
+       {
+        "ar": "مَرَّةً أُخْرَى",
+        "tr": "marratan ukhrā",
+        "en": "one more time"
+       }
+      ],
+      "arSay": "مِنْ فَضْلِكَ، أَعِدْ. مَرَّةً أُخْرَى."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Speak slowly",
+     "sub": "Give yourself time",
+     "caption": "Takallam bi-buṭʾ.",
+     "say": "Now ask them to slow down: takallam bi butin, min fadlika, speak slowly, please. Butʾ means slowness. A native speaker usually talks too fast for a beginner, so this one is very useful.",
+     "points": [
+      "Takallam = speak (to a man).",
+      "Bi-buṭʾ = slowly."
+     ],
+     "mistake": "Asking them to speak louder. They need to speak slower.",
+     "phrase": {
+      "ar": "تَكَلَّمْ بِبُطْءٍ، مِنْ فَضْلِكَ",
+      "tr": "takallam bi-buṭʾ, min faḍlika",
+      "en": "Speak slowly, please",
+      "parts": [
+       {
+        "ar": "تَكَلَّمْ",
+        "tr": "takallam",
+        "en": "speak"
+       },
+       {
+        "ar": "بِبُطْءٍ",
+        "tr": "bi-buṭʾ",
+        "en": "slowly"
+       },
+       {
+        "ar": "مِنْ فَضْلِكَ",
+        "tr": "min faḍlika",
+        "en": "please"
+       }
+      ],
+      "arSay": "تَكَلَّمْ بِبُطْءٍ، مِنْ فَضْلِكَ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I am learning",
+     "sub": "Show goodwill",
+     "caption": "Anā ataʿallam al-ʿarabiyya.",
+     "say": "Tell them you are learning: ana ataallam al arabiyya, I am learning Arabic. People are usually delighted, and become more patient. You can also ask hal tatakallam al ingleeziyya, do you speak English.",
+     "points": [
+      "Ataʿallam = I learn / I am learning.",
+      "Al-ʿarabiyya = Arabic."
+     ],
+     "mistake": "Apologising too much. Trying is respected.",
+     "phrase": {
+      "ar": "أَنَا أَتَعَلَّمُ الْعَرَبِيَّةَ",
+      "tr": "anā ataʿallamu l-ʿarabiyya",
+      "en": "I am learning Arabic",
+      "parts": [
+       {
+        "ar": "أَنَا",
+        "tr": "anā",
+        "en": "I"
+       },
+       {
+        "ar": "أَتَعَلَّمُ",
+        "tr": "ataʿallamu",
+        "en": "am learning"
+       },
+       {
+        "ar": "الْعَرَبِيَّةَ",
+        "tr": "al-ʿarabiyya",
+        "en": "Arabic"
+       },
+       {
+        "ar": "هَلْ تَتَكَلَّمُ الْإِنْجِلِيزِيَّةَ؟",
+        "tr": "hal tatakallamu l-injlīziyya?",
+        "en": "do you speak English?"
+       }
+      ],
+      "arSay": "أَنَا أَتَعَلَّمُ الْعَرَبِيَّةَ. هَلْ تَتَكَلَّمُ الْإِنْجِلِيزِيَّةَ؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "What does it mean?",
+     "sub": "Learn new words",
+     "caption": "Mādhā yaʿnī hādhā?",
+     "say": "Finally, learn new words by asking: maadha yani haadha, what does this mean. Point at something and ask. You can also ask kayfa taqool, how do you say. Each answer is a free lesson.",
+     "points": [
+      "Yaʿnī = means.",
+      "Kayfa taqūl ...? = how do you say ...?"
+     ],
+     "mistake": "Never asking. Every question is practice.",
+     "phrase": {
+      "ar": "مَاذَا يَعْنِي هَذَا؟",
+      "tr": "mādhā yaʿnī hādhā?",
+      "en": "What does this mean?",
+      "parts": [
+       {
+        "ar": "مَاذَا",
+        "tr": "mādhā",
+        "en": "what"
+       },
+       {
+        "ar": "يَعْنِي",
+        "tr": "yaʿnī",
+        "en": "means"
+       },
+       {
+        "ar": "هَذَا",
+        "tr": "hādhā",
+        "en": "this"
+       },
+       {
+        "ar": "كَيْفَ تَقُولُ؟",
+        "tr": "kayfa taqūl?",
+        "en": "how do you say?"
+       }
+      ],
+      "arSay": "مَاذَا يَعْنِي هَذَا؟ كَيْفَ تَقُولُ؟"
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-help",
+   "title": "Help and Emergencies",
+   "emoji": "02",
+   "accent": "teal",
+   "hook": "Ask for help, say you are lost or unwell, and call for the police or an ambulance.",
+   "intro": "Welcome. We hope you never need these phrases, but it is much better to know them. This lesson covers asking for help, saying you are lost, saying you are unwell, and asking someone to call the police or an ambulance. Emergency numbers differ from country to country, so check the number for your destination before you travel.",
+   "keyPoints": [
+    "Sāʿidnī = help me.",
+    "Anā tāʾih = I am lost.",
+    "Aḥtāju ṭabīban = I need a doctor."
+   ],
+   "quiz": {
+    "q": "What does \"aḥtāju ṭabīban\" mean?",
+    "options": [
+     "I need a doctor",
+     "I need water",
+     "I am lost",
+     "I am hungry"
+    ],
+    "answer": 0,
+    "why": "Aḥtāju means I need, and ṭabīb is doctor."
+   },
+   "steps": [
+    {
+     "title": "Help me",
+     "sub": "Ask for help",
+     "caption": "Sāʿidnī, min faḍlika.",
+     "say": "To ask for help, say saaidnee, min fadlika: help me, please. In real danger people shout an najda, which means help or emergency. Say it loudly and clearly.",
+     "points": [
+      "Sāʿidnī = help me.",
+      "An-najda! = help! / emergency!"
+     ],
+     "mistake": "Waiting too long to ask. Ask early.",
+     "phrase": {
+      "ar": "سَاعِدْنِي، مِنْ فَضْلِكَ",
+      "tr": "sāʿidnī, min faḍlika",
+      "en": "Help me, please",
+      "parts": [
+       {
+        "ar": "سَاعِدْنِي",
+        "tr": "sāʿidnī",
+        "en": "help me"
+       },
+       {
+        "ar": "النَّجْدَةَ!",
+        "tr": "an-najda!",
+        "en": "help! / emergency!"
+       }
+      ],
+      "arSay": "سَاعِدْنِي، مِنْ فَضْلِكَ. النَّجْدَةَ!"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I am lost",
+     "sub": "Where am I?",
+     "caption": "Anā tāʾih. Ayna anā?",
+     "say": "If you are lost, say ana taaih, I am lost, if you are a man, or ana taaiha, if you are a woman. Add ayna ana, where am I. Show an address on your phone as well.",
+     "points": [
+      "Tāʾih (m.) / tāʾiha (f.) = lost.",
+      "Ayna anā? = where am I?"
+     ],
+     "mistake": "Using the wrong ending. A woman says tāʾiha.",
+     "phrase": {
+      "ar": "أَنَا تَائِهٌ",
+      "tr": "anā tāʾih",
+      "en": "I am lost",
+      "parts": [
+       {
+        "ar": "تَائِهٌ",
+        "tr": "tāʾih",
+        "en": "lost (m.)"
+       },
+       {
+        "ar": "تَائِهَةٌ",
+        "tr": "tāʾiha",
+        "en": "lost (f.)"
+       },
+       {
+        "ar": "أَيْنَ أَنَا؟",
+        "tr": "ayna anā?",
+        "en": "where am I?"
+       }
+      ],
+      "arSay": "أَنَا تَائِهٌ. أَنَا تَائِهَةٌ. أَيْنَ أَنَا؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I am unwell",
+     "sub": "Need a doctor",
+     "caption": "Anā marīḍ. Aḥtāju ṭabīban.",
+     "say": "If you feel unwell, say ana mareed, I am sick, for a man, or ana mareeda for a woman. Then say ahtaaju tabeeban: I need a doctor. Tabeeb is doctor, and mustashfa is hospital.",
+     "points": [
+      "Marīḍ (m.) / marīḍa (f.) = sick.",
+      "Ṭabīb = doctor. Mustashfā = hospital."
+     ],
+     "mistake": "Waiting to see if it gets better. Ask for a doctor.",
+     "phrase": {
+      "ar": "أَحْتَاجُ طَبِيبًا",
+      "tr": "aḥtāju ṭabīban",
+      "en": "I need a doctor",
+      "parts": [
+       {
+        "ar": "مَرِيضٌ",
+        "tr": "marīḍ",
+        "en": "sick (m.)"
+       },
+       {
+        "ar": "مَرِيضَةٌ",
+        "tr": "marīḍa",
+        "en": "sick (f.)"
+       },
+       {
+        "ar": "طَبِيبًا",
+        "tr": "ṭabīban",
+        "en": "a doctor"
+       },
+       {
+        "ar": "مُسْتَشْفَى",
+        "tr": "mustashfā",
+        "en": "hospital"
+       }
+      ],
+      "arSay": "أَنَا مَرِيضٌ. أَحْتَاجُ طَبِيبًا."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Call the police or an ambulance",
+     "sub": "Ask someone to call",
+     "caption": "Ittaṣil bil-isʿāf.",
+     "say": "Ask someone to call: ittasil bil isaaf, call the ambulance, or ittasil bish shurta, call the police. Isaaf is ambulance, and shurta is police. Remember to check the emergency numbers for your destination before you go.",
+     "points": [
+      "Ittaṣil bi- = call.",
+      "Al-isʿāf = ambulance. Ash-shurṭa = police."
+     ],
+     "mistake": "Assuming the emergency number is the same everywhere.",
+     "phrase": {
+      "ar": "اِتَّصِلْ بِالْإِسْعَافِ",
+      "tr": "ittaṣil bil-isʿāf",
+      "en": "Call the ambulance",
+      "parts": [
+       {
+        "ar": "اِتَّصِلْ",
+        "tr": "ittaṣil",
+        "en": "call"
+       },
+       {
+        "ar": "الْإِسْعَافِ",
+        "tr": "al-isʿāf",
+        "en": "the ambulance"
+       },
+       {
+        "ar": "الشُّرْطَةِ",
+        "tr": "ash-shurṭa",
+        "en": "the police"
+       }
+      ],
+      "arSay": "اِتَّصِلْ بِالْإِسْعَافِ. اِتَّصِلْ بِالشُّرْطَةِ."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-money",
+   "title": "Money and Numbers",
+   "emoji": "03",
+   "accent": "teal",
+   "hook": "Tens, hundreds, prices, discounts, and paying by card or cash.",
+   "intro": "Welcome. You know one to ten. In this lesson you will go further: the tens, a hundred, the teens, and the phrases you need to talk about price and payment.",
+   "keyPoints": [
+    "ʿIshrūn = 20, khamsūn = 50, miʾa = 100.",
+    "Kam as-siʿr? = what is the price?",
+    "Naqdan = cash. Biṭāqa = card."
+   ],
+   "quiz": {
+    "q": "What is \"miʾa\"?",
+    "options": [
+     "100",
+     "10",
+     "1,000",
+     "50"
+    ],
+    "answer": 0,
+    "why": "Miʾa is one hundred. Alf is a thousand."
+   },
+   "steps": [
+    {
+     "title": "Twenty to fifty",
+     "sub": "The tens",
+     "caption": "ʿIshrūn, thalāthūn, arbaʿūn, khamsūn.",
+     "say": "The tens follow a pattern. Ishroon is twenty. Thalaathoon is thirty. Arbaoon is forty. Khamsoon is fifty. From thirty on, they are just the number plus oon. That makes them easy to learn.",
+     "points": [
+      "From 30: the number + -ūn.",
+      "ʿIshrūn is a special form for 20."
+     ],
+     "mistake": "Forgetting the ʿ in arbaʿūn.",
+     "phrase": {
+      "ar": "٢٠  ٣٠  ٤٠  ٥٠",
+      "tr": "ʿishrūn · thalāthūn · arbaʿūn · khamsūn",
+      "en": "20 · 30 · 40 · 50",
+      "parts": [
+       {
+        "ar": "عِشْرُونَ",
+        "tr": "ʿishrūn",
+        "en": "20"
+       },
+       {
+        "ar": "ثَلَاثُونَ",
+        "tr": "thalāthūn",
+        "en": "30"
+       },
+       {
+        "ar": "أَرْبَعُونَ",
+        "tr": "arbaʿūn",
+        "en": "40"
+       },
+       {
+        "ar": "خَمْسُونَ",
+        "tr": "khamsūn",
+        "en": "50"
+       }
+      ],
+      "arSay": "عِشْرُونَ. ثَلَاثُونَ. أَرْبَعُونَ. خَمْسُونَ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Sixty to a hundred",
+     "sub": "Keep going",
+     "caption": "Sittūn, sabʿūn, thamānūn, tisʿūn, miʾa.",
+     "say": "Continue. Sitoon is sixty. Sabaoon is seventy. Thamaanoon is eighty. Tisaoon is ninety. And miaa is one hundred. A thousand is alf. Now you can read most prices.",
+     "points": [
+      "Miʾa = 100. Alf = 1,000.",
+      "The tens end in -ūn."
+     ],
+     "mistake": "Rushing it. Say it in two beats: mi-a.",
+     "phrase": {
+      "ar": "٦٠  ٧٠  ٨٠  ٩٠  ١٠٠",
+      "tr": "sittūn · sabʿūn · thamānūn · tisʿūn · miʾa",
+      "en": "60 · 70 · 80 · 90 · 100",
+      "parts": [
+       {
+        "ar": "سِتُّونَ",
+        "tr": "sittūn",
+        "en": "60"
+       },
+       {
+        "ar": "سَبْعُونَ",
+        "tr": "sabʿūn",
+        "en": "70"
+       },
+       {
+        "ar": "ثَمَانُونَ",
+        "tr": "thamānūn",
+        "en": "80"
+       },
+       {
+        "ar": "تِسْعُونَ",
+        "tr": "tisʿūn",
+        "en": "90"
+       },
+       {
+        "ar": "مِئَةٌ",
+        "tr": "miʾa",
+        "en": "100"
+       }
+      ],
+      "arSay": "سِتُّونَ. سَبْعُونَ. ثَمَانُونَ. تِسْعُونَ. مِئَةٌ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Eleven to nineteen",
+     "sub": "The teens",
+     "caption": "Aḥada ʿashar, ithnā ʿashar...",
+     "say": "The teens are the number plus ashar, ten. Ahada ashar is eleven. Ithnaa ashar is twelve. Khamsata ashar is fifteen, as the seller said in the market. Tisata ashar is nineteen.",
+     "points": [
+      "Teens = number + ʿashar (ten).",
+      "Khamsata ʿashar = 15."
+     ],
+     "mistake": "Expecting a new word for each teen. They are built from parts.",
+     "phrase": {
+      "ar": "١١  ١٢  ١٥  ١٩",
+      "tr": "aḥada ʿashar · ithnā ʿashar · khamsata ʿashar · tisʿata ʿashar",
+      "en": "11 · 12 · 15 · 19",
+      "parts": [
+       {
+        "ar": "أَحَدَ عَشَرَ",
+        "tr": "aḥada ʿashar",
+        "en": "11"
+       },
+       {
+        "ar": "اثْنَا عَشَرَ",
+        "tr": "ithnā ʿashar",
+        "en": "12"
+       },
+       {
+        "ar": "خَمْسَةَ عَشَرَ",
+        "tr": "khamsata ʿashar",
+        "en": "15"
+       },
+       {
+        "ar": "تِسْعَةَ عَشَرَ",
+        "tr": "tisʿata ʿashar",
+        "en": "19"
+       }
+      ],
+      "arSay": "أَحَدَ عَشَرَ. اثْنَا عَشَرَ. خَمْسَةَ عَشَرَ. تِسْعَةَ عَشَرَ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Prices",
+     "sub": "Cheap and expensive",
+     "caption": "Kam as-siʿr? Ghālin. Rakhīṣ.",
+     "say": "To ask the price, say kam as sir, what is the price. Ghaalin is expensive. Rakheess is cheap. Khasm is discount, so you can ask hal yoojad khasm, is there a discount.",
+     "points": [
+      "Siʿr = price. Khaṣm = discount.",
+      "Ghālin = expensive. Rakhīṣ = cheap."
+     ],
+     "mistake": "Not asking for a discount. It is part of the culture in markets.",
+     "phrase": {
+      "ar": "كَمِ السِّعْرُ؟",
+      "tr": "kam as-siʿr?",
+      "en": "What is the price?",
+      "parts": [
+       {
+        "ar": "السِّعْرُ",
+        "tr": "as-siʿr",
+        "en": "the price"
+       },
+       {
+        "ar": "غَالٍ",
+        "tr": "ghālin",
+        "en": "expensive"
+       },
+       {
+        "ar": "رَخِيصٌ",
+        "tr": "rakhīṣ",
+        "en": "cheap"
+       },
+       {
+        "ar": "خَصْمٌ",
+        "tr": "khaṣm",
+        "en": "discount"
+       }
+      ],
+      "arSay": "كَمِ السِّعْرُ؟ غَالٍ. رَخِيصٌ. هَلْ يُوجَدُ خَصْمٌ؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Paying",
+     "sub": "Cash or card",
+     "caption": "Hal taqbalūna biṭāqa?",
+     "say": "To pay, ask hal taqbaloona bitaaqa, do you accept a card. Naqdan means in cash. And al baaqi means the change. You now have the full set for shopping.",
+     "points": [
+      "Biṭāqa = card. Naqdan = cash.",
+      "Al-bāqī = the change."
+     ],
+     "mistake": "Assuming cards are accepted everywhere. Ask first.",
+     "phrase": {
+      "ar": "هَلْ تَقْبَلُونَ بِطَاقَةً؟",
+      "tr": "hal taqbalūna biṭāqa?",
+      "en": "Do you accept a card?",
+      "parts": [
+       {
+        "ar": "تَقْبَلُونَ",
+        "tr": "taqbalūna",
+        "en": "you accept"
+       },
+       {
+        "ar": "بِطَاقَةً",
+        "tr": "biṭāqa",
+        "en": "a card"
+       },
+       {
+        "ar": "نَقْدًا",
+        "tr": "naqdan",
+        "en": "cash"
+       },
+       {
+        "ar": "الْبَاقِي",
+        "tr": "al-bāqī",
+        "en": "the change"
+       }
+      ],
+      "arSay": "هَلْ تَقْبَلُونَ بِطَاقَةً؟ نَقْدًا."
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

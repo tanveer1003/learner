@@ -1,0 +1,3028 @@
+{
+ "lessons": [
+  {
+   "id": "en-w-verbs1",
+   "title": "Everyday Verbs",
+   "lang": "en",
+   "emoji": "01",
+   "accent": "amber",
+   "hook": "روزمرہ کے پچیس اہم فعل: اٹھنا، کھانا، جانا، خریدنا۔",
+   "intro": "اس سبق میں روزمرہ کے کاموں کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Wake up، eat، drink، sleep: روز کا معمول۔",
+    "Bring = لانا، take = لے جانا۔",
+    "Open ↔ close، start ↔ finish۔"
+   ],
+   "quiz": {
+    "q": "Bring کا مطلب کیا ہے؟",
+    "options": [
+     "لے جانا",
+     "لانا",
+     "خریدنا",
+     "دینا"
+    ],
+    "answer": 1,
+    "why": "Bring یعنی لانا، اپنی طرف۔ Take یعنی لے جانا۔"
+   },
+   "steps": [
+    {
+     "title": "Morning",
+     "sub": "صبح کے کام",
+     "caption": "wake up = جاگنا · brush = دانت صاف کرنا · wash = دھونا · eat = کھانا · drink = پینا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: wake up یعنی جاگنا، brush یعنی دانت صاف کرنا، wash یعنی دھونا، eat یعنی کھانا، drink یعنی پینا۔ Wake up کے بعد get up، یعنی بستر سے اٹھنا۔",
+     "points": [
+      "Wake up کے بعد get up، یعنی بستر سے اٹھنا۔",
+      "I brush my teeth = میں دانت صاف کرتا ہوں۔"
+     ],
+     "mistake": "Drink کو کھانے کے لیے استعمال کرنا۔ Eat کھانا، drink پینا۔",
+     "phrase": {
+      "ar": "Morning",
+      "tr": "",
+      "en": "صبح کے کام",
+      "parts": [
+       {
+        "ar": "wake up",
+        "tr": "ویک اَپ",
+        "en": "جاگنا"
+       },
+       {
+        "ar": "brush",
+        "tr": "برش",
+        "en": "دانت صاف کرنا"
+       },
+       {
+        "ar": "wash",
+        "tr": "واش",
+        "en": "دھونا"
+       },
+       {
+        "ar": "eat",
+        "tr": "ایٹ",
+        "en": "کھانا"
+       },
+       {
+        "ar": "drink",
+        "tr": "ڈرنک",
+        "en": "پینا"
+       }
+      ],
+      "arSay": "Wake up. Brush. Wash. Eat. Drink."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "At home",
+     "sub": "گھر کے کام",
+     "caption": "cook = کھانا پکانا · clean = صاف کرنا · sleep = سونا · go = جانا · come = آنا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: cook یعنی کھانا پکانا، clean یعنی صاف کرنا، sleep یعنی سونا، go یعنی جانا، come یعنی آنا۔ Cook فعل بھی ہے اور باورچی بھی۔",
+     "points": [
+      "Cook فعل بھی ہے اور باورچی بھی۔",
+      "Go out = باہر جانا، come back = واپس آنا۔"
+     ],
+     "mistake": "Come اور go الٹ استعمال کرنا۔ اپنی طرف come، دور go۔",
+     "phrase": {
+      "ar": "At home",
+      "tr": "",
+      "en": "گھر کے کام",
+      "parts": [
+       {
+        "ar": "cook",
+        "tr": "کُک",
+        "en": "کھانا پکانا"
+       },
+       {
+        "ar": "clean",
+        "tr": "کلین",
+        "en": "صاف کرنا"
+       },
+       {
+        "ar": "sleep",
+        "tr": "سلیپ",
+        "en": "سونا"
+       },
+       {
+        "ar": "go",
+        "tr": "گو",
+        "en": "جانا"
+       },
+       {
+        "ar": "come",
+        "tr": "کم",
+        "en": "آنا"
+       }
+      ],
+      "arSay": "Cook. Clean. Sleep. Go. Come."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Moving",
+     "sub": "حرکت",
+     "caption": "sit = بیٹھنا · stand = کھڑا ہونا · walk = پیدل چلنا · run = دوڑنا · wait = انتظار کرنا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: sit یعنی بیٹھنا، stand یعنی کھڑا ہونا، walk یعنی پیدل چلنا، run یعنی دوڑنا، wait یعنی انتظار کرنا۔ Please sit down = تشریف رکھیں۔",
+     "points": [
+      "Please sit down = تشریف رکھیں۔",
+      "Walk میں L خاموش ہے: واک۔"
+     ],
+     "mistake": "Wait me کہنا۔ صحیح: wait for me۔",
+     "phrase": {
+      "ar": "Moving",
+      "tr": "",
+      "en": "حرکت",
+      "parts": [
+       {
+        "ar": "sit",
+        "tr": "سِٹ",
+        "en": "بیٹھنا"
+       },
+       {
+        "ar": "stand",
+        "tr": "سٹینڈ",
+        "en": "کھڑا ہونا"
+       },
+       {
+        "ar": "walk",
+        "tr": "واک",
+        "en": "پیدل چلنا"
+       },
+       {
+        "ar": "run",
+        "tr": "رَن",
+        "en": "دوڑنا"
+       },
+       {
+        "ar": "wait",
+        "tr": "ویٹ",
+        "en": "انتظار کرنا"
+       }
+      ],
+      "arSay": "Sit. Stand. Walk. Run. Wait."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Shopping",
+     "sub": "لین دین",
+     "caption": "give = دینا · take = لینا، لے جانا · bring = لانا · buy = خریدنا · pay = ادا کرنا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: give یعنی دینا، take یعنی لینا، لے جانا، bring یعنی لانا، buy یعنی خریدنا، pay یعنی ادا کرنا۔ Buy کا ماضی bought، pay کا paid۔",
+     "points": [
+      "Buy کا ماضی bought، pay کا paid۔",
+      "Bring = لانا، take = لے جانا۔"
+     ],
+     "mistake": "Buy اور by اور bye ایک جیسے بولے جاتے ہیں، مطلب جملے سے سمجھیں۔",
+     "phrase": {
+      "ar": "Shopping",
+      "tr": "",
+      "en": "لین دین",
+      "parts": [
+       {
+        "ar": "give",
+        "tr": "گِو",
+        "en": "دینا"
+       },
+       {
+        "ar": "take",
+        "tr": "ٹیک",
+        "en": "لینا، لے جانا"
+       },
+       {
+        "ar": "bring",
+        "tr": "برِنگ",
+        "en": "لانا"
+       },
+       {
+        "ar": "buy",
+        "tr": "بائے",
+        "en": "خریدنا"
+       },
+       {
+        "ar": "pay",
+        "tr": "پے",
+        "en": "ادا کرنا"
+       }
+      ],
+      "arSay": "Give. Take. Bring. Buy. Pay."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Doing",
+     "sub": "کام کرنا",
+     "caption": "open = کھولنا · close = بند کرنا · start = شروع کرنا · finish = ختم کرنا · help = مدد کرنا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: open یعنی کھولنا، close یعنی بند کرنا، start یعنی شروع کرنا، finish یعنی ختم کرنا، help یعنی مدد کرنا۔ Open ↔ close، start ↔ finish۔",
+     "points": [
+      "Open ↔ close، start ↔ finish۔",
+      "Turn on / turn off = بجلی کی چیز چلانا / بند کرنا۔"
+     ],
+     "mistake": "Open the light کہنا۔ صحیح: turn on the light۔",
+     "phrase": {
+      "ar": "Doing",
+      "tr": "",
+      "en": "کام کرنا",
+      "parts": [
+       {
+        "ar": "open",
+        "tr": "اوپن",
+        "en": "کھولنا"
+       },
+       {
+        "ar": "close",
+        "tr": "کلوز",
+        "en": "بند کرنا"
+       },
+       {
+        "ar": "start",
+        "tr": "سٹارٹ",
+        "en": "شروع کرنا"
+       },
+       {
+        "ar": "finish",
+        "tr": "فِنش",
+        "en": "ختم کرنا"
+       },
+       {
+        "ar": "help",
+        "tr": "ہیلپ",
+        "en": "مدد کرنا"
+       }
+      ],
+      "arSay": "Open. Close. Start. Finish. Help."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-verbs2",
+   "title": "Thinking and Talking Verbs",
+   "lang": "en",
+   "emoji": "02",
+   "accent": "amber",
+   "hook": "بولنے، سوچنے، دیکھنے اور سیکھنے کے فعل۔",
+   "intro": "اس سبق میں بات چیت اور سوچ کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Say something، tell someone۔",
+    "See = نظر آنا، look = دیکھنا، watch = غور سے دیکھنا۔",
+    "Hear = سنائی دینا، listen = دھیان سے سننا۔"
+   ],
+   "quiz": {
+    "q": "ٹی وی دیکھنے کے لیے کون سا لفظ؟",
+    "options": [
+     "see TV",
+     "look TV",
+     "watch TV",
+     "hear TV"
+    ],
+    "answer": 2,
+    "why": "ٹی وی، میچ اور فلم کے لیے watch۔"
+   },
+   "steps": [
+    {
+     "title": "Talking",
+     "sub": "بات کرنا",
+     "caption": "say = کہنا · tell = بتانا · ask = پوچھنا · answer = جواب دینا · call = فون کرنا، بلانا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: say یعنی کہنا، tell یعنی بتانا، ask یعنی پوچھنا، answer یعنی جواب دینا، call یعنی فون کرنا، بلانا۔ Tell کے بعد شخص آتا ہے: tell me۔",
+     "points": [
+      "Tell کے بعد شخص آتا ہے: tell me۔",
+      "Say کے بعد بات: say hello۔"
+     ],
+     "mistake": "Say me کہنا۔ صحیح: tell me۔ Answer میں W خاموش ہے۔",
+     "phrase": {
+      "ar": "Talking",
+      "tr": "",
+      "en": "بات کرنا",
+      "parts": [
+       {
+        "ar": "say",
+        "tr": "سے",
+        "en": "کہنا"
+       },
+       {
+        "ar": "tell",
+        "tr": "ٹیل",
+        "en": "بتانا"
+       },
+       {
+        "ar": "ask",
+        "tr": "آسک",
+        "en": "پوچھنا"
+       },
+       {
+        "ar": "answer",
+        "tr": "آنسر",
+        "en": "جواب دینا"
+       },
+       {
+        "ar": "call",
+        "tr": "کال",
+        "en": "فون کرنا، بلانا"
+       }
+      ],
+      "arSay": "Say. Tell. Ask. Answer. Call."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thinking",
+     "sub": "سوچنا",
+     "caption": "think = سوچنا · know = جاننا · understand = سمجھنا · remember = یاد رکھنا · forget = بھول جانا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: think یعنی سوچنا، know یعنی جاننا، understand یعنی سمجھنا، remember یعنی یاد رکھنا، forget یعنی بھول جانا۔ Remember ↔ forget۔",
+     "points": [
+      "Remember ↔ forget۔",
+      "I don't know = مجھے نہیں معلوم۔"
+     ],
+     "mistake": "I am knowing کہنا۔ صرف I know۔",
+     "phrase": {
+      "ar": "Thinking",
+      "tr": "",
+      "en": "سوچنا",
+      "parts": [
+       {
+        "ar": "think",
+        "tr": "تھِنک",
+        "en": "سوچنا"
+       },
+       {
+        "ar": "know",
+        "tr": "نو",
+        "en": "جاننا"
+       },
+       {
+        "ar": "understand",
+        "tr": "انڈرسٹینڈ",
+        "en": "سمجھنا"
+       },
+       {
+        "ar": "remember",
+        "tr": "رِممبر",
+        "en": "یاد رکھنا"
+       },
+       {
+        "ar": "forget",
+        "tr": "فارگیٹ",
+        "en": "بھول جانا"
+       }
+      ],
+      "arSay": "Think. Know. Understand. Remember. Forget."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Wanting",
+     "sub": "چاہنا",
+     "caption": "want = چاہنا · need = ضرورت ہونا · like = پسند کرنا · love = محبت کرنا · hate = نفرت کرنا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: want یعنی چاہنا، need یعنی ضرورت ہونا، like یعنی پسند کرنا، love یعنی محبت کرنا، hate یعنی نفرت کرنا۔ Need = ضرورت، want = خواہش۔",
+     "points": [
+      "Need = ضرورت، want = خواہش۔",
+      "I like tea = مجھے چائے پسند ہے۔"
+     ],
+     "mistake": "I am liking کہنا۔ صحیح: I like۔",
+     "phrase": {
+      "ar": "Wanting",
+      "tr": "",
+      "en": "چاہنا",
+      "parts": [
+       {
+        "ar": "want",
+        "tr": "وانٹ",
+        "en": "چاہنا"
+       },
+       {
+        "ar": "need",
+        "tr": "نیڈ",
+        "en": "ضرورت ہونا"
+       },
+       {
+        "ar": "like",
+        "tr": "لائک",
+        "en": "پسند کرنا"
+       },
+       {
+        "ar": "love",
+        "tr": "لَو",
+        "en": "محبت کرنا"
+       },
+       {
+        "ar": "hate",
+        "tr": "ہیٹ",
+        "en": "نفرت کرنا"
+       }
+      ],
+      "arSay": "Want. Need. Like. Love. Hate."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Senses",
+     "sub": "دیکھنا اور سننا",
+     "caption": "see = نظر آنا، دیکھنا · look = دیکھنا (نظر ڈالنا) · watch = غور سے دیکھنا · hear = سنائی دینا · listen = دھیان سے سننا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: see یعنی نظر آنا، دیکھنا، look یعنی دیکھنا (نظر ڈالنا)، watch یعنی غور سے دیکھنا، hear یعنی سنائی دینا، listen یعنی دھیان سے سننا۔ Look at me = میری طرف دیکھو۔",
+     "points": [
+      "Look at me = میری طرف دیکھو۔",
+      "Listen to me = میری بات سنو۔ Listen میں T خاموش۔"
+     ],
+     "mistake": "Listen me کہنا۔ صحیح: listen to me۔",
+     "phrase": {
+      "ar": "Senses",
+      "tr": "",
+      "en": "دیکھنا اور سننا",
+      "parts": [
+       {
+        "ar": "see",
+        "tr": "سی",
+        "en": "نظر آنا، دیکھنا"
+       },
+       {
+        "ar": "look",
+        "tr": "لُک",
+        "en": "دیکھنا (نظر ڈالنا)"
+       },
+       {
+        "ar": "watch",
+        "tr": "واچ",
+        "en": "غور سے دیکھنا"
+       },
+       {
+        "ar": "hear",
+        "tr": "ہیئر",
+        "en": "سنائی دینا"
+       },
+       {
+        "ar": "listen",
+        "tr": "لِسن",
+        "en": "دھیان سے سننا"
+       }
+      ],
+      "arSay": "See. Look. Watch. Hear. Listen."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Learning",
+     "sub": "پڑھنا لکھنا",
+     "caption": "read = پڑھنا · write = لکھنا · learn = سیکھنا · teach = سکھانا، پڑھانا · study = پڑھائی کرنا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: read یعنی پڑھنا، write یعنی لکھنا، learn یعنی سیکھنا، teach یعنی سکھانا، پڑھانا، study یعنی پڑھائی کرنا۔ Learn = خود سیکھنا، teach = کسی کو سکھانا۔",
+     "points": [
+      "Learn = خود سیکھنا، teach = کسی کو سکھانا۔",
+      "Write میں W خاموش ہے: رائٹ۔"
+     ],
+     "mistake": "Learn me English کہنا۔ صحیح: teach me English۔",
+     "phrase": {
+      "ar": "Learning",
+      "tr": "",
+      "en": "پڑھنا لکھنا",
+      "parts": [
+       {
+        "ar": "read",
+        "tr": "رِیڈ",
+        "en": "پڑھنا"
+       },
+       {
+        "ar": "write",
+        "tr": "رائٹ",
+        "en": "لکھنا"
+       },
+       {
+        "ar": "learn",
+        "tr": "لرن",
+        "en": "سیکھنا"
+       },
+       {
+        "ar": "teach",
+        "tr": "ٹیچ",
+        "en": "سکھانا، پڑھانا"
+       },
+       {
+        "ar": "study",
+        "tr": "سٹڈی",
+        "en": "پڑھائی کرنا"
+       }
+      ],
+      "arSay": "Read. Write. Learn. Teach. Study."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-opposites",
+   "title": "Opposites",
+   "lang": "en",
+   "emoji": "03",
+   "accent": "amber",
+   "hook": "پچیس جوڑے الٹ الفاظ: بڑا اور چھوٹا، گرم اور ٹھنڈا۔",
+   "intro": "اس سبق میں الٹ معنی والے الفاظ کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "الفاظ جوڑوں میں یاد کریں: big ↔ small۔",
+    "Old کے دو الٹ: new (چیز) اور young (شخص)۔",
+    "Cheap ↔ expensive خریداری میں بہت کام آتا ہے۔"
+   ],
+   "quiz": {
+    "q": "Expensive کا الٹ کیا ہے؟",
+    "options": [
+     "rich",
+     "cheap",
+     "poor",
+     "easy"
+    ],
+    "answer": 1,
+    "why": "Expensive یعنی مہنگا، اور اس کا الٹ cheap یعنی سستا۔"
+   },
+   "steps": [
+    {
+     "title": "Size",
+     "sub": "سائز اور رفتار",
+     "caption": "big / small = بڑا / چھوٹا · long / short = لمبا / چھوٹا · heavy / light = بھاری / ہلکا · fast / slow = تیز / آہستہ · hot / cold = گرم / ٹھنڈا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: big / small یعنی بڑا / چھوٹا، long / short یعنی لمبا / چھوٹا، heavy / light یعنی بھاری / ہلکا، fast / slow یعنی تیز / آہستہ، hot / cold یعنی گرم / ٹھنڈا۔ Short قد کے لیے بھی: a short man۔",
+     "points": [
+      "Short قد کے لیے بھی: a short man۔",
+      "Light کے دو مطلب: ہلکا، اور روشنی۔"
+     ],
+     "mistake": "Big اور long کو ملانا۔ لمبائی کے لیے long۔",
+     "phrase": {
+      "ar": "Size",
+      "tr": "",
+      "en": "سائز اور رفتار",
+      "parts": [
+       {
+        "ar": "big / small",
+        "tr": "بِگ / سمال",
+        "en": "بڑا / چھوٹا"
+       },
+       {
+        "ar": "long / short",
+        "tr": "لانگ / شارٹ",
+        "en": "لمبا / چھوٹا"
+       },
+       {
+        "ar": "heavy / light",
+        "tr": "ہیوی / لائٹ",
+        "en": "بھاری / ہلکا"
+       },
+       {
+        "ar": "fast / slow",
+        "tr": "فاسٹ / سلو",
+        "en": "تیز / آہستہ"
+       },
+       {
+        "ar": "hot / cold",
+        "tr": "ہاٹ / کولڈ",
+        "en": "گرم / ٹھنڈا"
+       }
+      ],
+      "arSay": "Big / small. Long / short. Heavy / light. Fast / slow. Hot / cold."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Age and money",
+     "sub": "عمر اور پیسہ",
+     "caption": "new / old = نیا / پرانا · young / old = جوان / بوڑھا · rich / poor = امیر / غریب · cheap / expensive = سستا / مہنگا · easy / difficult = آسان / مشکل",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: new / old یعنی نیا / پرانا، young / old یعنی جوان / بوڑھا، rich / poor یعنی امیر / غریب، cheap / expensive یعنی سستا / مہنگا، easy / difficult یعنی آسان / مشکل۔ چیز کے لیے new ↔ old، شخص کے لیے young ↔ old۔",
+     "points": [
+      "چیز کے لیے new ↔ old، شخص کے لیے young ↔ old۔",
+      "Too expensive = بہت مہنگا۔"
+     ],
+     "mistake": "Costly کو ہر جگہ استعمال کرنا۔ عام لفظ expensive ہے۔",
+     "phrase": {
+      "ar": "Age and money",
+      "tr": "",
+      "en": "عمر اور پیسہ",
+      "parts": [
+       {
+        "ar": "new / old",
+        "tr": "نیو / اولڈ",
+        "en": "نیا / پرانا"
+       },
+       {
+        "ar": "young / old",
+        "tr": "ینگ / اولڈ",
+        "en": "جوان / بوڑھا"
+       },
+       {
+        "ar": "rich / poor",
+        "tr": "رِچ / پُور",
+        "en": "امیر / غریب"
+       },
+       {
+        "ar": "cheap / expensive",
+        "tr": "چیپ / ایکسپینسو",
+        "en": "سستا / مہنگا"
+       },
+       {
+        "ar": "easy / difficult",
+        "tr": "ایزی / ڈِفیکلٹ",
+        "en": "آسان / مشکل"
+       }
+      ],
+      "arSay": "New / old. Young / old. Rich / poor. Cheap / expensive. Easy / difficult."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Good and bad",
+     "sub": "اچھا اور برا",
+     "caption": "good / bad = اچھا / برا · right / wrong = صحیح / غلط · true / false = سچ / جھوٹ · happy / sad = خوش / اداس · strong / weak = مضبوط / کمزور",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: good / bad یعنی اچھا / برا، right / wrong یعنی صحیح / غلط، true / false یعنی سچ / جھوٹ، happy / sad یعنی خوش / اداس، strong / weak یعنی مضبوط / کمزور۔ Right کے دو مطلب: صحیح، اور دایاں۔",
+     "points": [
+      "Right کے دو مطلب: صحیح، اور دایاں۔",
+      "Wrong میں W خاموش ہے: رانگ۔"
+     ],
+     "mistake": "Weak اور week کو ملانا۔ دونوں وِیک بولے جاتے ہیں، مطلب الگ۔",
+     "phrase": {
+      "ar": "Good and bad",
+      "tr": "",
+      "en": "اچھا اور برا",
+      "parts": [
+       {
+        "ar": "good / bad",
+        "tr": "گُڈ / بیڈ",
+        "en": "اچھا / برا"
+       },
+       {
+        "ar": "right / wrong",
+        "tr": "رائٹ / رانگ",
+        "en": "صحیح / غلط"
+       },
+       {
+        "ar": "true / false",
+        "tr": "ٹرُو / فالس",
+        "en": "سچ / جھوٹ"
+       },
+       {
+        "ar": "happy / sad",
+        "tr": "ہیپی / سیڈ",
+        "en": "خوش / اداس"
+       },
+       {
+        "ar": "strong / weak",
+        "tr": "سٹرانگ / وِیک",
+        "en": "مضبوط / کمزور"
+       }
+      ],
+      "arSay": "Good / bad. Right / wrong. True / false. Happy / sad. Strong / weak."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Places and time",
+     "sub": "جگہ اور وقت",
+     "caption": "clean / dirty = صاف / گندا · full / empty = بھرا / خالی · open / closed = کھلا / بند · early / late = جلدی / دیر · near / far = قریب / دور",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: clean / dirty یعنی صاف / گندا، full / empty یعنی بھرا / خالی، open / closed یعنی کھلا / بند، early / late یعنی جلدی / دیر، near / far یعنی قریب / دور۔ The shop is closed = دکان بند ہے۔",
+     "points": [
+      "The shop is closed = دکان بند ہے۔",
+      "I'm late = مجھے دیر ہو گئی۔"
+     ],
+     "mistake": "The shop is close کہنا۔ صحیح: closed۔",
+     "phrase": {
+      "ar": "Places and time",
+      "tr": "",
+      "en": "جگہ اور وقت",
+      "parts": [
+       {
+        "ar": "clean / dirty",
+        "tr": "کلین / ڈرٹی",
+        "en": "صاف / گندا"
+       },
+       {
+        "ar": "full / empty",
+        "tr": "فُل / ایمپٹی",
+        "en": "بھرا / خالی"
+       },
+       {
+        "ar": "open / closed",
+        "tr": "اوپن / کلوزڈ",
+        "en": "کھلا / بند"
+       },
+       {
+        "ar": "early / late",
+        "tr": "ارلی / لیٹ",
+        "en": "جلدی / دیر"
+       },
+       {
+        "ar": "near / far",
+        "tr": "نیئر / فار",
+        "en": "قریب / دور"
+       }
+      ],
+      "arSay": "Clean / dirty. Full / empty. Open / closed. Early / late. Near / far."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "More pairs",
+     "sub": "اور جوڑے",
+     "caption": "high / low = اونچا / نیچا · thick / thin = موٹا / پتلا · hard / soft = سخت / نرم · loud / quiet = اونچی آواز / خاموش · light / dark = روشن / اندھیرا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: high / low یعنی اونچا / نیچا، thick / thin یعنی موٹا / پتلا، hard / soft یعنی سخت / نرم، loud / quiet یعنی اونچی آواز / خاموش، light / dark یعنی روشن / اندھیرا۔ Hard کا ایک اور مطلب: مشکل۔",
+     "points": [
+      "Hard کا ایک اور مطلب: مشکل۔",
+      "Quiet = خاموش، quite = کافی۔ ہجے کا فرق۔"
+     ],
+     "mistake": "Quiet اور quite کو ملانا۔",
+     "phrase": {
+      "ar": "More pairs",
+      "tr": "",
+      "en": "اور جوڑے",
+      "parts": [
+       {
+        "ar": "high / low",
+        "tr": "ہائی / لو",
+        "en": "اونچا / نیچا"
+       },
+       {
+        "ar": "thick / thin",
+        "tr": "تھِک / تھِن",
+        "en": "موٹا / پتلا"
+       },
+       {
+        "ar": "hard / soft",
+        "tr": "ہارڈ / سافٹ",
+        "en": "سخت / نرم"
+       },
+       {
+        "ar": "loud / quiet",
+        "tr": "لاؤڈ / کوائٹ",
+        "en": "اونچی آواز / خاموش"
+       },
+       {
+        "ar": "light / dark",
+        "tr": "لائٹ / ڈارک",
+        "en": "روشن / اندھیرا"
+       }
+      ],
+      "arSay": "High / low. Thick / thin. Hard / soft. Loud / quiet. Light / dark."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-body",
+   "title": "Body and Health",
+   "lang": "en",
+   "emoji": "04",
+   "accent": "amber",
+   "hook": "جسم کے حصے اور بیماری کے الفاظ: ڈاکٹر کے پاس کام آئیں گے۔",
+   "intro": "اس سبق میں جسم اور صحت کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Head، eye، hand، leg: جسم کے بنیادی حصے۔",
+    "Tooth → teeth، foot → feet: بے قاعدہ جمع۔",
+    "Pain، fever، cough: ڈاکٹر کو تکلیف بتائیں۔"
+   ],
+   "quiz": {
+    "q": "Teeth کس لفظ کی جمع ہے؟",
+    "options": [
+     "teath",
+     "tooth",
+     "toe",
+     "tongue"
+    ],
+    "answer": 1,
+    "why": "ایک tooth، کئی teeth۔ ایک foot، کئی feet۔"
+   },
+   "steps": [
+    {
+     "title": "Head",
+     "sub": "سر اور چہرہ",
+     "caption": "head = سر · face = چہرہ · eye = آنکھ · ear = کان · nose = ناک",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: head یعنی سر، face یعنی چہرہ، eye یعنی آنکھ، ear یعنی کان، nose یعنی ناک۔ Eye کو آئی بولیں، یہ I جیسا ہے۔",
+     "points": [
+      "Eye کو آئی بولیں، یہ I جیسا ہے۔",
+      "Headache = سر درد، earache = کان درد۔"
+     ],
+     "mistake": "Eye کو اے بولنا۔ صحیح: آئی۔",
+     "phrase": {
+      "ar": "Head",
+      "tr": "",
+      "en": "سر اور چہرہ",
+      "parts": [
+       {
+        "ar": "head",
+        "tr": "ہیڈ",
+        "en": "سر"
+       },
+       {
+        "ar": "face",
+        "tr": "فیس",
+        "en": "چہرہ"
+       },
+       {
+        "ar": "eye",
+        "tr": "آئی",
+        "en": "آنکھ"
+       },
+       {
+        "ar": "ear",
+        "tr": "ایئر",
+        "en": "کان"
+       },
+       {
+        "ar": "nose",
+        "tr": "نوز",
+        "en": "ناک"
+       }
+      ],
+      "arSay": "Head. Face. Eye. Ear. Nose."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Mouth",
+     "sub": "منہ اور گلا",
+     "caption": "mouth = منہ · tooth / teeth = دانت / دانت (جمع) · tongue = زبان · throat = گلا · neck = گردن",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: mouth یعنی منہ، tooth / teeth یعنی دانت / دانت (جمع)، tongue یعنی زبان، throat یعنی گلا، neck یعنی گردن۔ Sore throat = گلا خراب۔",
+     "points": [
+      "Sore throat = گلا خراب۔",
+      "Tongue میں ue خاموش ہے: ٹنگ۔"
+     ],
+     "mistake": "Tooths کہنا۔ صحیح جمع: teeth۔",
+     "phrase": {
+      "ar": "Mouth",
+      "tr": "",
+      "en": "منہ اور گلا",
+      "parts": [
+       {
+        "ar": "mouth",
+        "tr": "ماؤتھ",
+        "en": "منہ"
+       },
+       {
+        "ar": "tooth / teeth",
+        "tr": "ٹُوتھ / ٹِیتھ",
+        "en": "دانت / دانت (جمع)"
+       },
+       {
+        "ar": "tongue",
+        "tr": "ٹنگ",
+        "en": "زبان"
+       },
+       {
+        "ar": "throat",
+        "tr": "تھروٹ",
+        "en": "گلا"
+       },
+       {
+        "ar": "neck",
+        "tr": "نیک",
+        "en": "گردن"
+       }
+      ],
+      "arSay": "Mouth. Tooth / teeth. Tongue. Throat. Neck."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Arms",
+     "sub": "بازو اور ہاتھ",
+     "caption": "shoulder = کندھا · arm = بازو · hand = ہاتھ · finger = انگلی · back = کمر",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: shoulder یعنی کندھا، arm یعنی بازو، hand یعنی ہاتھ، finger یعنی انگلی، back یعنی کمر۔ Back pain = کمر درد۔",
+     "points": [
+      "Back pain = کمر درد۔",
+      "Thumb = انگوٹھا، b خاموش۔"
+     ],
+     "mistake": "Hand اور arm کو ملانا۔ کلائی سے نیچے hand۔",
+     "phrase": {
+      "ar": "Arms",
+      "tr": "",
+      "en": "بازو اور ہاتھ",
+      "parts": [
+       {
+        "ar": "shoulder",
+        "tr": "شولڈر",
+        "en": "کندھا"
+       },
+       {
+        "ar": "arm",
+        "tr": "آرم",
+        "en": "بازو"
+       },
+       {
+        "ar": "hand",
+        "tr": "ہینڈ",
+        "en": "ہاتھ"
+       },
+       {
+        "ar": "finger",
+        "tr": "فِنگر",
+        "en": "انگلی"
+       },
+       {
+        "ar": "back",
+        "tr": "بیک",
+        "en": "کمر"
+       }
+      ],
+      "arSay": "Shoulder. Arm. Hand. Finger. Back."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Legs",
+     "sub": "پیٹ اور ٹانگیں",
+     "caption": "chest = سینہ · stomach = پیٹ · leg = ٹانگ · knee = گھٹنا · foot / feet = پاؤں / پاؤں (جمع)",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: chest یعنی سینہ، stomach یعنی پیٹ، leg یعنی ٹانگ، knee یعنی گھٹنا، foot / feet یعنی پاؤں / پاؤں (جمع)۔ Stomach کو سٹمک بولیں۔",
+     "points": [
+      "Stomach کو سٹمک بولیں۔",
+      "Knee میں K خاموش ہے: نِی۔"
+     ],
+     "mistake": "Foots کہنا۔ صحیح جمع: feet۔",
+     "phrase": {
+      "ar": "Legs",
+      "tr": "",
+      "en": "پیٹ اور ٹانگیں",
+      "parts": [
+       {
+        "ar": "chest",
+        "tr": "چیسٹ",
+        "en": "سینہ"
+       },
+       {
+        "ar": "stomach",
+        "tr": "سٹمک",
+        "en": "پیٹ"
+       },
+       {
+        "ar": "leg",
+        "tr": "لیگ",
+        "en": "ٹانگ"
+       },
+       {
+        "ar": "knee",
+        "tr": "نِی",
+        "en": "گھٹنا"
+       },
+       {
+        "ar": "foot / feet",
+        "tr": "فُٹ / فِیٹ",
+        "en": "پاؤں / پاؤں (جمع)"
+       }
+      ],
+      "arSay": "Chest. Stomach. Leg. Knee. Foot / feet."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Feeling ill",
+     "sub": "بیماری",
+     "caption": "pain = درد · fever = بخار · cough = کھانسی · cold = زکام · medicine = دوا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: pain یعنی درد، fever یعنی بخار، cough یعنی کھانسی، cold یعنی زکام، medicine یعنی دوا۔ I have a cold = مجھے زکام ہے۔",
+     "points": [
+      "I have a cold = مجھے زکام ہے۔",
+      "Cough کو کاف بولیں۔"
+     ],
+     "mistake": "I am having fever کہنا۔ صحیح: I have a fever۔",
+     "phrase": {
+      "ar": "Feeling ill",
+      "tr": "",
+      "en": "بیماری",
+      "parts": [
+       {
+        "ar": "pain",
+        "tr": "پین",
+        "en": "درد"
+       },
+       {
+        "ar": "fever",
+        "tr": "فیور",
+        "en": "بخار"
+       },
+       {
+        "ar": "cough",
+        "tr": "کاف",
+        "en": "کھانسی"
+       },
+       {
+        "ar": "cold",
+        "tr": "کولڈ",
+        "en": "زکام"
+       },
+       {
+        "ar": "medicine",
+        "tr": "میڈسن",
+        "en": "دوا"
+       }
+      ],
+      "arSay": "Pain. Fever. Cough. Cold. Medicine."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-food",
+   "title": "Food and Kitchen",
+   "lang": "en",
+   "emoji": "05",
+   "accent": "amber",
+   "hook": "کھانے پینے کی چیزیں اور باورچی خانے کے برتن۔",
+   "intro": "اس سبق میں کھانے پینے کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Breakfast، lunch، dinner: دن کے کھانے۔",
+    "Vegetables = سبزیاں، fruit = پھل۔",
+    "Hungry = بھوکا، thirsty = پیاسا۔"
+   ],
+   "quiz": {
+    "q": "Thirsty کا مطلب کیا ہے؟",
+    "options": [
+     "بھوکا",
+     "تھکا ہوا",
+     "پیاسا",
+     "بیمار"
+    ],
+    "answer": 2,
+    "why": "Thirsty یعنی پیاسا۔ بھوکے کو hungry کہتے ہیں۔"
+   },
+   "steps": [
+    {
+     "title": "Main food",
+     "sub": "بنیادی کھانا",
+     "caption": "bread = روٹی، ڈبل روٹی · rice = چاول · meat = گوشت · chicken = مرغی · fish = مچھلی",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: bread یعنی روٹی، ڈبل روٹی، rice یعنی چاول، meat یعنی گوشت، chicken یعنی مرغی، fish یعنی مچھلی۔ Roti کو بھی اکثر flatbread کہتے ہیں۔",
+     "points": [
+      "Roti کو بھی اکثر flatbread کہتے ہیں۔",
+      "Beef = گائے کا گوشت، mutton = بکرے کا۔"
+     ],
+     "mistake": "Meat اور meet کو ملانا۔ ایک جیسے بولے جاتے ہیں۔",
+     "phrase": {
+      "ar": "Main food",
+      "tr": "",
+      "en": "بنیادی کھانا",
+      "parts": [
+       {
+        "ar": "bread",
+        "tr": "بریڈ",
+        "en": "روٹی، ڈبل روٹی"
+       },
+       {
+        "ar": "rice",
+        "tr": "رائس",
+        "en": "چاول"
+       },
+       {
+        "ar": "meat",
+        "tr": "مِیٹ",
+        "en": "گوشت"
+       },
+       {
+        "ar": "chicken",
+        "tr": "چکن",
+        "en": "مرغی"
+       },
+       {
+        "ar": "fish",
+        "tr": "فِش",
+        "en": "مچھلی"
+       }
+      ],
+      "arSay": "Bread. Rice. Meat. Chicken. Fish."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Kitchen basics",
+     "sub": "روزمرہ کی چیزیں",
+     "caption": "egg = انڈا · milk = دودھ · butter = مکھن · sugar = چینی · salt = نمک",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: egg یعنی انڈا، milk یعنی دودھ، butter یعنی مکھن، sugar یعنی چینی، salt یعنی نمک۔ Boiled egg = ابلا انڈا۔",
+     "points": [
+      "Boiled egg = ابلا انڈا۔",
+      "Yogurt = دہی۔"
+     ],
+     "mistake": "Sugar کو سُگر بولنا۔ صحیح: شوگر۔",
+     "phrase": {
+      "ar": "Kitchen basics",
+      "tr": "",
+      "en": "روزمرہ کی چیزیں",
+      "parts": [
+       {
+        "ar": "egg",
+        "tr": "ایگ",
+        "en": "انڈا"
+       },
+       {
+        "ar": "milk",
+        "tr": "مِلک",
+        "en": "دودھ"
+       },
+       {
+        "ar": "butter",
+        "tr": "بٹر",
+        "en": "مکھن"
+       },
+       {
+        "ar": "sugar",
+        "tr": "شوگر",
+        "en": "چینی"
+       },
+       {
+        "ar": "salt",
+        "tr": "سالٹ",
+        "en": "نمک"
+       }
+      ],
+      "arSay": "Egg. Milk. Butter. Sugar. Salt."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Fruit and veg",
+     "sub": "پھل اور سبزی",
+     "caption": "vegetables = سبزیاں · fruit = پھل · apple = سیب · banana = کیلا · onion = پیاز",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: vegetables یعنی سبزیاں، fruit یعنی پھل، apple یعنی سیب، banana یعنی کیلا، onion یعنی پیاز۔ Potato = آلو، tomato = ٹماٹر۔",
+     "points": [
+      "Potato = آلو، tomato = ٹماٹر۔",
+      "Fruit عام طور پر جمع میں بھی fruit۔"
+     ],
+     "mistake": "Vegetables کو ویجی ٹیبلز بولنا۔ صحیح: ویج ٹیبلز۔",
+     "phrase": {
+      "ar": "Fruit and veg",
+      "tr": "",
+      "en": "پھل اور سبزی",
+      "parts": [
+       {
+        "ar": "vegetables",
+        "tr": "ویج ٹیبلز",
+        "en": "سبزیاں"
+       },
+       {
+        "ar": "fruit",
+        "tr": "فروٹ",
+        "en": "پھل"
+       },
+       {
+        "ar": "apple",
+        "tr": "ایپل",
+        "en": "سیب"
+       },
+       {
+        "ar": "banana",
+        "tr": "بنانا",
+        "en": "کیلا"
+       },
+       {
+        "ar": "onion",
+        "tr": "اَنین",
+        "en": "پیاز"
+       }
+      ],
+      "arSay": "Vegetables. Fruit. Apple. Banana. Onion."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Meals",
+     "sub": "کھانے کے اوقات",
+     "caption": "breakfast = ناشتہ · lunch = دوپہر کا کھانا · dinner = رات کا کھانا · hungry = بھوکا · thirsty = پیاسا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: breakfast یعنی ناشتہ، lunch یعنی دوپہر کا کھانا، dinner یعنی رات کا کھانا، hungry یعنی بھوکا، thirsty یعنی پیاسا۔ I'm hungry = مجھے بھوک لگی ہے۔",
+     "points": [
+      "I'm hungry = مجھے بھوک لگی ہے۔",
+      "Snack = ہلکا پھلکا کھانا۔"
+     ],
+     "mistake": "I have hunger کہنا۔ صحیح: I am hungry۔",
+     "phrase": {
+      "ar": "Meals",
+      "tr": "",
+      "en": "کھانے کے اوقات",
+      "parts": [
+       {
+        "ar": "breakfast",
+        "tr": "بریک فاسٹ",
+        "en": "ناشتہ"
+       },
+       {
+        "ar": "lunch",
+        "tr": "لنچ",
+        "en": "دوپہر کا کھانا"
+       },
+       {
+        "ar": "dinner",
+        "tr": "ڈنر",
+        "en": "رات کا کھانا"
+       },
+       {
+        "ar": "hungry",
+        "tr": "ہنگری",
+        "en": "بھوکا"
+       },
+       {
+        "ar": "thirsty",
+        "tr": "تھرسٹی",
+        "en": "پیاسا"
+       }
+      ],
+      "arSay": "Breakfast. Lunch. Dinner. Hungry. Thirsty."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "On the table",
+     "sub": "برتن اور ذائقہ",
+     "caption": "plate = پلیٹ · glass = گلاس · spoon = چمچ · spicy = مرچ والا · sweet = میٹھا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: plate یعنی پلیٹ، glass یعنی گلاس، spoon یعنی چمچ، spicy یعنی مرچ والا، sweet یعنی میٹھا۔ Knife = چھری، K خاموش۔ Fork = کانٹا۔",
+     "points": [
+      "Knife = چھری، K خاموش۔ Fork = کانٹا۔",
+      "Not too spicy, please = زیادہ مرچ نہیں۔"
+     ],
+     "mistake": "Hot اور spicy کو ملانا۔ مرچ کے لیے spicy زیادہ صاف ہے۔",
+     "phrase": {
+      "ar": "On the table",
+      "tr": "",
+      "en": "برتن اور ذائقہ",
+      "parts": [
+       {
+        "ar": "plate",
+        "tr": "پلیٹ",
+        "en": "پلیٹ"
+       },
+       {
+        "ar": "glass",
+        "tr": "گلاس",
+        "en": "گلاس"
+       },
+       {
+        "ar": "spoon",
+        "tr": "سپُون",
+        "en": "چمچ"
+       },
+       {
+        "ar": "spicy",
+        "tr": "سپائسی",
+        "en": "مرچ والا"
+       },
+       {
+        "ar": "sweet",
+        "tr": "سویٹ",
+        "en": "میٹھا"
+       }
+      ],
+      "arSay": "Plate. Glass. Spoon. Spicy. Sweet."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-home",
+   "title": "Home and Rooms",
+   "lang": "en",
+   "emoji": "06",
+   "accent": "amber",
+   "hook": "گھر، کمرے اور گھر کی چیزیں۔",
+   "intro": "اس سبق میں گھر کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Kitchen، bathroom، bedroom: گھر کے کمرے۔",
+    "Cupboard میں p خاموش: کبرڈ۔",
+    "Turn on / off the fan / light۔"
+   ],
+   "quiz": {
+    "q": "Cupboard کا تلفظ کیا ہے؟",
+    "options": [
+     "کپ بورڈ",
+     "کبرڈ",
+     "کپ برڈ",
+     "کیبورڈ"
+    ],
+    "answer": 1,
+    "why": "Cupboard میں p خاموش ہے، اسے کبرڈ بولتے ہیں۔"
+   },
+   "steps": [
+    {
+     "title": "Rooms",
+     "sub": "کمرے",
+     "caption": "house = مکان، گھر · room = کمرہ · kitchen = باورچی خانہ · bathroom = غسل خانہ · bedroom = سونے کا کمرہ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: house یعنی مکان، گھر، room یعنی کمرہ، kitchen یعنی باورچی خانہ، bathroom یعنی غسل خانہ، bedroom یعنی سونے کا کمرہ۔ Home = اپنا گھر (احساس)، house = عمارت۔",
+     "points": [
+      "Home = اپنا گھر (احساس)، house = عمارت۔",
+      "Living room = بیٹھک۔"
+     ],
+     "mistake": "I am going to my house کی جگہ I am going home بہتر ہے، بغیر to کے۔",
+     "phrase": {
+      "ar": "Rooms",
+      "tr": "",
+      "en": "کمرے",
+      "parts": [
+       {
+        "ar": "house",
+        "tr": "ہاؤس",
+        "en": "مکان، گھر"
+       },
+       {
+        "ar": "room",
+        "tr": "رُوم",
+        "en": "کمرہ"
+       },
+       {
+        "ar": "kitchen",
+        "tr": "کچن",
+        "en": "باورچی خانہ"
+       },
+       {
+        "ar": "bathroom",
+        "tr": "باتھ روم",
+        "en": "غسل خانہ"
+       },
+       {
+        "ar": "bedroom",
+        "tr": "بیڈ روم",
+        "en": "سونے کا کمرہ"
+       }
+      ],
+      "arSay": "House. Room. Kitchen. Bathroom. Bedroom."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Building",
+     "sub": "عمارت",
+     "caption": "door = دروازہ · window = کھڑکی · wall = دیوار · floor = فرش، منزل · roof = چھت",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: door یعنی دروازہ، window یعنی کھڑکی، wall یعنی دیوار، floor یعنی فرش، منزل، roof یعنی چھت۔ First floor = پہلی منزل۔",
+     "points": [
+      "First floor = پہلی منزل۔",
+      "Ceiling = اندر سے چھت۔"
+     ],
+     "mistake": "Roof اور ceiling کو ملانا۔ باہر roof، اندر ceiling۔",
+     "phrase": {
+      "ar": "Building",
+      "tr": "",
+      "en": "عمارت",
+      "parts": [
+       {
+        "ar": "door",
+        "tr": "ڈور",
+        "en": "دروازہ"
+       },
+       {
+        "ar": "window",
+        "tr": "وِنڈو",
+        "en": "کھڑکی"
+       },
+       {
+        "ar": "wall",
+        "tr": "وال",
+        "en": "دیوار"
+       },
+       {
+        "ar": "floor",
+        "tr": "فلور",
+        "en": "فرش، منزل"
+       },
+       {
+        "ar": "roof",
+        "tr": "رُوف",
+        "en": "چھت"
+       }
+      ],
+      "arSay": "Door. Window. Wall. Floor. Roof."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Furniture",
+     "sub": "فرنیچر",
+     "caption": "table = میز · chair = کرسی · bed = بستر، پلنگ · cupboard = الماری · sofa = صوفہ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: table یعنی میز، chair یعنی کرسی، bed یعنی بستر، پلنگ، cupboard یعنی الماری، sofa یعنی صوفہ۔ Furniture کی جمع نہیں ہوتی: some furniture۔",
+     "points": [
+      "Furniture کی جمع نہیں ہوتی: some furniture۔",
+      "Wardrobe = کپڑوں کی الماری۔"
+     ],
+     "mistake": "Furnitures کہنا۔ صحیح: furniture۔",
+     "phrase": {
+      "ar": "Furniture",
+      "tr": "",
+      "en": "فرنیچر",
+      "parts": [
+       {
+        "ar": "table",
+        "tr": "ٹیبل",
+        "en": "میز"
+       },
+       {
+        "ar": "chair",
+        "tr": "چیئر",
+        "en": "کرسی"
+       },
+       {
+        "ar": "bed",
+        "tr": "بیڈ",
+        "en": "بستر، پلنگ"
+       },
+       {
+        "ar": "cupboard",
+        "tr": "کبرڈ",
+        "en": "الماری"
+       },
+       {
+        "ar": "sofa",
+        "tr": "صوفہ",
+        "en": "صوفہ"
+       }
+      ],
+      "arSay": "Table. Chair. Bed. Cupboard. Sofa."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Things",
+     "sub": "گھر کی چیزیں",
+     "caption": "fan = پنکھا · light = بتی · key = چابی · stairs = سیڑھیاں · garden = باغیچہ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: fan یعنی پنکھا، light یعنی بتی، key یعنی چابی، stairs یعنی سیڑھیاں، garden یعنی باغیچہ۔ Turn on the fan = پنکھا چلائیں۔",
+     "points": [
+      "Turn on the fan = پنکھا چلائیں۔",
+      "Upstairs = اوپر، downstairs = نیچے۔"
+     ],
+     "mistake": "Close the fan کہنا۔ صحیح: turn off the fan۔",
+     "phrase": {
+      "ar": "Things",
+      "tr": "",
+      "en": "گھر کی چیزیں",
+      "parts": [
+       {
+        "ar": "fan",
+        "tr": "فین",
+        "en": "پنکھا"
+       },
+       {
+        "ar": "light",
+        "tr": "لائٹ",
+        "en": "بتی"
+       },
+       {
+        "ar": "key",
+        "tr": "کی",
+        "en": "چابی"
+       },
+       {
+        "ar": "stairs",
+        "tr": "سٹیئرز",
+        "en": "سیڑھیاں"
+       },
+       {
+        "ar": "garden",
+        "tr": "گارڈن",
+        "en": "باغیچہ"
+       }
+      ],
+      "arSay": "Fan. Light. Key. Stairs. Garden."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Daily use",
+     "sub": "روز کی چیزیں",
+     "caption": "fridge = فریج · soap = صابن · towel = تولیہ · blanket = کمبل · pillow = تکیہ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: fridge یعنی فریج، soap یعنی صابن، towel یعنی تولیہ، blanket یعنی کمبل، pillow یعنی تکیہ۔ Bucket = بالٹی، mirror = آئینہ۔",
+     "points": [
+      "Bucket = بالٹی، mirror = آئینہ۔",
+      "Sheet = چادر۔"
+     ],
+     "mistake": "Towel کو ٹاول بولنا۔ صحیح: ٹاؤل۔",
+     "phrase": {
+      "ar": "Daily use",
+      "tr": "",
+      "en": "روز کی چیزیں",
+      "parts": [
+       {
+        "ar": "fridge",
+        "tr": "فرِج",
+        "en": "فریج"
+       },
+       {
+        "ar": "soap",
+        "tr": "سوپ",
+        "en": "صابن"
+       },
+       {
+        "ar": "towel",
+        "tr": "ٹاؤل",
+        "en": "تولیہ"
+       },
+       {
+        "ar": "blanket",
+        "tr": "بلینکٹ",
+        "en": "کمبل"
+       },
+       {
+        "ar": "pillow",
+        "tr": "پِلو",
+        "en": "تکیہ"
+       }
+      ],
+      "arSay": "Fridge. Soap. Towel. Blanket. Pillow."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-clothes",
+   "title": "Clothes and Colours",
+   "lang": "en",
+   "emoji": "07",
+   "accent": "amber",
+   "hook": "کپڑے، رنگ، اور کپڑے پہننے کے الفاظ۔",
+   "intro": "اس سبق میں کپڑوں اور رنگوں کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Shirt، trousers، shoes: بنیادی کپڑے۔",
+    "Red، blue، green: رنگ۔",
+    "Wear = پہننا، try on = آزما کر دیکھنا۔"
+   ],
+   "quiz": {
+    "q": "دکان میں کپڑا پہن کر دیکھنے کے لیے کیا کہیں گے؟",
+    "options": [
+     "Can I wear it?",
+     "Can I try it on?",
+     "Can I put it?",
+     "Can I see on?"
+    ],
+    "answer": 1,
+    "why": "Try on یعنی پہن کر دیکھنا: Can I try it on?"
+   },
+   "steps": [
+    {
+     "title": "Clothes",
+     "sub": "بنیادی کپڑے",
+     "caption": "shirt = قمیض · trousers = پتلون · shoes = جوتے · socks = جرابیں · jacket = جیکٹ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: shirt یعنی قمیض، trousers یعنی پتلون، shoes یعنی جوتے، socks یعنی جرابیں، jacket یعنی جیکٹ۔ Trousers ہمیشہ جمع: my trousers are new۔",
+     "points": [
+      "Trousers ہمیشہ جمع: my trousers are new۔",
+      "امریکہ میں trousers کو pants کہتے ہیں۔"
+     ],
+     "mistake": "A trouser کہنا۔ صحیح: a pair of trousers۔",
+     "phrase": {
+      "ar": "Clothes",
+      "tr": "",
+      "en": "بنیادی کپڑے",
+      "parts": [
+       {
+        "ar": "shirt",
+        "tr": "شرٹ",
+        "en": "قمیض"
+       },
+       {
+        "ar": "trousers",
+        "tr": "ٹراؤزرز",
+        "en": "پتلون"
+       },
+       {
+        "ar": "shoes",
+        "tr": "شوز",
+        "en": "جوتے"
+       },
+       {
+        "ar": "socks",
+        "tr": "ساکس",
+        "en": "جرابیں"
+       },
+       {
+        "ar": "jacket",
+        "tr": "جیکٹ",
+        "en": "جیکٹ"
+       }
+      ],
+      "arSay": "Shirt. Trousers. Shoes. Socks. Jacket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "More clothes",
+     "sub": "اور کپڑے",
+     "caption": "dress = لباس، فراک · scarf = دوپٹہ، مفلر · cap = ٹوپی · belt = پیٹی · watch = گھڑی",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: dress یعنی لباس، فراک، scarf یعنی دوپٹہ، مفلر، cap یعنی ٹوپی، belt یعنی پیٹی، watch یعنی گھڑی۔ Shalwar kameez انگریزی میں بھی یہی ہے۔",
+     "points": [
+      "Shalwar kameez انگریزی میں بھی یہی ہے۔",
+      "Sweater = سویٹر۔"
+     ],
+     "mistake": "Watch اور clock کو ملانا۔ کلائی پر watch، دیوار پر clock۔",
+     "phrase": {
+      "ar": "More clothes",
+      "tr": "",
+      "en": "اور کپڑے",
+      "parts": [
+       {
+        "ar": "dress",
+        "tr": "ڈریس",
+        "en": "لباس، فراک"
+       },
+       {
+        "ar": "scarf",
+        "tr": "سکارف",
+        "en": "دوپٹہ، مفلر"
+       },
+       {
+        "ar": "cap",
+        "tr": "کیپ",
+        "en": "ٹوپی"
+       },
+       {
+        "ar": "belt",
+        "tr": "بیلٹ",
+        "en": "پیٹی"
+       },
+       {
+        "ar": "watch",
+        "tr": "واچ",
+        "en": "گھڑی"
+       }
+      ],
+      "arSay": "Dress. Scarf. Cap. Belt. Watch."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Colours 1",
+     "sub": "رنگ",
+     "caption": "red = لال · blue = نیلا · green = سبز · yellow = پیلا · black = کالا",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: red یعنی لال، blue یعنی نیلا، green یعنی سبز، yellow یعنی پیلا، black یعنی کالا۔ Dark blue = گہرا نیلا، light blue = ہلکا نیلا۔",
+     "points": [
+      "Dark blue = گہرا نیلا، light blue = ہلکا نیلا۔",
+      "رنگ چیز سے پہلے: a red car۔"
+     ],
+     "mistake": "A car red کہنا۔ صحیح: a red car۔",
+     "phrase": {
+      "ar": "Colours 1",
+      "tr": "",
+      "en": "رنگ",
+      "parts": [
+       {
+        "ar": "red",
+        "tr": "ریڈ",
+        "en": "لال"
+       },
+       {
+        "ar": "blue",
+        "tr": "بلُو",
+        "en": "نیلا"
+       },
+       {
+        "ar": "green",
+        "tr": "گرین",
+        "en": "سبز"
+       },
+       {
+        "ar": "yellow",
+        "tr": "ییلو",
+        "en": "پیلا"
+       },
+       {
+        "ar": "black",
+        "tr": "بلیک",
+        "en": "کالا"
+       }
+      ],
+      "arSay": "Red. Blue. Green. Yellow. Black."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Colours 2",
+     "sub": "اور رنگ",
+     "caption": "white = سفید · brown = بھورا · grey = سلیٹی · pink = گلابی · orange = نارنجی",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: white یعنی سفید، brown یعنی بھورا، grey یعنی سلیٹی، pink یعنی گلابی، orange یعنی نارنجی۔ Orange پھل بھی ہے اور رنگ بھی۔",
+     "points": [
+      "Orange پھل بھی ہے اور رنگ بھی۔",
+      "Purple = جامنی۔"
+     ],
+     "mistake": "Colour کو کلر ہی بولیں۔ امریکہ میں ہجے color۔",
+     "phrase": {
+      "ar": "Colours 2",
+      "tr": "",
+      "en": "اور رنگ",
+      "parts": [
+       {
+        "ar": "white",
+        "tr": "وائٹ",
+        "en": "سفید"
+       },
+       {
+        "ar": "brown",
+        "tr": "براؤن",
+        "en": "بھورا"
+       },
+       {
+        "ar": "grey",
+        "tr": "گرے",
+        "en": "سلیٹی"
+       },
+       {
+        "ar": "pink",
+        "tr": "پِنک",
+        "en": "گلابی"
+       },
+       {
+        "ar": "orange",
+        "tr": "اورنج",
+        "en": "نارنجی"
+       }
+      ],
+      "arSay": "White. Brown. Grey. Pink. Orange."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Wearing",
+     "sub": "پہننا",
+     "caption": "wear = پہننا · try on = پہن کر دیکھنا · size = ناپ · fit = پورا آنا · pocket = جیب",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: wear یعنی پہننا، try on یعنی پہن کر دیکھنا، size یعنی ناپ، fit یعنی پورا آنا، pocket یعنی جیب۔ It fits = یہ پورا ہے۔",
+     "points": [
+      "It fits = یہ پورا ہے۔",
+      "It doesn't fit = یہ پورا نہیں۔"
+     ],
+     "mistake": "I am wearing کو I am putting کہنا۔ پہنے ہوئے کے لیے wearing۔",
+     "phrase": {
+      "ar": "Wearing",
+      "tr": "",
+      "en": "پہننا",
+      "parts": [
+       {
+        "ar": "wear",
+        "tr": "ویئر",
+        "en": "پہننا"
+       },
+       {
+        "ar": "try on",
+        "tr": "ٹرائی آن",
+        "en": "پہن کر دیکھنا"
+       },
+       {
+        "ar": "size",
+        "tr": "سائز",
+        "en": "ناپ"
+       },
+       {
+        "ar": "fit",
+        "tr": "فِٹ",
+        "en": "پورا آنا"
+       },
+       {
+        "ar": "pocket",
+        "tr": "پاکٹ",
+        "en": "جیب"
+       }
+      ],
+      "arSay": "Wear. Try on. Size. Fit. Pocket."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-town",
+   "title": "Town and Places",
+   "lang": "en",
+   "emoji": "08",
+   "accent": "amber",
+   "hook": "شہر کی جگہیں: بازار، بینک، ہسپتال، سٹیشن۔",
+   "intro": "اس سبق میں شہر کی جگہوں کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Market، bank، hospital، school۔",
+    "Bus stop، station، airport: سفر کی جگہیں۔",
+    "Corner = کونا، crossing = چوک۔"
+   ],
+   "quiz": {
+    "q": "Post office کہاں جاتے ہیں؟",
+    "options": [
+     "دوا لینے",
+     "خط بھیجنے",
+     "پیسے نکالنے",
+     "نماز پڑھنے"
+    ],
+    "answer": 1,
+    "why": "Post office یعنی ڈاک خانہ، جہاں خط اور پارسل بھیجتے ہیں۔"
+   },
+   "steps": [
+    {
+     "title": "Places 1",
+     "sub": "اہم جگہیں",
+     "caption": "market = بازار · shop = دکان · bank = بینک · hospital = ہسپتال · school = اسکول",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: market یعنی بازار، shop یعنی دکان، bank یعنی بینک، hospital یعنی ہسپتال، school یعنی اسکول۔ Supermarket = بڑا سٹور۔",
+     "points": [
+      "Supermarket = بڑا سٹور۔",
+      "Clinic = چھوٹا ہسپتال۔"
+     ],
+     "mistake": "Hospital کو اسپتال بولنا۔ شروع میں ہ: ہاسپٹل۔",
+     "phrase": {
+      "ar": "Places 1",
+      "tr": "",
+      "en": "اہم جگہیں",
+      "parts": [
+       {
+        "ar": "market",
+        "tr": "مارکیٹ",
+        "en": "بازار"
+       },
+       {
+        "ar": "shop",
+        "tr": "شاپ",
+        "en": "دکان"
+       },
+       {
+        "ar": "bank",
+        "tr": "بینک",
+        "en": "بینک"
+       },
+       {
+        "ar": "hospital",
+        "tr": "ہاسپٹل",
+        "en": "ہسپتال"
+       },
+       {
+        "ar": "school",
+        "tr": "سکول",
+        "en": "اسکول"
+       }
+      ],
+      "arSay": "Market. Shop. Bank. Hospital. School."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Places 2",
+     "sub": "اور جگہیں",
+     "caption": "mosque = مسجد · park = باغ · road = سڑک · street = گلی · bridge = پل",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: mosque یعنی مسجد، park یعنی باغ، road یعنی سڑک، street یعنی گلی، bridge یعنی پل۔ Main road = بڑی سڑک۔",
+     "points": [
+      "Main road = بڑی سڑک۔",
+      "Street کے نام: 5th Street۔"
+     ],
+     "mistake": "Mosque کو ماسکیو بولنا۔ صحیح: ماسک۔",
+     "phrase": {
+      "ar": "Places 2",
+      "tr": "",
+      "en": "اور جگہیں",
+      "parts": [
+       {
+        "ar": "mosque",
+        "tr": "ماسک",
+        "en": "مسجد"
+       },
+       {
+        "ar": "park",
+        "tr": "پارک",
+        "en": "باغ"
+       },
+       {
+        "ar": "road",
+        "tr": "روڈ",
+        "en": "سڑک"
+       },
+       {
+        "ar": "street",
+        "tr": "سٹریٹ",
+        "en": "گلی"
+       },
+       {
+        "ar": "bridge",
+        "tr": "برِج",
+        "en": "پل"
+       }
+      ],
+      "arSay": "Mosque. Park. Road. Street. Bridge."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Travel",
+     "sub": "سفر",
+     "caption": "bus stop = بس اڈا · station = سٹیشن · airport = ہوائی اڈا · ticket = ٹکٹ · platform = پلیٹ فارم",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: bus stop یعنی بس اڈا، station یعنی سٹیشن، airport یعنی ہوائی اڈا، ticket یعنی ٹکٹ، platform یعنی پلیٹ فارم۔ One-way ticket = ایک طرف کا ٹکٹ۔",
+     "points": [
+      "One-way ticket = ایک طرف کا ٹکٹ۔",
+      "Return ticket = آنے جانے کا ٹکٹ۔"
+     ],
+     "mistake": "Station کو اسٹیشن بولنا۔ شروع میں اِ نہیں۔",
+     "phrase": {
+      "ar": "Travel",
+      "tr": "",
+      "en": "سفر",
+      "parts": [
+       {
+        "ar": "bus stop",
+        "tr": "بس سٹاپ",
+        "en": "بس اڈا"
+       },
+       {
+        "ar": "station",
+        "tr": "سٹیشن",
+        "en": "سٹیشن"
+       },
+       {
+        "ar": "airport",
+        "tr": "ایئرپورٹ",
+        "en": "ہوائی اڈا"
+       },
+       {
+        "ar": "ticket",
+        "tr": "ٹکٹ",
+        "en": "ٹکٹ"
+       },
+       {
+        "ar": "platform",
+        "tr": "پلیٹ فارم",
+        "en": "پلیٹ فارم"
+       }
+      ],
+      "arSay": "Bus stop. Station. Airport. Ticket. Platform."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Services",
+     "sub": "خدمات",
+     "caption": "police station = تھانہ · post office = ڈاک خانہ · pharmacy = دوا خانہ · restaurant = ہوٹل، ریسٹورنٹ · hotel = رہنے کا ہوٹل",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: police station یعنی تھانہ، post office یعنی ڈاک خانہ، pharmacy یعنی دوا خانہ، restaurant یعنی ہوٹل، ریسٹورنٹ، hotel یعنی رہنے کا ہوٹل۔ انگریزی میں hotel صرف رہنے کی جگہ ہے۔",
+     "points": [
+      "انگریزی میں hotel صرف رہنے کی جگہ ہے۔",
+      "کھانے کی جگہ restaurant ہے۔"
+     ],
+     "mistake": "کھانے کی جگہ کو hotel کہنا۔ وہاں restaurant کہیں۔",
+     "phrase": {
+      "ar": "Services",
+      "tr": "",
+      "en": "خدمات",
+      "parts": [
+       {
+        "ar": "police station",
+        "tr": "پولیس سٹیشن",
+        "en": "تھانہ"
+       },
+       {
+        "ar": "post office",
+        "tr": "پوسٹ آفس",
+        "en": "ڈاک خانہ"
+       },
+       {
+        "ar": "pharmacy",
+        "tr": "فارمیسی",
+        "en": "دوا خانہ"
+       },
+       {
+        "ar": "restaurant",
+        "tr": "ریسٹورنٹ",
+        "en": "ہوٹل، ریسٹورنٹ"
+       },
+       {
+        "ar": "hotel",
+        "tr": "ہوٹل",
+        "en": "رہنے کا ہوٹل"
+       }
+      ],
+      "arSay": "Police station. Post office. Pharmacy. Restaurant. Hotel."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Where",
+     "sub": "جگہ بتانا",
+     "caption": "corner = کونا · crossing = چوک، کراسنگ · next to = ساتھ · opposite = سامنے · behind = پیچھے",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: corner یعنی کونا، crossing یعنی چوک، کراسنگ، next to یعنی ساتھ، opposite یعنی سامنے، behind یعنی پیچھے۔ On the corner = کونے پر۔",
+     "points": [
+      "On the corner = کونے پر۔",
+      "In front of = آگے۔"
+     ],
+     "mistake": "Opposite of the bank کہنا۔ صحیح: opposite the bank۔",
+     "phrase": {
+      "ar": "Where",
+      "tr": "",
+      "en": "جگہ بتانا",
+      "parts": [
+       {
+        "ar": "corner",
+        "tr": "کارنر",
+        "en": "کونا"
+       },
+       {
+        "ar": "crossing",
+        "tr": "کراسنگ",
+        "en": "چوک، کراسنگ"
+       },
+       {
+        "ar": "next to",
+        "tr": "نیکسٹ ٹو",
+        "en": "ساتھ"
+       },
+       {
+        "ar": "opposite",
+        "tr": "اپوزٹ",
+        "en": "سامنے"
+       },
+       {
+        "ar": "behind",
+        "tr": "بیہائنڈ",
+        "en": "پیچھے"
+       }
+      ],
+      "arSay": "Corner. Crossing. Next to. Opposite. Behind."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-work",
+   "title": "Work and School",
+   "lang": "en",
+   "emoji": "09",
+   "accent": "amber",
+   "hook": "نوکری، دفتر، تعلیم اور ٹیکنالوجی کے الفاظ۔",
+   "intro": "اس سبق میں کام اور پڑھائی کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Job، salary، meeting: دفتر۔",
+    "Exam، homework، class: اسکول۔",
+    "Leave = چھٹی، holiday = تعطیل۔"
+   ],
+   "quiz": {
+    "q": "Salary کا مطلب کیا ہے؟",
+    "options": [
+     "چھٹی",
+     "تنخواہ",
+     "دفتر",
+     "ملاقات"
+    ],
+    "answer": 1,
+    "why": "Salary یعنی تنخواہ۔ چھٹی کے لیے leave یا holiday۔"
+   },
+   "steps": [
+    {
+     "title": "Office",
+     "sub": "دفتر",
+     "caption": "job = نوکری · office = دفتر · manager = افسر، مینیجر · salary = تنخواہ · meeting = اجلاس",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: job یعنی نوکری، office یعنی دفتر، manager یعنی افسر، مینیجر، salary یعنی تنخواہ، meeting یعنی اجلاس۔ Boss = افسر (غیر رسمی)۔",
+     "points": [
+      "Boss = افسر (غیر رسمی)۔",
+      "Colleague = ساتھی کارکن۔"
+     ],
+     "mistake": "I am doing job کہنا۔ صحیح: I have a job یا I work at ...۔",
+     "phrase": {
+      "ar": "Office",
+      "tr": "",
+      "en": "دفتر",
+      "parts": [
+       {
+        "ar": "job",
+        "tr": "جاب",
+        "en": "نوکری"
+       },
+       {
+        "ar": "office",
+        "tr": "آفس",
+        "en": "دفتر"
+       },
+       {
+        "ar": "manager",
+        "tr": "مینیجر",
+        "en": "افسر، مینیجر"
+       },
+       {
+        "ar": "salary",
+        "tr": "سیلری",
+        "en": "تنخواہ"
+       },
+       {
+        "ar": "meeting",
+        "tr": "میٹنگ",
+        "en": "اجلاس"
+       }
+      ],
+      "arSay": "Job. Office. Manager. Salary. Meeting."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "School",
+     "sub": "اسکول",
+     "caption": "teacher = استاد · student = طالب علم · class = جماعت · exam = امتحان · homework = گھر کا کام",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: teacher یعنی استاد، student یعنی طالب علم، class یعنی جماعت، exam یعنی امتحان، homework یعنی گھر کا کام۔ Pass ↔ fail = کامیاب ↔ ناکام۔",
+     "points": [
+      "Pass ↔ fail = کامیاب ↔ ناکام۔",
+      "Marks = نمبر۔"
+     ],
+     "mistake": "Give exam کہنا۔ صحیح: take an exam۔",
+     "phrase": {
+      "ar": "School",
+      "tr": "",
+      "en": "اسکول",
+      "parts": [
+       {
+        "ar": "teacher",
+        "tr": "ٹیچر",
+        "en": "استاد"
+       },
+       {
+        "ar": "student",
+        "tr": "سٹوڈنٹ",
+        "en": "طالب علم"
+       },
+       {
+        "ar": "class",
+        "tr": "کلاس",
+        "en": "جماعت"
+       },
+       {
+        "ar": "exam",
+        "tr": "ایگزام",
+        "en": "امتحان"
+       },
+       {
+        "ar": "homework",
+        "tr": "ہوم ورک",
+        "en": "گھر کا کام"
+       }
+      ],
+      "arSay": "Teacher. Student. Class. Exam. Homework."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Jobs",
+     "sub": "پیشے",
+     "caption": "doctor = ڈاکٹر · nurse = نرس · engineer = انجینئر · driver = ڈرائیور · shopkeeper = دکاندار",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: doctor یعنی ڈاکٹر، nurse یعنی نرس، engineer یعنی انجینئر، driver یعنی ڈرائیور، shopkeeper یعنی دکاندار۔ Farmer = کسان، tailor = درزی۔",
+     "points": [
+      "Farmer = کسان، tailor = درزی۔",
+      "Pilot = ہوا باز۔"
+     ],
+     "mistake": "He is doctor کہنا۔ صحیح: He is a doctor۔",
+     "phrase": {
+      "ar": "Jobs",
+      "tr": "",
+      "en": "پیشے",
+      "parts": [
+       {
+        "ar": "doctor",
+        "tr": "ڈاکٹر",
+        "en": "ڈاکٹر"
+       },
+       {
+        "ar": "nurse",
+        "tr": "نرس",
+        "en": "نرس"
+       },
+       {
+        "ar": "engineer",
+        "tr": "انجینئر",
+        "en": "انجینئر"
+       },
+       {
+        "ar": "driver",
+        "tr": "ڈرائیور",
+        "en": "ڈرائیور"
+       },
+       {
+        "ar": "shopkeeper",
+        "tr": "شاپ کیپر",
+        "en": "دکاندار"
+       }
+      ],
+      "arSay": "Doctor. Nurse. Engineer. Driver. Shopkeeper."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Technology",
+     "sub": "ٹیکنالوجی",
+     "caption": "computer = کمپیوٹر · phone = فون · email = ای میل · message = پیغام · password = خفیہ لفظ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: computer یعنی کمپیوٹر، phone یعنی فون، email یعنی ای میل، message یعنی پیغام، password یعنی خفیہ لفظ۔ Send a message = پیغام بھیجنا۔",
+     "points": [
+      "Send a message = پیغام بھیجنا۔",
+      "Charger = چارجر۔"
+     ],
+     "mistake": "Do message کہنا۔ صحیح: send a message یا text someone۔",
+     "phrase": {
+      "ar": "Technology",
+      "tr": "",
+      "en": "ٹیکنالوجی",
+      "parts": [
+       {
+        "ar": "computer",
+        "tr": "کمپیوٹر",
+        "en": "کمپیوٹر"
+       },
+       {
+        "ar": "phone",
+        "tr": "فون",
+        "en": "فون"
+       },
+       {
+        "ar": "email",
+        "tr": "ای میل",
+        "en": "ای میل"
+       },
+       {
+        "ar": "message",
+        "tr": "میسج",
+        "en": "پیغام"
+       },
+       {
+        "ar": "password",
+        "tr": "پاس ورڈ",
+        "en": "خفیہ لفظ"
+       }
+      ],
+      "arSay": "Computer. Phone. Email. Message. Password."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Time off",
+     "sub": "چھٹی اور وقت",
+     "caption": "busy = مصروف · free = فارغ، مفت · holiday = تعطیل · leave = چھٹی (دفتر سے) · interview = انٹرویو",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: busy یعنی مصروف، free یعنی فارغ، مفت، holiday یعنی تعطیل، leave یعنی چھٹی (دفتر سے)، interview یعنی انٹرویو۔ On leave = چھٹی پر۔",
+     "points": [
+      "On leave = چھٹی پر۔",
+      "Free کے دو مطلب: فارغ اور مفت۔"
+     ],
+     "mistake": "Busy کو بِسی بولنا۔ صحیح: بِزی۔",
+     "phrase": {
+      "ar": "Time off",
+      "tr": "",
+      "en": "چھٹی اور وقت",
+      "parts": [
+       {
+        "ar": "busy",
+        "tr": "بِزی",
+        "en": "مصروف"
+       },
+       {
+        "ar": "free",
+        "tr": "فری",
+        "en": "فارغ، مفت"
+       },
+       {
+        "ar": "holiday",
+        "tr": "ہالی ڈے",
+        "en": "تعطیل"
+       },
+       {
+        "ar": "leave",
+        "tr": "لِیو",
+        "en": "چھٹی (دفتر سے)"
+       },
+       {
+        "ar": "interview",
+        "tr": "انٹرویو",
+        "en": "انٹرویو"
+       }
+      ],
+      "arSay": "Busy. Free. Holiday. Leave. Interview."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-time",
+   "title": "Time and Weather",
+   "lang": "en",
+   "emoji": "10",
+   "accent": "amber",
+   "hook": "وقت، کتنی بار، موسم اور رتیں۔",
+   "intro": "اس سبق میں وقت اور موسم کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Second، minute، hour، day، week، month، year۔",
+    "Always، usually، sometimes، never: کتنی بار۔",
+    "Summer، winter، spring، autumn: موسم۔"
+   ],
+   "quiz": {
+    "q": "Never کا مطلب کیا ہے؟",
+    "options": [
+     "ہمیشہ",
+     "کبھی کبھی",
+     "کبھی نہیں",
+     "اکثر"
+    ],
+    "answer": 2,
+    "why": "Never یعنی کبھی نہیں۔ Always ہمیشہ اور sometimes کبھی کبھی۔"
+   },
+   "steps": [
+    {
+     "title": "Time 1",
+     "sub": "وقت کی اکائیاں",
+     "caption": "second = سیکنڈ · minute = منٹ · hour = گھنٹہ · day = دن · week = ہفتہ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: second یعنی سیکنڈ، minute یعنی منٹ، hour یعنی گھنٹہ، day یعنی دن، week یعنی ہفتہ۔ Hour میں H خاموش ہے: an hour۔",
+     "points": [
+      "Hour میں H خاموش ہے: an hour۔",
+      "Second کا دوسرا مطلب: دوسرا۔"
+     ],
+     "mistake": "A hour کہنا۔ صحیح: an hour۔",
+     "phrase": {
+      "ar": "Time 1",
+      "tr": "",
+      "en": "وقت کی اکائیاں",
+      "parts": [
+       {
+        "ar": "second",
+        "tr": "سیکنڈ",
+        "en": "سیکنڈ"
+       },
+       {
+        "ar": "minute",
+        "tr": "مِنٹ",
+        "en": "منٹ"
+       },
+       {
+        "ar": "hour",
+        "tr": "آور",
+        "en": "گھنٹہ"
+       },
+       {
+        "ar": "day",
+        "tr": "ڈے",
+        "en": "دن"
+       },
+       {
+        "ar": "week",
+        "tr": "وِیک",
+        "en": "ہفتہ"
+       }
+      ],
+      "arSay": "Second. Minute. Hour. Day. Week."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Time 2",
+     "sub": "مہینے اور سال",
+     "caption": "month = مہینہ · year = سال · tonight = آج رات · weekend = ہفتے کا آخر · date = تاریخ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: month یعنی مہینہ، year یعنی سال، tonight یعنی آج رات، weekend یعنی ہفتے کا آخر، date یعنی تاریخ۔ What's the date today? = آج کیا تاریخ ہے؟",
+     "points": [
+      "What's the date today? = آج کیا تاریخ ہے؟",
+      "Last year = پچھلے سال۔"
+     ],
+     "mistake": "Year اور ear کو ملانا۔ Year میں ی کی آواز: ییئر۔",
+     "phrase": {
+      "ar": "Time 2",
+      "tr": "",
+      "en": "مہینے اور سال",
+      "parts": [
+       {
+        "ar": "month",
+        "tr": "منتھ",
+        "en": "مہینہ"
+       },
+       {
+        "ar": "year",
+        "tr": "ایئر",
+        "en": "سال"
+       },
+       {
+        "ar": "tonight",
+        "tr": "ٹونائٹ",
+        "en": "آج رات"
+       },
+       {
+        "ar": "weekend",
+        "tr": "ویک اینڈ",
+        "en": "ہفتے کا آخر"
+       },
+       {
+        "ar": "date",
+        "tr": "ڈیٹ",
+        "en": "تاریخ"
+       }
+      ],
+      "arSay": "Month. Year. Tonight. Weekend. Date."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How often",
+     "sub": "کتنی بار",
+     "caption": "always = ہمیشہ · usually = عموماً · often = اکثر · sometimes = کبھی کبھی · never = کبھی نہیں",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: always یعنی ہمیشہ، usually یعنی عموماً، often یعنی اکثر، sometimes یعنی کبھی کبھی، never یعنی کبھی نہیں۔ یہ الفاظ فعل سے پہلے آتے ہیں: I always walk۔",
+     "points": [
+      "یہ الفاظ فعل سے پہلے آتے ہیں: I always walk۔",
+      "Often میں T اکثر خاموش: آفن۔"
+     ],
+     "mistake": "I go always کہنا۔ صحیح: I always go۔",
+     "phrase": {
+      "ar": "How often",
+      "tr": "",
+      "en": "کتنی بار",
+      "parts": [
+       {
+        "ar": "always",
+        "tr": "آلویز",
+        "en": "ہمیشہ"
+       },
+       {
+        "ar": "usually",
+        "tr": "یوژولی",
+        "en": "عموماً"
+       },
+       {
+        "ar": "often",
+        "tr": "آفن",
+        "en": "اکثر"
+       },
+       {
+        "ar": "sometimes",
+        "tr": "سم ٹائمز",
+        "en": "کبھی کبھی"
+       },
+       {
+        "ar": "never",
+        "tr": "نیور",
+        "en": "کبھی نہیں"
+       }
+      ],
+      "arSay": "Always. Usually. Often. Sometimes. Never."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Weather",
+     "sub": "موسم",
+     "caption": "sun = سورج، دھوپ · rain = بارش · wind = ہوا · cloud = بادل · weather = موسم",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: sun یعنی سورج، دھوپ، rain یعنی بارش، wind یعنی ہوا، cloud یعنی بادل، weather یعنی موسم۔ It's raining = بارش ہو رہی ہے۔",
+     "points": [
+      "It's raining = بارش ہو رہی ہے۔",
+      "It's sunny = دھوپ ہے۔"
+     ],
+     "mistake": "Weather اور whether کو ملانا۔ دونوں ویدر، مطلب الگ۔",
+     "phrase": {
+      "ar": "Weather",
+      "tr": "",
+      "en": "موسم",
+      "parts": [
+       {
+        "ar": "sun",
+        "tr": "سن",
+        "en": "سورج، دھوپ"
+       },
+       {
+        "ar": "rain",
+        "tr": "رین",
+        "en": "بارش"
+       },
+       {
+        "ar": "wind",
+        "tr": "وِنڈ",
+        "en": "ہوا"
+       },
+       {
+        "ar": "cloud",
+        "tr": "کلاؤڈ",
+        "en": "بادل"
+       },
+       {
+        "ar": "weather",
+        "tr": "ویدر",
+        "en": "موسم"
+       }
+      ],
+      "arSay": "Sun. Rain. Wind. Cloud. Weather."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Seasons",
+     "sub": "رتیں",
+     "caption": "summer = گرمی · winter = سردی · spring = بہار · autumn = خزاں · season = موسم، رت",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: summer یعنی گرمی، winter یعنی سردی، spring یعنی بہار، autumn یعنی خزاں، season یعنی موسم، رت۔ Autumn میں n خاموش ہے۔ امریکہ میں fall۔",
+     "points": [
+      "Autumn میں n خاموش ہے۔ امریکہ میں fall۔",
+      "In summer = گرمیوں میں۔"
+     ],
+     "mistake": "In the summers کہنا۔ صحیح: in summer۔",
+     "phrase": {
+      "ar": "Seasons",
+      "tr": "",
+      "en": "رتیں",
+      "parts": [
+       {
+        "ar": "summer",
+        "tr": "سمر",
+        "en": "گرمی"
+       },
+       {
+        "ar": "winter",
+        "tr": "وِنٹر",
+        "en": "سردی"
+       },
+       {
+        "ar": "spring",
+        "tr": "سپرنگ",
+        "en": "بہار"
+       },
+       {
+        "ar": "autumn",
+        "tr": "آٹم",
+        "en": "خزاں"
+       },
+       {
+        "ar": "season",
+        "tr": "سیزن",
+        "en": "موسم، رت"
+       }
+      ],
+      "arSay": "Summer. Winter. Spring. Autumn. Season."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-people",
+   "title": "Feelings and People",
+   "lang": "en",
+   "emoji": "11",
+   "accent": "amber",
+   "hook": "جذبات، لوگ، اور شخصیت کے الفاظ۔",
+   "intro": "اس سبق میں جذبات اور لوگوں کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "Happy، sad، angry، tired: جذبات۔",
+    "Man → men، woman → women، child → children۔",
+    "Polite = شائستہ، rude = بدتمیز۔"
+   ],
+   "quiz": {
+    "q": "Women کا تلفظ کیا ہے؟",
+    "options": [
+     "وومن",
+     "وِمن",
+     "ویمن",
+     "وومین"
+    ],
+    "answer": 1,
+    "why": "Woman کو وومن اور women کو وِمن بولتے ہیں۔"
+   },
+   "steps": [
+    {
+     "title": "Feelings 1",
+     "sub": "جذبات",
+     "caption": "happy = خوش · sad = اداس · angry = ناراض، غصے میں · tired = تھکا ہوا · worried = پریشان",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: happy یعنی خوش، sad یعنی اداس، angry یعنی ناراض، غصے میں، tired یعنی تھکا ہوا، worried یعنی پریشان۔ I'm tired = میں تھک گیا ہوں۔",
+     "points": [
+      "I'm tired = میں تھک گیا ہوں۔",
+      "Don't worry = فکر نہ کریں۔"
+     ],
+     "mistake": "I am tension کہنا۔ صحیح: I am worried یا stressed۔",
+     "phrase": {
+      "ar": "Feelings 1",
+      "tr": "",
+      "en": "جذبات",
+      "parts": [
+       {
+        "ar": "happy",
+        "tr": "ہیپی",
+        "en": "خوش"
+       },
+       {
+        "ar": "sad",
+        "tr": "سیڈ",
+        "en": "اداس"
+       },
+       {
+        "ar": "angry",
+        "tr": "اینگری",
+        "en": "ناراض، غصے میں"
+       },
+       {
+        "ar": "tired",
+        "tr": "ٹائرڈ",
+        "en": "تھکا ہوا"
+       },
+       {
+        "ar": "worried",
+        "tr": "ورِیڈ",
+        "en": "پریشان"
+       }
+      ],
+      "arSay": "Happy. Sad. Angry. Tired. Worried."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Feelings 2",
+     "sub": "اور جذبات",
+     "caption": "afraid = ڈرا ہوا · excited = پرجوش · bored = بیزار · proud = فخر محسوس کرنا · sorry = افسوس، معذرت",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: afraid یعنی ڈرا ہوا، excited یعنی پرجوش، bored یعنی بیزار، proud یعنی فخر محسوس کرنا، sorry یعنی افسوس، معذرت۔ I'm proud of you = مجھے تم پر فخر ہے۔",
+     "points": [
+      "I'm proud of you = مجھے تم پر فخر ہے۔",
+      "Afraid of = ... سے ڈرنا۔"
+     ],
+     "mistake": "I am boring کہنا۔ اس کا مطلب ہے میں بور آدمی ہوں۔ صحیح: I am bored۔",
+     "phrase": {
+      "ar": "Feelings 2",
+      "tr": "",
+      "en": "اور جذبات",
+      "parts": [
+       {
+        "ar": "afraid",
+        "tr": "افریڈ",
+        "en": "ڈرا ہوا"
+       },
+       {
+        "ar": "excited",
+        "tr": "ایکسائٹڈ",
+        "en": "پرجوش"
+       },
+       {
+        "ar": "bored",
+        "tr": "بورڈ",
+        "en": "بیزار"
+       },
+       {
+        "ar": "proud",
+        "tr": "پراؤڈ",
+        "en": "فخر محسوس کرنا"
+       },
+       {
+        "ar": "sorry",
+        "tr": "ساری",
+        "en": "افسوس، معذرت"
+       }
+      ],
+      "arSay": "Afraid. Excited. Bored. Proud. Sorry."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "People",
+     "sub": "لوگ",
+     "caption": "man / men = مرد / مرد (جمع) · woman / women = عورت / عورتیں · boy = لڑکا · girl = لڑکی · child / children = بچہ / بچے",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: man / men یعنی مرد / مرد (جمع)، woman / women یعنی عورت / عورتیں، boy یعنی لڑکا، girl یعنی لڑکی، child / children یعنی بچہ / بچے۔ بے قاعدہ جمع: men، women، children۔",
+     "points": [
+      "بے قاعدہ جمع: men، women، children۔",
+      "Baby = شیرخوار بچہ۔"
+     ],
+     "mistake": "Womens اور childrens کہنا۔ یہ پہلے سے جمع ہیں۔",
+     "phrase": {
+      "ar": "People",
+      "tr": "",
+      "en": "لوگ",
+      "parts": [
+       {
+        "ar": "man / men",
+        "tr": "مین / مین",
+        "en": "مرد / مرد (جمع)"
+       },
+       {
+        "ar": "woman / women",
+        "tr": "وومن / وِمن",
+        "en": "عورت / عورتیں"
+       },
+       {
+        "ar": "boy",
+        "tr": "بوائے",
+        "en": "لڑکا"
+       },
+       {
+        "ar": "girl",
+        "tr": "گرل",
+        "en": "لڑکی"
+       },
+       {
+        "ar": "child / children",
+        "tr": "چائلڈ / چلڈرن",
+        "en": "بچہ / بچے"
+       }
+      ],
+      "arSay": "Man / men. Woman / women. Boy. Girl. Child / children."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Others",
+     "sub": "دوسرے لوگ",
+     "caption": "friend = دوست · neighbour = پڑوسی · guest = مہمان · stranger = اجنبی · people = لوگ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: friend یعنی دوست، neighbour یعنی پڑوسی، guest یعنی مہمان، stranger یعنی اجنبی، people یعنی لوگ۔ People ہمیشہ جمع: people are۔",
+     "points": [
+      "People ہمیشہ جمع: people are۔",
+      "Guest میں u خاموش ہے۔"
+     ],
+     "mistake": "Peoples کہنا۔ People پہلے ہی جمع ہے۔",
+     "phrase": {
+      "ar": "Others",
+      "tr": "",
+      "en": "دوسرے لوگ",
+      "parts": [
+       {
+        "ar": "friend",
+        "tr": "فرینڈ",
+        "en": "دوست"
+       },
+       {
+        "ar": "neighbour",
+        "tr": "نیبر",
+        "en": "پڑوسی"
+       },
+       {
+        "ar": "guest",
+        "tr": "گیسٹ",
+        "en": "مہمان"
+       },
+       {
+        "ar": "stranger",
+        "tr": "سٹرینجر",
+        "en": "اجنبی"
+       },
+       {
+        "ar": "people",
+        "tr": "پیپل",
+        "en": "لوگ"
+       }
+      ],
+      "arSay": "Friend. Neighbour. Guest. Stranger. People."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Character",
+     "sub": "شخصیت",
+     "caption": "kind = مہربان · polite = شائستہ · rude = بدتمیز · honest = ایماندار · lazy = سست",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: kind یعنی مہربان، polite یعنی شائستہ، rude یعنی بدتمیز، honest یعنی ایماندار، lazy یعنی سست۔ Honest میں H خاموش: an honest man۔",
+     "points": [
+      "Honest میں H خاموش: an honest man۔",
+      "Hard-working = محنتی۔"
+     ],
+     "mistake": "A honest man کہنا۔ صحیح: an honest man۔",
+     "phrase": {
+      "ar": "Character",
+      "tr": "",
+      "en": "شخصیت",
+      "parts": [
+       {
+        "ar": "kind",
+        "tr": "کائنڈ",
+        "en": "مہربان"
+       },
+       {
+        "ar": "polite",
+        "tr": "پولائٹ",
+        "en": "شائستہ"
+       },
+       {
+        "ar": "rude",
+        "tr": "رُوڈ",
+        "en": "بدتمیز"
+       },
+       {
+        "ar": "honest",
+        "tr": "آنسٹ",
+        "en": "ایماندار"
+       },
+       {
+        "ar": "lazy",
+        "tr": "لیزی",
+        "en": "سست"
+       }
+      ],
+      "arSay": "Kind. Polite. Rude. Honest. Lazy."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-w-little",
+   "title": "Little Linking Words",
+   "lang": "en",
+   "emoji": "12",
+   "accent": "amber",
+   "hook": "چھوٹے مگر سب سے اہم الفاظ جو جملوں کو جوڑتے ہیں۔",
+   "intro": "اس سبق میں جملے جوڑنے والے چھوٹے کے پچیس اہم انگریزی الفاظ سیکھیں گے، ہر حصے میں پانچ۔ ہر لفظ کے ساتھ اس کا تلفظ اردو میں اور اس کا مطلب لکھا ہوگا۔ پہلے انگریزی آواز سنیں، پھر ہر لفظ اونچی آواز میں دہرائیں۔ روز تھوڑے الفاظ دہرانا سب سے کارآمد طریقہ ہے۔",
+   "keyPoints": [
+    "And، but، or، because، so: جملے جوڑیں۔",
+    "Before ↔ after، with ↔ without۔",
+    "Already، still، yet، soon: وقت کا احساس۔"
+   ],
+   "quiz": {
+    "q": "Because کا مطلب کیا ہے؟",
+    "options": [
+     "لیکن",
+     "اس لیے",
+     "کیونکہ",
+     "یا"
+    ],
+    "answer": 2,
+    "why": "Because یعنی کیونکہ۔ So یعنی اس لیے، اور but یعنی لیکن۔"
+   },
+   "steps": [
+    {
+     "title": "Joining",
+     "sub": "جوڑنے والے",
+     "caption": "and = اور · but = لیکن · or = یا · because = کیونکہ · so = اس لیے",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: and یعنی اور، but یعنی لیکن، or یعنی یا، because یعنی کیونکہ، so یعنی اس لیے۔ I'm tired, so I'm going home = تھکا ہوں، اس لیے گھر جا رہا ہوں۔",
+     "points": [
+      "I'm tired, so I'm going home = تھکا ہوں، اس لیے گھر جا رہا ہوں۔",
+      "Because وجہ بتاتا ہے، so نتیجہ۔"
+     ],
+     "mistake": "Because اور so ایک ساتھ لگانا۔ ایک جملے میں ایک ہی۔",
+     "phrase": {
+      "ar": "Joining",
+      "tr": "",
+      "en": "جوڑنے والے",
+      "parts": [
+       {
+        "ar": "and",
+        "tr": "اینڈ",
+        "en": "اور"
+       },
+       {
+        "ar": "but",
+        "tr": "بٹ",
+        "en": "لیکن"
+       },
+       {
+        "ar": "or",
+        "tr": "آر",
+        "en": "یا"
+       },
+       {
+        "ar": "because",
+        "tr": "بیکاز",
+        "en": "کیونکہ"
+       },
+       {
+        "ar": "so",
+        "tr": "سو",
+        "en": "اس لیے"
+       }
+      ],
+      "arSay": "And. But. Or. Because. So."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Position",
+     "sub": "ساتھ اور بغیر",
+     "caption": "before = پہلے · after = بعد · with = ساتھ · without = بغیر · about = بارے میں، تقریباً",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: before یعنی پہلے، after یعنی بعد، with یعنی ساتھ، without یعنی بغیر، about یعنی بارے میں، تقریباً۔ Tea without sugar = بغیر چینی کی چائے۔",
+     "points": [
+      "Tea without sugar = بغیر چینی کی چائے۔",
+      "About ten = تقریباً دس۔"
+     ],
+     "mistake": "Discuss about کہنا۔ صحیح: discuss something، about کے بغیر۔",
+     "phrase": {
+      "ar": "Position",
+      "tr": "",
+      "en": "ساتھ اور بغیر",
+      "parts": [
+       {
+        "ar": "before",
+        "tr": "بیفور",
+        "en": "پہلے"
+       },
+       {
+        "ar": "after",
+        "tr": "آفٹر",
+        "en": "بعد"
+       },
+       {
+        "ar": "with",
+        "tr": "وِد",
+        "en": "ساتھ"
+       },
+       {
+        "ar": "without",
+        "tr": "وِد آؤٹ",
+        "en": "بغیر"
+       },
+       {
+        "ar": "about",
+        "tr": "اباؤٹ",
+        "en": "بارے میں، تقریباً"
+       }
+      ],
+      "arSay": "Before. After. With. Without. About."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Amount",
+     "sub": "کتنا",
+     "caption": "very = بہت · too = ضرورت سے زیادہ، بھی · also = بھی · only = صرف · again = دوبارہ",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: very یعنی بہت، too یعنی ضرورت سے زیادہ، بھی، also یعنی بھی، only یعنی صرف، again یعنی دوبارہ۔ Too hot = حد سے زیادہ گرم (شکایت)۔",
+     "points": [
+      "Too hot = حد سے زیادہ گرم (شکایت)۔",
+      "Very hot = بہت گرم۔"
+     ],
+     "mistake": "Very اور too کو ملانا۔ Too میں شکایت ہوتی ہے۔",
+     "phrase": {
+      "ar": "Amount",
+      "tr": "",
+      "en": "کتنا",
+      "parts": [
+       {
+        "ar": "very",
+        "tr": "ویری",
+        "en": "بہت"
+       },
+       {
+        "ar": "too",
+        "tr": "ٹُو",
+        "en": "ضرورت سے زیادہ، بھی"
+       },
+       {
+        "ar": "also",
+        "tr": "آلسو",
+        "en": "بھی"
+       },
+       {
+        "ar": "only",
+        "tr": "اونلی",
+        "en": "صرف"
+       },
+       {
+        "ar": "again",
+        "tr": "اگین",
+        "en": "دوبارہ"
+       }
+      ],
+      "arSay": "Very. Too. Also. Only. Again."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Time words",
+     "sub": "وقت کا احساس",
+     "caption": "maybe = شاید · already = پہلے ہی · still = ابھی تک · yet = ابھی تک (منفی میں) · soon = جلد",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: maybe یعنی شاید، already یعنی پہلے ہی، still یعنی ابھی تک، yet یعنی ابھی تک (منفی میں)، soon یعنی جلد۔ I'm still waiting = میں ابھی تک انتظار کر رہا ہوں۔",
+     "points": [
+      "I'm still waiting = میں ابھی تک انتظار کر رہا ہوں۔",
+      "Not yet = ابھی نہیں۔"
+     ],
+     "mistake": "Still اور yet کو ملانا۔ منفی جملے کے آخر میں yet۔",
+     "phrase": {
+      "ar": "Time words",
+      "tr": "",
+      "en": "وقت کا احساس",
+      "parts": [
+       {
+        "ar": "maybe",
+        "tr": "مے بی",
+        "en": "شاید"
+       },
+       {
+        "ar": "already",
+        "tr": "آلریڈی",
+        "en": "پہلے ہی"
+       },
+       {
+        "ar": "still",
+        "tr": "سٹِل",
+        "en": "ابھی تک"
+       },
+       {
+        "ar": "yet",
+        "tr": "یٹ",
+        "en": "ابھی تک (منفی میں)"
+       },
+       {
+        "ar": "soon",
+        "tr": "سُون",
+        "en": "جلد"
+       }
+      ],
+      "arSay": "Maybe. Already. Still. Yet. Soon."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Quantity",
+     "sub": "کتنے",
+     "caption": "all = سب · some = کچھ · many = بہت سے (گنتی) · much = بہت (بغیر گنتی) · every = ہر",
+     "say": "اس حصے کے الفاظ سنیں اور دہرائیں: all یعنی سب، some یعنی کچھ، many یعنی بہت سے (گنتی)، much یعنی بہت (بغیر گنتی)، every یعنی ہر۔ Many people، much water۔",
+     "points": [
+      "Many people، much water۔",
+      "Every day = ہر روز۔"
+     ],
+     "mistake": "Much people کہنا۔ گنتی والی چیزوں کے لیے many۔",
+     "phrase": {
+      "ar": "Quantity",
+      "tr": "",
+      "en": "کتنے",
+      "parts": [
+       {
+        "ar": "all",
+        "tr": "آل",
+        "en": "سب"
+       },
+       {
+        "ar": "some",
+        "tr": "سم",
+        "en": "کچھ"
+       },
+       {
+        "ar": "many",
+        "tr": "مینی",
+        "en": "بہت سے (گنتی)"
+       },
+       {
+        "ar": "much",
+        "tr": "مچ",
+        "en": "بہت (بغیر گنتی)"
+       },
+       {
+        "ar": "every",
+        "tr": "ایوری",
+        "en": "ہر"
+       }
+      ],
+      "arSay": "All. Some. Many. Much. Every."
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

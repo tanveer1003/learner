@@ -1,0 +1,1382 @@
+{
+ "lessons": [
+  {
+   "id": "en-g-a-an",
+   "title": "A and An",
+   "lang": "en",
+   "emoji": "01",
+   "accent": "amber",
+   "hook": "اردو میں a اور an نہیں ہوتے، اسی لیے یہ پاکستانیوں کی سب سے عام غلطی ہے۔",
+   "intro": "تحقیق بتاتی ہے کہ اردو بولنے والوں کی سب سے زیادہ دہرائی جانے والی غلطی a، an اور the ہے، کیونکہ اردو میں ایسے الفاظ ہیں ہی نہیں۔ اس سبق میں a اور an سیکھیں گے۔ آخری دو مراحل میں آپ خود جملہ بنائیں گے۔",
+   "keyPoints": [
+    "ایک گنی جا سکنے والی چیز سے پہلے a یا an۔",
+    "An حرف علت کی آواز سے پہلے: an apple، an hour۔",
+    "پیشے کے ساتھ a: I am a teacher۔"
+   ],
+   "quiz": {
+    "q": "صحیح جملہ کون سا ہے؟",
+    "options": [
+     "I am engineer.",
+     "I am a engineer.",
+     "I am an engineer.",
+     "I am the engineer."
+    ],
+    "answer": 2,
+    "why": "پیشے سے پہلے a یا an آتا ہے، اور engineer حرف علت E سے شروع ہوتا ہے، اس لیے an۔"
+   },
+   "steps": [
+    {
+     "title": "One thing",
+     "sub": "ایک چیز",
+     "caption": "A یعنی ایک: a book، a car۔",
+     "say": "جب کسی ایک چیز کی بات ہو جسے گنا جا سکے، تو اس سے پہلے a لگتا ہے۔ اردو میں ہم کہتے ہیں میرے پاس کتاب ہے، مگر انگریزی میں ایک لازمی ہے: I have a book۔ یہ a بہت ہلکا بولا جاتا ہے، اے نہیں، بس اَ۔",
+     "points": [
+      "A = ایک (ہلکا: اَ)۔",
+      "گنی جانے والی چیز: a book، a pen، a car۔"
+     ],
+     "mistake": "I have book کہنا۔ اکیلی گنی جانے والی چیز کبھی بغیر a کے نہیں آتی۔",
+     "phrase": {
+      "ar": "I have a book.",
+      "tr": "آئی ہیو اَ بُک۔",
+      "en": "میرے پاس ایک کتاب ہے۔",
+      "parts": [
+       {
+        "ar": "I have",
+        "tr": "آئی ہیو",
+        "en": "میرے پاس ہے"
+       },
+       {
+        "ar": "a",
+        "tr": "اَ",
+        "en": "ایک"
+       },
+       {
+        "ar": "book",
+        "tr": "بُک",
+        "en": "کتاب"
+       }
+      ],
+      "arSay": "I have a book."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "A or an",
+     "sub": "آواز سے فیصلہ",
+     "caption": "An: جب اگلا لفظ a، e، i، o، u کی آواز سے شروع ہو۔",
+     "say": "An تب لگتا ہے جب اگلا لفظ حرف علت کی آواز سے شروع ہو: an apple، an egg، an orange۔ اصل چیز آواز ہے، حرف نہیں۔ Hour کا h خاموش ہے، اس لیے an hour۔ مگر university یو کی آواز سے شروع ہوتا ہے، اس لیے a university۔",
+     "points": [
+      "An apple، an egg، an hour۔",
+      "A university، a uniform: یو کی آواز۔"
+     ],
+     "mistake": "A hour کہنا۔ H خاموش ہے، اس لیے an hour۔",
+     "phrase": {
+      "ar": "an apple, an hour, a university",
+      "tr": "این ایپل، این آور، اَ یونیورسٹی",
+      "en": "ایک سیب، ایک گھنٹہ، ایک یونیورسٹی",
+      "parts": [
+       {
+        "ar": "an apple",
+        "tr": "این ایپل",
+        "en": "ایک سیب"
+       },
+       {
+        "ar": "an hour",
+        "tr": "این آور",
+        "en": "ایک گھنٹہ"
+       },
+       {
+        "ar": "a university",
+        "tr": "اَ یونیورسٹی",
+        "en": "ایک یونیورسٹی"
+       }
+      ],
+      "arSay": "an apple, an hour, a university"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Jobs",
+     "sub": "پیشہ بتانا",
+     "caption": "پیشے سے پہلے a یا an: She is a doctor۔",
+     "say": "اردو میں کہتے ہیں وہ ڈاکٹر ہے، مگر انگریزی میں She is a doctor۔ پیشہ بتاتے وقت a یا an ضرور لگائیں۔ ایک سے زیادہ ہوں تو a ہٹ جاتا ہے اور s لگتا ہے: They are doctors۔",
+     "points": [
+      "She is a doctor۔ They are doctors۔",
+      "جمع کے ساتھ a نہیں۔"
+     ],
+     "mistake": "They are a doctors کہنا۔ جمع کے ساتھ a نہیں آتا۔",
+     "phrase": {
+      "ar": "She is a doctor.",
+      "tr": "شی اِز اَ ڈاکٹر۔",
+      "en": "وہ ڈاکٹر ہے۔",
+      "parts": [
+       {
+        "ar": "She is",
+        "tr": "شی اِز",
+        "en": "وہ ہے"
+       },
+       {
+        "ar": "a doctor",
+        "tr": "اَ ڈاکٹر",
+        "en": "ایک ڈاکٹر"
+       }
+      ],
+      "arSay": "She is a doctor."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 1",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: میں طالب علم ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں طالب علم ہوں۔۔ اشارہ: پیشہ یا حیثیت سے پہلے a۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Student سے پہلے a: I am a student۔",
+      "یہی جملہ ہر تعارف میں کام آتا ہے۔"
+     ],
+     "mistake": "I am student کہنا۔",
+     "phrase": {
+      "ar": "I am a student.",
+      "tr": "آئی ایم اَ سٹوڈنٹ۔",
+      "en": "میں طالب علم ہوں۔",
+      "parts": [
+       {
+        "ar": "I am",
+        "tr": "آئی ایم",
+        "en": "میں ہوں"
+       },
+       {
+        "ar": "a student",
+        "tr": "اَ سٹوڈنٹ",
+        "en": "طالب علم"
+       }
+      ],
+      "arSay": "I am a student.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 2",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: مجھے ایک گھنٹہ چاہیے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: مجھے ایک گھنٹہ چاہیے۔۔ اشارہ: Hour کا h خاموش ہے۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "H خاموش، اس لیے an hour۔",
+      "I need = مجھے چاہیے۔"
+     ],
+     "mistake": "I need a hour کہنا۔",
+     "phrase": {
+      "ar": "I need an hour.",
+      "tr": "آئی نیڈ این آور۔",
+      "en": "مجھے ایک گھنٹہ چاہیے۔",
+      "parts": [
+       {
+        "ar": "I need",
+        "tr": "آئی نیڈ",
+        "en": "مجھے چاہیے"
+       },
+       {
+        "ar": "an hour",
+        "tr": "این آور",
+        "en": "ایک گھنٹہ"
+       }
+      ],
+      "arSay": "I need an hour.",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-g-the",
+   "title": "The",
+   "lang": "en",
+   "emoji": "02",
+   "accent": "amber",
+   "hook": "The کب لگائیں اور کب نہیں: خاص چیز کے لیے the، عام بات کے لیے نہیں۔",
+   "intro": "اب the۔ The تب لگتا ہے جب سننے والا جانتا ہو کہ کون سی خاص چیز کی بات ہو رہی ہے۔ پاکستانی اکثر عام باتوں میں the لگا دیتے ہیں، جیسے I like the tea۔ یہ سبق اسی کو ٹھیک کرے گا۔",
+   "keyPoints": [
+    "The = وہ خاص چیز جو دونوں جانتے ہیں۔",
+    "پہلی بار a، دوسری بار the۔",
+    "عام بات میں the نہیں: I like tea۔"
+   ],
+   "quiz": {
+    "q": "صحیح جملہ کون سا ہے؟ (مجھے چائے پسند ہے، عام طور پر)",
+    "options": [
+     "I like the tea.",
+     "I like tea.",
+     "I like a tea.",
+     "I like an tea."
+    ],
+    "answer": 1,
+    "why": "عام پسند کی بات میں the نہیں لگتا: I like tea۔"
+   },
+   "steps": [
+    {
+     "title": "That one",
+     "sub": "خاص چیز",
+     "caption": "Close the door: وہ دروازہ جو ہم دونوں جانتے ہیں۔",
+     "say": "جب دونوں جانتے ہوں کہ کون سی چیز ہے، تو the لگتا ہے۔ کمرے میں ایک ہی دروازہ ہے، تو Please close the door، مہربانی کر کے دروازہ بند کر دیں۔ The کو دا بولیں، مگر حرف علت سے پہلے دی: the apple۔",
+     "points": [
+      "The = وہ خاص۔",
+      "The door، the window، the light۔"
+     ],
+     "mistake": "Close door کہنا۔ خاص دروازے کے لیے the۔",
+     "phrase": {
+      "ar": "Please close the door.",
+      "tr": "پلیز کلوز دا ڈور۔",
+      "en": "مہربانی کر کے دروازہ بند کر دیں۔",
+      "parts": [
+       {
+        "ar": "Please",
+        "tr": "پلیز",
+        "en": "مہربانی"
+       },
+       {
+        "ar": "close",
+        "tr": "کلوز",
+        "en": "بند کریں"
+       },
+       {
+        "ar": "the door",
+        "tr": "دا ڈور",
+        "en": "دروازہ"
+       }
+      ],
+      "arSay": "Please close the door."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "First a, then the",
+     "sub": "پہلی اور دوسری بار",
+     "caption": "I bought a car. The car is red.",
+     "say": "کسی چیز کا پہلی بار ذکر ہو تو a، دوسری بار the، کیونکہ اب سننے والا جانتا ہے۔ سنیں: I bought a car. The car is red۔ میں نے ایک گاڑی خریدی، وہ گاڑی لال ہے۔",
+     "points": [
+      "پہلا ذکر: a car۔",
+      "دوسرا ذکر: the car۔"
+     ],
+     "mistake": "I bought the car کہنا، جب سننے والے کو پتا ہی نہ ہو۔",
+     "phrase": {
+      "ar": "I bought a car. The car is red.",
+      "tr": "آئی باٹ اَ کار۔ دا کار اِز ریڈ۔",
+      "en": "میں نے ایک گاڑی خریدی۔ وہ گاڑی لال ہے۔",
+      "parts": [
+       {
+        "ar": "a car",
+        "tr": "اَ کار",
+        "en": "ایک گاڑی"
+       },
+       {
+        "ar": "The car",
+        "tr": "دا کار",
+        "en": "وہ گاڑی"
+       },
+       {
+        "ar": "is red",
+        "tr": "اِز ریڈ",
+        "en": "لال ہے"
+       }
+      ],
+      "arSay": "I bought a car. The car is red."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "No the",
+     "sub": "عام بات",
+     "caption": "عام بات میں the نہیں: I like tea. Life is short.",
+     "say": "جب کسی چیز کی عام بات ہو، کوئی خاص نہیں، تو the نہیں لگتا۔ I like tea، مجھے چائے پسند ہے۔ Life is short، زندگی مختصر ہے۔ زبانوں، کھیلوں اور کھانوں کے ساتھ بھی the نہیں: I speak English، I play cricket۔",
+     "points": [
+      "I like tea، I play cricket، I speak Urdu۔",
+      "The sun، the moon: ایک ہی ہیں، اس لیے the۔"
+     ],
+     "mistake": "I play the cricket کہنا۔ کھیلوں کے ساتھ the نہیں۔",
+     "phrase": {
+      "ar": "I like tea. I play cricket.",
+      "tr": "آئی لائک ٹی۔ آئی پلے کرکٹ۔",
+      "en": "مجھے چائے پسند ہے۔ میں کرکٹ کھیلتا ہوں۔",
+      "parts": [
+       {
+        "ar": "I like tea",
+        "tr": "آئی لائک ٹی",
+        "en": "مجھے چائے پسند ہے"
+       },
+       {
+        "ar": "I play cricket",
+        "tr": "آئی پلے کرکٹ",
+        "en": "میں کرکٹ کھیلتا ہوں"
+       }
+      ],
+      "arSay": "I like tea. I play cricket."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 1",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: مہربانی کر کے بتی جلا دیں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: مہربانی کر کے بتی جلا دیں۔۔ اشارہ: خاص بتی کے لیے the، اور جلانا = turn on۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "The light: کمرے کی وہی بتی۔",
+      "Turn on = جلانا، turn off = بجھانا۔"
+     ],
+     "mistake": "Open the light کہنا۔",
+     "phrase": {
+      "ar": "Please turn on the light.",
+      "tr": "پلیز ٹرن آن دا لائٹ۔",
+      "en": "مہربانی کر کے بتی جلا دیں۔",
+      "parts": [
+       {
+        "ar": "Please",
+        "tr": "پلیز",
+        "en": "مہربانی"
+       },
+       {
+        "ar": "turn on",
+        "tr": "ٹرن آن",
+        "en": "جلا دیں"
+       },
+       {
+        "ar": "the light",
+        "tr": "دا لائٹ",
+        "en": "بتی"
+       }
+      ],
+      "arSay": "Please turn on the light.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 2",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: مجھے انگریزی پسند ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: مجھے انگریزی پسند ہے۔۔ اشارہ: زبان کے ساتھ the نہیں۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "زبانوں کے ساتھ the نہیں: English، Urdu۔",
+      "Like = پسند کرنا۔"
+     ],
+     "mistake": "I like the English کہنا۔",
+     "phrase": {
+      "ar": "I like English.",
+      "tr": "آئی لائک انگلش۔",
+      "en": "مجھے انگریزی پسند ہے۔",
+      "parts": [
+       {
+        "ar": "I like",
+        "tr": "آئی لائک",
+        "en": "مجھے پسند ہے"
+       },
+       {
+        "ar": "English",
+        "tr": "انگلش",
+        "en": "انگریزی"
+       }
+      ],
+      "arSay": "I like English.",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-g-time",
+   "title": "In, On, At: Time",
+   "lang": "en",
+   "emoji": "03",
+   "accent": "amber",
+   "hook": "وقت کے ساتھ in، on اور at: ایک آسان قاعدہ۔",
+   "intro": "اردو میں ایک ہی لفظ کو، میں یا پر ہر جگہ چلتا ہے، مگر انگریزی میں وقت کے لیے تین الگ الفاظ ہیں: at، on اور in۔ قاعدہ آسان ہے: چھوٹا وقت at، دن on، اور بڑا وقت in۔",
+   "keyPoints": [
+    "At + گھڑی کا وقت: at 5 o'clock۔",
+    "On + دن یا تاریخ: on Monday۔",
+    "In + مہینہ، سال، صبح: in June، in the morning۔"
+   ],
+   "quiz": {
+    "q": "صحیح جملہ: میں پیر کو آؤں گا۔",
+    "options": [
+     "I will come in Monday.",
+     "I will come at Monday.",
+     "I will come on Monday.",
+     "I will come Monday on."
+    ],
+    "answer": 2,
+    "why": "دن کے ساتھ on: on Monday۔"
+   },
+   "steps": [
+    {
+     "title": "At",
+     "sub": "گھڑی کا وقت",
+     "caption": "At + وقت: at five o'clock، at night۔",
+     "say": "سب سے چھوٹا، یعنی گھڑی کا وقت ہو تو at۔ The class starts at nine، کلاس نو بجے شروع ہوتی ہے۔ رات کے ساتھ بھی at night۔ دوپہر بارہ بجے کے لیے at noon۔",
+     "points": [
+      "At nine، at 5:30، at noon۔",
+      "At night = رات کو۔"
+     ],
+     "mistake": "In nine o'clock کہنا۔ گھڑی کے وقت کے ساتھ at۔",
+     "phrase": {
+      "ar": "The class starts at nine.",
+      "tr": "دا کلاس سٹارٹس ایٹ نائن۔",
+      "en": "کلاس نو بجے شروع ہوتی ہے۔",
+      "parts": [
+       {
+        "ar": "The class",
+        "tr": "دا کلاس",
+        "en": "کلاس"
+       },
+       {
+        "ar": "starts",
+        "tr": "سٹارٹس",
+        "en": "شروع ہوتی ہے"
+       },
+       {
+        "ar": "at nine",
+        "tr": "ایٹ نائن",
+        "en": "نو بجے"
+       }
+      ],
+      "arSay": "The class starts at nine."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "On",
+     "sub": "دن اور تاریخ",
+     "caption": "On + دن: on Monday، on 14 August۔",
+     "say": "دن یا تاریخ ہو تو on۔ See you on Friday، جمعہ کو ملیں گے۔ تاریخ بھی دن ہی ہے: on 14 August، چودہ اگست کو۔ خاص دن بھی: on Eid، عید پر۔",
+     "points": [
+      "On Friday، on 14 August، on Eid۔",
+      "On my birthday = میری سالگرہ پر۔"
+     ],
+     "mistake": "In Friday کہنا۔ دن کے ساتھ on۔",
+     "phrase": {
+      "ar": "See you on Friday.",
+      "tr": "سی یو آن فرائیڈے۔",
+      "en": "جمعہ کو ملیں گے۔",
+      "parts": [
+       {
+        "ar": "See you",
+        "tr": "سی یو",
+        "en": "ملیں گے"
+       },
+       {
+        "ar": "on Friday",
+        "tr": "آن فرائیڈے",
+        "en": "جمعہ کو"
+       }
+      ],
+      "arSay": "See you on Friday."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "In",
+     "sub": "بڑا وقت",
+     "caption": "In + مہینہ، سال، موسم: in June، in 2025، in winter۔",
+     "say": "بڑا وقت ہو تو in: مہینہ، سال، موسم، اور دن کے حصے۔ I was born in 2005، میں دو ہزار پانچ میں پیدا ہوا۔ In June، in winter، in the morning، in the evening۔ صرف رات at night ہے۔",
+     "points": [
+      "In June، in 2025، in winter۔",
+      "In the morning، مگر at night۔"
+     ],
+     "mistake": "On June کہنا۔ مہینے کے ساتھ in۔",
+     "phrase": {
+      "ar": "I was born in 2005.",
+      "tr": "آئی واز بورن اِن ٹُو تھاؤزنڈ فائیو۔",
+      "en": "میں دو ہزار پانچ میں پیدا ہوا۔",
+      "parts": [
+       {
+        "ar": "I was born",
+        "tr": "آئی واز بورن",
+        "en": "میں پیدا ہوا"
+       },
+       {
+        "ar": "in 2005",
+        "tr": "اِن ٹُو تھاؤزنڈ فائیو",
+        "en": "دو ہزار پانچ میں"
+       }
+      ],
+      "arSay": "I was born in two thousand and five."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 1",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: میں پیر کو آؤں گا۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں پیر کو آؤں گا۔۔ اشارہ: دن کے ساتھ on، مستقبل کے لیے will۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "On Monday = پیر کو۔",
+      "Will come = آؤں گا۔"
+     ],
+     "mistake": "I will come in Monday کہنا۔",
+     "phrase": {
+      "ar": "I will come on Monday.",
+      "tr": "آئی وِل کم آن منڈے۔",
+      "en": "میں پیر کو آؤں گا۔",
+      "parts": [
+       {
+        "ar": "I will come",
+        "tr": "آئی وِل کم",
+        "en": "میں آؤں گا"
+       },
+       {
+        "ar": "on Monday",
+        "tr": "آن منڈے",
+        "en": "پیر کو"
+       }
+      ],
+      "arSay": "I will come on Monday.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 2",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: میں صبح سات بجے اٹھتا ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں صبح سات بجے اٹھتا ہوں۔۔ اشارہ: گھڑی کا وقت at، اور صبح in the morning۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "At seven = سات بجے۔",
+      "In the morning = صبح۔"
+     ],
+     "mistake": "I wake up on seven کہنا۔",
+     "phrase": {
+      "ar": "I wake up at seven in the morning.",
+      "tr": "آئی ویک اَپ ایٹ سیون اِن دا مارننگ۔",
+      "en": "میں صبح سات بجے اٹھتا ہوں۔",
+      "parts": [
+       {
+        "ar": "I wake up",
+        "tr": "آئی ویک اَپ",
+        "en": "میں اٹھتا ہوں"
+       },
+       {
+        "ar": "at seven",
+        "tr": "ایٹ سیون",
+        "en": "سات بجے"
+       },
+       {
+        "ar": "in the morning",
+        "tr": "اِن دا مارننگ",
+        "en": "صبح"
+       }
+      ],
+      "arSay": "I wake up at seven in the morning.",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-g-place",
+   "title": "In, On, At: Place",
+   "lang": "en",
+   "emoji": "04",
+   "accent": "amber",
+   "hook": "جگہ کے لیے in، on اور at: اندر، اوپر، اور مقام۔",
+   "intro": "اب جگہ کے لیے in، on اور at۔ اردو میں میں اور پر سے کام چل جاتا ہے، مگر انگریزی میں فرق ہے۔ In یعنی کسی چیز کے اندر، on یعنی کسی سطح کے اوپر، اور at یعنی کسی مقام یا نقطے پر۔",
+   "keyPoints": [
+    "In = اندر: in the room، in Lahore۔",
+    "On = سطح پر: on the table، on the wall۔",
+    "At = مقام: at home، at the bus stop۔"
+   ],
+   "quiz": {
+    "q": "صحیح جملہ: کتاب میز پر ہے۔",
+    "options": [
+     "The book is in the table.",
+     "The book is on the table.",
+     "The book is at the table.",
+     "The book on table is."
+    ],
+    "answer": 1,
+    "why": "میز کی سطح پر: on the table۔"
+   },
+   "steps": [
+    {
+     "title": "In",
+     "sub": "اندر",
+     "caption": "In = کسی چیز کے اندر: in the bag، in Karachi۔",
+     "say": "In یعنی اندر۔ The keys are in my bag، چابیاں میرے بیگ میں ہیں۔ شہر اور ملک بھی ایک بڑا ڈبہ سمجھیں: I live in Karachi، I live in Pakistan۔",
+     "points": [
+      "In the bag، in the room، in the car۔",
+      "شہر اور ملک: in Lahore، in Pakistan۔"
+     ],
+     "mistake": "I live at Karachi کہنا۔ شہر کے ساتھ in۔",
+     "phrase": {
+      "ar": "The keys are in my bag.",
+      "tr": "دا کیز آر اِن مائی بیگ۔",
+      "en": "چابیاں میرے بیگ میں ہیں۔",
+      "parts": [
+       {
+        "ar": "The keys",
+        "tr": "دا کیز",
+        "en": "چابیاں"
+       },
+       {
+        "ar": "are",
+        "tr": "آر",
+        "en": "ہیں"
+       },
+       {
+        "ar": "in my bag",
+        "tr": "اِن مائی بیگ",
+        "en": "میرے بیگ میں"
+       }
+      ],
+      "arSay": "The keys are in my bag."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "On",
+     "sub": "سطح پر",
+     "caption": "On = کسی سطح کے اوپر: on the table، on the wall۔",
+     "say": "On یعنی کسی سطح کو چھوتے ہوئے اوپر۔ The phone is on the table، فون میز پر ہے۔ دیوار پر لگی تصویر بھی on the wall۔ اور بس یا ٹرین میں سفر: on the bus۔",
+     "points": [
+      "On the table، on the wall، on the floor۔",
+      "On the bus، on the train، مگر in the car۔"
+     ],
+     "mistake": "The picture is in the wall کہنا۔ دیوار کی سطح پر: on the wall۔",
+     "phrase": {
+      "ar": "The phone is on the table.",
+      "tr": "دا فون اِز آن دا ٹیبل۔",
+      "en": "فون میز پر ہے۔",
+      "parts": [
+       {
+        "ar": "The phone",
+        "tr": "دا فون",
+        "en": "فون"
+       },
+       {
+        "ar": "is",
+        "tr": "اِز",
+        "en": "ہے"
+       },
+       {
+        "ar": "on the table",
+        "tr": "آن دا ٹیبل",
+        "en": "میز پر"
+       }
+      ],
+      "arSay": "The phone is on the table."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "At",
+     "sub": "مقام پر",
+     "caption": "At = کسی مقام پر: at home، at work، at the bus stop۔",
+     "say": "At یعنی کسی مقام یا نقطے پر، جہاں کچھ ہوتا ہے۔ I am at home، میں گھر پر ہوں۔ At work دفتر میں، at school اسکول میں، at the bus stop بس سٹاپ پر۔ پتہ بتاتے وقت بھی: at 25 Mall Road۔",
+     "points": [
+      "At home، at work، at school۔",
+      "At the door = دروازے پر۔"
+     ],
+     "mistake": "I am in home کہنا۔ صحیح: at home۔",
+     "phrase": {
+      "ar": "I am at home.",
+      "tr": "آئی ایم ایٹ ہوم۔",
+      "en": "میں گھر پر ہوں۔",
+      "parts": [
+       {
+        "ar": "I am",
+        "tr": "آئی ایم",
+        "en": "میں ہوں"
+       },
+       {
+        "ar": "at home",
+        "tr": "ایٹ ہوم",
+        "en": "گھر پر"
+       }
+      ],
+      "arSay": "I am at home."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 1",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: کتاب میز پر ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: کتاب میز پر ہے۔۔ اشارہ: سطح کے اوپر on، اور خاص میز the۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "On the table = میز پر۔",
+      "The book = وہ کتاب۔"
+     ],
+     "mistake": "The book is in the table کہنا۔",
+     "phrase": {
+      "ar": "The book is on the table.",
+      "tr": "دا بُک اِز آن دا ٹیبل۔",
+      "en": "کتاب میز پر ہے۔",
+      "parts": [
+       {
+        "ar": "The book",
+        "tr": "دا بُک",
+        "en": "کتاب"
+       },
+       {
+        "ar": "is",
+        "tr": "اِز",
+        "en": "ہے"
+       },
+       {
+        "ar": "on the table",
+        "tr": "آن دا ٹیبل",
+        "en": "میز پر"
+       }
+      ],
+      "arSay": "The book is on the table.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 2",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: میرا بھائی لاہور میں رہتا ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میرا بھائی لاہور میں رہتا ہے۔۔ اشارہ: شہر کے ساتھ in، اور he کے ساتھ فعل پر s۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "In Lahore = لاہور میں۔",
+      "He lives: ایک شخص کے ساتھ s۔"
+     ],
+     "mistake": "My brother live at Lahore کہنا۔",
+     "phrase": {
+      "ar": "My brother lives in Lahore.",
+      "tr": "مائی برادر لِوز اِن لاہور۔",
+      "en": "میرا بھائی لاہور میں رہتا ہے۔",
+      "parts": [
+       {
+        "ar": "My brother",
+        "tr": "مائی برادر",
+        "en": "میرا بھائی"
+       },
+       {
+        "ar": "lives",
+        "tr": "لِوز",
+        "en": "رہتا ہے"
+       },
+       {
+        "ar": "in Lahore",
+        "tr": "اِن لاہور",
+        "en": "لاہور میں"
+       }
+      ],
+      "arSay": "My brother lives in Lahore.",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-g-agree",
+   "title": "He Plays, She Works",
+   "lang": "en",
+   "emoji": "05",
+   "accent": "amber",
+   "hook": "ایک شخص کے ساتھ فعل پر s: سب سے زیادہ بھولی جانے والی چیز۔",
+   "intro": "تحقیق میں پاکستانی طلبہ کی ایک عام غلطی subject اور فعل کا میل نہ ہونا ہے، جیسے He play۔ قاعدہ ایک ہی ہے: حال میں جب کام کرنے والا ایک شخص یا چیز ہو، یعنی he، she، it یا کوئی نام، تو فعل پر s لگتا ہے۔",
+   "keyPoints": [
+    "He / She / It + فعل-s: he works۔",
+    "Go → goes، watch → watches، have → has۔",
+    "منفی میں s ہٹ جاتا ہے: he doesn't work۔"
+   ],
+   "quiz": {
+    "q": "صحیح جملہ: میرے والد بینک میں کام کرتے ہیں۔",
+    "options": [
+     "My father work in a bank.",
+     "My father works in a bank.",
+     "My father working in a bank.",
+     "My father is work in a bank."
+    ],
+    "answer": 1,
+    "why": "My father ایک شخص ہے، اس لیے works۔"
+   },
+   "steps": [
+    {
+     "title": "Add s",
+     "sub": "ایک شخص",
+     "caption": "She works in a bank. My father works in an office.",
+     "say": "یاد رکھنے کا طریقہ: ایک شخص، ایک s۔ She works in a bank، وہ بینک میں کام کرتی ہے۔ اردو میں عزت کے لیے جمع بولتے ہیں، میرے والد کام کرتے ہیں، مگر انگریزی میں والد ایک ہی ہیں: My father works۔",
+     "points": [
+      "She works، he lives، it rains۔",
+      "My father، my mother: ایک شخص، اس لیے s۔"
+     ],
+     "mistake": "My father work کہنا، اردو کے احترام والے جمع کی وجہ سے۔",
+     "phrase": {
+      "ar": "She works in a bank.",
+      "tr": "شی ورکس اِن اَ بینک۔",
+      "en": "وہ بینک میں کام کرتی ہے۔",
+      "parts": [
+       {
+        "ar": "She",
+        "tr": "شی",
+        "en": "وہ"
+       },
+       {
+        "ar": "works",
+        "tr": "ورکس",
+        "en": "کام کرتی ہے"
+       },
+       {
+        "ar": "in a bank",
+        "tr": "اِن اَ بینک",
+        "en": "بینک میں"
+       }
+      ],
+      "arSay": "She works in a bank."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "es and has",
+     "sub": "خاص شکلیں",
+     "caption": "Go → goes، watch → watches، have → has۔",
+     "say": "کچھ فعلوں پر s کی جگہ es لگتا ہے: go سے goes، watch سے watches، do سے does۔ اور have بدل کر has بن جاتا ہے۔ سنیں: He goes to school. She has a car۔",
+     "points": [
+      "Goes، does، watches، washes۔",
+      "Have → has: she has a car۔"
+     ],
+     "mistake": "She have a car کہنا۔ صحیح: she has۔",
+     "phrase": {
+      "ar": "He goes to school. She has a car.",
+      "tr": "ہی گوز ٹو سکول۔ شی ہیز اَ کار۔",
+      "en": "وہ اسکول جاتا ہے۔ اس کے پاس گاڑی ہے۔",
+      "parts": [
+       {
+        "ar": "He goes",
+        "tr": "ہی گوز",
+        "en": "وہ جاتا ہے"
+       },
+       {
+        "ar": "to school",
+        "tr": "ٹو سکول",
+        "en": "اسکول"
+       },
+       {
+        "ar": "She has",
+        "tr": "شی ہیز",
+        "en": "اس کے پاس ہے"
+       },
+       {
+        "ar": "a car",
+        "tr": "اَ کار",
+        "en": "گاڑی"
+       }
+      ],
+      "arSay": "He goes to school. She has a car."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Not twice",
+     "sub": "ایک بار ہی",
+     "caption": "Does + سادہ فعل: He doesn't eat meat.",
+     "say": "منفی اور سوال میں s، does کے پاس چلا جاتا ہے، اور فعل سادہ رہتا ہے۔ He doesn't eat meat، وہ گوشت نہیں کھاتا۔ Does she work here? کیا وہ یہاں کام کرتی ہے؟ s صرف ایک جگہ۔",
+     "points": [
+      "Doesn't + سادہ فعل۔",
+      "Does she work? Does he know?"
+     ],
+     "mistake": "He doesn't eats کہنا۔ s دو بار نہیں۔",
+     "phrase": {
+      "ar": "He doesn't eat meat.",
+      "tr": "ہی ڈزنٹ ایٹ مِیٹ۔",
+      "en": "وہ گوشت نہیں کھاتا۔",
+      "parts": [
+       {
+        "ar": "He",
+        "tr": "ہی",
+        "en": "وہ"
+       },
+       {
+        "ar": "doesn't eat",
+        "tr": "ڈزنٹ ایٹ",
+        "en": "نہیں کھاتا"
+       },
+       {
+        "ar": "meat",
+        "tr": "مِیٹ",
+        "en": "گوشت"
+       }
+      ],
+      "arSay": "He doesn't eat meat."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 1",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: میری بہن اسکول میں پڑھاتی ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میری بہن اسکول میں پڑھاتی ہے۔۔ اشارہ: ایک شخص، اس لیے teach پر es۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Teaches: ch کے بعد es۔",
+      "At a school = ایک اسکول میں (کام کی جگہ)۔"
+     ],
+     "mistake": "My sister teach in school کہنا۔",
+     "phrase": {
+      "ar": "My sister teaches at a school.",
+      "tr": "مائی سِسٹر ٹیچز ایٹ اَ سکول۔",
+      "en": "میری بہن اسکول میں پڑھاتی ہے۔",
+      "parts": [
+       {
+        "ar": "My sister",
+        "tr": "مائی سِسٹر",
+        "en": "میری بہن"
+       },
+       {
+        "ar": "teaches",
+        "tr": "ٹیچز",
+        "en": "پڑھاتی ہے"
+       },
+       {
+        "ar": "at a school",
+        "tr": "ایٹ اَ سکول",
+        "en": "ایک اسکول میں"
+       }
+      ],
+      "arSay": "My sister teaches at a school.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 2",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: کیا آپ کے والد یہاں کام کرتے ہیں؟",
+     "say": "اس جملے کو انگریزی میں کہیں: کیا آپ کے والد یہاں کام کرتے ہیں؟۔ اشارہ: ایک شخص کا سوال Does سے، فعل سادہ۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Does + your father + work؟",
+      "Here = یہاں۔"
+     ],
+     "mistake": "Do your father works here? کہنا۔",
+     "phrase": {
+      "ar": "Does your father work here?",
+      "tr": "ڈز یور فادر ورک ہیئر؟",
+      "en": "کیا آپ کے والد یہاں کام کرتے ہیں؟",
+      "parts": [
+       {
+        "ar": "Does",
+        "tr": "ڈز",
+        "en": "کیا"
+       },
+       {
+        "ar": "your father",
+        "tr": "یور فادر",
+        "en": "آپ کے والد"
+       },
+       {
+        "ar": "work",
+        "tr": "ورک",
+        "en": "کام کرتے ہیں"
+       },
+       {
+        "ar": "here",
+        "tr": "ہیئر",
+        "en": "یہاں"
+       }
+      ],
+      "arSay": "Does your father work here?",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-g-order",
+   "title": "Word Order",
+   "lang": "en",
+   "emoji": "06",
+   "accent": "amber",
+   "hook": "اردو میں فعل آخر میں، انگریزی میں درمیان میں۔ یہ ایک قاعدہ آدھی غلطیاں ختم کر دیتا ہے۔",
+   "intro": "اردو اور انگریزی میں الفاظ کی ترتیب مختلف ہے۔ اردو میں کہتے ہیں میں چائے پیتا ہوں، یعنی کام کرنے والا، پھر چیز، پھر فعل۔ انگریزی میں کام کرنے والا، پھر فعل، پھر چیز: I drink tea۔ یہی ترتیب ہر جملے کی بنیاد ہے۔",
+   "keyPoints": [
+    "انگریزی: کون + کیا کیا + کس کو: I drink tea۔",
+    "سوال: Where do you live? سوالیہ لفظ + do + کون + فعل۔",
+    "صفت چیز سے پہلے: a big house۔"
+   ],
+   "quiz": {
+    "q": "صحیح ترتیب کون سی ہے؟",
+    "options": [
+     "I tea drink.",
+     "Tea I drink.",
+     "I drink tea.",
+     "Drink I tea."
+    ],
+    "answer": 2,
+    "why": "انگریزی میں ترتیب ہے: کون (I)، کیا کیا (drink)، کس کو (tea)۔"
+   },
+   "steps": [
+    {
+     "title": "Verb in the middle",
+     "sub": "فعل درمیان میں",
+     "caption": "اردو: میں + چائے + پیتا ہوں۔ انگریزی: I + drink + tea۔",
+     "say": "سب سے اہم قاعدہ: انگریزی میں فعل درمیان میں آتا ہے۔ میں چائے پیتا ہوں: I drink tea۔ علی نے کھانا کھایا: Ali ate food۔ ترجمہ کرتے وقت پہلے کام کرنے والا، پھر فعل، پھر باقی۔",
+     "points": [
+      "ترتیب: Subject + Verb + Object۔",
+      "I drink tea، she reads books۔"
+     ],
+     "mistake": "I tea drink کہنا، اردو کی ترتیب سے۔",
+     "phrase": {
+      "ar": "I drink tea.",
+      "tr": "آئی ڈرنک ٹی۔",
+      "en": "میں چائے پیتا ہوں۔",
+      "parts": [
+       {
+        "ar": "I",
+        "tr": "آئی",
+        "en": "میں"
+       },
+       {
+        "ar": "drink",
+        "tr": "ڈرنک",
+        "en": "پیتا ہوں"
+       },
+       {
+        "ar": "tea",
+        "tr": "ٹی",
+        "en": "چائے"
+       }
+      ],
+      "arSay": "I drink tea."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Questions",
+     "sub": "سوال کی ترتیب",
+     "caption": "Where do you live? سوالیہ لفظ + do + you + فعل۔",
+     "say": "اردو میں سوال کے لیے بس لہجہ بدلتے ہیں یا کیا لگاتے ہیں۔ انگریزی میں ترتیب بدلتی ہے: سوالیہ لفظ، پھر do یا is، پھر کون، پھر فعل۔ آپ کہاں رہتے ہیں؟ Where do you live?",
+     "points": [
+      "Where do you live? What do you do?",
+      "Where is he? What is this?"
+     ],
+     "mistake": "Where you live? کہنا۔ do ضروری ہے۔",
+     "phrase": {
+      "ar": "Where do you live?",
+      "tr": "وئیر ڈُو یو لِو؟",
+      "en": "آپ کہاں رہتے ہیں؟",
+      "parts": [
+       {
+        "ar": "Where",
+        "tr": "وئیر",
+        "en": "کہاں"
+       },
+       {
+        "ar": "do you",
+        "tr": "ڈُو یو",
+        "en": "آپ"
+       },
+       {
+        "ar": "live",
+        "tr": "لِو",
+        "en": "رہتے ہیں"
+       }
+      ],
+      "arSay": "Where do you live?"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Describing words",
+     "sub": "صفت اور وقت",
+     "caption": "Big house، red car: صفت پہلے۔ وقت آخر میں۔",
+     "say": "صفت چیز سے پہلے آتی ہے، اردو کی طرح: a big house، بڑا گھر۔ مگر وقت اور جگہ عام طور پر جملے کے آخر میں جاتے ہیں: I go to work every day، میں ہر روز کام پر جاتا ہوں۔ اردو میں ہر روز درمیان میں تھا، انگریزی میں آخر میں۔",
+     "points": [
+      "A big house، a new phone۔",
+      "وقت آخر میں: every day، yesterday، at night۔"
+     ],
+     "mistake": "I every day go to work کہنا۔ every day آخر میں۔",
+     "phrase": {
+      "ar": "I go to work every day.",
+      "tr": "آئی گو ٹو ورک ایوری ڈے۔",
+      "en": "میں ہر روز کام پر جاتا ہوں۔",
+      "parts": [
+       {
+        "ar": "I go",
+        "tr": "آئی گو",
+        "en": "میں جاتا ہوں"
+       },
+       {
+        "ar": "to work",
+        "tr": "ٹو ورک",
+        "en": "کام پر"
+       },
+       {
+        "ar": "every day",
+        "tr": "ایوری ڈے",
+        "en": "ہر روز"
+       }
+      ],
+      "arSay": "I go to work every day."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 1",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: وہ اخبار پڑھتا ہے۔",
+     "say": "اس جملے کو انگریزی میں کہیں: وہ اخبار پڑھتا ہے۔۔ اشارہ: کون، پھر فعل (s کے ساتھ)، پھر چیز۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "He + reads + the newspaper۔",
+      "Newspaper = اخبار۔"
+     ],
+     "mistake": "He newspaper reads کہنا۔",
+     "phrase": {
+      "ar": "He reads the newspaper.",
+      "tr": "ہی رِیڈز دا نیوز پیپر۔",
+      "en": "وہ اخبار پڑھتا ہے۔",
+      "parts": [
+       {
+        "ar": "He",
+        "tr": "ہی",
+        "en": "وہ"
+       },
+       {
+        "ar": "reads",
+        "tr": "رِیڈز",
+        "en": "پڑھتا ہے"
+       },
+       {
+        "ar": "the newspaper",
+        "tr": "دا نیوز پیپر",
+        "en": "اخبار"
+       }
+      ],
+      "arSay": "He reads the newspaper.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 2",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: آپ کیا کام کرتے ہیں؟",
+     "say": "اس جملے کو انگریزی میں کہیں: آپ کیا کام کرتے ہیں؟۔ اشارہ: What + do + you + do۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "What do you do? = آپ کیا کام کرتے ہیں؟",
+      "پہلا do سوال بناتا ہے، دوسرا کام ہے۔"
+     ],
+     "mistake": "What you do? کہنا۔",
+     "phrase": {
+      "ar": "What do you do?",
+      "tr": "واٹ ڈُو یو ڈُو؟",
+      "en": "آپ کیا کام کرتے ہیں؟",
+      "parts": [
+       {
+        "ar": "What",
+        "tr": "واٹ",
+        "en": "کیا"
+       },
+       {
+        "ar": "do you",
+        "tr": "ڈُو یو",
+        "en": "آپ"
+       },
+       {
+        "ar": "do",
+        "tr": "ڈُو",
+        "en": "کرتے ہیں"
+       }
+      ],
+      "arSay": "What do you do?",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "en-g-fixes",
+   "title": "Common Pakistani Mistakes",
+   "lang": "en",
+   "emoji": "07",
+   "accent": "amber",
+   "hook": "وہ جملے جو پاکستان میں عام ہیں مگر انگریزی بولنے والوں کو غلط لگتے ہیں۔",
+   "intro": "کچھ جملے پاکستان میں اتنے عام ہیں کہ صحیح لگنے لگتے ہیں، جیسے I am having fever یا discuss about۔ اس سبق میں ہر غلط جملے کا صحیح روپ سیکھیں گے، پھر خود بنائیں گے۔ ہر مرحلے میں نیچے غلط روپ بھی لکھا ہوگا۔",
+   "keyPoints": [
+    "I have a fever، I am having نہیں۔",
+    "Discuss the plan، discuss about نہیں۔",
+    "Take an exam، give exam نہیں۔"
+   ],
+   "quiz": {
+    "q": "صحیح جملہ کون سا ہے؟",
+    "options": [
+     "I am waiting since two hours.",
+     "I have been waiting for two hours.",
+     "I am waiting from two hours.",
+     "I waiting two hours."
+    ],
+    "answer": 1,
+    "why": "مدت کے لیے for، اور جاری کام کے لیے have been waiting۔"
+   },
+   "steps": [
+    {
+     "title": "I have a fever",
+     "sub": "بیماری بتانا",
+     "caption": "صحیح: I have a fever. غلط: I am having fever.",
+     "say": "پاکستان میں بہت عام ہے I am having fever، مگر صحیح ہے I have a fever، مجھے بخار ہے۔ بیماری کے لیے have استعمال کریں، ing کے بغیر، اور a کے ساتھ: I have a cold، I have a headache۔",
+     "points": [
+      "I have a fever، a cold، a headache۔",
+      "ing نہیں، a ضروری۔"
+     ],
+     "mistake": "I am having fever۔",
+     "phrase": {
+      "ar": "I have a fever.",
+      "tr": "آئی ہیو اَ فیور۔",
+      "en": "مجھے بخار ہے۔",
+      "parts": [
+       {
+        "ar": "I have",
+        "tr": "آئی ہیو",
+        "en": "مجھے ہے"
+       },
+       {
+        "ar": "a fever",
+        "tr": "اَ فیور",
+        "en": "بخار"
+       }
+      ],
+      "arSay": "I have a fever."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Discuss the plan",
+     "sub": "about نہیں",
+     "caption": "صحیح: Let's discuss the plan. غلط: discuss about the plan.",
+     "say": "Discuss کا مطلب ہی ہے کسی بارے میں بات کرنا، اس لیے about لگانے کی ضرورت نہیں۔ Let's discuss the plan، آئیں منصوبے پر بات کریں۔ مگر talk کے ساتھ about لگتا ہے: let's talk about the plan۔",
+     "points": [
+      "Discuss + چیز، about کے بغیر۔",
+      "Talk about + چیز۔"
+     ],
+     "mistake": "Discuss about the plan۔",
+     "phrase": {
+      "ar": "Let's discuss the plan.",
+      "tr": "لیٹس ڈسکس دا پلان۔",
+      "en": "آئیں منصوبے پر بات کریں۔",
+      "parts": [
+       {
+        "ar": "Let's",
+        "tr": "لیٹس",
+        "en": "آئیں"
+       },
+       {
+        "ar": "discuss",
+        "tr": "ڈسکس",
+        "en": "بات کریں"
+       },
+       {
+        "ar": "the plan",
+        "tr": "دا پلان",
+        "en": "منصوبے پر"
+       }
+      ],
+      "arSay": "Let's discuss the plan."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Take an exam",
+     "sub": "امتحان دینا",
+     "caption": "صحیح: I am taking an exam tomorrow. غلط: I am giving exam.",
+     "say": "اردو میں امتحان دیتے ہیں، اس لیے پاکستانی کہتے ہیں give exam۔ مگر انگریزی میں طالب علم امتحان take کرتا ہے: I am taking an exam tomorrow، کل میرا امتحان ہے۔ Give exam کا مطلب ہے استاد کا امتحان لینا۔",
+     "points": [
+      "Take an exam = امتحان دینا (طالب علم)۔",
+      "Give an exam = امتحان لینا (استاد)۔"
+     ],
+     "mistake": "I am giving exam tomorrow۔",
+     "phrase": {
+      "ar": "I am taking an exam tomorrow.",
+      "tr": "آئی ایم ٹیکنگ این ایگزام ٹومارو۔",
+      "en": "کل میرا امتحان ہے۔",
+      "parts": [
+       {
+        "ar": "I am taking",
+        "tr": "آئی ایم ٹیکنگ",
+        "en": "میں دے رہا ہوں"
+       },
+       {
+        "ar": "an exam",
+        "tr": "این ایگزام",
+        "en": "امتحان"
+       },
+       {
+        "ar": "tomorrow",
+        "tr": "ٹومارو",
+        "en": "کل"
+       }
+      ],
+      "arSay": "I am taking an exam tomorrow."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 1",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: میں دو گھنٹے سے انتظار کر رہا ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں دو گھنٹے سے انتظار کر رہا ہوں۔۔ اشارہ: مدت کے لیے for، اور have been + ing۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "For two hours: مدت۔",
+      "Since two hours غلط ہے۔ Since کے بعد وقت آتا ہے: since ten o'clock۔"
+     ],
+     "mistake": "I am waiting since two hours۔",
+     "phrase": {
+      "ar": "I have been waiting for two hours.",
+      "tr": "آئی ہیو بِن ویٹنگ فار ٹُو آورز۔",
+      "en": "میں دو گھنٹے سے انتظار کر رہا ہوں۔",
+      "parts": [
+       {
+        "ar": "I have been waiting",
+        "tr": "آئی ہیو بِن ویٹنگ",
+        "en": "میں انتظار کر رہا ہوں"
+       },
+       {
+        "ar": "for two hours",
+        "tr": "فار ٹُو آورز",
+        "en": "دو گھنٹے سے"
+       }
+      ],
+      "arSay": "I have been waiting for two hours.",
+      "recall": true
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Your turn 2",
+     "sub": "خود بنائیں",
+     "caption": "انگریزی میں کہیں: میں گھر جا رہا ہوں۔",
+     "say": "اس جملے کو انگریزی میں کہیں: میں گھر جا رہا ہوں۔۔ اشارہ: Home کے ساتھ to نہیں لگتا۔ پہلے خود اونچی آواز میں بولیں، پھر جواب دیکھیں۔",
+     "points": [
+      "Go home، come home: to کے بغیر۔",
+      "مگر go to school، go to work۔"
+     ],
+     "mistake": "I am going to home۔",
+     "phrase": {
+      "ar": "I am going home.",
+      "tr": "آئی ایم گوئنگ ہوم۔",
+      "en": "میں گھر جا رہا ہوں۔",
+      "parts": [
+       {
+        "ar": "I am going",
+        "tr": "آئی ایم گوئنگ",
+        "en": "میں جا رہا ہوں"
+       },
+       {
+        "ar": "home",
+        "tr": "ہوم",
+        "en": "گھر"
+       }
+      ],
+      "arSay": "I am going home.",
+      "recall": true
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

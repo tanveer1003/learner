@@ -1,0 +1,1506 @@
+{
+ "lessons": [
+  {
+   "id": "fa-greet",
+   "lang": "fa",
+   "title": "Greetings",
+   "emoji": "01",
+   "accent": "pink",
+   "hook": "The first words to say to anyone in Iran, and how to answer.",
+   "intro": "Welcome to Persian, also called Farsi. Good news first: Persian has no grammatical gender, so every phrase here works for men and women alike. In this lesson you will learn six everyday greetings. Listen, then say each one out loud.",
+   "keyPoints": [
+    "Salām = hello, and the reply is the same word.",
+    "Mamnun / mersi = thank you; khāhesh mikonam = you are welcome.",
+    "Khodāhāfez = goodbye."
+   ],
+   "quiz": {
+    "q": "What does \"mamnun\" mean?",
+    "options": [
+     "Thank you",
+     "Hello",
+     "Goodbye",
+     "Please"
+    ],
+    "answer": 0,
+    "why": "Mamnun is thank you. Mersi, from French, is also very common."
+   },
+   "steps": [
+    {
+     "title": "Hello",
+     "sub": "Salām",
+     "caption": "Salām is hello, for everyone, any time.",
+     "say": "The word for hello is salaam, the same word as in Arabic and Urdu. Say it to anyone, at any time of day, and the reply is simply salaam again. If you want to be extra respectful, you can say dorood, which is a more formal hello.",
+     "points": [
+      "Salām works for everyone and every time of day.",
+      "Dorud is a more formal, written-style hello."
+     ],
+     "mistake": "Looking for a gendered form. Persian has none.",
+     "phrase": {
+      "ar": "سلام",
+      "tr": "salām",
+      "en": "Hello",
+      "parts": [
+       {
+        "ar": "سلام",
+        "tr": "salām",
+        "en": "hello"
+       },
+       {
+        "ar": "درود",
+        "tr": "dorud",
+        "en": "formal hello"
+       }
+      ],
+      "arSay": "سلام. درود."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How are you?",
+     "sub": "Polite small talk",
+     "caption": "Hāletun chetore? is the polite everyday way to ask.",
+     "say": "To ask how someone is, say haaletoon chetore. Haal is state, and chetor is how. The ending oon makes it polite. A typical answer is khoobam, mersi: I am well, thanks. Then you can return the question with shomaa chetoreed, and you?",
+     "points": [
+      "Khub = good. Khubam = I am well.",
+      "Shomā = you (polite). It returns the question."
+     ],
+     "mistake": "Using the informal tu with someone you have just met. Use shomā.",
+     "phrase": {
+      "ar": "حالتون چطوره؟",
+      "tr": "hāletun chetore?",
+      "en": "How are you?",
+      "parts": [
+       {
+        "ar": "حالتون",
+        "tr": "hāletun",
+        "en": "your state"
+       },
+       {
+        "ar": "چطوره",
+        "tr": "chetore",
+        "en": "how is it"
+       },
+       {
+        "ar": "خوبم",
+        "tr": "khubam",
+        "en": "I am well"
+       },
+       {
+        "ar": "مرسی",
+        "tr": "mersi",
+        "en": "thanks"
+       }
+      ],
+      "arSay": "حالتون چطوره؟ خوبم، مرسی. شما چطورید؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Morning and evening",
+     "sub": "Wishing the day well",
+     "caption": "Bekheyr means \"with goodness\".",
+     "say": "Time-of-day greetings use bekheyr, meaning with goodness. Sobh bekheyr is good morning. Asr bekheyr is good afternoon. And shab bekheyr is good night, used when you leave in the evening. Notice the pattern: time plus bekheyr.",
+     "points": [
+      "Sobh = morning. ʿAsr = afternoon. Shab = night.",
+      "Time + bekheyr = good ..."
+     ],
+     "mistake": "Using shab bekheyr as a greeting when you arrive. It is for leaving.",
+     "phrase": {
+      "ar": "صبح بخیر",
+      "tr": "sobh bekheyr",
+      "en": "Good morning",
+      "parts": [
+       {
+        "ar": "صبح بخیر",
+        "tr": "sobh bekheyr",
+        "en": "good morning"
+       },
+       {
+        "ar": "عصر بخیر",
+        "tr": "ʿasr bekheyr",
+        "en": "good afternoon"
+       },
+       {
+        "ar": "شب بخیر",
+        "tr": "shab bekheyr",
+        "en": "good night"
+       }
+      ],
+      "arSay": "صبح بخیر. عصر بخیر. شب بخیر."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thank you and please",
+     "sub": "Politeness",
+     "caption": "Mamnun, khāhesh mikonam, lotfan.",
+     "say": "Three polite words. Mamnoon means thank you, and kheyli mamnoon means thank you very much. The reply is khaahesh mikonam, you are welcome. And lotfan means please, which you add to requests.",
+     "points": [
+      "Mamnun = thanks. Khāhesh mikonam = you are welcome.",
+      "Lotfan = please."
+     ],
+     "mistake": "Dropping lotfan in requests. It sounds blunt.",
+     "phrase": {
+      "ar": "ممنون",
+      "tr": "mamnun",
+      "en": "Thank you",
+      "parts": [
+       {
+        "ar": "ممنون",
+        "tr": "mamnun",
+        "en": "thank you"
+       },
+       {
+        "ar": "خیلی ممنون",
+        "tr": "kheyli mamnun",
+        "en": "thank you very much"
+       },
+       {
+        "ar": "خواهش می‌کنم",
+        "tr": "khāhesh mikonam",
+        "en": "you are welcome"
+       },
+       {
+        "ar": "لطفاً",
+        "tr": "lotfan",
+        "en": "please"
+       }
+      ],
+      "arSay": "ممنون. خیلی ممنون. خواهش می‌کنم. لطفاً."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Excuse me and sorry",
+     "sub": "Getting attention",
+     "caption": "Bebakhshid works for both.",
+     "say": "Bebakhshid means excuse me, and also sorry. Use it to get someone's attention, to squeeze past, or to apologise. A visitor is welcomed with khosh aamadeed, welcome. Say it to guests in your home.",
+     "points": [
+      "Bebakhshid = excuse me / sorry.",
+      "Khosh āmadid = welcome."
+     ],
+     "mistake": "Saying nothing when you bump into someone. Bebakhshid costs nothing.",
+     "phrase": {
+      "ar": "ببخشید",
+      "tr": "bebakhshid",
+      "en": "Excuse me / sorry",
+      "parts": [
+       {
+        "ar": "ببخشید",
+        "tr": "bebakhshid",
+        "en": "excuse me, sorry"
+       },
+       {
+        "ar": "خوش آمدید",
+        "tr": "khosh āmadid",
+        "en": "welcome"
+       }
+      ],
+      "arSay": "ببخشید. خوش آمدید."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Goodbye",
+     "sub": "Leaving politely",
+     "caption": "Khodāhāfez: \"God be your protector\".",
+     "say": "To say goodbye, say khodaa haafez, which literally means may God protect you. Or be omid e deedaar, hoping to see you again. Now you know how to open and close any conversation.",
+     "points": [
+      "Khodāhāfez = goodbye.",
+      "Be omid-e didār = hoping to see you."
+     ],
+     "mistake": "Leaving without a goodbye. It feels abrupt.",
+     "phrase": {
+      "ar": "خداحافظ",
+      "tr": "khodāhāfez",
+      "en": "Goodbye",
+      "parts": [
+       {
+        "ar": "خداحافظ",
+        "tr": "khodāhāfez",
+        "en": "goodbye"
+       },
+       {
+        "ar": "به امید دیدار",
+        "tr": "be omid-e didār",
+        "en": "hoping to see you"
+       }
+      ],
+      "arSay": "خداحافظ. به امید دیدار."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-letters1",
+   "lang": "fa",
+   "title": "The Persian Alphabet, Part 1",
+   "emoji": "02",
+   "accent": "pink",
+   "hook": "Five letters, how they join, and the extra Persian letter that Arabic lacks.",
+   "intro": "Welcome. Persian is written with an Arabic-based alphabet of thirty two letters, from right to left. Four of them do not exist in Arabic, and the first you meet here is pe. In this lesson you will meet five letters and hear an example word for each.",
+   "keyPoints": [
+    "Persian is written right to left.",
+    "Pe (پ) is a Persian letter: three dots below.",
+    "Dots separate letters that share a shape."
+   ],
+   "quiz": {
+    "q": "What sets \"pe\" apart from \"be\" and \"te\"?",
+    "options": [
+     "Three dots below",
+     "One dot above",
+     "No dots",
+     "A tail"
+    ],
+    "answer": 0,
+    "why": "Be has one dot below, pe has three below, te has two above."
+   },
+   "steps": [
+    {
+     "title": "Right to left",
+     "sub": "How Persian is written",
+     "caption": "Start at the right. Letters join like cursive.",
+     "say": "Persian is written from right to left. Look at the word ketaab, which means book. The first letter, kaaf, is on the right. Most letters join to the next one, so their shape can change. Vowel marks are usually left out, so you learn words by sight.",
+     "points": [
+      "Start at the right edge.",
+      "Short vowels are usually not written."
+     ],
+     "mistake": "Reading left to right out of habit.",
+     "phrase": {
+      "ar": "کتاب",
+      "tr": "ketāb",
+      "en": "book",
+      "parts": [
+       {
+        "ar": "ک",
+        "tr": "k",
+        "en": "1st"
+       },
+       {
+        "ar": "ت",
+        "tr": "t",
+        "en": "2nd"
+       },
+       {
+        "ar": "ا",
+        "tr": "ā",
+        "en": "3rd"
+       },
+       {
+        "ar": "ب",
+        "tr": "b",
+        "en": "4th"
+       }
+      ],
+      "arSay": "کتاب"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Alef",
+     "sub": "The tall letter",
+     "caption": "Long \"ā\", like the \"a\" in \"father\".",
+     "say": "Alef is a tall straight line. At the start of a word with a long a sound, it wears a small hat, a madd, like in aab, water. Alef never joins to the letter after it.",
+     "points": [
+      "آ at the start = long ā. Example: āb, water.",
+      "Alef joins only to the letter before it."
+     ],
+     "mistake": "Forgetting that ā is a long sound, held longer than a.",
+     "phrase": {
+      "ar": "آ",
+      "tr": "alef  ·  ā",
+      "en": "a long \"ā\", like \"father\"",
+      "parts": [
+       {
+        "ar": "آ",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "ـا",
+        "tr": "joined",
+        "en": ""
+       },
+       {
+        "ar": "آب",
+        "tr": "āb",
+        "en": "water"
+       }
+      ],
+      "arSay": "آب."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Be",
+     "sub": "One dot below",
+     "caption": "Like \"b\" in \"boy\".",
+     "say": "Be is a shallow bowl with one dot below. It sounds like b in boy. Watch how it changes shape in a word. The example is barf, snow.",
+     "points": [
+      "One dot below = ب.",
+      "Barf = snow."
+     ],
+     "mistake": "Putting the dot above, which makes a different letter.",
+     "phrase": {
+      "ar": "ب",
+      "tr": "be  ·  b",
+      "en": "like \"b\" in boy",
+      "parts": [
+       {
+        "ar": "ب",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "بـ",
+        "tr": "start",
+        "en": ""
+       },
+       {
+        "ar": "ـبـ",
+        "tr": "middle",
+        "en": ""
+       },
+       {
+        "ar": "ـب",
+        "tr": "end",
+        "en": ""
+       },
+       {
+        "ar": "برف",
+        "tr": "barf",
+        "en": "snow"
+       }
+      ],
+      "arSay": "برف."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Pe",
+     "sub": "A Persian letter",
+     "caption": "Like \"p\" in \"pen\". Three dots below.",
+     "say": "Arabic has no p sound, but Persian does, so Persian added a letter: pe. It is a bowl like be, with three dots below. It sounds like the p in pen. The example is pedar, father. This is why Pakistan is written with a p in Persian.",
+     "points": [
+      "Three dots below = پ.",
+      "Pedar = father."
+     ],
+     "mistake": "Using ب for a p sound. Persian has its own letter for p.",
+     "phrase": {
+      "ar": "پ",
+      "tr": "pe  ·  p",
+      "en": "like \"p\" in pen",
+      "parts": [
+       {
+        "ar": "پ",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "پـ",
+        "tr": "start",
+        "en": ""
+       },
+       {
+        "ar": "ـپـ",
+        "tr": "middle",
+        "en": ""
+       },
+       {
+        "ar": "ـپ",
+        "tr": "end",
+        "en": ""
+       },
+       {
+        "ar": "پدر",
+        "tr": "pedar",
+        "en": "father"
+       }
+      ],
+      "arSay": "پدر."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Te",
+     "sub": "Two dots above",
+     "caption": "Like \"t\" in \"tea\".",
+     "say": "Te is the same bowl with two dots above. It sounds like t in tea. The example is taksi, taxi, a word you will use a lot.",
+     "points": [
+      "Two dots above = ت.",
+      "Tāksi = taxi."
+     ],
+     "mistake": "Confusing te and be. Count the dots, check above or below.",
+     "phrase": {
+      "ar": "ت",
+      "tr": "te  ·  t",
+      "en": "like \"t\" in tea",
+      "parts": [
+       {
+        "ar": "ت",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "تـ",
+        "tr": "start",
+        "en": ""
+       },
+       {
+        "ar": "ـتـ",
+        "tr": "middle",
+        "en": ""
+       },
+       {
+        "ar": "ـت",
+        "tr": "end",
+        "en": ""
+       },
+       {
+        "ar": "تاکسی",
+        "tr": "tāksi",
+        "en": "taxi"
+       }
+      ],
+      "arSay": "تاکسی."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Se",
+     "sub": "Three dots above",
+     "caption": "Sounds like \"s\". Found in Arabic loan words.",
+     "say": "Se has three dots above. In Persian it sounds exactly like s. Persian has three different letters that all say s, because it borrowed words from Arabic and kept their spelling. The example is saaniye, second.",
+     "points": [
+      "Three dots above = ث, sounds like s.",
+      "Sāniye = second (of time)."
+     ],
+     "mistake": "Looking for a th sound. Persian ث is just s.",
+     "phrase": {
+      "ar": "ث",
+      "tr": "se  ·  s",
+      "en": "sounds like \"s\"",
+      "parts": [
+       {
+        "ar": "ث",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "ثـ",
+        "tr": "start",
+        "en": ""
+       },
+       {
+        "ar": "ـثـ",
+        "tr": "middle",
+        "en": ""
+       },
+       {
+        "ar": "ـث",
+        "tr": "end",
+        "en": ""
+       },
+       {
+        "ar": "ثانیه",
+        "tr": "sāniye",
+        "en": "second"
+       }
+      ],
+      "arSay": "ثانیه."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The dot family",
+     "sub": "Same body, different dots",
+     "caption": "Be, pe, te, se share one shape.",
+     "say": "Four letters share the same body. Be has one dot below. Pe has three dots below. Te has two dots above. And se has three dots above. Learning the dots is half the alphabet.",
+     "points": [
+      "Body + dots = the letter.",
+      "Write each ten times to remember."
+     ],
+     "mistake": "Ignoring the dots. They are part of the letter.",
+     "phrase": {
+      "ar": "ب  پ  ت  ث",
+      "tr": "be  pe  te  se",
+      "en": "same shape, different dots",
+      "parts": [
+       {
+        "ar": "ب",
+        "tr": "b",
+        "en": "one below"
+       },
+       {
+        "ar": "پ",
+        "tr": "p",
+        "en": "three below"
+       },
+       {
+        "ar": "ت",
+        "tr": "t",
+        "en": "two above"
+       },
+       {
+        "ar": "ث",
+        "tr": "s",
+        "en": "three above"
+       }
+      ],
+      "arSay": "ب. پ. ت. ث."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-numbers",
+   "lang": "fa",
+   "title": "Numbers 1 to 10",
+   "emoji": "03",
+   "accent": "pink",
+   "hook": "Count to ten and meet the Persian digits.",
+   "intro": "Welcome. In this lesson you will count from one to ten in Persian. You will also meet the Persian digits. A hint for you: Punjab comes from panj, five, and aab, water, the land of five waters. So you already know one Persian number.",
+   "keyPoints": [
+    "Yek, do, se, chahār, panj, shesh, haft, hasht, noh, dah.",
+    "Persian digits: ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹ ۱۰.",
+    "Numbers are read left to right."
+   ],
+   "quiz": {
+    "q": "What is \"panj\"?",
+    "options": [
+     "5",
+     "3",
+     "7",
+     "10"
+    ],
+    "answer": 0,
+    "why": "Panj is five, as in Punjab, the land of five waters."
+   },
+   "steps": [
+    {
+     "title": "One, two, three",
+     "sub": "The first three",
+     "caption": "Yek, do, se.",
+     "say": "Start with one, two and three: yek, do, se. These are very short words. The digits are one, two, three, written like this. Say each word as you look at each digit.",
+     "points": [
+      "Yek = 1, do = 2, se = 3.",
+      "Persian digits are written left to right."
+     ],
+     "mistake": "Writing numbers right to left. Only letters go right to left.",
+     "phrase": {
+      "ar": "۱  ۲  ۳",
+      "tr": "yek · do · se",
+      "en": "1 · 2 · 3",
+      "parts": [
+       {
+        "ar": "یک",
+        "tr": "yek",
+        "en": "1"
+       },
+       {
+        "ar": "دو",
+        "tr": "do",
+        "en": "2"
+       },
+       {
+        "ar": "سه",
+        "tr": "se",
+        "en": "3"
+       }
+      ],
+      "arSay": "یک. دو. سه."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Four, five, six",
+     "sub": "The next three",
+     "caption": "Chahār, panj, shesh.",
+     "say": "Next: chahaar, panj, shesh. Notice that Persian four, five and six look different from the Arabic ones. The Persian five is a small diamond-like shape, and the six looks like a sideways bracket. Panj, as in Punjab, means five.",
+     "points": [
+      "Chahār = 4, panj = 5, shesh = 6.",
+      "Persian ۴ ۵ ۶ differ from Arabic ٤ ٥ ٦."
+     ],
+     "mistake": "Mixing Persian and Arabic digits. Four, five and six differ.",
+     "phrase": {
+      "ar": "۴  ۵  ۶",
+      "tr": "chahār · panj · shesh",
+      "en": "4 · 5 · 6",
+      "parts": [
+       {
+        "ar": "چهار",
+        "tr": "chahār",
+        "en": "4"
+       },
+       {
+        "ar": "پنج",
+        "tr": "panj",
+        "en": "5"
+       },
+       {
+        "ar": "شش",
+        "tr": "shesh",
+        "en": "6"
+       }
+      ],
+      "arSay": "چهار. پنج. شش."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Seven, eight, nine",
+     "sub": "Almost there",
+     "caption": "Haft, hasht, noh.",
+     "say": "Then seven, eight and nine: haft, hasht, noh. Haft is the same as Hafta in Urdu, and hasht is the same as in many Urdu words. You may already know these from Urdu.",
+     "points": [
+      "Haft = 7, hasht = 8, noh = 9.",
+      "Many Urdu words come from Persian."
+     ],
+     "mistake": "Saying noh as no. Add the h sound at the end.",
+     "phrase": {
+      "ar": "۷  ۸  ۹",
+      "tr": "haft · hasht · noh",
+      "en": "7 · 8 · 9",
+      "parts": [
+       {
+        "ar": "هفت",
+        "tr": "haft",
+        "en": "7"
+       },
+       {
+        "ar": "هشت",
+        "tr": "hasht",
+        "en": "8"
+       },
+       {
+        "ar": "نه",
+        "tr": "noh",
+        "en": "9"
+       }
+      ],
+      "arSay": "هفت. هشت. نه."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Ten",
+     "sub": "Dah",
+     "caption": "Dah is ten, written ۱۰.",
+     "say": "Ten is dah, written with a one and a dot: ۱۰. Dah is also the root of the word for tenth. You can now read prices, phone numbers, and house numbers on Persian signs.",
+     "points": [
+      "Dah = 10.",
+      "Multi-digit numbers read left to right."
+     ],
+     "mistake": "Reading ۱۰ as zero-one. It is ten.",
+     "phrase": {
+      "ar": "۱۰",
+      "tr": "dah",
+      "en": "10",
+      "parts": [
+       {
+        "ar": "ده",
+        "tr": "dah",
+        "en": "10"
+       }
+      ],
+      "arSay": "ده."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Count to ten",
+     "sub": "All together",
+     "caption": "Say them in order with the voice.",
+     "say": "Now all together, from one to ten. Listen to the voice, then say each number with her. Try again with your eyes closed. When you can do it without looking, you know the numbers.",
+     "points": [
+      "Repeat until smooth.",
+      "Count objects around you in Persian."
+     ],
+     "mistake": "Rushing. Smooth and slow beats fast and wrong.",
+     "phrase": {
+      "ar": "۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹ ۱۰",
+      "tr": "yek … dah",
+      "en": "1 to 10",
+      "parts": [
+       {
+        "ar": "یک",
+        "tr": "yek",
+        "en": "1"
+       },
+       {
+        "ar": "دو",
+        "tr": "do",
+        "en": "2"
+       },
+       {
+        "ar": "سه",
+        "tr": "se",
+        "en": "3"
+       },
+       {
+        "ar": "چهار",
+        "tr": "chahār",
+        "en": "4"
+       },
+       {
+        "ar": "پنج",
+        "tr": "panj",
+        "en": "5"
+       },
+       {
+        "ar": "شش",
+        "tr": "shesh",
+        "en": "6"
+       },
+       {
+        "ar": "هفت",
+        "tr": "haft",
+        "en": "7"
+       },
+       {
+        "ar": "هشت",
+        "tr": "hasht",
+        "en": "8"
+       },
+       {
+        "ar": "نه",
+        "tr": "noh",
+        "en": "9"
+       },
+       {
+        "ar": "ده",
+        "tr": "dah",
+        "en": "10"
+       }
+      ],
+      "arSay": "یک. دو. سه. چهار. پنج. شش. هفت. هشت. نه. ده."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-essential",
+   "lang": "fa",
+   "title": "Essential Words",
+   "emoji": "04",
+   "accent": "pink",
+   "hook": "The small words that make every sentence work.",
+   "intro": "Welcome. With about thirty small words you can say a lot. In this lesson you will learn yes and no, this and that, here and there, the question words, who is who, and how to say I want and I have. Persian grammar is friendly: no gender, and verbs are very regular.",
+   "keyPoints": [
+    "Bale = yes, na = no, bāshe = okay.",
+    "Kojā = where, chand = how much, chi = what.",
+    "Mikhāham = I want, dāram = I have."
+   ],
+   "quiz": {
+    "q": "Which word means \"where\"?",
+    "options": [
+     "Kojā",
+     "Chand",
+     "Bale",
+     "Injā"
+    ],
+    "answer": 0,
+    "why": "Kojā is where. Chand is how much, bale is yes and injā is here."
+   },
+   "steps": [
+    {
+     "title": "Yes and no",
+     "sub": "The most useful words",
+     "caption": "Bale, na, bāshe.",
+     "say": "Start with yes and no. Bale means yes, and na means no. Bashe means okay or all right, and you will hear it all day. The formal no is kheyr, but na is what people say.",
+     "points": [
+      "Bale = yes. Na = no. Bāshe = okay.",
+      "Na, mamnun = no, thank you."
+     ],
+     "mistake": "Saying yes with a nod only. Say bale.",
+     "phrase": {
+      "ar": "بله  ·  نه",
+      "tr": "bale  ·  na",
+      "en": "yes  ·  no",
+      "parts": [
+       {
+        "ar": "بله",
+        "tr": "bale",
+        "en": "yes"
+       },
+       {
+        "ar": "نه",
+        "tr": "na",
+        "en": "no"
+       },
+       {
+        "ar": "باشه",
+        "tr": "bāshe",
+        "en": "okay"
+       }
+      ],
+      "arSay": "بله. نه. باشه."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "This and that",
+     "sub": "Pointing at things",
+     "caption": "In = this. Un = that.",
+     "say": "To point, use in for this and un for that. Put a noun after it: in ketaab, this book. There is no word for is, so in ketaab can also mean this is a book. Persian has no gender, so in and un never change.",
+     "points": [
+      "In = this. Un = that.",
+      "No word for \"is\" in short sentences."
+     ],
+     "mistake": "Looking for an is. Just put the words together.",
+     "phrase": {
+      "ar": "این کتاب",
+      "tr": "in ketāb",
+      "en": "This book",
+      "parts": [
+       {
+        "ar": "این",
+        "tr": "in",
+        "en": "this"
+       },
+       {
+        "ar": "اون",
+        "tr": "un",
+        "en": "that"
+       },
+       {
+        "ar": "کتاب",
+        "tr": "ketāb",
+        "en": "book"
+       }
+      ],
+      "arSay": "این کتاب. اون خونه."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Here and there",
+     "sub": "Where is it?",
+     "caption": "Injā = here. Unjā = there.",
+     "say": "Place words. Injaa means here, and unjaa means there. Nazdik means near and door means far. With these you can say stop here, or ask if the place is far.",
+     "points": [
+      "Injā = here. Unjā = there.",
+      "Nazdik = near. Dur = far."
+     ],
+     "mistake": "Mixing injā and unjā. Un- is the far one.",
+     "phrase": {
+      "ar": "اینجا  ·  اونجا",
+      "tr": "injā  ·  unjā",
+      "en": "here  ·  there",
+      "parts": [
+       {
+        "ar": "اینجا",
+        "tr": "injā",
+        "en": "here"
+       },
+       {
+        "ar": "اونجا",
+        "tr": "unjā",
+        "en": "there"
+       },
+       {
+        "ar": "نزدیک",
+        "tr": "nazdik",
+        "en": "near"
+       },
+       {
+        "ar": "دور",
+        "tr": "dur",
+        "en": "far"
+       }
+      ],
+      "arSay": "اینجا. اونجا. نزدیک. دور."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Who, what, where",
+     "sub": "Question words, part one",
+     "caption": "Ki, chi, kojā.",
+     "say": "Question words. Ki means who. Chi means what. Kojaa means where. Where is the hotel? Hotel kojaast. In Persian the question word usually comes where the answer would be, not at the start.",
+     "points": [
+      "Kī = who. Chi = what. Kojā = where.",
+      "Kojāst = where is it."
+     ],
+     "mistake": "Moving the question word to the start like in English.",
+     "phrase": {
+      "ar": "هتل کجاست؟",
+      "tr": "hotel kojāst?",
+      "en": "Where is the hotel?",
+      "parts": [
+       {
+        "ar": "کی",
+        "tr": "ki",
+        "en": "who"
+       },
+       {
+        "ar": "چی",
+        "tr": "chi",
+        "en": "what"
+       },
+       {
+        "ar": "کجا",
+        "tr": "kojā",
+        "en": "where"
+       },
+       {
+        "ar": "هتل",
+        "tr": "hotel",
+        "en": "hotel"
+       }
+      ],
+      "arSay": "کی؟ چی؟ کجا؟ هتل کجاست؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When, why, how",
+     "sub": "Question words, part two",
+     "caption": "Key, cherā, chetor, chand.",
+     "say": "Four more. Key means when. Cheraa means why. Chetor means how. And chand means how much or how many. Notice that who and when are spelled the same: ki and key. Only the vowel differs.",
+     "points": [
+      "Key = when. Cherā = why.",
+      "Chetor = how. Chand = how much / many."
+     ],
+     "mistake": "Confusing ki (who) and key (when). They look the same.",
+     "phrase": {
+      "ar": "این چنده؟",
+      "tr": "in chande?",
+      "en": "How much is this?",
+      "parts": [
+       {
+        "ar": "کی",
+        "tr": "key",
+        "en": "when"
+       },
+       {
+        "ar": "چرا",
+        "tr": "cherā",
+        "en": "why"
+       },
+       {
+        "ar": "چطور",
+        "tr": "chetor",
+        "en": "how"
+       },
+       {
+        "ar": "چند",
+        "tr": "chand",
+        "en": "how much"
+       }
+      ],
+      "arSay": "کی؟ چرا؟ چطور؟ چند؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I, you, he, she",
+     "sub": "Who is doing it",
+     "caption": "Man, to, shomā, u, mā, unā.",
+     "say": "Pronouns. Man means I. To is the informal you, and shomaa is the polite you. U means he or she, because Persian has no gender. Maa is we and unaa is they. Use shomaa with strangers and elders.",
+     "points": [
+      "Man = I. To = you (informal). Shomā = you (polite).",
+      "U = he / she. Mā = we. Unā = they."
+     ],
+     "mistake": "Using to with strangers. Use shomā.",
+     "phrase": {
+      "ar": "من و شما",
+      "tr": "man va shomā",
+      "en": "Me and you",
+      "parts": [
+       {
+        "ar": "من",
+        "tr": "man",
+        "en": "I"
+       },
+       {
+        "ar": "تو",
+        "tr": "to",
+        "en": "you (informal)"
+       },
+       {
+        "ar": "شما",
+        "tr": "shomā",
+        "en": "you (polite)"
+       },
+       {
+        "ar": "او",
+        "tr": "u",
+        "en": "he / she"
+       },
+       {
+        "ar": "ما",
+        "tr": "mā",
+        "en": "we"
+       },
+       {
+        "ar": "اونا",
+        "tr": "unā",
+        "en": "they"
+       }
+      ],
+      "arSay": "من. تو. شما. او. ما. اونا."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Want, have, like",
+     "sub": "Three useful verbs",
+     "caption": "Mikhāham, dāram, dust dāram.",
+     "say": "Three verbs. Mikhaaham means I want. Daaram means I have. Dust daaram means I like. Put a noun before: chaay mikhaaham, I want tea. In Persian, the verb goes at the end of the sentence.",
+     "points": [
+      "Mikhāham = I want. Dāram = I have.",
+      "Dust dāram = I like. Verb goes last."
+     ],
+     "mistake": "Putting the verb in the middle like in English.",
+     "phrase": {
+      "ar": "چای می‌خوام",
+      "tr": "chāy mikhām",
+      "en": "I want tea",
+      "parts": [
+       {
+        "ar": "می‌خوام",
+        "tr": "mikhām",
+        "en": "I want"
+       },
+       {
+        "ar": "دارم",
+        "tr": "dāram",
+        "en": "I have"
+       },
+       {
+        "ar": "دوست دارم",
+        "tr": "dust dāram",
+        "en": "I like"
+       },
+       {
+        "ar": "چای",
+        "tr": "chāy",
+        "en": "tea"
+       }
+      ],
+      "arSay": "چای می‌خوام. وقت دارم. فارسی دوست دارم."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-days",
+   "lang": "fa",
+   "title": "Days and Time",
+   "emoji": "05",
+   "accent": "pink",
+   "hook": "The days of the week, today and tomorrow, and parts of the day.",
+   "intro": "Welcome. Persian days are wonderfully easy: shanbe means Saturday, and the next days are just numbers plus shanbe. In this lesson you will learn all seven days, plus today, tomorrow, yesterday and the parts of the day.",
+   "keyPoints": [
+    "Shanbe = Saturday; yekshanbe = Sunday (one-shanbe)...",
+    "Emruz = today, fardā = tomorrow, dirūz = yesterday.",
+    "Friday (jomʿe) is the weekend day."
+   ],
+   "quiz": {
+    "q": "What does \"fardā\" mean?",
+    "options": [
+     "Tomorrow",
+     "Today",
+     "Yesterday",
+     "Now"
+    ],
+    "answer": 0,
+    "why": "Fardā is tomorrow. Emruz is today and dirūz is yesterday."
+   },
+   "steps": [
+    {
+     "title": "Saturday to Monday",
+     "sub": "The week begins",
+     "caption": "Shanbe, yekshanbe, doshanbe.",
+     "say": "The Iranian week starts on Saturday: shanbe. The next days are numbers plus shanbe. Yekshanbe is one shanbe, Sunday. Doshanbe is two shanbe, Monday. The numbers you just learned make these easy.",
+     "points": [
+      "Shanbe = Saturday.",
+      "Yek-/do-/se- + shanbe = Sunday, Monday, Tuesday."
+     ],
+     "mistake": "Thinking the week starts on Monday.",
+     "phrase": {
+      "ar": "شنبه  ·  یکشنبه  ·  دوشنبه",
+      "tr": "shanbe · yekshanbe · doshanbe",
+      "en": "Saturday · Sunday · Monday",
+      "parts": [
+       {
+        "ar": "شنبه",
+        "tr": "shanbe",
+        "en": "Saturday"
+       },
+       {
+        "ar": "یکشنبه",
+        "tr": "yekshanbe",
+        "en": "Sunday"
+       },
+       {
+        "ar": "دوشنبه",
+        "tr": "doshanbe",
+        "en": "Monday"
+       }
+      ],
+      "arSay": "شنبه. یکشنبه. دوشنبه."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Tuesday to Thursday",
+     "sub": "Keep counting",
+     "caption": "Seshanbe, chahārshanbe, panjshanbe.",
+     "say": "Tuesday is seshanbe, three shanbe. Wednesday is chahaarshanbe, four shanbe. Thursday is panjshanbe, five shanbe. In Pakistan you may know a similar pattern, so this should feel familiar.",
+     "points": [
+      "Seshanbe = Tuesday. Chahārshanbe = Wednesday.",
+      "Panjshanbe = Thursday."
+     ],
+     "mistake": "Forgetting that the number comes before shanbe.",
+     "phrase": {
+      "ar": "سه‌شنبه  ·  چهارشنبه  ·  پنجشنبه",
+      "tr": "seshanbe · chahārshanbe · panjshanbe",
+      "en": "Tuesday · Wednesday · Thursday",
+      "parts": [
+       {
+        "ar": "سه‌شنبه",
+        "tr": "seshanbe",
+        "en": "Tuesday"
+       },
+       {
+        "ar": "چهارشنبه",
+        "tr": "chahārshanbe",
+        "en": "Wednesday"
+       },
+       {
+        "ar": "پنجشنبه",
+        "tr": "panjshanbe",
+        "en": "Thursday"
+       }
+      ],
+      "arSay": "سه‌شنبه. چهارشنبه. پنجشنبه."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Friday",
+     "sub": "The weekend",
+     "caption": "Jomʿe. The main day off.",
+     "say": "Friday is jomeh, and in Iran it is the main weekend day, often together with Thursday afternoon. Many shops are closed on Friday morning, so plan around it.",
+     "points": [
+      "Jomʿe = Friday, the day off.",
+      "Thursday afternoon is part of the weekend."
+     ],
+     "mistake": "Planning errands on Friday morning.",
+     "phrase": {
+      "ar": "جمعه",
+      "tr": "jomʿe",
+      "en": "Friday",
+      "parts": [
+       {
+        "ar": "جمعه",
+        "tr": "jomʿe",
+        "en": "Friday"
+       },
+       {
+        "ar": "تعطیل",
+        "tr": "taʿtil",
+        "en": "closed / holiday"
+       }
+      ],
+      "arSay": "جمعه. تعطیل."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Today and tomorrow",
+     "sub": "Talking about when",
+     "caption": "Emruz, fardā, dirūz.",
+     "say": "Time words. Emrooz is today. Fardaa is tomorrow. Deeroz is yesterday. And add enshaallaah, God willing, when you talk about plans. Fardaa enshaallaah, tomorrow, God willing.",
+     "points": [
+      "Emruz = today. Fardā = tomorrow. Dirūz = yesterday.",
+      "Enshāllāh = God willing."
+     ],
+     "mistake": "Promising a time without enshāllāh. It is the polite habit.",
+     "phrase": {
+      "ar": "فردا",
+      "tr": "fardā",
+      "en": "Tomorrow",
+      "parts": [
+       {
+        "ar": "امروز",
+        "tr": "emruz",
+        "en": "today"
+       },
+       {
+        "ar": "فردا",
+        "tr": "fardā",
+        "en": "tomorrow"
+       },
+       {
+        "ar": "دیروز",
+        "tr": "dirūz",
+        "en": "yesterday"
+       },
+       {
+        "ar": "ان‌شاءالله",
+        "tr": "enshāllāh",
+        "en": "God willing"
+       }
+      ],
+      "arSay": "امروز. فردا. دیروز. ان‌شاءالله."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Parts of the day",
+     "sub": "Morning to night",
+     "caption": "Sobh, zohr, ʿasr, shab, alān.",
+     "say": "Parts of the day. Sobh is morning. Zohr is noon. Asr is afternoon. Shab is night. And alaan is now. Put them together: fardaa sobh, tomorrow morning.",
+     "points": [
+      "Sobh = morning. Zohr = noon. ʿAsr = afternoon.",
+      "Shab = night. Alān = now."
+     ],
+     "mistake": "Using shab for the evening. Shab is night.",
+     "phrase": {
+      "ar": "فردا صبح",
+      "tr": "fardā sobh",
+      "en": "Tomorrow morning",
+      "parts": [
+       {
+        "ar": "صبح",
+        "tr": "sobh",
+        "en": "morning"
+       },
+       {
+        "ar": "ظهر",
+        "tr": "zohr",
+        "en": "noon"
+       },
+       {
+        "ar": "عصر",
+        "tr": "ʿasr",
+        "en": "afternoon"
+       },
+       {
+        "ar": "شب",
+        "tr": "shab",
+        "en": "night"
+       },
+       {
+        "ar": "الان",
+        "tr": "alān",
+        "en": "now"
+       }
+      ],
+      "arSay": "صبح. ظهر. عصر. شب. الان."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "fa-family",
+   "lang": "fa",
+   "title": "Family and People",
+   "emoji": "06",
+   "accent": "pink",
+   "hook": "Talk about your family using one little ending that means \"my\".",
+   "intro": "Welcome. In this lesson you will talk about your family. Persian has a neat trick: add am to the end of a word and it means my. Pedar, father, becomes pedaram, my father.",
+   "keyPoints": [
+    "The ending -am means \"my\": pedaram.",
+    "Barādar = brother, khāhar = sister.",
+    "Dāram + noun says what you have."
+   ],
+   "quiz": {
+    "q": "What does the ending -am add?",
+    "options": [
+     "My",
+     "Your",
+     "His",
+     "Our"
+    ],
+    "answer": 0,
+    "why": "-am means my: mādaram is my mother."
+   },
+   "steps": [
+    {
+     "title": "Parents",
+     "sub": "My father, my mother",
+     "caption": "Pedaram, mādaram.",
+     "say": "Start with parents. Pedar is father, and madar is mother. Add am and you get pedaram, my father, and madaram, my mother. This works for most words, and there is no gender to worry about.",
+     "points": [
+      "Pedar = father. Mādar = mother.",
+      "-am = my."
+     ],
+     "mistake": "Saying my separately. Attach -am to the word.",
+     "phrase": {
+      "ar": "پدرم و مادرم",
+      "tr": "pedaram va mādaram",
+      "en": "My father and my mother",
+      "parts": [
+       {
+        "ar": "پدرم",
+        "tr": "pedaram",
+        "en": "my father"
+       },
+       {
+        "ar": "مادرم",
+        "tr": "mādaram",
+        "en": "my mother"
+       },
+       {
+        "ar": "و",
+        "tr": "va",
+        "en": "and"
+       }
+      ],
+      "arSay": "پدرم و مادرم."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Brothers and sisters",
+     "sub": "Siblings",
+     "caption": "Barādaram, khāharam.",
+     "say": "Next, siblings. Baradar is brother and khaahar is sister. With am: baradaram, my brother, and khaaharam, my sister. Notice how similar baradar is to the English word brother. They are distant cousins.",
+     "points": [
+      "Barādar = brother. Khāhar = sister.",
+      "Barādaram = my brother."
+     ],
+     "mistake": "Forgetting the h in khāhar.",
+     "phrase": {
+      "ar": "برادرم و خواهرم",
+      "tr": "barādaram va khāharam",
+      "en": "My brother and my sister",
+      "parts": [
+       {
+        "ar": "برادرم",
+        "tr": "barādaram",
+        "en": "my brother"
+       },
+       {
+        "ar": "خواهرم",
+        "tr": "khāharam",
+        "en": "my sister"
+       }
+      ],
+      "arSay": "برادرم و خواهرم."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Children and spouse",
+     "sub": "My son, my wife",
+     "caption": "Pesaram, dokhtaram, hamsaram.",
+     "say": "Now your own family. Pesar means son or boy, and dokhtar means daughter or girl. Pesaram is my son and dokhtaram is my daughter. Hamsar means spouse, for both a husband and a wife.",
+     "points": [
+      "Pesar = son / boy. Dokhtar = daughter / girl.",
+      "Hamsar = spouse (husband or wife)."
+     ],
+     "mistake": "Looking for separate husband and wife words. Hamsar covers both.",
+     "phrase": {
+      "ar": "پسرم و دخترم",
+      "tr": "pesaram va dokhtaram",
+      "en": "My son and my daughter",
+      "parts": [
+       {
+        "ar": "پسرم",
+        "tr": "pesaram",
+        "en": "my son"
+       },
+       {
+        "ar": "دخترم",
+        "tr": "dokhtaram",
+        "en": "my daughter"
+       },
+       {
+        "ar": "همسرم",
+        "tr": "hamsaram",
+        "en": "my spouse"
+       }
+      ],
+      "arSay": "پسرم. دخترم. همسرم."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Friends and neighbours",
+     "sub": "People around you",
+     "caption": "Dustam, hamsāyeam.",
+     "say": "Friends matter. Dust is friend, and dustam is my friend. A neighbour is hamsaaye, so hamsaayeam is my neighbour. Friends and neighbours are very close in Iranian culture.",
+     "points": [
+      "Dust = friend. Hamsāye = neighbour.",
+      "Dustam = my friend."
+     ],
+     "mistake": "Keeping distance. Friends are treated like family.",
+     "phrase": {
+      "ar": "دوستم",
+      "tr": "dustam",
+      "en": "My friend",
+      "parts": [
+       {
+        "ar": "دوستم",
+        "tr": "dustam",
+        "en": "my friend"
+       },
+       {
+        "ar": "همسایه‌ام",
+        "tr": "hamsāyeam",
+        "en": "my neighbour"
+       }
+      ],
+      "arSay": "دوستم. همسایه‌ام."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Talk about your family",
+     "sub": "Put it together",
+     "caption": "Man yek barādar va yek khāhar dāram.",
+     "say": "Put it together with daaram, I have. Man yek baradar va yek khaahar daaram: I have a brother and a sister. And to ask someone, shomaa chand baradar daareed, how many brothers do you have. Try your own family out loud.",
+     "points": [
+      "Dāram at the end: the verb goes last.",
+      "Chand ... dārid? = how many ... do you have?"
+     ],
+     "mistake": "Putting the verb in the middle.",
+     "phrase": {
+      "ar": "من یک برادر و یک خواهر دارم",
+      "tr": "man yek barādar va yek khāhar dāram",
+      "en": "I have a brother and a sister",
+      "parts": [
+       {
+        "ar": "من",
+        "tr": "man",
+        "en": "I"
+       },
+       {
+        "ar": "یک برادر",
+        "tr": "yek barādar",
+        "en": "a brother"
+       },
+       {
+        "ar": "یک خواهر",
+        "tr": "yek khāhar",
+        "en": "a sister"
+       },
+       {
+        "ar": "دارم",
+        "tr": "dāram",
+        "en": "I have"
+       },
+       {
+        "ar": "چند برادر دارید؟",
+        "tr": "chand barādar dārid?",
+        "en": "how many brothers do you have?"
+       }
+      ],
+      "arSay": "من یک برادر و یک خواهر دارم. شما چند برادر دارید؟"
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}

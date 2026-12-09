@@ -1,0 +1,731 @@
+{
+ "lessons": [
+  {
+   "id": "sys-url",
+   "title": "What Happens When You Open a URL",
+   "emoji": "01",
+   "accent": "violet",
+   "hook": "Follow one request from your keyboard to the page on your screen.",
+   "intro": "Welcome. Every time you open a website, a surprising amount happens in a fraction of a second. In this lesson we follow a single request: finding the server, connecting, securing the connection, and getting the page back.",
+   "keyPoints": [
+    "DNS turns a name into an IP address.",
+    "TCP connects, TLS encrypts.",
+    "HTTP asks for the page; the browser draws it."
+   ],
+   "quiz": {
+    "q": "What is the job of DNS in this journey?",
+    "options": [
+     "Turn a domain name into an IP address",
+     "Encrypt the connection",
+     "Draw the web page",
+     "Store the page for later"
+    ],
+    "answer": 0,
+    "why": "Computers connect by IP address. DNS is the phone book that finds the address for a name."
+   },
+   "scene": {
+    "title": "REQUEST JOURNEY",
+    "nodes": [
+     {
+      "id": "browser",
+      "label": "Browser",
+      "x": 0.1,
+      "y": 0.5,
+      "w": 0.17,
+      "sub": "your device"
+     },
+     {
+      "id": "dns",
+      "label": "DNS",
+      "x": 0.45,
+      "y": 0.14,
+      "w": 0.17,
+      "sub": "phone book",
+      "color": "cyan"
+     },
+     {
+      "id": "server",
+      "label": "Server",
+      "x": 0.88,
+      "y": 0.5,
+      "w": 0.17,
+      "sub": "example.com",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "browser",
+      "to": "dns",
+      "label": "where is example.com?"
+     },
+     {
+      "from": "dns",
+      "to": "browser",
+      "label": "93.184.216.34"
+     },
+     {
+      "from": "browser",
+      "to": "server",
+      "label": "SYN"
+     },
+     {
+      "from": "server",
+      "to": "browser",
+      "label": "SYN-ACK"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "You press Enter",
+     "sub": "https://example.com",
+     "caption": "The browser has a name, but it needs an address to connect to.",
+     "show": [
+      "browser"
+     ],
+     "hot": [
+      "browser"
+     ],
+     "say": "You type example dot com and press enter. Your browser now knows the name of the website, but computers do not connect by name. They connect by I P address, a number. So the very first job is to find that number.",
+     "points": [
+      "A URL has a scheme, a host name and a path.",
+      "Browsers check their cache before doing any network work."
+     ],
+     "mistake": "Thinking the name itself is used to connect. The network only understands addresses."
+    },
+    {
+     "title": "DNS lookup",
+     "sub": "Name to address",
+     "caption": "The browser asks DNS, the internet phone book, and gets back an IP address.",
+     "show": [
+      "dns",
+      "browser>dns",
+      "dns>browser"
+     ],
+     "hot": [
+      "dns"
+     ],
+     "flow": [
+      "browser>dns",
+      "dns>browser"
+     ],
+     "say": "The browser asks a D N S server: where is example dot com? D N S works like a phone book. It answers with an I P address, here ninety three dot one eight four dot two one six dot thirty four. Answers are cached, so the next visit is much faster.",
+     "points": [
+      "DNS maps names to IP addresses.",
+      "Results are cached for a time set by the owner (TTL)."
+     ],
+     "mistake": "Forgetting DNS caching when a change does not show up right away."
+    },
+    {
+     "title": "TCP handshake",
+     "sub": "Open a connection",
+     "caption": "Browser and server exchange SYN, SYN-ACK and ACK to agree they are talking.",
+     "show": [
+      "server",
+      "browser>server",
+      "server>browser"
+     ],
+     "hot": [
+      "server"
+     ],
+     "flow": [
+      "browser>server",
+      "server>browser"
+     ],
+     "say": "With the address in hand, the browser contacts the server. They perform the T C P handshake: the browser says SYN, the server replies SYN ACK, and the browser confirms with ACK. Now both sides know the line is open and reliable.",
+     "points": [
+      "Three messages: SYN, SYN-ACK, ACK.",
+      "TCP makes sure data arrives complete and in order."
+     ],
+     "mistake": "Treating the connection as free. Every handshake costs round trips, which is why connections are reused."
+    },
+    {
+     "title": "TLS encryption",
+     "sub": "The padlock",
+     "caption": "The server shows a certificate and both sides agree on secret keys.",
+     "hot": [
+      "browser",
+      "server"
+     ],
+     "flow": [
+      "browser>server",
+      "server>browser"
+     ],
+     "vals": {
+      "browser>server": "agree on keys",
+      "server>browser": "certificate"
+     },
+     "tints": {
+      "server": "cyan"
+     },
+     "say": "Because the address starts with H T T P S, the next step is T L S. The server proves who it is with a certificate, and both sides agree on secret keys. From now on everything is encrypted, so anyone listening on the wire sees only scrambled data. That is the padlock in your browser.",
+     "points": [
+      "The certificate proves the server really is example.com.",
+      "After the handshake all traffic is encrypted."
+     ],
+     "mistake": "Assuming the padlock means the site is trustworthy. It only means the connection is private."
+    },
+    {
+     "title": "HTTP request",
+     "sub": "Ask for the page",
+     "caption": "Now the browser can finally ask: GET the home page.",
+     "hot": [
+      "server"
+     ],
+     "flow": [
+      "browser>server",
+      "server>browser"
+     ],
+     "vals": {
+      "browser>server": "GET /",
+      "server>browser": "200 OK + HTML"
+     },
+     "tints": {
+      "server": "green"
+     },
+     "say": "Only now does the browser ask for the page itself. It sends an H T T P request: get the home page. The server does its work and replies with a status, two hundred okay, and the page as H T M L. All the earlier steps were just preparation for this one exchange.",
+     "points": [
+      "GET asks for data, POST sends data.",
+      "200 means success; 404 not found; 500 server error."
+     ],
+     "mistake": "Mixing up the status codes. 4xx is the client's fault, 5xx is the server's."
+    },
+    {
+     "title": "Render the page",
+     "sub": "Pixels on screen",
+     "caption": "The browser reads the HTML, fetches images and scripts, and paints the page.",
+     "hot": [
+      "browser"
+     ],
+     "vals": {
+      "browser": "Page shown"
+     },
+     "tints": {
+      "browser": "green"
+     },
+     "say": "The browser reads the H T M L, finds more files it needs, such as styles, scripts and images, requests those the same way, and finally paints the page on your screen. All of this usually takes well under a second. That is the whole journey, from a name to a page.",
+     "points": [
+      "HTML often triggers dozens of extra requests.",
+      "Caching and CDNs make repeat visits much faster."
+     ],
+     "mistake": "Blaming the server for every slow page. Often the time goes into many small requests."
+    }
+   ]
+  },
+  {
+   "id": "sys-lb",
+   "title": "Load Balancers and Caching",
+   "emoji": "02",
+   "accent": "violet",
+   "hook": "How big sites stay up and fast when millions of people arrive.",
+   "intro": "Welcome. One server is fine for a small site, but not for a popular one. In this lesson you will see how a load balancer shares the work, how it survives failures, and how a cache makes reads fast.",
+   "keyPoints": [
+    "A load balancer spreads requests over many servers.",
+    "Health checks remove broken servers automatically.",
+    "A cache answers repeat reads without touching the database."
+   ],
+   "quiz": {
+    "q": "What happens when one server behind a load balancer fails its health check?",
+    "options": [
+     "Traffic is routed to the healthy servers",
+     "The whole site goes down",
+     "The database is restarted",
+     "Users must refresh manually"
+    ],
+    "answer": 0,
+    "why": "The load balancer stops sending requests to the failed server and uses the remaining ones."
+   },
+   "scene": {
+    "title": "SCALING OUT",
+    "nodes": [
+     {
+      "id": "client",
+      "label": "Users",
+      "x": 0.08,
+      "y": 0.5,
+      "w": 0.13
+     },
+     {
+      "id": "lb",
+      "label": "Load\nbalancer",
+      "x": 0.33,
+      "y": 0.5,
+      "w": 0.15,
+      "color": "cyan"
+     },
+     {
+      "id": "s1",
+      "label": "Server 1",
+      "x": 0.62,
+      "y": 0.2,
+      "w": 0.15
+     },
+     {
+      "id": "s2",
+      "label": "Server 2",
+      "x": 0.62,
+      "y": 0.5,
+      "w": 0.15
+     },
+     {
+      "id": "s3",
+      "label": "Server 3",
+      "x": 0.62,
+      "y": 0.8,
+      "w": 0.15
+     },
+     {
+      "id": "cache",
+      "label": "Cache",
+      "x": 0.92,
+      "y": 0.2,
+      "w": 0.14,
+      "sub": "memory",
+      "color": "amber"
+     },
+     {
+      "id": "db",
+      "label": "Database",
+      "x": 0.92,
+      "y": 0.8,
+      "w": 0.15,
+      "shape": "db",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "client",
+      "to": "s2"
+     },
+     {
+      "from": "client",
+      "to": "lb"
+     },
+     {
+      "from": "lb",
+      "to": "s1"
+     },
+     {
+      "from": "lb",
+      "to": "s2"
+     },
+     {
+      "from": "lb",
+      "to": "s3"
+     },
+     {
+      "from": "s1",
+      "to": "cache",
+      "label": "hit  1 ms",
+      "color": "amber"
+     },
+     {
+      "from": "s1",
+      "to": "db",
+      "label": "miss  20 ms",
+      "color": "green"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "One server",
+     "sub": "The single point of failure",
+     "caption": "Everyone hits one server. If it is busy or it dies, the whole site is down.",
+     "show": [
+      "client",
+      "s2",
+      "client>s2"
+     ],
+     "hot": [
+      "s2"
+     ],
+     "tints": {
+      "s2": "red"
+     },
+     "flow": [
+      "client>s2"
+     ],
+     "say": "Start simple: all your users talk to one server. It works, until traffic grows. A busy server gets slow, and if it crashes, your whole site goes down with it. We call that a single point of failure. The fix is to have more than one server.",
+     "points": [
+      "One server is a limit on both speed and uptime.",
+      "Adding more servers is called scaling out."
+     ],
+     "mistake": "Only buying a bigger server. That helps for a while, but it is still one point of failure."
+    },
+    {
+     "title": "Add a load balancer",
+     "sub": "Share the work",
+     "caption": "The load balancer sits in front and sends each request to a different server.",
+     "show": [
+      "lb",
+      "s1",
+      "s3",
+      "client>lb",
+      "lb>s1",
+      "lb>s2",
+      "lb>s3"
+     ],
+     "gone": [
+      "client>s2"
+     ],
+     "tints": {
+      "s2": "violet"
+     },
+     "hot": [
+      "lb"
+     ],
+     "flow": [
+      "client>lb",
+      "lb>s1"
+     ],
+     "say": "Now we put a load balancer in front. Users talk only to it. For every request it picks a server, for example by taking turns, which is called round robin. The work is spread out, and users never need to know how many servers exist behind it.",
+     "points": [
+      "Round robin, least connections and hashing are common strategies.",
+      "Servers should be stateless so any of them can answer."
+     ],
+     "mistake": "Storing user sessions in one server's memory. The next request may land on a different server."
+    },
+    {
+     "title": "A server fails",
+     "sub": "Health checks",
+     "caption": "The balancer notices Server 2 is down and sends traffic only to the healthy ones.",
+     "tints": {
+      "s2": "red"
+     },
+     "vals": {
+      "s2": "Server 2 DOWN",
+      "lb>s2": "health check failed"
+     },
+     "flow": [
+      "client>lb",
+      "lb>s3"
+     ],
+     "hot": [
+      "lb"
+     ],
+     "say": "Now Server two crashes. The load balancer keeps sending small health check requests, and it notices that Server two stopped answering. It stops sending traffic there and uses the other two. Users notice nothing. This is how big sites survive hardware failure.",
+     "points": [
+      "Health checks run all the time.",
+      "The balancer itself must not become a single point of failure, so it is usually run in pairs."
+     ],
+     "mistake": "Having no health checks. Users then get errors from a dead server."
+    },
+    {
+     "title": "Add a cache",
+     "sub": "Fast repeat reads",
+     "caption": "Popular data is kept in memory. A cache hit takes about 1 ms.",
+     "show": [
+      "cache",
+      "s1>cache"
+     ],
+     "hot": [
+      "cache"
+     ],
+     "flow": [
+      "s1>cache"
+     ],
+     "tints": {
+      "s2": "violet"
+     },
+     "vals": {
+      "s2": "Server 2"
+     },
+     "say": "Most requests ask for the same popular data again and again. So servers first ask a cache, a very fast store in memory. If the answer is there, that is a cache hit, and it takes about a millisecond. The database is not touched at all.",
+     "points": [
+      "Caches like Redis keep hot data in memory.",
+      "A high hit rate lets a small database serve a huge audience."
+     ],
+     "mistake": "Caching without an expiry. Old data is served long after it changed."
+    },
+    {
+     "title": "Cache miss",
+     "sub": "Fall back to the database",
+     "caption": "If the data is not cached, the server reads the database, about 20 ms, and stores the answer.",
+     "show": [
+      "db",
+      "s1>db"
+     ],
+     "hot": [
+      "db"
+     ],
+     "flow": [
+      "s1>db"
+     ],
+     "say": "If the data is not in the cache, that is a miss. The server falls back to the database, which is slower, about twenty milliseconds, then saves the answer in the cache for next time. Together, the balancer, the servers, the cache and the database are the skeleton of almost every large web system.",
+     "points": [
+      "Miss: read the database, then fill the cache.",
+      "Hit rate is the number to watch."
+     ],
+     "mistake": "Forgetting to invalidate the cache after a write, which shows users stale data."
+    }
+   ]
+  },
+  {
+   "id": "sys-db",
+   "title": "Scaling the Database",
+   "emoji": "03",
+   "accent": "violet",
+   "hook": "Replicas for reads, shards for size: how data grows past one machine.",
+   "intro": "Welcome. Servers are easy to copy, but data is harder, because every copy must agree. This lesson shows the two standard tools: replication, to handle many reads, and sharding, to handle huge amounts of data.",
+   "keyPoints": [
+    "Writes go to one primary; reads can use replicas.",
+    "Replicas may lag slightly behind.",
+    "Sharding splits data across machines by a key."
+   ],
+   "quiz": {
+    "q": "Which technique splits one huge table across several database machines?",
+    "options": [
+     "Sharding",
+     "Replication",
+     "Caching",
+     "Load balancing"
+    ],
+    "answer": 0,
+    "why": "Sharding divides the data by a key, so each machine stores only part of it."
+   },
+   "scene": {
+    "title": "DATABASE SCALING",
+    "nodes": [
+     {
+      "id": "app",
+      "label": "App\nservers",
+      "x": 0.1,
+      "y": 0.5,
+      "w": 0.15
+     },
+     {
+      "id": "primary",
+      "label": "Primary",
+      "x": 0.5,
+      "y": 0.2,
+      "w": 0.16,
+      "sub": "writes",
+      "shape": "db",
+      "color": "green"
+     },
+     {
+      "id": "r1",
+      "label": "Replica 1",
+      "x": 0.88,
+      "y": 0.5,
+      "w": 0.17,
+      "sub": "reads",
+      "shape": "db",
+      "color": "cyan"
+     },
+     {
+      "id": "r2",
+      "label": "Replica 2",
+      "x": 0.88,
+      "y": 0.82,
+      "w": 0.17,
+      "sub": "reads",
+      "shape": "db",
+      "color": "cyan"
+     },
+     {
+      "id": "router",
+      "label": "Router",
+      "x": 0.45,
+      "y": 0.5,
+      "w": 0.16,
+      "sub": "user_id % 2",
+      "color": "amber"
+     },
+     {
+      "id": "sa",
+      "label": "Shard A",
+      "x": 0.88,
+      "y": 0.3,
+      "w": 0.16,
+      "sub": "even ids",
+      "shape": "db",
+      "color": "green"
+     },
+     {
+      "id": "sb",
+      "label": "Shard B",
+      "x": 0.88,
+      "y": 0.7,
+      "w": 0.16,
+      "sub": "odd ids",
+      "shape": "db",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "app",
+      "to": "primary",
+      "label": "reads + writes"
+     },
+     {
+      "from": "app",
+      "to": "r1",
+      "label": "reads"
+     },
+     {
+      "from": "app",
+      "to": "r2",
+      "label": "reads"
+     },
+     {
+      "from": "primary",
+      "to": "r1",
+      "label": "copy"
+     },
+     {
+      "from": "primary",
+      "to": "r2",
+      "label": "copy"
+     },
+     {
+      "from": "app",
+      "to": "router"
+     },
+     {
+      "from": "router",
+      "to": "sa"
+     },
+     {
+      "from": "router",
+      "to": "sb"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "One database",
+     "sub": "Everything in one place",
+     "caption": "All reads and writes hit one machine. It will eventually become the bottleneck.",
+     "show": [
+      "app",
+      "primary",
+      "app>primary"
+     ],
+     "hot": [
+      "primary"
+     ],
+     "tints": {
+      "primary": "red"
+     },
+     "flow": [
+      "app>primary"
+     ],
+     "say": "At first one database handles everything, both reads and writes. This is simple and correct. But most apps read far more than they write, and as traffic grows this single machine becomes the bottleneck. It runs out of capacity long before the app servers do.",
+     "points": [
+      "Databases are harder to scale than app servers.",
+      "Most traffic is reads, often 90 percent or more."
+     ],
+     "mistake": "Scaling app servers while the database quietly melts."
+    },
+    {
+     "title": "Read replicas",
+     "sub": "Copies for reads",
+     "caption": "Add copies. Writes still go to the primary; reads spread over the replicas.",
+     "show": [
+      "r1",
+      "r2",
+      "app>r1",
+      "app>r2"
+     ],
+     "vals": {
+      "app>primary": "writes only"
+     },
+     "tints": {
+      "primary": "green"
+     },
+     "flow": [
+      "app>r1",
+      "app>r2"
+     ],
+     "say": "The first fix is read replicas. We add copies of the database. Writes still go only to the primary, so there is one source of truth. But reads can be spread over the replicas, which multiplies how many reads we can serve.",
+     "points": [
+      "One primary accepts writes.",
+      "Add replicas to scale reads."
+     ],
+     "mistake": "Sending writes to a replica. Replicas are read only."
+    },
+    {
+     "title": "Replication lag",
+     "sub": "Copies are slightly late",
+     "caption": "The primary copies each change to the replicas, but there is a small delay.",
+     "show": [
+      "primary>r1",
+      "primary>r2"
+     ],
+     "hot": [
+      "primary"
+     ],
+     "flow": [
+      "primary>r1",
+      "primary>r2"
+     ],
+     "say": "The primary sends every change to the replicas, but it takes a moment. During that moment, a replica can return slightly old data. This delay is called replication lag. The result is eventual consistency: replicas catch up, but not instantly. For a feed that is fine. For a bank balance, read from the primary.",
+     "points": [
+      "Replicas are eventually consistent.",
+      "Read your own writes from the primary when freshness matters."
+     ],
+     "mistake": "Writing a record and then immediately reading it from a replica that has not received it yet."
+    },
+    {
+     "title": "Sharding",
+     "sub": "Split the data",
+     "caption": "When data outgrows one machine, split it by a key such as user id.",
+     "show": [
+      "router",
+      "sa",
+      "sb",
+      "app>router",
+      "router>sa",
+      "router>sb"
+     ],
+     "gone": [
+      "primary",
+      "r1",
+      "r2",
+      "app>primary",
+      "app>r1",
+      "app>r2",
+      "primary>r1",
+      "primary>r2"
+     ],
+     "flow": [
+      "app>router",
+      "router>sa"
+     ],
+     "hot": [
+      "router"
+     ],
+     "say": "Replicas copy all the data, so they do not help when the data itself is too big. For that we shard. We split the data by a key, such as user I D. Even ids live on shard A, odd ids on shard B. A router looks at the key and sends each request to the right shard. Each machine now holds only half.",
+     "points": [
+      "The shard key decides where data lives.",
+      "Each shard can have its own replicas."
+     ],
+     "mistake": "Choosing a bad shard key, so one shard gets most of the traffic. That is called a hot shard."
+    },
+    {
+     "title": "The trade-offs",
+     "sub": "Nothing is free",
+     "caption": "More machines means more speed and size, but queries across shards get harder.",
+     "hot": [
+      "sa",
+      "sb"
+     ],
+     "flow": [
+      "router>sb"
+     ],
+     "say": "Scaling a database always costs something. Replicas add lag. Shards make queries that touch many keys, like joins across users, slow and complicated. So the usual advice is: first optimise queries and add indexes, then add a cache, then add replicas, and shard only when you truly must.",
+     "points": [
+      "Order of effort: indexes, cache, replicas, then shards.",
+      "Pick the simplest design that meets today's need."
+     ],
+     "mistake": "Sharding too early. It is hard to undo."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1520 @@
+{
+ "lessons": [
+  {
+   "id": "ar-greet",
+   "title": "Greetings",
+   "emoji": "01",
+   "accent": "teal",
+   "hook": "The words you will use in your first Arabic conversation.",
+   "intro": "Welcome to Arabic. In this lesson you will learn six everyday greetings. For each one, you will see it written, hear a native voice say it, and hear it again after a short explanation. Say each phrase out loud with the voice. Speaking is how it sticks.",
+   "keyPoints": [
+    "As-salamu alaykum is the universal greeting; reply with the words reversed.",
+    "Morning and evening greetings have a polite reply with \"light\".",
+    "Shukran means thank you; afwan means you are welcome."
+   ],
+   "quiz": {
+    "q": "What does \"shukran\" mean?",
+    "options": [
+     "Thank you",
+     "Hello",
+     "Goodbye",
+     "Please"
+    ],
+    "answer": 0,
+    "why": "Shukran is thank you. The reply is afwan, you are welcome."
+   },
+   "steps": [
+    {
+     "title": "Peace be upon you",
+     "sub": "The universal greeting",
+     "caption": "Say it to anyone, any time of day. The reply flips the words.",
+     "say": "This is the most important phrase in Arabic: as salaamu alaykum, which means peace be upon you. Say it when you meet someone. The reply is wa alaykum as salaam, and upon you, peace. Listen to the native voice, then say both out loud.",
+     "points": [
+      "Used by Arabic speakers everywhere, and by Muslims worldwide.",
+      "The reply adds wa, meaning and, then swaps the order."
+     ],
+     "mistake": "Saying only \"salam\". Use the full phrase with new people. The short form is for friends.",
+     "phrase": {
+      "ar": "السَّلَامُ عَلَيْكُمْ",
+      "tr": "as-salāmu ʿalaykum",
+      "en": "Peace be upon you",
+      "parts": [
+       {
+        "ar": "السَّلَامُ",
+        "tr": "as-salāmu",
+        "en": "the peace"
+       },
+       {
+        "ar": "عَلَيْكُمْ",
+        "tr": "ʿalaykum",
+        "en": "upon you"
+       },
+       {
+        "ar": "وَعَلَيْكُمُ السَّلَامُ",
+        "tr": "wa ʿalaykumu s-salām",
+        "en": "reply: and upon you, peace"
+       }
+      ],
+      "arSay": "السَّلَامُ عَلَيْكُمْ. وَعَلَيْكُمُ السَّلَامُ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Hello and welcome",
+     "sub": "Casual and friendly",
+     "caption": "Marhaban is a relaxed hello. The reply is ahlan wa sahlan.",
+     "say": "Marhaban is a friendly everyday hello. The warm reply is ahlan wa sahlan, which means welcome. Notice the letter H in marhaban: it is a deep breathy H from the throat, not the soft English H. Try it with a gentle whisper-like breath.",
+     "points": [
+      "Marhaban works for hello and for welcome.",
+      "Ahlan wa sahlan literally means family and ease."
+     ],
+     "mistake": "Pronouncing the throaty ḥ like an English h. Let air scrape the throat a little.",
+     "phrase": {
+      "ar": "مَرْحَبًا",
+      "tr": "marḥaban",
+      "en": "Hello / welcome",
+      "parts": [
+       {
+        "ar": "مَرْحَبًا",
+        "tr": "marḥaban",
+        "en": "hello"
+       },
+       {
+        "ar": "أَهْلًا وَسَهْلًا",
+        "tr": "ahlan wa sahlan",
+        "en": "welcome"
+       }
+      ],
+      "arSay": "مَرْحَبًا. أَهْلًا وَسَهْلًا."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Morning and evening",
+     "sub": "Two greetings, two replies",
+     "caption": "The reply to \"good\" is \"light\": morning of light, evening of light.",
+     "say": "Arabic greetings come in pairs. Sabaah al khayr is good morning, literally morning of goodness. The reply is sabaah an noor, morning of light. In the evening, say masaa al khayr, and reply masaa an noor. Goodness gets answered with light. It is a lovely custom.",
+     "points": [
+      "Khayr means good. Noor means light.",
+      "Sabaah is morning; masaa is evening."
+     ],
+     "mistake": "Replying with the same words. Return the greeting with a better word: light.",
+     "phrase": {
+      "ar": "صَبَاحُ الْخَيْرِ",
+      "tr": "ṣabāḥu l-khayr",
+      "en": "Good morning",
+      "parts": [
+       {
+        "ar": "صَبَاحُ",
+        "tr": "ṣabāḥu",
+        "en": "morning"
+       },
+       {
+        "ar": "الْخَيْرِ",
+        "tr": "al-khayr",
+        "en": "the good"
+       },
+       {
+        "ar": "مَسَاءُ",
+        "tr": "masāʾu",
+        "en": "evening"
+       },
+       {
+        "ar": "النُّورِ",
+        "tr": "an-nūr",
+        "en": "the light"
+       }
+      ],
+      "arSay": "صَبَاحُ الْخَيْرِ. صَبَاحُ النُّورِ. مَسَاءُ الْخَيْرِ. مَسَاءُ النُّورِ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "How are you?",
+     "sub": "Asking and answering",
+     "caption": "The ending changes: ka for a man, ki for a woman.",
+     "say": "To ask how someone is, say kayfa haaluka, how are you. Arabic changes the ending for gender. To a man, haaluka. To a woman, haaluki. A common answer is bi khayr, al hamdu lillaah: fine, praise be to God. Listen to the difference between the two endings.",
+     "points": [
+      "-ka speaks to a man; -ki speaks to a woman.",
+      "Al-hamdu lillah is said in answer to almost any \"how are you\"."
+     ],
+     "mistake": "Using one ending for everybody. Check who you are talking to.",
+     "phrase": {
+      "ar": "كَيْفَ حَالُكَ؟",
+      "tr": "kayfa ḥāluka?",
+      "en": "How are you? (to a man)",
+      "parts": [
+       {
+        "ar": "كَيْفَ",
+        "tr": "kayfa",
+        "en": "how"
+       },
+       {
+        "ar": "حَالُكَ",
+        "tr": "ḥāluka",
+        "en": "your state (m.)"
+       },
+       {
+        "ar": "حَالُكِ",
+        "tr": "ḥāluki",
+        "en": "your state (f.)"
+       },
+       {
+        "ar": "بِخَيْرٍ",
+        "tr": "bi-khayr",
+        "en": "fine"
+       },
+       {
+        "ar": "الْحَمْدُ لِلَّهِ",
+        "tr": "al-ḥamdu lillāh",
+        "en": "praise be to God"
+       }
+      ],
+      "arSay": "كَيْفَ حَالُكَ؟ كَيْفَ حَالُكِ؟ بِخَيْرٍ، الْحَمْدُ لِلَّهِ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thank you",
+     "sub": "Please and thanks",
+     "caption": "Shukran means thank you. Afwan means you are welcome.",
+     "say": "Three small words you will use all day. Shukran means thank you. Afwan means you are welcome. And min fadlika means please, said to a man, or min fadliki to a woman. Practise the sound of the letter shin in shukran, like sh in shoe.",
+     "points": [
+      "Shukran jazeelan means thank you very much.",
+      "Min fadlika / min fadliki means please."
+     ],
+     "mistake": "Forgetting the reply. Afwan is the polite answer to shukran.",
+     "phrase": {
+      "ar": "شُكْرًا",
+      "tr": "shukran",
+      "en": "Thank you",
+      "parts": [
+       {
+        "ar": "شُكْرًا",
+        "tr": "shukran",
+        "en": "thank you"
+       },
+       {
+        "ar": "عَفْوًا",
+        "tr": "ʿafwan",
+        "en": "you are welcome"
+       },
+       {
+        "ar": "مِنْ فَضْلِكَ",
+        "tr": "min faḍlika",
+        "en": "please (to a man)"
+       }
+      ],
+      "arSay": "شُكْرًا. عَفْوًا. مِنْ فَضْلِكَ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Goodbye",
+     "sub": "Leaving politely",
+     "caption": "Maa as-salaama: go with safety.",
+     "say": "To say goodbye, say maa as salaama, which means with safety. The other common way is ila al liqaa, until we meet. Both are polite and natural. Now you can greet, ask how someone is, say thanks, and leave. That is a real first conversation.",
+     "points": [
+      "Ma‘a s-salāma = goodbye, literally \"with safety\".",
+      "Ilā l-liqāʾ = see you, literally \"until the meeting\"."
+     ],
+     "mistake": "Ending without a goodbye. Leaving politely matters in Arabic culture.",
+     "phrase": {
+      "ar": "مَعَ السَّلَامَةِ",
+      "tr": "maʿa s-salāma",
+      "en": "Goodbye",
+      "parts": [
+       {
+        "ar": "مَعَ",
+        "tr": "maʿa",
+        "en": "with"
+       },
+       {
+        "ar": "السَّلَامَةِ",
+        "tr": "as-salāma",
+        "en": "safety"
+       },
+       {
+        "ar": "إِلَى اللِّقَاءِ",
+        "tr": "ilā l-liqāʾ",
+        "en": "until we meet"
+       }
+      ],
+      "arSay": "مَعَ السَّلَامَةِ. إِلَى اللِّقَاءِ."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-letters1",
+   "title": "The Alphabet, Part 1",
+   "emoji": "02",
+   "accent": "teal",
+   "hook": "Five letters, how they connect, and the dots that tell them apart.",
+   "intro": "Welcome. Arabic has twenty eight letters, written from right to left. In this lesson you will meet the first five, see how each changes shape inside a word, and hear each with an example word. Go slowly. Look first, then listen.",
+   "keyPoints": [
+    "Arabic is written right to left.",
+    "Letters join, and change shape at the start, middle and end.",
+    "Dots separate letters that share the same shape."
+   ],
+   "quiz": {
+    "q": "What separates baa, taa and thaa from each other?",
+    "options": [
+     "The number and position of dots",
+     "Their size",
+     "Their colour",
+     "Which direction they face"
+    ],
+    "answer": 0,
+    "why": "They share one body shape. One dot below is baa, two above is taa, three above is thaa."
+   },
+   "steps": [
+    {
+     "title": "Right to left",
+     "sub": "How Arabic is written",
+     "caption": "Read and write from the right. Letters in a word are joined.",
+     "say": "Arabic is written from right to left, the opposite of English. Look at the word kitaab, which means book. The first letter, kaaf, is on the right, and you read towards the left. Most letters join to the next one, like cursive handwriting.",
+     "points": [
+      "Start at the right edge of the page.",
+      "Letters join, so shapes change a little."
+     ],
+     "mistake": "Reading left to right out of habit. Always start from the right.",
+     "phrase": {
+      "ar": "كِتَاب",
+      "tr": "kitāb",
+      "en": "book",
+      "parts": [
+       {
+        "ar": "ك",
+        "tr": "k",
+        "en": "1st"
+       },
+       {
+        "ar": "ت",
+        "tr": "t",
+        "en": "2nd"
+       },
+       {
+        "ar": "ا",
+        "tr": "ā",
+        "en": "3rd"
+       },
+       {
+        "ar": "ب",
+        "tr": "b",
+        "en": "4th"
+       }
+      ],
+      "arSay": "كِتَاب"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Alif",
+     "sub": "The tall straight letter",
+     "caption": "A long \"aa\" sound, like in father. It never joins to the letter after it.",
+     "say": "Our first letter is alif, a simple tall line. It gives a long aa sound, like in the word father. Alif is special because it never joins to the letter that follows it. Our example is asad, the lion.",
+     "points": [
+      "Alif is a long aa, like \"father\".",
+      "It joins only to the letter before it."
+     ],
+     "mistake": "Thinking alif is the English letter A. It is a long vowel, and it also carries other signs.",
+     "phrase": {
+      "ar": "ا",
+      "tr": "alif  ·  ā",
+      "en": "a long \"aa\" as in father",
+      "parts": [
+       {
+        "ar": "ا",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "ـا",
+        "tr": "joined",
+        "en": ""
+       },
+       {
+        "ar": "أَسَد",
+        "tr": "asad",
+        "en": "lion"
+       }
+      ],
+      "arSay": "أَلِف. أَسَد."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Baa",
+     "sub": "One dot below",
+     "caption": "Like b in boy. A shallow bowl with one dot underneath.",
+     "say": "Next is baa, like the b in boy. It looks like a shallow bowl with one dot below. See how its shape changes: alone, at the start, in the middle and at the end of a word. The example is bayt, which means house.",
+     "points": [
+      "One dot below = ب.",
+      "Bayt, \"house\", is a word you will see everywhere."
+     ],
+     "mistake": "Placing the dot above. One dot below means baa.",
+     "phrase": {
+      "ar": "ب",
+      "tr": "bāʾ  ·  b",
+      "en": "like \"b\" in boy",
+      "parts": [
+       {
+        "ar": "ب",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "بـ",
+        "tr": "start",
+        "en": ""
+       },
+       {
+        "ar": "ـبـ",
+        "tr": "middle",
+        "en": ""
+       },
+       {
+        "ar": "ـب",
+        "tr": "end",
+        "en": ""
+       },
+       {
+        "ar": "بَيْت",
+        "tr": "bayt",
+        "en": "house"
+       }
+      ],
+      "arSay": "بَاء. بَيْت."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Taa",
+     "sub": "Two dots above",
+     "caption": "Like t in tea. Same bowl as baa, with two dots on top.",
+     "say": "Taa has the same bowl shape as baa, but with two dots above instead of one below. It sounds like the t in tea. The example is tuffaah, which means apple. Look at how the dots move with the letter in each form.",
+     "points": [
+      "Two dots above = ت.",
+      "Tuffāḥ, \"apple\", has both a taa and the throaty ḥ."
+     ],
+     "mistake": "Mixing up baa and taa. Count the dots, and check above or below.",
+     "phrase": {
+      "ar": "ت",
+      "tr": "tāʾ  ·  t",
+      "en": "like \"t\" in tea",
+      "parts": [
+       {
+        "ar": "ت",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "تـ",
+        "tr": "start",
+        "en": ""
+       },
+       {
+        "ar": "ـتـ",
+        "tr": "middle",
+        "en": ""
+       },
+       {
+        "ar": "ـت",
+        "tr": "end",
+        "en": ""
+       },
+       {
+        "ar": "تُفَّاح",
+        "tr": "tuffāḥ",
+        "en": "apple"
+       }
+      ],
+      "arSay": "تَاء. تُفَّاح."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Thaa",
+     "sub": "Three dots above",
+     "caption": "Like th in think. The same bowl again, with three dots.",
+     "say": "Thaa is the same bowl again, with three dots above. It sounds like th in the English word think, with your tongue gently between your teeth. The example is thalab, the fox.",
+     "points": [
+      "Three dots above = ث.",
+      "Put the tongue tip lightly between the teeth."
+     ],
+     "mistake": "Saying it as s or t. Let the tongue touch the teeth.",
+     "phrase": {
+      "ar": "ث",
+      "tr": "thāʾ  ·  th",
+      "en": "like \"th\" in think",
+      "parts": [
+       {
+        "ar": "ث",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "ثـ",
+        "tr": "start",
+        "en": ""
+       },
+       {
+        "ar": "ـثـ",
+        "tr": "middle",
+        "en": ""
+       },
+       {
+        "ar": "ـث",
+        "tr": "end",
+        "en": ""
+       },
+       {
+        "ar": "ثَعْلَب",
+        "tr": "thaʿlab",
+        "en": "fox"
+       }
+      ],
+      "arSay": "ثَاء. ثَعْلَب."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Jeem",
+     "sub": "A dot inside",
+     "caption": "Like j in jam. A hook shape with a dot inside.",
+     "say": "Jeem is a different shape: a hook with one dot inside. It sounds like the j in jam. The example is jamal, the camel. Notice that in the start and middle forms, the letter becomes a small hook that connects to the next letter.",
+     "points": [
+      "One dot inside the curve = ج.",
+      "Jamal, \"camel\", is a good word to remember."
+     ],
+     "mistake": "Putting the dot outside the curve. It sits inside.",
+     "phrase": {
+      "ar": "ج",
+      "tr": "jīm  ·  j",
+      "en": "like \"j\" in jam",
+      "parts": [
+       {
+        "ar": "ج",
+        "tr": "alone",
+        "en": ""
+       },
+       {
+        "ar": "جـ",
+        "tr": "start",
+        "en": ""
+       },
+       {
+        "ar": "ـجـ",
+        "tr": "middle",
+        "en": ""
+       },
+       {
+        "ar": "ـج",
+        "tr": "end",
+        "en": ""
+       },
+       {
+        "ar": "جَمَل",
+        "tr": "jamal",
+        "en": "camel"
+       }
+      ],
+      "arSay": "جِيم. جَمَل."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "The dot family",
+     "sub": "Same body, different dots",
+     "caption": "Baa, taa and thaa share one shape. Only the dots change.",
+     "say": "Let us put three letters side by side. Baa, taa and thaa are the same body. Only the dots differ: one below, two above, three above. Many Arabic letters come in families like this, so learning the dots is half the work.",
+     "points": [
+      "Body shape + dots = letter.",
+      "Practise by writing each one ten times."
+     ],
+     "mistake": "Ignoring the dots. In Arabic they are part of the letter.",
+     "phrase": {
+      "ar": "ب  ت  ث",
+      "tr": "bāʾ  tāʾ  thāʾ",
+      "en": "same shape, different dots",
+      "parts": [
+       {
+        "ar": "ب",
+        "tr": "b",
+        "en": "one dot below"
+       },
+       {
+        "ar": "ت",
+        "tr": "t",
+        "en": "two dots above"
+       },
+       {
+        "ar": "ث",
+        "tr": "th",
+        "en": "three dots above"
+       }
+      ],
+      "arSay": "بَاء. تَاء. ثَاء."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-numbers",
+   "title": "Numbers 1 to 10",
+   "emoji": "03",
+   "accent": "teal",
+   "hook": "Count to ten, with the Arabic digits you see on signs.",
+   "intro": "Welcome. In this lesson you will count from one to ten. You will see the Arabic digits, which are used across the Middle East, and hear each word. Count along out loud.",
+   "keyPoints": [
+    "Arabic digits: ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ١٠.",
+    "Numbers are read left to right, even though letters go right to left.",
+    "Practise counting objects around you."
+   ],
+   "quiz": {
+    "q": "What does \"khamsa\" mean?",
+    "options": [
+     "5",
+     "3",
+     "7",
+     "9"
+    ],
+    "answer": 0,
+    "why": "Khamsa is five. Think of the five fingers on a hand: the khamsa charm."
+   },
+   "steps": [
+    {
+     "title": "One, two, three",
+     "sub": "The first three",
+     "caption": "Wāḥid, ithnān, thalātha: 1, 2, 3.",
+     "say": "Let us begin with one, two and three: waahid, ithnaan, thalaatha. The digit for one looks like a plain vertical line, just like ours. Say each word as you look at each digit.",
+     "points": [
+      "Wāḥid = 1, ithnān = 2, thalātha = 3.",
+      "Digits are written left to right."
+     ],
+     "mistake": "Writing numbers right to left. Letters go right to left, but numbers do not.",
+     "phrase": {
+      "ar": "١  ٢  ٣",
+      "tr": "wāḥid · ithnān · thalātha",
+      "en": "1 · 2 · 3",
+      "parts": [
+       {
+        "ar": "وَاحِد",
+        "tr": "wāḥid",
+        "en": "1"
+       },
+       {
+        "ar": "اثْنَان",
+        "tr": "ithnān",
+        "en": "2"
+       },
+       {
+        "ar": "ثَلَاثَة",
+        "tr": "thalātha",
+        "en": "3"
+       }
+      ],
+      "arSay": "وَاحِد. اثْنَان. ثَلَاثَة."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Four, five, six",
+     "sub": "The next three",
+     "caption": "Arbaʿa, khamsa, sitta: 4, 5, 6.",
+     "say": "Next are four, five and six: arbaa, khamsa, sitta. Notice that the digit for five is a small circle, and the digit for zero is a dot. These look strange at first, but you will recognise them quickly.",
+     "points": [
+      "Arbaʿa = 4, khamsa = 5, sitta = 6.",
+      "٥ is a small circle; the zero is a dot."
+     ],
+     "mistake": "Confusing ٥ with 0. The Arabic five looks like our zero.",
+     "phrase": {
+      "ar": "٤  ٥  ٦",
+      "tr": "arbaʿa · khamsa · sitta",
+      "en": "4 · 5 · 6",
+      "parts": [
+       {
+        "ar": "أَرْبَعَة",
+        "tr": "arbaʿa",
+        "en": "4"
+       },
+       {
+        "ar": "خَمْسَة",
+        "tr": "khamsa",
+        "en": "5"
+       },
+       {
+        "ar": "سِتَّة",
+        "tr": "sitta",
+        "en": "6"
+       }
+      ],
+      "arSay": "أَرْبَعَة. خَمْسَة. سِتَّة."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Seven, eight, nine",
+     "sub": "Almost there",
+     "caption": "Sabʿa, thamāniya, tisʿa: 7, 8, 9.",
+     "say": "Then seven, eight and nine: sabaa, thamaaniya, tisaa. The sound written with an apostrophe is the letter ayn, a deep sound made in the throat. Do not skip it. It is a real consonant.",
+     "points": [
+      "Sabʿa = 7, thamāniya = 8, tisʿa = 9.",
+      "ʿ is the throaty ayn consonant."
+     ],
+     "mistake": "Dropping the ʿ. Without it the word sounds different.",
+     "phrase": {
+      "ar": "٧  ٨  ٩",
+      "tr": "sabʿa · thamāniya · tisʿa",
+      "en": "7 · 8 · 9",
+      "parts": [
+       {
+        "ar": "سَبْعَة",
+        "tr": "sabʿa",
+        "en": "7"
+       },
+       {
+        "ar": "ثَمَانِيَة",
+        "tr": "thamāniya",
+        "en": "8"
+       },
+       {
+        "ar": "تِسْعَة",
+        "tr": "tisʿa",
+        "en": "9"
+       }
+      ],
+      "arSay": "سَبْعَة. ثَمَانِيَة. تِسْعَة."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Ten",
+     "sub": "Two digits",
+     "caption": "ʿAshara: one and zero together, ١٠.",
+     "say": "Ten is ashara. Written with two digits, the one and the dot-shaped zero, it looks like one zero. Because you now know the digits, you can read phone numbers, prices and house numbers on Arabic signs.",
+     "points": [
+      "ʿAshara = 10, written ١٠.",
+      "Multi-digit numbers still read left to right."
+     ],
+     "mistake": "Reading ١٠ as zero-one. It is ten.",
+     "phrase": {
+      "ar": "١٠",
+      "tr": "ʿashara",
+      "en": "10",
+      "parts": [
+       {
+        "ar": "عَشَرَة",
+        "tr": "ʿashara",
+        "en": "10"
+       }
+      ],
+      "arSay": "عَشَرَة."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Count to ten",
+     "sub": "All together",
+     "caption": "Say them in order with the voice.",
+     "say": "Now all together, from one to ten. Listen to the voice, then say each number along with her. Try it again with your eyes closed. When you can do it without looking, you know the numbers.",
+     "points": [
+      "Repeat until it is smooth.",
+      "Count the objects around you in Arabic."
+     ],
+     "mistake": "Rushing. Smooth and slow beats fast and wrong.",
+     "phrase": {
+      "ar": "١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ١٠",
+      "tr": "wāḥid … ʿashara",
+      "en": "1 to 10",
+      "parts": [
+       {
+        "ar": "وَاحِد",
+        "tr": "wāḥid",
+        "en": "1"
+       },
+       {
+        "ar": "اثْنَان",
+        "tr": "ithnān",
+        "en": "2"
+       },
+       {
+        "ar": "ثَلَاثَة",
+        "tr": "thalātha",
+        "en": "3"
+       },
+       {
+        "ar": "أَرْبَعَة",
+        "tr": "arbaʿa",
+        "en": "4"
+       },
+       {
+        "ar": "خَمْسَة",
+        "tr": "khamsa",
+        "en": "5"
+       },
+       {
+        "ar": "سِتَّة",
+        "tr": "sitta",
+        "en": "6"
+       },
+       {
+        "ar": "سَبْعَة",
+        "tr": "sabʿa",
+        "en": "7"
+       },
+       {
+        "ar": "ثَمَانِيَة",
+        "tr": "thamāniya",
+        "en": "8"
+       },
+       {
+        "ar": "تِسْعَة",
+        "tr": "tisʿa",
+        "en": "9"
+       },
+       {
+        "ar": "عَشَرَة",
+        "tr": "ʿashara",
+        "en": "10"
+       }
+      ],
+      "arSay": "وَاحِد. اثْنَان. ثَلَاثَة. أَرْبَعَة. خَمْسَة. سِتَّة. سَبْعَة. ثَمَانِيَة. تِسْعَة. عَشَرَة."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-essential",
+   "title": "Essential Words",
+   "emoji": "04",
+   "accent": "teal",
+   "hook": "The small words that make every sentence work: yes, no, this, where, I want.",
+   "intro": "Welcome. With about thirty small words you can say a surprising amount. In this lesson you will learn yes and no, this and that, here and there, the question words, who is who, and how to say I want and I have.",
+   "keyPoints": [
+    "Naʿam = yes, lā = no.",
+    "Ayna = where, kam = how much, mā = what.",
+    "Urīdu = I want, ʿindī = I have."
+   ],
+   "quiz": {
+    "q": "Which word means \"where\"?",
+    "options": [
+     "Ayna",
+     "Kam",
+     "Naʿam",
+     "Hunā"
+    ],
+    "answer": 0,
+    "why": "Ayna is where. Kam is how much, naʿam is yes and hunā is here."
+   },
+   "steps": [
+    {
+     "title": "Yes and no",
+     "sub": "The two most useful words",
+     "caption": "Naʿam is yes, lā is no. Ḥasanan means okay.",
+     "say": "Start with the most useful words. Naam means yes, laa means no, and hasanan means okay or fine. Say them out loud. They are short and you will use them in every conversation.",
+     "points": [
+      "Naʿam = yes. Lā = no. Ḥasanan = okay.",
+      "Lā, shukran = no, thank you."
+     ],
+     "mistake": "Saying lā with a short, sharp sound. Hold the vowel: laaa.",
+     "phrase": {
+      "ar": "نَعَمْ  ·  لَا",
+      "tr": "naʿam  ·  lā",
+      "en": "yes  ·  no",
+      "parts": [
+       {
+        "ar": "نَعَمْ",
+        "tr": "naʿam",
+        "en": "yes"
+       },
+       {
+        "ar": "لَا",
+        "tr": "lā",
+        "en": "no"
+       },
+       {
+        "ar": "حَسَنًا",
+        "tr": "ḥasanan",
+        "en": "okay"
+       }
+      ],
+      "arSay": "نَعَمْ. لَا. حَسَنًا."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "This and that",
+     "sub": "Pointing at things",
+     "caption": "Hādhā is this. Dhālika is that. Add a noun to make a sentence.",
+     "say": "Now point at things. Haadha means this, for a masculine thing. Haadhihi means this, for a feminine thing. Dhaalika means that. Put a noun after it and you have a sentence: haadha bayt, this is a house. Remember, Arabic has no word for is.",
+     "points": [
+      "Hādhā = this (m.), hādhihi = this (f.), dhālika = that.",
+      "No \"is\": hādhā bayt = this is a house."
+     ],
+     "mistake": "Looking for the word is. Just put the two words side by side.",
+     "phrase": {
+      "ar": "هَذَا بَيْتٌ",
+      "tr": "hādhā bayt",
+      "en": "This is a house",
+      "parts": [
+       {
+        "ar": "هَذَا",
+        "tr": "hādhā",
+        "en": "this (m.)"
+       },
+       {
+        "ar": "هَذِهِ",
+        "tr": "hādhihi",
+        "en": "this (f.)"
+       },
+       {
+        "ar": "ذَلِكَ",
+        "tr": "dhālika",
+        "en": "that"
+       },
+       {
+        "ar": "هَذِهِ سَيَّارَةٌ",
+        "tr": "hādhihi sayyāra",
+        "en": "this is a car"
+       }
+      ],
+      "arSay": "هَذَا بَيْتٌ. هَذِهِ سَيَّارَةٌ. ذَلِكَ كِتَابٌ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Here and there",
+     "sub": "Where is it?",
+     "caption": "Hunā is here, hunāka is there. Qarīb is near, baʿīd is far.",
+     "say": "Next, place words. Hunaa means here, and hunaaka means there. Qareeb means near, and baeed means far. With these, you can tell a taxi driver to stop here, or ask if the hotel is far.",
+     "points": [
+      "Hunā = here. Hunāka = there.",
+      "Qarīb = near. Baʿīd = far."
+     ],
+     "mistake": "Mixing hunā and hunāka. The extra -ka means \"over there\".",
+     "phrase": {
+      "ar": "هُنَا  ·  هُنَاكَ",
+      "tr": "hunā  ·  hunāka",
+      "en": "here  ·  there",
+      "parts": [
+       {
+        "ar": "هُنَا",
+        "tr": "hunā",
+        "en": "here"
+       },
+       {
+        "ar": "هُنَاكَ",
+        "tr": "hunāka",
+        "en": "there"
+       },
+       {
+        "ar": "قَرِيبٌ",
+        "tr": "qarīb",
+        "en": "near"
+       },
+       {
+        "ar": "بَعِيدٌ",
+        "tr": "baʿīd",
+        "en": "far"
+       }
+      ],
+      "arSay": "هُنَا. هُنَاكَ. قَرِيبٌ. بَعِيدٌ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Who, what, where",
+     "sub": "Question words, part one",
+     "caption": "Man is who, mā is what, ayna is where.",
+     "say": "Question words open every conversation. Man means who. Maa and maadha mean what. Ayna means where. For example ayna al funduq: where is the hotel? Practise by asking where things are, in Arabic, around your room.",
+     "points": [
+      "Man = who. Mā / mādhā = what. Ayna = where.",
+      "Put the question word first."
+     ],
+     "mistake": "Leaving the question word to the end, like some languages. Arabic puts it first.",
+     "phrase": {
+      "ar": "أَيْنَ الْفُنْدُقُ؟",
+      "tr": "ayna l-funduq?",
+      "en": "Where is the hotel?",
+      "parts": [
+       {
+        "ar": "مَنْ",
+        "tr": "man",
+        "en": "who"
+       },
+       {
+        "ar": "مَاذَا",
+        "tr": "mādhā",
+        "en": "what"
+       },
+       {
+        "ar": "أَيْنَ",
+        "tr": "ayna",
+        "en": "where"
+       },
+       {
+        "ar": "الْفُنْدُقُ",
+        "tr": "al-funduq",
+        "en": "the hotel"
+       }
+      ],
+      "arSay": "مَنْ؟ مَاذَا؟ أَيْنَ؟ أَيْنَ الْفُنْدُقُ؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "When, why, how",
+     "sub": "Question words, part two",
+     "caption": "Matā is when, limādhā is why, kayfa is how, kam is how much.",
+     "say": "Four more. Mataa means when. Limaadha means why. Kayfa means how. And kam means how much or how many. With these eight question words you can ask almost anything.",
+     "points": [
+      "Matā = when. Limādhā = why.",
+      "Kayfa = how. Kam = how much / how many."
+     ],
+     "mistake": "Using kam only for price. It also means how many.",
+     "phrase": {
+      "ar": "كَمْ هَذَا؟",
+      "tr": "kam hādhā?",
+      "en": "How much is this?",
+      "parts": [
+       {
+        "ar": "مَتَى",
+        "tr": "matā",
+        "en": "when"
+       },
+       {
+        "ar": "لِمَاذَا",
+        "tr": "limādhā",
+        "en": "why"
+       },
+       {
+        "ar": "كَيْفَ",
+        "tr": "kayfa",
+        "en": "how"
+       },
+       {
+        "ar": "كَمْ",
+        "tr": "kam",
+        "en": "how much / many"
+       }
+      ],
+      "arSay": "مَتَى؟ لِمَاذَا؟ كَيْفَ؟ كَمْ؟"
+     },
+     "ms": 9000
+    },
+    {
+     "title": "I, you, he, she",
+     "sub": "Who is doing it",
+     "caption": "Anā, anta, anti, huwa, hiya.",
+     "say": "Now people. Anaa means I. Anta means you, to a man, and anti means you, to a woman. Huwa means he and hiya means she. Nahnu means we. Notice again that Arabic changes the word for you depending on who you are speaking to.",
+     "points": [
+      "Anā = I. Anta / anti = you (m./f.).",
+      "Huwa = he, hiya = she, naḥnu = we."
+     ],
+     "mistake": "Using anta for everyone. Use anti with women.",
+     "phrase": {
+      "ar": "أَنَا وَأَنْتَ",
+      "tr": "anā wa-anta",
+      "en": "Me and you",
+      "parts": [
+       {
+        "ar": "أَنَا",
+        "tr": "anā",
+        "en": "I"
+       },
+       {
+        "ar": "أَنْتَ",
+        "tr": "anta",
+        "en": "you (m.)"
+       },
+       {
+        "ar": "أَنْتِ",
+        "tr": "anti",
+        "en": "you (f.)"
+       },
+       {
+        "ar": "هُوَ",
+        "tr": "huwa",
+        "en": "he"
+       },
+       {
+        "ar": "هِيَ",
+        "tr": "hiya",
+        "en": "she"
+       },
+       {
+        "ar": "نَحْنُ",
+        "tr": "naḥnu",
+        "en": "we"
+       }
+      ],
+      "arSay": "أَنَا. أَنْتَ. أَنْتِ. هُوَ. هِيَ. نَحْنُ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Want, have, like",
+     "sub": "Three useful verbs",
+     "caption": "Urīdu = I want. ʿIndī = I have. Uḥibbu = I like.",
+     "say": "Three verbs that cover daily life. Ureedu means I want. Indee means I have. Uhibbu means I like or love. Put a noun after any of them: ureedu qahwa, I want coffee. These three sentences will take you far.",
+     "points": [
+      "Urīdu + noun = I want it.",
+      "ʿIndī + noun = I have it."
+     ],
+     "mistake": "Translating \"I have\" word for word. Arabic says \"with me\": ʿindī.",
+     "phrase": {
+      "ar": "أُرِيدُ قَهْوَةً",
+      "tr": "urīdu qahwa",
+      "en": "I want coffee",
+      "parts": [
+       {
+        "ar": "أُرِيدُ",
+        "tr": "urīdu",
+        "en": "I want"
+       },
+       {
+        "ar": "عِنْدِي",
+        "tr": "ʿindī",
+        "en": "I have"
+       },
+       {
+        "ar": "أُحِبُّ",
+        "tr": "uḥibbu",
+        "en": "I like"
+       },
+       {
+        "ar": "قَهْوَةً",
+        "tr": "qahwa",
+        "en": "coffee"
+       }
+      ],
+      "arSay": "أُرِيدُ قَهْوَةً. عِنْدِي وَقْتٌ. أُحِبُّ الْعَرَبِيَّةَ."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-days",
+   "title": "Days and Time",
+   "emoji": "05",
+   "accent": "teal",
+   "hook": "The days of the week, today and tomorrow, and parts of the day.",
+   "intro": "Welcome. In this lesson you will learn the seven days, how to say today, tomorrow and yesterday, and the parts of the day. A nice detail: most of the day names are numbers in disguise.",
+   "keyPoints": [
+    "Sunday to Thursday are one to five in disguise.",
+    "Friday, al-jumuʿa, is the day of gathering.",
+    "Al-yawm = today, ghadan = tomorrow, amsi = yesterday."
+   ],
+   "quiz": {
+    "q": "What does \"ghadan\" mean?",
+    "options": [
+     "Tomorrow",
+     "Today",
+     "Yesterday",
+     "Now"
+    ],
+    "answer": 0,
+    "why": "Ghadan is tomorrow. Today is al-yawm and yesterday is amsi."
+   },
+   "steps": [
+    {
+     "title": "Saturday to Monday",
+     "sub": "The week begins",
+     "caption": "Saturday, Sunday, Monday.",
+     "say": "The week in much of the Arab world starts on Saturday: as sabt. Then comes al ahad, Sunday. Ahad is related to the word for one. Then al ithnayn, Monday, from the word for two. Say them in order.",
+     "points": [
+      "As-sabt = Saturday. Al-aḥad = Sunday (one).",
+      "Al-ithnayn = Monday (two)."
+     ],
+     "mistake": "Assuming the week starts on Monday. Many countries start on Saturday or Sunday.",
+     "phrase": {
+      "ar": "السَّبْتُ  ·  الأَحَدُ  ·  الِاثْنَيْنِ",
+      "tr": "as-sabt · al-aḥad · al-ithnayn",
+      "en": "Saturday · Sunday · Monday",
+      "parts": [
+       {
+        "ar": "السَّبْتُ",
+        "tr": "as-sabt",
+        "en": "Saturday"
+       },
+       {
+        "ar": "الأَحَدُ",
+        "tr": "al-aḥad",
+        "en": "Sunday"
+       },
+       {
+        "ar": "الِاثْنَيْنِ",
+        "tr": "al-ithnayn",
+        "en": "Monday"
+       }
+      ],
+      "arSay": "السَّبْتُ. الأَحَدُ. الِاثْنَيْنِ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Tuesday to Thursday",
+     "sub": "Counting on",
+     "caption": "Three, four, five.",
+     "say": "Tuesday is ath thulaathaa, from three. Wednesday is al arbiaa, from four. Thursday is al khamees, from five. Once you know the numbers, the days are easy to remember.",
+     "points": [
+      "Ath-thulāthāʾ = Tuesday (three).",
+      "Al-arbiʿāʾ = Wednesday (four). Al-khamīs = Thursday (five)."
+     ],
+     "mistake": "Forgetting the ʿ in al-arbiʿāʾ.",
+     "phrase": {
+      "ar": "الثُّلَاثَاءُ  ·  الأَرْبِعَاءُ  ·  الْخَمِيسُ",
+      "tr": "ath-thulāthāʾ · al-arbiʿāʾ · al-khamīs",
+      "en": "Tuesday · Wednesday · Thursday",
+      "parts": [
+       {
+        "ar": "الثُّلَاثَاءُ",
+        "tr": "ath-thulāthāʾ",
+        "en": "Tuesday"
+       },
+       {
+        "ar": "الأَرْبِعَاءُ",
+        "tr": "al-arbiʿāʾ",
+        "en": "Wednesday"
+       },
+       {
+        "ar": "الْخَمِيسُ",
+        "tr": "al-khamīs",
+        "en": "Thursday"
+       }
+      ],
+      "arSay": "الثُّلَاثَاءُ. الأَرْبِعَاءُ. الْخَمِيسُ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Friday",
+     "sub": "The day of gathering",
+     "caption": "Al-jumuʿa. The weekly prayer day, and a day off.",
+     "say": "Friday is al jumua, from a word meaning gathering. It is the day of the weekly congregational prayer, and in many Muslim countries it is a day off, often together with Saturday or Thursday. Remember this when planning a trip: many shops open late on Friday.",
+     "points": [
+      "Al-jumuʿa = Friday, the day of gathering.",
+      "Weekends differ by country."
+     ],
+     "mistake": "Planning errands on Friday morning.",
+     "phrase": {
+      "ar": "الْجُمُعَةُ",
+      "tr": "al-jumuʿa",
+      "en": "Friday",
+      "parts": [
+       {
+        "ar": "الْجُمُعَةُ",
+        "tr": "al-jumuʿa",
+        "en": "Friday"
+       },
+       {
+        "ar": "عُطْلَةٌ",
+        "tr": "ʿuṭla",
+        "en": "holiday / day off"
+       }
+      ],
+      "arSay": "الْجُمُعَةُ. عُطْلَةٌ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Today and tomorrow",
+     "sub": "Talking about when",
+     "caption": "Al-yawm is today, ghadan is tomorrow, amsi is yesterday.",
+     "say": "Three very useful time words. Al yawm means today. Ghadan means tomorrow. Amsi means yesterday. Add them to a sentence: ghadan, in shaa Allah, tomorrow, God willing. That last phrase is used all the time for future plans.",
+     "points": [
+      "Al-yawm = today. Ghadan = tomorrow. Amsi = yesterday.",
+      "In shāʾ Allāh = God willing, for plans."
+     ],
+     "mistake": "Making a future promise without in shāʾ Allāh. It is the polite norm.",
+     "phrase": {
+      "ar": "غَدًا",
+      "tr": "ghadan",
+      "en": "Tomorrow",
+      "parts": [
+       {
+        "ar": "الْيَوْمَ",
+        "tr": "al-yawm",
+        "en": "today"
+       },
+       {
+        "ar": "غَدًا",
+        "tr": "ghadan",
+        "en": "tomorrow"
+       },
+       {
+        "ar": "أَمْسِ",
+        "tr": "amsi",
+        "en": "yesterday"
+       },
+       {
+        "ar": "إِنْ شَاءَ اللَّهُ",
+        "tr": "in shāʾ Allāh",
+        "en": "God willing"
+       }
+      ],
+      "arSay": "الْيَوْمَ. غَدًا. أَمْسِ. إِنْ شَاءَ اللَّهُ."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Parts of the day",
+     "sub": "Morning to night",
+     "caption": "Morning, noon, evening, night, and now.",
+     "say": "To finish, the parts of the day. As sabaah is the morning. Adh dhuhr is noon. Al masaa is the evening. Al layl is the night. And al aan means now. Combine with what you know: ghadan as sabaah, tomorrow morning.",
+     "points": [
+      "Aṣ-ṣabāḥ = morning. Aẓ-ẓuhr = noon.",
+      "Al-masāʾ = evening. Al-layl = night. Al-ān = now."
+     ],
+     "mistake": "Mixing up masāʾ and layl. Masāʾ is evening; layl is night.",
+     "phrase": {
+      "ar": "غَدًا الصَّبَاحُ",
+      "tr": "ghadan aṣ-ṣabāḥ",
+      "en": "Tomorrow morning",
+      "parts": [
+       {
+        "ar": "الصَّبَاحُ",
+        "tr": "aṣ-ṣabāḥ",
+        "en": "morning"
+       },
+       {
+        "ar": "الظُّهْرُ",
+        "tr": "aẓ-ẓuhr",
+        "en": "noon"
+       },
+       {
+        "ar": "الْمَسَاءُ",
+        "tr": "al-masāʾ",
+        "en": "evening"
+       },
+       {
+        "ar": "اللَّيْلُ",
+        "tr": "al-layl",
+        "en": "night"
+       },
+       {
+        "ar": "الْآنَ",
+        "tr": "al-ān",
+        "en": "now"
+       }
+      ],
+      "arSay": "الصَّبَاحُ. الظُّهْرُ. الْمَسَاءُ. اللَّيْلُ. الْآنَ."
+     },
+     "ms": 9000
+    }
+   ]
+  },
+  {
+   "id": "ar-family",
+   "title": "Family and People",
+   "emoji": "06",
+   "accent": "teal",
+   "hook": "Talk about your family and friends, using the little ending that means \"my\".",
+   "intro": "Welcome. In this lesson you will talk about your family. Arabic has a neat trick: adding the sound ee at the end of a word makes it mine. Father becomes my father, just by changing the ending.",
+   "keyPoints": [
+    "The ending -ī means \"my\": abī = my father.",
+    "Akh = brother, ukht = sister.",
+    "ʿIndī + noun says what you have."
+   ],
+   "quiz": {
+    "q": "What does the ending -ī add to a word?",
+    "options": [
+     "My",
+     "Your",
+     "His",
+     "Our"
+    ],
+    "answer": 0,
+    "why": "-ī means my: ummī is my mother, akhī my brother."
+   },
+   "steps": [
+    {
+     "title": "Parents",
+     "sub": "My father, my mother",
+     "caption": "Abī and ummī: the -ī ending means my.",
+     "say": "Start with parents. Abee means my father. Ummee means my mother. See the ending ee at the end of both words? That is the Arabic for my. You will hear it in every word about family.",
+     "points": [
+      "Abī = my father. Ummī = my mother.",
+      "The ending -ī turns a word into \"my ...\"."
+     ],
+     "mistake": "Saying the ending short. Hold the ī long.",
+     "phrase": {
+      "ar": "أَبِي وَأُمِّي",
+      "tr": "abī wa-ummī",
+      "en": "My father and my mother",
+      "parts": [
+       {
+        "ar": "أَبِي",
+        "tr": "abī",
+        "en": "my father"
+       },
+       {
+        "ar": "أُمِّي",
+        "tr": "ummī",
+        "en": "my mother"
+       },
+       {
+        "ar": "وَ",
+        "tr": "wa",
+        "en": "and"
+       }
+      ],
+      "arSay": "أَبِي وَأُمِّي."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Brothers and sisters",
+     "sub": "Siblings",
+     "caption": "Akhī, ukhtī.",
+     "say": "Next, siblings. Akhee is my brother. Ukhtee is my sister. Akh and ukht are the plain words, brother and sister. The same trick works: take the word and add ee at the end.",
+     "points": [
+      "Akh = brother, ukht = sister.",
+      "Akhī = my brother, ukhtī = my sister."
+     ],
+     "mistake": "Using akh only for blood brothers. It is also used warmly for friends.",
+     "phrase": {
+      "ar": "أَخِي وَأُخْتِي",
+      "tr": "akhī wa-ukhtī",
+      "en": "My brother and my sister",
+      "parts": [
+       {
+        "ar": "أَخِي",
+        "tr": "akhī",
+        "en": "my brother"
+       },
+       {
+        "ar": "أُخْتِي",
+        "tr": "ukhtī",
+        "en": "my sister"
+       }
+      ],
+      "arSay": "أَخِي وَأُخْتِي."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Children and spouse",
+     "sub": "My son, my wife",
+     "caption": "Ibnī, ibnatī, zawjatī, zawjī.",
+     "say": "Now your own family. Ibnee is my son, and ibnatee is my daughter. Zawjatee is my wife, and zawjee is my husband. Listen to the different endings: a woman's word often ends in a, like ibna, and then the ee for my.",
+     "points": [
+      "Ibnī = my son. Ibnatī = my daughter.",
+      "Zawjatī = my wife. Zawjī = my husband."
+     ],
+     "mistake": "Forgetting that a feminine word ends in -a before the ī.",
+     "phrase": {
+      "ar": "اِبْنِي وَاِبْنَتِي",
+      "tr": "ibnī wa-ibnatī",
+      "en": "My son and my daughter",
+      "parts": [
+       {
+        "ar": "اِبْنِي",
+        "tr": "ibnī",
+        "en": "my son"
+       },
+       {
+        "ar": "اِبْنَتِي",
+        "tr": "ibnatī",
+        "en": "my daughter"
+       },
+       {
+        "ar": "زَوْجَتِي",
+        "tr": "zawjatī",
+        "en": "my wife"
+       },
+       {
+        "ar": "زَوْجِي",
+        "tr": "zawjī",
+        "en": "my husband"
+       }
+      ],
+      "arSay": "اِبْنِي. اِبْنَتِي. زَوْجَتِي. زَوْجِي."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Friends and neighbours",
+     "sub": "People around you",
+     "caption": "Ṣadīqī, ṣadīqatī, jārī.",
+     "say": "Friends are important in Arab culture. Sadeeqee is my friend, for a man, and sadeeqatee is my friend, for a woman. Jaaree is my neighbour. Calling someone akhee, my brother, is also a warm way to address a friend.",
+     "points": [
+      "Ṣadīqī = my friend (m.). Ṣadīqatī = my friend (f.).",
+      "Jārī = my neighbour."
+     ],
+     "mistake": "Using the male friend word for a female friend.",
+     "phrase": {
+      "ar": "هَذَا صَدِيقِي",
+      "tr": "hādhā ṣadīqī",
+      "en": "This is my friend",
+      "parts": [
+       {
+        "ar": "صَدِيقِي",
+        "tr": "ṣadīqī",
+        "en": "my friend (m.)"
+       },
+       {
+        "ar": "صَدِيقَتِي",
+        "tr": "ṣadīqatī",
+        "en": "my friend (f.)"
+       },
+       {
+        "ar": "جَارِي",
+        "tr": "jārī",
+        "en": "my neighbour"
+       }
+      ],
+      "arSay": "هَذَا صَدِيقِي. هَذِهِ صَدِيقَتِي. هَذَا جَارِي."
+     },
+     "ms": 9000
+    },
+    {
+     "title": "Talk about your family",
+     "sub": "Put it together",
+     "caption": "ʿIndī akh wa-ukht: I have a brother and a sister.",
+     "say": "Put it all together with indee, I have. Indee akh wa ukht, I have a brother and a sister. And to ask someone, kam akhan indaka, how many brothers do you have. Try making a sentence about your own family out loud.",
+     "points": [
+      "ʿIndī + noun = I have.",
+      "Kam ... ʿindaka? = How many ... do you have?"
+     ],
+     "mistake": "Adding ī when you already have ʿindī. Say ʿindī akh, not ʿindī akhī.",
+     "phrase": {
+      "ar": "عِنْدِي أَخٌ وَأُخْتٌ",
+      "tr": "ʿindī akhun wa-ukht",
+      "en": "I have a brother and a sister",
+      "parts": [
+       {
+        "ar": "عِنْدِي",
+        "tr": "ʿindī",
+        "en": "I have"
+       },
+       {
+        "ar": "أَخٌ",
+        "tr": "akhun",
+        "en": "a brother"
+       },
+       {
+        "ar": "أُخْتٌ",
+        "tr": "ukht",
+        "en": "a sister"
+       },
+       {
+        "ar": "كَمْ أَخًا عِنْدَكَ؟",
+        "tr": "kam akhan ʿindak?",
+        "en": "how many brothers do you have?"
+       }
+      ],
+      "arSay": "عِنْدِي أَخٌ وَأُخْتٌ. كَمْ أَخًا عِنْدَكَ؟"
+     },
+     "ms": 9000
+    }
+   ]
+  }
+ ]
+}
