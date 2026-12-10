@@ -39,3 +39,6 @@ __pycache__/
 
 # Kotlin compiler logs
 .kotlin/
+
+# Flutter SDK cloned by the Vercel build
+/flutter/
