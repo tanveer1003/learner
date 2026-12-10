@@ -6,6 +6,8 @@ import 'lessons_b.dart';
 import 'lessons_c.dart';
 import 'lessons_liq.dart';
 import 'lessons_pa.dart';
+import 'lessons_pa2.dart';
+import 'lessons_smc2.dart';
 import 'models.dart';
 import 'tech_lessons.dart';
 
@@ -14,8 +16,8 @@ late final List<Course> catalog = [
     id: 'pa',
     title: 'Trading: Price Action',
     tagline:
-        'Support and resistance zones, when a level is S/R and when it is liquidity, and the checklists for breakouts and reversals. With practice drills.',
-    level: 'Beginner',
+        'From zones and checklists to pro setups: Quasimodo, failed breakout traps, compression, range deviations, three-push exhaustion. With practice drills.',
+    level: 'Beginner to Advanced',
     icon: Icons.show_chart_rounded,
     accent: C.teal,
     lessons: [
@@ -23,40 +25,39 @@ late final List<Course> catalog = [
       paSrOrLiquidity(),
       paBreakout(),
       paReversal(),
+      paQuasimodo(),
+      paTrap(),
+      paCompression(),
+      paRange(),
+      paThreePush(),
     ],
     drills: true,
   ),
   Course(
     id: 'smc',
     title: 'Trading: Smart Money Concepts',
-    tagline: 'Structure, liquidity, order blocks and gaps, all animated.',
-    level: 'Beginner to Intermediate',
+    tagline:
+        'Structure, the full liquidity module (pools, sweeps, inducement, sessions), order blocks and gaps, then breakers, inverse FVGs, OTE, Power of 3 and top-down entries.',
+    level: 'Beginner to Advanced',
     icon: Icons.candlestick_chart_rounded,
     accent: C.cyan,
     lessons: [
       marketStructure(),
       liquidity(),
-      orderBlock(),
-      fairValueGap(),
-      premiumDiscount(),
-    ],
-    drills: true,
-  ),
-  Course(
-    id: 'smc-liq',
-    title: 'Trading: Liquidity',
-    tagline:
-        'Where the stops hide and how price hunts them: BSL / SSL, sweeps vs breakouts, trendlines, inducement, sessions. Plus endless practice drills.',
-    level: 'Beginner to Intermediate',
-    icon: Icons.water_drop_rounded,
-    accent: C.amber,
-    lessons: [
       liqPools(),
       liqSweepBreak(),
       liqTrendline(),
       liqInducement(),
       liqIntExt(),
       liqSessions(),
+      orderBlock(),
+      fairValueGap(),
+      premiumDiscount(),
+      smcBreaker(),
+      smcInverseFvg(),
+      smcOte(),
+      smcPo3(),
+      smcMtf(),
     ],
     drills: true,
   ),
@@ -84,8 +85,9 @@ late final List<Course> catalog = [
   Course(
     id: 'sysdesign',
     title: 'System Design',
-    tagline: 'Follow a request across DNS, servers, caches and databases.',
-    level: 'Intermediate',
+    tagline:
+        'From one request to planet scale: DNS, load balancers, caches, databases, CDNs, queues, rate limiting, consistent hashing, CAP, microservices and a full design.',
+    level: 'Intermediate to Advanced',
     icon: Icons.hub_rounded,
     accent: C.violet,
     lessons: TechLessons.byCourse['sysdesign'] ?? const [],
@@ -110,6 +112,17 @@ late final List<Course> catalog = [
     accent: C.red,
     lessons: TechLessons.byCourse['ai'] ?? const [],
     comingSoon: (TechLessons.byCourse['ai'] ?? const []).isEmpty,
+  ),
+  Course(
+    id: 'ml',
+    title: 'AI & Machine Learning',
+    tagline:
+        'How AI really works: data and models, neural networks, training, overfitting, tokens and embeddings, transformers, how LLMs are built, and RAG.',
+    level: 'Beginner to Intermediate',
+    icon: Icons.psychology_rounded,
+    accent: C.pink,
+    lessons: TechLessons.byCourse['ml'] ?? const [],
+    comingSoon: (TechLessons.byCourse['ml'] ?? const []).isEmpty,
   ),
   Course(
     id: 'phy11',

@@ -107,7 +107,7 @@ void main() {
     final ids = [for (final sec in sections) ...sec.allCourses.map((c) => c.id)];
     expect(ids.toSet().length, ids.length);
     expect(ids.toSet(), catalog.map((c) => c.id).toSet());
-    expect(sections.map((s) => s.title), ['LANGUAGES', 'STUDY', 'DEVELOPMENT', 'TRADING']);
+    expect(sections.map((s) => s.title), ['LANGUAGES', 'STUDY', 'AI', 'DEVELOPMENT', 'TRADING']);
   });
 
   testWidgets('home shows sections; English opens its 7 tracks', (t) async {

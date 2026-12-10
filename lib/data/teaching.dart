@@ -22,6 +22,8 @@ class Teaching {
     'assets/teaching/strategies.json',
     'assets/teaching/liquidity.json',
     'assets/teaching/price_action.json',
+    'assets/teaching/price_action_pro.json',
+    'assets/teaching/smc_advanced.json',
   ];
   static final Map<String, List<StepExtra>> _steps = {};
   static final Map<String, String> _intro = {};

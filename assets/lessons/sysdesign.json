@@ -726,6 +726,1654 @@
      "mistake": "Sharding too early. It is hard to undo."
     }
    ]
+  },
+  {
+   "id": "sys-cdn",
+   "title": "CDNs and Edge Caching",
+   "emoji": "04",
+   "accent": "violet",
+   "hook": "Move the content closer to the user and the speed of light stops hurting.",
+   "intro": "Welcome. When your server is on another continent, every request crosses oceans and waits. In this lesson you will see how a content delivery network copies your files to servers near your users, and what it can and cannot cache.",
+   "keyPoints": [
+    "A CDN keeps copies of content on edge servers close to users.",
+    "First request is a miss (fetched from origin); later ones are hits.",
+    "TTL and invalidation control how fresh the copies are.",
+    "Best for static files: images, video, scripts, styles."
+   ],
+   "quiz": {
+    "q": "Why does a CDN make a website faster for far-away users?",
+    "options": [
+     "It compresses the database",
+     "It serves copies from a server close to the user",
+     "It makes the origin server faster",
+     "It removes HTTPS"
+    ],
+    "answer": 1,
+    "why": "Distance adds delay. A nearby edge server answers in a few milliseconds instead of crossing the world to the origin."
+   },
+   "scene": {
+    "title": "CONTENT DELIVERY",
+    "nodes": [
+     {
+      "id": "user",
+      "label": "User",
+      "x": 0.1,
+      "y": 0.5,
+      "w": 0.13,
+      "sub": "Karachi"
+     },
+     {
+      "id": "origin",
+      "label": "Origin",
+      "x": 0.88,
+      "y": 0.5,
+      "w": 0.15,
+      "sub": "Virginia, USA",
+      "color": "green"
+     },
+     {
+      "id": "edge",
+      "label": "Edge server",
+      "x": 0.45,
+      "y": 0.22,
+      "w": 0.17,
+      "sub": "Karachi PoP",
+      "color": "cyan"
+     },
+     {
+      "id": "user2",
+      "label": "More users",
+      "x": 0.1,
+      "y": 0.85,
+      "w": 0.15,
+      "sub": "same city",
+      "color": "dim"
+     }
+    ],
+    "edges": [
+     {
+      "from": "user",
+      "to": "origin",
+      "label": "250 ms"
+     },
+     {
+      "from": "user",
+      "to": "edge",
+      "label": "10 ms",
+      "color": "cyan"
+     },
+     {
+      "from": "edge",
+      "to": "origin",
+      "label": "miss: fetch once",
+      "color": "green"
+     },
+     {
+      "from": "user2",
+      "to": "edge",
+      "label": "hit",
+      "color": "cyan"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Far away",
+     "sub": "Distance is delay",
+     "caption": "Every request crosses the world to one origin server: around 250 ms each way.",
+     "show": [
+      "user",
+      "origin",
+      "user>origin"
+     ],
+     "hot": [
+      "origin"
+     ],
+     "flow": [
+      "user>origin"
+     ],
+     "say": "Your server is in America and your user is in Karachi. Every image, every script, every request travels across the world and back. Even at the speed of light, that is a quarter of a second each time, and a page needs dozens of files.",
+     "points": [
+      "Latency grows with physical distance.",
+      "A page loads many files, so delay multiplies."
+     ],
+     "mistake": "Thinking a faster server fixes distance. It does not."
+    },
+    {
+     "title": "Add an edge",
+     "sub": "A server nearby",
+     "caption": "A CDN places edge servers in cities around the world. The user now talks to the one nearby.",
+     "show": [
+      "edge",
+      "user>edge"
+     ],
+     "gone": [
+      "user>origin"
+     ],
+     "hot": [
+      "edge"
+     ],
+     "flow": [
+      "user>edge"
+     ],
+     "say": "A content delivery network, or C D N, runs edge servers in hundreds of cities. Your domain now points to the C D N, and the user is sent to the closest edge, here in Karachi. The trip is now about ten milliseconds.",
+     "points": [
+      "Edge servers sit in points of presence near users.",
+      "DNS sends each user to the nearest edge."
+     ],
+     "mistake": "Forgetting to point your domain or asset links at the CDN."
+    },
+    {
+     "title": "Cache miss",
+     "sub": "Fetch once",
+     "caption": "The first request finds nothing at the edge, so the edge fetches from the origin and keeps a copy.",
+     "show": [
+      "edge>origin"
+     ],
+     "hot": [
+      "origin"
+     ],
+     "flow": [
+      "user>edge",
+      "edge>origin"
+     ],
+     "say": "The first time anyone in Karachi asks for a file, the edge does not have it. That is a cache miss. The edge fetches it from the origin once, sends it to the user, and keeps a copy.",
+     "points": [
+      "The first request is a miss.",
+      "The edge stores the response for next time."
+     ],
+     "mistake": "Testing speed only with the first request and deciding the CDN is slow."
+    },
+    {
+     "title": "Cache hit",
+     "sub": "Everyone else is fast",
+     "caption": "Every later user in the city gets the copy straight from the edge. The origin barely notices.",
+     "show": [
+      "user2",
+      "user2>edge"
+     ],
+     "hot": [
+      "edge"
+     ],
+     "flow": [
+      "user2>edge",
+      "user>edge"
+     ],
+     "say": "Now every other user in the city gets the file directly from the edge. That is a cache hit. It is fast for users, and the origin server handles far less traffic, which also saves money.",
+     "points": [
+      "Hits are fast and cheap.",
+      "The origin is protected from traffic spikes."
+     ],
+     "mistake": "Caching personal pages, such as a logged-in dashboard, for everyone."
+    },
+    {
+     "title": "Freshness",
+     "sub": "TTL and invalidation",
+     "caption": "Copies expire after a TTL. When a file changes, purge it or use a new file name.",
+     "hot": [
+      "edge"
+     ],
+     "flow": [
+      "edge>origin"
+     ],
+     "vals": {
+      "edge>origin": "TTL expired: refresh"
+     },
+     "say": "How long does the edge keep a copy? The origin sets a time to live, or T T L, in the cache headers. When you change a file, you can purge it from the C D N, or better, give the new version a new file name so old copies never get in the way.",
+     "points": [
+      "TTL comes from Cache-Control headers.",
+      "Versioned file names avoid stale copies."
+     ],
+     "mistake": "Setting a long TTL on a file that keeps the same name and changes often."
+    }
+   ]
+  },
+  {
+   "id": "sys-queue",
+   "title": "Message Queues",
+   "emoji": "05",
+   "accent": "violet",
+   "hook": "Do slow work later. Answer the user now.",
+   "intro": "Some work is slow: sending emails, resizing videos, generating reports. If the user has to wait for it, your app feels broken. In this lesson you will see how a message queue lets you answer instantly and do the heavy work in the background.",
+   "keyPoints": [
+    "A queue decouples the request from the slow work.",
+    "Workers pull jobs at their own pace; add workers to go faster.",
+    "Queues absorb traffic spikes.",
+    "Retries mean a job can run twice: make jobs idempotent."
+   ],
+   "quiz": {
+    "q": "A sudden spike sends 10,000 video uploads in a minute. What does the queue do?",
+    "options": [
+     "Rejects all of them",
+     "Holds the jobs until workers can process them",
+     "Makes the videos smaller",
+     "Sends them to the user again"
+    ],
+    "answer": 1,
+    "why": "The queue buffers the burst. Workers keep processing at a steady rate, and you can add more workers to drain it faster."
+   },
+   "scene": {
+    "title": "ASYNC WORK",
+    "nodes": [
+     {
+      "id": "user",
+      "label": "User",
+      "x": 0.08,
+      "y": 0.5,
+      "w": 0.12
+     },
+     {
+      "id": "api",
+      "label": "Web server",
+      "x": 0.3,
+      "y": 0.5,
+      "w": 0.15,
+      "color": "cyan"
+     },
+     {
+      "id": "q",
+      "label": "Queue",
+      "x": 0.55,
+      "y": 0.5,
+      "w": 0.14,
+      "sub": "jobs wait here",
+      "color": "amber"
+     },
+     {
+      "id": "w1",
+      "label": "Worker 1",
+      "x": 0.82,
+      "y": 0.22,
+      "w": 0.15,
+      "color": "green"
+     },
+     {
+      "id": "w2",
+      "label": "Worker 2",
+      "x": 0.82,
+      "y": 0.5,
+      "w": 0.15,
+      "color": "green"
+     },
+     {
+      "id": "w3",
+      "label": "Worker 3",
+      "x": 0.82,
+      "y": 0.78,
+      "w": 0.15,
+      "sub": "added",
+      "color": "green"
+     },
+     {
+      "id": "dlq",
+      "label": "Dead letters",
+      "x": 0.55,
+      "y": 0.85,
+      "w": 0.15,
+      "sub": "failed jobs",
+      "color": "red"
+     }
+    ],
+    "edges": [
+     {
+      "from": "user",
+      "to": "api",
+      "label": "upload video"
+     },
+     {
+      "from": "api",
+      "to": "user",
+      "label": "202 Accepted"
+     },
+     {
+      "from": "api",
+      "to": "q",
+      "label": "enqueue job",
+      "color": "amber"
+     },
+     {
+      "from": "q",
+      "to": "w1",
+      "label": "pull"
+     },
+     {
+      "from": "q",
+      "to": "w2",
+      "label": "pull"
+     },
+     {
+      "from": "q",
+      "to": "w3",
+      "label": "pull"
+     },
+     {
+      "from": "q",
+      "to": "dlq",
+      "label": "after 5 failures",
+      "color": "red"
+     },
+     {
+      "from": "api",
+      "to": "w1",
+      "label": "process now (slow)"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Doing it inline",
+     "sub": "User waits",
+     "caption": "The web server processes the video while the user waits. A minute later the request times out.",
+     "show": [
+      "user",
+      "api",
+      "w1",
+      "user>api",
+      "api>w1"
+     ],
+     "hot": [
+      "api"
+     ],
+     "flow": [
+      "user>api",
+      "api>w1"
+     ],
+     "tints": {
+      "api": "red"
+     },
+     "say": "A user uploads a video. The web server starts processing it right away, while the user stares at a spinner. Processing takes a minute, the request times out, and the server is stuck doing one job at a time.",
+     "points": [
+      "Slow work inside a request blocks the user.",
+      "Long requests tie up web servers."
+     ],
+     "mistake": "Doing emails, video or report generation inside the web request."
+    },
+    {
+     "title": "Enqueue and reply",
+     "sub": "Answer now",
+     "caption": "The web server just puts a job in the queue and replies immediately: accepted.",
+     "show": [
+      "q",
+      "api>q",
+      "api>user"
+     ],
+     "gone": [
+      "api>w1"
+     ],
+     "hot": [
+      "q"
+     ],
+     "flow": [
+      "user>api",
+      "api>q",
+      "api>user"
+     ],
+     "tints": {
+      "api": "cyan"
+     },
+     "say": "Now the web server only writes a small message into a queue: process video number forty two. It answers the user right away with accepted. The page says your video is processing, and the user can carry on.",
+     "points": [
+      "Producer writes a job message.",
+      "The user gets a fast reply."
+     ],
+     "mistake": "Putting the whole video file in the message. Store it elsewhere and send its ID."
+    },
+    {
+     "title": "Workers pull",
+     "sub": "At their own pace",
+     "caption": "Worker processes take jobs from the queue one by one and do the slow work.",
+     "show": [
+      "w2",
+      "q>w1",
+      "q>w2"
+     ],
+     "hot": [
+      "w1",
+      "w2"
+     ],
+     "flow": [
+      "q>w1",
+      "q>w2"
+     ],
+     "say": "Separate worker processes pull jobs from the queue and do the slow work. Each worker takes the next job when it is free. The web servers and the workers no longer depend on each other.",
+     "points": [
+      "Consumers pull jobs when ready.",
+      "Web tier and worker tier scale separately."
+     ],
+     "mistake": "Letting two workers grab the same job without the queue hiding it while it is in progress."
+    },
+    {
+     "title": "Absorb the spike",
+     "sub": "Add workers",
+     "caption": "A spike fills the queue instead of crashing the site. Add workers and the backlog drains.",
+     "show": [
+      "w3",
+      "q>w3"
+     ],
+     "hot": [
+      "q",
+      "w3"
+     ],
+     "flow": [
+      "q>w1",
+      "q>w2",
+      "q>w3"
+     ],
+     "vals": {
+      "q": "Queue: 10,000"
+     },
+     "say": "Ten thousand uploads arrive at once. Without a queue, the site would fall over. With a queue, the jobs simply wait in line. You add a third worker, or let auto scaling add ten, and the backlog drains.",
+     "points": [
+      "Queue length is the key metric.",
+      "Scale workers on queue depth."
+     ],
+     "mistake": "Scaling web servers when the bottleneck is the workers."
+    },
+    {
+     "title": "Failures and retries",
+     "sub": "Idempotent jobs",
+     "caption": "Failed jobs are retried; after several failures they go to a dead letter queue. Jobs must be safe to run twice.",
+     "show": [
+      "dlq",
+      "q>dlq"
+     ],
+     "hot": [
+      "dlq"
+     ],
+     "flow": [
+      "q>dlq"
+     ],
+     "vals": {
+      "q": "Queue"
+     },
+     "say": "Sometimes a job fails. The queue retries it. After several failures, it moves the job to a dead letter queue for a human to inspect. Because of retries, a job can run twice, so design jobs to be idempotent: running them twice has the same effect as once.",
+     "points": [
+      "Retries with backoff.",
+      "Dead letter queue for poison messages.",
+      "Idempotency: safe to repeat."
+     ],
+     "mistake": "Charging a card in a job that might be retried, without an idempotency key."
+    }
+   ]
+  },
+  {
+   "id": "sys-ratelimit",
+   "title": "Rate Limiting",
+   "emoji": "06",
+   "accent": "violet",
+   "hook": "Protect your service from floods, bugs and abuse, one token at a time.",
+   "intro": "One buggy script or one attacker can send thousands of requests per second and take your service down for everyone. In this lesson you will learn how a rate limiter decides who gets through, using the token bucket algorithm.",
+   "keyPoints": [
+    "A rate limiter caps requests per user, key or IP.",
+    "Token bucket: tokens refill at a steady rate; each request spends one; bursts up to the bucket size.",
+    "Over the limit: HTTP 429 Too Many Requests with Retry-After.",
+    "Shared counters (for example in Redis) make limits work across many servers."
+   ],
+   "quiz": {
+    "q": "A token bucket holds 10 tokens and refills 1 per second. A client sends 15 requests at once. What happens?",
+    "options": [
+     "All 15 pass",
+     "10 pass now, 5 get 429",
+     "None pass",
+     "All 15 wait 15 seconds"
+    ],
+    "answer": 1,
+    "why": "The full bucket allows a burst of 10. The other 5 find it empty and get 429 until tokens refill."
+   },
+   "scene": {
+    "title": "RATE LIMITING",
+    "nodes": [
+     {
+      "id": "app",
+      "label": "Mobile app",
+      "x": 0.08,
+      "y": 0.25,
+      "w": 0.14
+     },
+     {
+      "id": "bot",
+      "label": "Buggy script",
+      "x": 0.08,
+      "y": 0.75,
+      "w": 0.15,
+      "sub": "5,000 req/s",
+      "color": "red"
+     },
+     {
+      "id": "rl",
+      "label": "Rate limiter",
+      "x": 0.4,
+      "y": 0.5,
+      "w": 0.16,
+      "color": "amber"
+     },
+     {
+      "id": "api",
+      "label": "API servers",
+      "x": 0.75,
+      "y": 0.5,
+      "w": 0.16,
+      "color": "cyan"
+     },
+     {
+      "id": "redis",
+      "label": "Counters",
+      "x": 0.4,
+      "y": 0.88,
+      "w": 0.14,
+      "sub": "Redis",
+      "color": "green",
+      "shape": "db"
+     }
+    ],
+    "edges": [
+     {
+      "from": "app",
+      "to": "rl"
+     },
+     {
+      "from": "bot",
+      "to": "rl"
+     },
+     {
+      "from": "rl",
+      "to": "api",
+      "label": "allowed"
+     },
+     {
+      "from": "rl",
+      "to": "bot",
+      "label": "429 Too Many Requests",
+      "color": "red"
+     },
+     {
+      "from": "rl",
+      "to": "redis",
+      "label": "tokens per key",
+      "color": "green"
+     },
+     {
+      "from": "bot",
+      "to": "api",
+      "label": "flood"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "The flood",
+     "sub": "No protection",
+     "caption": "A buggy script hammers the API with thousands of requests per second. Everyone else slows down.",
+     "show": [
+      "app",
+      "bot",
+      "api",
+      "bot>api"
+     ],
+     "hot": [
+      "api"
+     ],
+     "flow": [
+      "bot>api"
+     ],
+     "tints": {
+      "api": "red"
+     },
+     "say": "A customer ships a buggy script that calls your A P I five thousand times a second. Your servers spend all their time on it, and normal users see errors and slow pages.",
+     "points": [
+      "One client can hurt everyone.",
+      "Floods can be bugs, not only attacks."
+     ],
+     "mistake": "Relying only on adding servers. Abuse grows faster than your budget."
+    },
+    {
+     "title": "Add a limiter",
+     "sub": "In front of the API",
+     "caption": "A rate limiter sits in front of the API and checks every request against a limit per client.",
+     "show": [
+      "rl",
+      "app>rl",
+      "bot>rl",
+      "rl>api"
+     ],
+     "gone": [
+      "bot>api"
+     ],
+     "hot": [
+      "rl"
+     ],
+     "flow": [
+      "app>rl",
+      "rl>api"
+     ],
+     "tints": {
+      "api": "cyan"
+     },
+     "say": "Put a rate limiter in front of the A P I, often in the A P I gateway. Every request carries a key, like a user I D, an A P I key or an I P address, and the limiter checks it against a limit, for example one hundred requests per minute.",
+     "points": [
+      "Limit per user, API key or IP.",
+      "Usually lives in the API gateway."
+     ],
+     "mistake": "Limiting only by IP, which punishes many users behind one office network."
+    },
+    {
+     "title": "Token bucket",
+     "sub": "Refill and spend",
+     "caption": "Each key has a bucket of tokens. Tokens refill at a steady rate; each request spends one.",
+     "hot": [
+      "rl"
+     ],
+     "flow": [
+      "app>rl",
+      "rl>api"
+     ],
+     "vals": {
+      "rl": "Bucket: 7 / 10"
+     },
+     "say": "The most common algorithm is the token bucket. Each key has a bucket that holds, say, ten tokens and refills at one token per second. Every request spends a token. A full bucket allows short bursts, and the refill rate sets the long term average.",
+     "points": [
+      "Bucket size = allowed burst.",
+      "Refill rate = sustained rate.",
+      "Other options: fixed window, sliding window."
+     ],
+     "mistake": "Using a fixed one-minute window, which lets a client send double the limit around the boundary."
+    },
+    {
+     "title": "Over the limit",
+     "sub": "429 Too Many Requests",
+     "caption": "When the bucket is empty, the limiter answers 429 with a Retry-After header. The API never sees the request.",
+     "show": [
+      "rl>bot"
+     ],
+     "hot": [
+      "bot"
+     ],
+     "flow": [
+      "bot>rl",
+      "rl>bot"
+     ],
+     "vals": {
+      "rl": "Bucket: 0 / 10"
+     },
+     "say": "The buggy script empties its bucket in a fraction of a second. Every extra request gets an H T T P four twenty nine, too many requests, with a retry after header that tells the client when to try again. Your A P I servers never even see those requests.",
+     "points": [
+      "429 + Retry-After tells clients how to back off.",
+      "Good clients retry with exponential backoff."
+     ],
+     "mistake": "Returning 500 errors instead of 429, which hides the real reason."
+    },
+    {
+     "title": "Many servers",
+     "sub": "Shared counters",
+     "caption": "With many limiter instances, keep the token counts in a shared fast store such as Redis.",
+     "show": [
+      "redis",
+      "rl>redis"
+     ],
+     "hot": [
+      "redis"
+     ],
+     "flow": [
+      "rl>redis",
+      "app>rl",
+      "rl>api"
+     ],
+     "vals": {
+      "rl": "Rate limiter"
+     },
+     "say": "In real systems you run many limiter instances. If each kept its own counts, a client could get ten times the limit by hitting ten instances. So the counts live in a shared, fast store such as Redis, updated atomically on each request.",
+     "points": [
+      "Central counters keep limits global.",
+      "Atomic increments avoid race conditions."
+     ],
+     "mistake": "Keeping counters in each server's memory behind a load balancer."
+    }
+   ]
+  },
+  {
+   "id": "sys-hash",
+   "title": "Consistent Hashing",
+   "emoji": "07",
+   "accent": "violet",
+   "hook": "Add a server without reshuffling the whole world.",
+   "intro": "When data or cache keys are spread across many servers, you need a rule for which server holds which key. The simple rule breaks badly when servers change. In this lesson you will see consistent hashing, the ring used by Cassandra, DynamoDB and many caches.",
+   "keyPoints": [
+    "hash(key) mod N moves almost every key when N changes.",
+    "Consistent hashing places servers and keys on a ring.",
+    "A key belongs to the next server clockwise.",
+    "Adding a server moves only about 1/N of keys; virtual nodes even out the load."
+   ],
+   "quiz": {
+    "q": "With consistent hashing and 4 servers, roughly how many keys move when a 5th server is added?",
+    "options": [
+     "All of them",
+     "About 80%",
+     "About 1/5 of them",
+     "None"
+    ],
+    "answer": 2,
+    "why": "Only the keys between the new server and its neighbour on the ring move, roughly one fifth of them."
+   },
+   "scene": {
+    "title": "THE HASH RING",
+    "nodes": [
+     {
+      "id": "ring",
+      "label": "Hash ring",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 0.16,
+      "sub": "0 .. 2^32",
+      "color": "dim",
+      "shape": "round"
+     },
+     {
+      "id": "A",
+      "label": "Server A",
+      "x": 0.5,
+      "y": 0.1,
+      "w": 0.14,
+      "color": "cyan"
+     },
+     {
+      "id": "B",
+      "label": "Server B",
+      "x": 0.86,
+      "y": 0.5,
+      "w": 0.14,
+      "color": "green"
+     },
+     {
+      "id": "C",
+      "label": "Server C",
+      "x": 0.5,
+      "y": 0.9,
+      "w": 0.14,
+      "color": "amber"
+     },
+     {
+      "id": "D",
+      "label": "Server D",
+      "x": 0.14,
+      "y": 0.5,
+      "w": 0.14,
+      "sub": "new",
+      "color": "pink"
+     },
+     {
+      "id": "k1",
+      "label": "user:42",
+      "x": 0.78,
+      "y": 0.18,
+      "w": 0.13,
+      "sub": "key",
+      "color": "faint"
+     },
+     {
+      "id": "k2",
+      "label": "user:7",
+      "x": 0.26,
+      "y": 0.82,
+      "w": 0.13,
+      "sub": "key",
+      "color": "faint"
+     },
+     {
+      "id": "k3",
+      "label": "cart:9",
+      "x": 0.2,
+      "y": 0.2,
+      "w": 0.13,
+      "sub": "key",
+      "color": "faint"
+     }
+    ],
+    "edges": [
+     {
+      "from": "k1",
+      "to": "B",
+      "label": "clockwise"
+     },
+     {
+      "from": "k2",
+      "to": "D",
+      "label": "moved"
+     },
+     {
+      "from": "k3",
+      "to": "A",
+      "label": "clockwise"
+     },
+     {
+      "from": "k2",
+      "to": "A",
+      "label": "clockwise"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "The naive way",
+     "sub": "hash mod N",
+     "caption": "Simple rule: server = hash(key) mod N. Works fine until N changes.",
+     "show": [
+      "A",
+      "B",
+      "C"
+     ],
+     "hot": [
+      "A",
+      "B",
+      "C"
+     ],
+     "say": "You have three cache servers. The simple rule is: take a hash of the key and divide by the number of servers; the remainder picks the server. It spreads keys evenly, as long as the number of servers never changes.",
+     "points": [
+      "hash(key) mod N spreads keys evenly.",
+      "N is baked into every placement."
+     ],
+     "mistake": "Assuming the server count will stay fixed."
+    },
+    {
+     "title": "Add a server",
+     "sub": "Everything moves",
+     "caption": "Going from 3 to 4 servers changes the remainder for about 75% of keys. The cache is suddenly empty.",
+     "tints": {
+      "A": "red",
+      "B": "red",
+      "C": "red"
+     },
+     "say": "Now traffic grows and you add a fourth server. The divisor changes from three to four, so almost every key now maps to a different server. About three quarters of your cache is suddenly in the wrong place, and the database is flooded with misses.",
+     "points": [
+      "Changing N remaps most keys.",
+      "Result: a storm of cache misses."
+     ],
+     "mistake": "Adding cache servers during peak traffic with mod N hashing."
+    },
+    {
+     "title": "The ring",
+     "sub": "Hash both",
+     "caption": "Hash servers onto a ring of numbers. Hash each key too, and walk clockwise to the first server.",
+     "show": [
+      "ring",
+      "k1",
+      "k3",
+      "k2",
+      "k1>B",
+      "k3>A",
+      "k2>A"
+     ],
+     "hot": [
+      "ring"
+     ],
+     "flow": [
+      "k1>B",
+      "k3>A",
+      "k2>A"
+     ],
+     "tints": {
+      "A": "cyan",
+      "B": "green",
+      "C": "amber"
+     },
+     "say": "Consistent hashing puts the hash values on a ring. Each server is hashed to a point on the ring, and so is each key. To find a key's server, start at the key and walk clockwise until you meet a server.",
+     "points": [
+      "Servers and keys share one hash space.",
+      "Owner = next server clockwise."
+     ],
+     "mistake": "Thinking the ring is a physical network. It is only math."
+    },
+    {
+     "title": "Add server D",
+     "sub": "Only neighbours move",
+     "caption": "Server D lands on the ring. Only keys between C and D move to D; everything else stays.",
+     "show": [
+      "D",
+      "k2>D"
+     ],
+     "gone": [
+      "k2>A"
+     ],
+     "hot": [
+      "D",
+      "k2"
+     ],
+     "flow": [
+      "k2>D"
+     ],
+     "say": "Now add server D. It lands at one spot on the ring and takes over only the keys between the previous server and itself. Here user seven moves to D. Every other key stays where it was. With N servers, only about one Nth of the keys move.",
+     "points": [
+      "Adding or removing a server moves about 1/N of keys.",
+      "The cache stays mostly warm."
+     ],
+     "mistake": "Forgetting to copy data for the moved keys in a database, not just a cache."
+    },
+    {
+     "title": "Virtual nodes",
+     "sub": "Even the load",
+     "caption": "Each server is placed on the ring many times (virtual nodes) so the load is spread evenly.",
+     "hot": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "vals": {
+      "ring": "Ring: 400 vnodes"
+     },
+     "say": "With only a few points, one server can end up owning a huge slice of the ring. The fix is virtual nodes: each server is hashed onto the ring a hundred times or more. Load evens out, and a stronger machine can simply get more virtual nodes.",
+     "points": [
+      "Virtual nodes balance the load.",
+      "Used by Cassandra, DynamoDB, and many caches."
+     ],
+     "mistake": "Using one point per server and getting hot spots."
+    }
+   ]
+  },
+  {
+   "id": "sys-cap",
+   "title": "Replication and the CAP Theorem",
+   "emoji": "08",
+   "accent": "violet",
+   "hook": "Copies make you fast and safe, until the network splits.",
+   "intro": "One database is a single point of failure and a bottleneck for reads. Copies, called replicas, fix both, but they raise a hard question: what happens when the copies disagree, or cannot talk to each other? That is the C A P theorem.",
+   "keyPoints": [
+    "Leader takes writes; followers (replicas) copy them and serve reads.",
+    "Async replication means lag: a read can be stale (eventual consistency).",
+    "CAP: during a network Partition, choose Consistency or Availability.",
+    "Banking leans CP; social feeds lean AP."
+   ],
+   "quiz": {
+    "q": "During a network partition, an AP system will...",
+    "options": [
+     "Refuse all requests",
+     "Keep answering, possibly with stale data",
+     "Lose all data",
+     "Switch to a single server"
+    ],
+    "answer": 1,
+    "why": "Availability-first systems keep responding on both sides of the partition and reconcile later, accepting stale reads."
+   },
+   "scene": {
+    "title": "REPLICATION",
+    "nodes": [
+     {
+      "id": "client",
+      "label": "App",
+      "x": 0.08,
+      "y": 0.5,
+      "w": 0.12
+     },
+     {
+      "id": "leader",
+      "label": "Leader",
+      "x": 0.42,
+      "y": 0.5,
+      "w": 0.15,
+      "sub": "takes writes",
+      "color": "green",
+      "shape": "db"
+     },
+     {
+      "id": "r1",
+      "label": "Replica 1",
+      "x": 0.82,
+      "y": 0.22,
+      "w": 0.15,
+      "sub": "reads",
+      "color": "cyan",
+      "shape": "db"
+     },
+     {
+      "id": "r2",
+      "label": "Replica 2",
+      "x": 0.82,
+      "y": 0.78,
+      "w": 0.15,
+      "sub": "reads",
+      "color": "cyan",
+      "shape": "db"
+     }
+    ],
+    "edges": [
+     {
+      "from": "client",
+      "to": "leader",
+      "label": "write"
+     },
+     {
+      "from": "leader",
+      "to": "r1",
+      "label": "copy"
+     },
+     {
+      "from": "leader",
+      "to": "r2",
+      "label": "copy"
+     },
+     {
+      "from": "client",
+      "to": "r1",
+      "label": "read"
+     },
+     {
+      "from": "client",
+      "to": "r2",
+      "label": "read"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Replicate",
+     "sub": "Leader and followers",
+     "caption": "Writes go to the leader. The leader streams every change to its replicas.",
+     "show": [
+      "client",
+      "leader",
+      "r1",
+      "r2",
+      "client>leader",
+      "leader>r1",
+      "leader>r2"
+     ],
+     "hot": [
+      "leader"
+     ],
+     "flow": [
+      "client>leader",
+      "leader>r1",
+      "leader>r2"
+     ],
+     "say": "Every write goes to one leader database. The leader keeps a log of changes and streams it to replicas, also called followers. If the leader dies, a replica can be promoted, so you no longer have a single point of failure.",
+     "points": [
+      "Leader handles writes.",
+      "Replicas copy the change log.",
+      "Failover promotes a replica."
+     ],
+     "mistake": "Calling a replica a backup. A bad delete is replicated too."
+    },
+    {
+     "title": "Scale reads",
+     "sub": "Read from replicas",
+     "caption": "Most apps read far more than they write, so reads are spread across the replicas.",
+     "show": [
+      "client>r1",
+      "client>r2"
+     ],
+     "hot": [
+      "r1",
+      "r2"
+     ],
+     "flow": [
+      "client>r1",
+      "client>r2"
+     ],
+     "say": "Most apps read ten or a hundred times more than they write. So reads go to the replicas, and the leader stays free for writes. Need more read capacity? Add another replica.",
+     "points": [
+      "Read replicas scale reads.",
+      "Writes still all go to the leader."
+     ],
+     "mistake": "Expecting replicas to help with a write-heavy workload."
+    },
+    {
+     "title": "Replication lag",
+     "sub": "Stale reads",
+     "caption": "Copying takes time. A user writes, then reads from a replica that has not caught up, and sees old data.",
+     "hot": [
+      "r2"
+     ],
+     "flow": [
+      "client>leader",
+      "client>r2"
+     ],
+     "vals": {
+      "r2": "Replica 2 (old data)"
+     },
+     "tints": {
+      "r2": "amber"
+     },
+     "say": "Copying is usually asynchronous, so replicas can be a little behind. A user updates their profile, refreshes, and the read goes to a replica that has not received the change yet. They see the old name. This is eventual consistency.",
+     "points": [
+      "Async replication means lag.",
+      "Fix: read your own writes from the leader."
+     ],
+     "mistake": "Ignoring lag until users report that their changes disappeared."
+    },
+    {
+     "title": "The partition",
+     "sub": "The network splits",
+     "caption": "Now the network between the leader and replica 2 breaks. Both sides are still running.",
+     "gone": [
+      "leader>r2"
+     ],
+     "hot": [
+      "r2"
+     ],
+     "vals": {
+      "r2": "Replica 2 (cut off)"
+     },
+     "tints": {
+      "r2": "red"
+     },
+     "say": "Now the worst case. The network between the leader and replica two breaks. This is a partition. Both are running, but they cannot talk. A user near replica two asks for their balance. What should replica two do?",
+     "points": [
+      "Partitions happen in every real distributed system.",
+      "You cannot choose to avoid them."
+     ],
+     "mistake": "Believing a well-built network never partitions."
+    },
+    {
+     "title": "CAP: pick one",
+     "sub": "Consistency or availability",
+     "caption": "During a partition you must choose: refuse to answer (consistent) or answer with possibly stale data (available).",
+     "hot": [
+      "leader",
+      "r2"
+     ],
+     "vals": {
+      "r2": "CP: refuse | AP: answer stale"
+     },
+     "say": "The C A P theorem says that during a partition, you must choose. Consistency: refuse to answer until the link is back, so nobody sees wrong data. Availability: answer anyway, maybe with stale data, and reconcile later. A bank balance should choose consistency. A social media like count can choose availability.",
+     "points": [
+      "CP: correct or nothing (payments, inventory).",
+      "AP: always answers, maybe stale (feeds, likes).",
+      "Without a partition, you tune latency versus consistency."
+     ],
+     "mistake": "Thinking CAP means picking two of three at all times. The choice only bites during a partition."
+    }
+   ]
+  },
+  {
+   "id": "sys-micro",
+   "title": "API Gateway and Microservices",
+   "emoji": "09",
+   "accent": "violet",
+   "hook": "Split the big app into teams-sized services, and pay the price knowingly.",
+   "intro": "As a product and its team grow, one big codebase becomes slow to change and risky to deploy. Microservices split it into small services that own their data. In this lesson you will see how they fit together behind an A P I gateway, how they talk through events, and what it really costs.",
+   "keyPoints": [
+    "Microservices: small services, each owning its own data.",
+    "An API gateway is the single front door: routing, auth, rate limits.",
+    "Events decouple services: publish what happened, others react.",
+    "Costs: network failures, harder debugging; start with a monolith."
+   ],
+   "quiz": {
+    "q": "Why should each microservice own its own database?",
+    "options": [
+     "It is cheaper",
+     "So services can change and deploy independently",
+     "Databases are faster when small",
+     "It is required by HTTP"
+    ],
+    "answer": 1,
+    "why": "If services share tables, any schema change couples them together again, and you lose independent deployment."
+   },
+   "scene": {
+    "title": "MICROSERVICES",
+    "nodes": [
+     {
+      "id": "client",
+      "label": "Mobile / web",
+      "x": 0.07,
+      "y": 0.5,
+      "w": 0.13
+     },
+     {
+      "id": "gw",
+      "label": "API gateway",
+      "x": 0.3,
+      "y": 0.5,
+      "w": 0.15,
+      "sub": "auth, routing",
+      "color": "amber"
+     },
+     {
+      "id": "users",
+      "label": "Users",
+      "x": 0.58,
+      "y": 0.14,
+      "w": 0.13,
+      "sub": "service",
+      "color": "cyan"
+     },
+     {
+      "id": "orders",
+      "label": "Orders",
+      "x": 0.58,
+      "y": 0.5,
+      "w": 0.13,
+      "sub": "service",
+      "color": "cyan"
+     },
+     {
+      "id": "pay",
+      "label": "Payments",
+      "x": 0.58,
+      "y": 0.86,
+      "w": 0.13,
+      "sub": "service",
+      "color": "cyan"
+     },
+     {
+      "id": "bus",
+      "label": "Event bus",
+      "x": 0.86,
+      "y": 0.5,
+      "w": 0.13,
+      "sub": "order.placed",
+      "color": "pink"
+     },
+     {
+      "id": "mono",
+      "label": "Monolith",
+      "x": 0.58,
+      "y": 0.5,
+      "w": 0.2,
+      "sub": "one big app",
+      "color": "red"
+     }
+    ],
+    "edges": [
+     {
+      "from": "client",
+      "to": "gw"
+     },
+     {
+      "from": "gw",
+      "to": "users",
+      "label": "/users"
+     },
+     {
+      "from": "gw",
+      "to": "orders",
+      "label": "/orders"
+     },
+     {
+      "from": "orders",
+      "to": "bus",
+      "label": "publish",
+      "color": "pink"
+     },
+     {
+      "from": "bus",
+      "to": "pay",
+      "label": "subscribe",
+      "color": "pink"
+     },
+     {
+      "from": "client",
+      "to": "mono"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "The monolith",
+     "sub": "One big app",
+     "caption": "One codebase, one database, one deploy. Simple at first, painful at a hundred engineers.",
+     "show": [
+      "client",
+      "mono",
+      "client>mono"
+     ],
+     "hot": [
+      "mono"
+     ],
+     "say": "Most products start as a monolith: one codebase, one database, one deployment. That is good. But with a hundred engineers, every change waits for everyone else, one bug can take down everything, and the whole app must scale together.",
+     "points": [
+      "Monoliths are simple to build and debug.",
+      "Pain grows with team size and scale."
+     ],
+     "mistake": "Starting a new product with twenty microservices."
+    },
+    {
+     "title": "Split by business area",
+     "sub": "Own your data",
+     "caption": "Split into services along business lines: users, orders, payments. Each owns its own database.",
+     "show": [
+      "users",
+      "orders",
+      "pay"
+     ],
+     "gone": [
+      "mono",
+      "client>mono"
+     ],
+     "hot": [
+      "users",
+      "orders",
+      "pay"
+     ],
+     "say": "So the monolith is split along business areas: a users service, an orders service, a payments service. Each one has its own database and its own team, and can be deployed on its own schedule.",
+     "points": [
+      "Split by business capability, not by technical layer.",
+      "Each service owns its data."
+     ],
+     "mistake": "Letting two services read and write the same tables."
+    },
+    {
+     "title": "The API gateway",
+     "sub": "One front door",
+     "caption": "Clients call one gateway. It checks auth, applies rate limits and routes each path to the right service.",
+     "show": [
+      "gw",
+      "client>gw",
+      "gw>users",
+      "gw>orders"
+     ],
+     "hot": [
+      "gw"
+     ],
+     "flow": [
+      "client>gw",
+      "gw>orders"
+     ],
+     "say": "Clients should not need to know about every service. They call one A P I gateway. It checks authentication, applies rate limits, and routes each request: slash users to the users service, slash orders to the orders service.",
+     "points": [
+      "Gateway: routing, auth, rate limits, TLS.",
+      "Clients see one stable API."
+     ],
+     "mistake": "Putting business logic in the gateway."
+    },
+    {
+     "title": "Talk with events",
+     "sub": "Publish what happened",
+     "caption": "When an order is placed, Orders publishes an event. Payments subscribes and reacts. No direct call needed.",
+     "show": [
+      "bus",
+      "pay",
+      "orders>bus",
+      "bus>pay"
+     ],
+     "hot": [
+      "bus"
+     ],
+     "flow": [
+      "orders>bus",
+      "bus>pay"
+     ],
+     "say": "When an order is placed, the orders service does not call payments directly and wait. It publishes an event, order placed, to an event bus. The payments service, and later maybe email and analytics, subscribe and react. Adding a new consumer needs no change to orders.",
+     "points": [
+      "Events decouple producers from consumers.",
+      "New features can subscribe without touching the source."
+     ],
+     "mistake": "Building long chains of synchronous calls between services."
+    },
+    {
+     "title": "The price",
+     "sub": "Failures and complexity",
+     "caption": "Every call can now fail or be slow. You need timeouts, retries, circuit breakers and tracing.",
+     "hot": [
+      "orders",
+      "pay"
+     ],
+     "flow": [
+      "orders>bus"
+     ],
+     "vals": {
+      "pay": "Payments (slow)"
+     },
+     "tints": {
+      "pay": "red"
+     },
+     "say": "The price is real. Every call between services crosses the network and can fail or be slow. You need timeouts, retries, circuit breakers that stop calling a failing service, and distributed tracing to follow one request across many services. Use microservices when team size demands it, not because it is fashionable.",
+     "points": [
+      "Circuit breakers stop cascading failures.",
+      "Distributed tracing follows a request across services.",
+      "Monolith first; split when it hurts."
+     ],
+     "mistake": "Splitting too early and getting a distributed monolith: all the costs, none of the benefits."
+    }
+   ]
+  },
+  {
+   "id": "sys-short",
+   "title": "Design a URL Shortener",
+   "emoji": "10",
+   "accent": "violet",
+   "hook": "A full interview-style design: requirements, write path, read path, scale.",
+   "intro": "Time to put the pieces together. In this lesson we design a U R L shortener like bit dot l y, the way you would in a system design interview: start from the requirements, estimate the scale, then design the write path, the read path and how it scales.",
+   "keyPoints": [
+    "Start with requirements and numbers: reads far outnumber writes.",
+    "Write: unique ID, base62 encode to a 7-character code, store it.",
+    "Read: cache first, database on a miss, then redirect.",
+    "Scale: cache hot links, shard by code, analytics async through a queue."
+   ],
+   "quiz": {
+    "q": "Why is base62 with 7 characters enough for a URL shortener?",
+    "options": [
+     "It is easy to type",
+     "62^7 gives about 3.5 trillion codes",
+     "It encrypts the URL",
+     "It is shorter than base10 by one character"
+    ],
+    "answer": 1,
+    "why": "Sixty two to the power of seven is about three and a half trillion unique codes, enough for centuries at a hundred million links a month."
+   },
+   "scene": {
+    "title": "URL SHORTENER",
+    "nodes": [
+     {
+      "id": "user",
+      "label": "User",
+      "x": 0.07,
+      "y": 0.5,
+      "w": 0.12
+     },
+     {
+      "id": "lb",
+      "label": "Load balancer",
+      "x": 0.27,
+      "y": 0.5,
+      "w": 0.15,
+      "color": "cyan"
+     },
+     {
+      "id": "app",
+      "label": "App servers",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 0.15,
+      "sub": "stateless",
+      "color": "violet"
+     },
+     {
+      "id": "ids",
+      "label": "ID generator",
+      "x": 0.5,
+      "y": 0.13,
+      "w": 0.15,
+      "sub": "unique numbers",
+      "color": "amber"
+     },
+     {
+      "id": "cache",
+      "label": "Cache",
+      "x": 0.76,
+      "y": 0.25,
+      "w": 0.13,
+      "sub": "hot links",
+      "color": "amber"
+     },
+     {
+      "id": "db",
+      "label": "Database",
+      "x": 0.76,
+      "y": 0.78,
+      "w": 0.15,
+      "sub": "code -> URL",
+      "color": "green",
+      "shape": "db"
+     },
+     {
+      "id": "q",
+      "label": "Queue",
+      "x": 0.93,
+      "y": 0.5,
+      "w": 0.11,
+      "sub": "click events",
+      "color": "pink"
+     }
+    ],
+    "edges": [
+     {
+      "from": "user",
+      "to": "lb"
+     },
+     {
+      "from": "lb",
+      "to": "app"
+     },
+     {
+      "from": "app",
+      "to": "ids",
+      "label": "next ID",
+      "color": "amber"
+     },
+     {
+      "from": "app",
+      "to": "db",
+      "label": "save / lookup",
+      "color": "green"
+     },
+     {
+      "from": "app",
+      "to": "cache",
+      "label": "lookup",
+      "color": "amber"
+     },
+     {
+      "from": "app",
+      "to": "q",
+      "label": "click",
+      "color": "pink"
+     },
+     {
+      "from": "app",
+      "to": "user",
+      "label": "301 redirect"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Requirements",
+     "sub": "And numbers",
+     "caption": "Shorten long URLs; redirect fast. 100 million new links a month; reads about 100 times writes.",
+     "show": [
+      "user"
+     ],
+     "hot": [
+      "user"
+     ],
+     "say": "First, requirements. Users submit a long U R L and get a short one. Visiting the short one redirects to the long one, fast. Now the numbers: say one hundred million new links a month, which is about forty writes per second, and around a hundred reads for every write, so four thousand redirects per second. This is a read-heavy system.",
+     "points": [
+      "Clarify features: custom aliases? expiry? analytics?",
+      "Estimate: writes per second, reads per second, storage."
+     ],
+     "mistake": "Jumping into boxes and arrows before the requirements and numbers."
+    },
+    {
+     "title": "Write path",
+     "sub": "Make a short code",
+     "caption": "The app gets a unique number from the ID generator, encodes it in base62 to 7 characters, and stores code and URL.",
+     "show": [
+      "lb",
+      "app",
+      "ids",
+      "db",
+      "user>lb",
+      "lb>app",
+      "app>ids",
+      "app>db"
+     ],
+     "hot": [
+      "ids"
+     ],
+     "flow": [
+      "user>lb",
+      "lb>app",
+      "app>ids",
+      "app>db"
+     ],
+     "say": "The write path. A request reaches an app server through the load balancer. The app asks an I D generator for a unique number, then encodes it in base sixty two, using digits and letters, into a seven character code. Sixty two to the seventh power is about three and a half trillion codes, plenty. It stores the code and the long U R L in the database.",
+     "points": [
+      "Unique ID then base62 encode: no collisions.",
+      "7 characters gives about 3.5 trillion codes."
+     ],
+     "mistake": "Hashing the URL and cutting it short, then forgetting to handle collisions."
+    },
+    {
+     "title": "Read path",
+     "sub": "Cache, then redirect",
+     "caption": "A redirect checks the cache first, falls back to the database, and answers with an HTTP redirect.",
+     "show": [
+      "cache",
+      "app>cache",
+      "app>user"
+     ],
+     "hot": [
+      "cache"
+     ],
+     "flow": [
+      "user>lb",
+      "lb>app",
+      "app>cache",
+      "app>user"
+     ],
+     "say": "The read path is the hot one. The app looks up the code in the cache first. Popular links are almost always there. On a miss it reads the database and fills the cache. Then it answers with a redirect: three oh one if browsers may remember it, three oh two if you want every click to reach you for analytics.",
+     "points": [
+      "Cache-aside for hot links.",
+      "301 = cached by browsers; 302 = every click counted."
+     ],
+     "mistake": "Reading the database on every single redirect."
+    },
+    {
+     "title": "Analytics",
+     "sub": "Do not slow the redirect",
+     "caption": "Click counts and stats are sent to a queue and processed later, so redirects stay fast.",
+     "show": [
+      "q",
+      "app>q"
+     ],
+     "hot": [
+      "q"
+     ],
+     "flow": [
+      "app>q",
+      "app>user"
+     ],
+     "say": "Product wants click statistics. Do not write to the database inside the redirect. The app drops a click event onto a queue and returns immediately. Workers aggregate the events later into reports.",
+     "points": [
+      "Async analytics keep the hot path fast.",
+      "Queues absorb traffic spikes from viral links."
+     ],
+     "mistake": "Updating a counter row on every click, creating a hot row in the database."
+    },
+    {
+     "title": "Scale it",
+     "sub": "Shard and replicate",
+     "caption": "App servers are stateless, so add more. Shard the database by code, replicate it, and protect it with rate limits.",
+     "hot": [
+      "app",
+      "db"
+     ],
+     "flow": [
+      "lb>app",
+      "app>cache"
+     ],
+     "vals": {
+      "app": "App servers x 20",
+      "db": "DB: 16 shards"
+     },
+     "say": "To scale: the app servers are stateless, so just add more behind the load balancer. The database is sharded by the short code, using consistent hashing, with replicas for reads. Add rate limiting so nobody mass-creates links, and an expiry job to clean old ones.",
+     "points": [
+      "Stateless app tier scales horizontally.",
+      "Shard by code; replicas for reads.",
+      "Rate limit link creation to stop abuse."
+     ],
+     "mistake": "Forgetting abuse: spam and phishing links need checks and blocking."
+    }
+   ]
   }
  ]
 }

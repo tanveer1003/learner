@@ -10,7 +10,7 @@ import 'models.dart';
 /// (liquidity above / bullish) and mirrored half the time, so both sides get
 /// practised with the same code.
 
-enum DrillKind { srLiq, breakout, reversal, structure, orderBlock, fvg, premium, spot, sweep, target, stop }
+enum DrillKind { srLiq, breakout, reversal, structure, orderBlock, fvg, premium, spot, sweep, target, stop, rangeDev, ote }
 
 /// Drills for one lesson topic (shown as "Practice this" after the lesson).
 const lessonDrills = <String, List<DrillKind>>{
@@ -18,6 +18,16 @@ const lessonDrills = <String, List<DrillKind>>{
   'pa-sr-liq': [DrillKind.srLiq],
   'pa-breakout': [DrillKind.breakout],
   'pa-reversal': [DrillKind.reversal],
+  'pa-qm': [DrillKind.reversal, DrillKind.structure],
+  'pa-trap': [DrillKind.breakout, DrillKind.rangeDev],
+  'pa-compression': [DrillKind.srLiq, DrillKind.reversal],
+  'pa-range': [DrillKind.rangeDev, DrillKind.premium],
+  'pa-3push': [DrillKind.reversal, DrillKind.structure],
+  'smc-breaker': [DrillKind.orderBlock, DrillKind.sweep, DrillKind.structure],
+  'smc-ifvg': [DrillKind.fvg, DrillKind.breakout],
+  'smc-ote': [DrillKind.ote, DrillKind.premium],
+  'smc-po3': [DrillKind.rangeDev, DrillKind.sweep],
+  'smc-mtf': [DrillKind.structure, DrillKind.orderBlock, DrillKind.stop],
   'structure': [DrillKind.structure],
   'liquidity': [DrillKind.spot, DrillKind.sweep],
   'orderblock': [DrillKind.orderBlock],
@@ -37,9 +47,11 @@ const lessonDrills = <String, List<DrillKind>>{
 
 /// Drill sets for a course's practice card.
 const courseDrills = <String, List<DrillKind>>{
-  'pa': [DrillKind.srLiq, DrillKind.breakout, DrillKind.reversal, DrillKind.sweep, DrillKind.structure],
-  'smc': [DrillKind.structure, DrillKind.spot, DrillKind.sweep, DrillKind.orderBlock, DrillKind.fvg, DrillKind.premium],
-  'smc-liq': [DrillKind.spot, DrillKind.sweep, DrillKind.target, DrillKind.stop],
+  'pa': [DrillKind.srLiq, DrillKind.breakout, DrillKind.reversal, DrillKind.rangeDev, DrillKind.sweep, DrillKind.structure],
+  'smc': [
+    DrillKind.structure, DrillKind.spot, DrillKind.sweep, DrillKind.target, DrillKind.stop,
+    DrillKind.orderBlock, DrillKind.fvg, DrillKind.premium, DrillKind.ote,
+  ],
   'smc-strat': DrillKind.values,
 };
 
@@ -56,6 +68,8 @@ extension DrillKindInfo on DrillKind {
     DrillKind.sweep => 'Sweep or breakout',
     DrillKind.target => 'Next target',
     DrillKind.stop => 'Stop placement',
+    DrillKind.rangeDev => 'Deviation or acceptance',
+    DrillKind.ote => 'Find the OTE',
   };
   IconData get icon => switch (this) {
     DrillKind.srLiq => Icons.horizontal_rule_rounded,
@@ -69,6 +83,8 @@ extension DrillKindInfo on DrillKind {
     DrillKind.sweep => Icons.call_split_rounded,
     DrillKind.target => Icons.flag_rounded,
     DrillKind.stop => Icons.shield_rounded,
+    DrillKind.rangeDev => Icons.swap_vert_rounded,
+    DrillKind.ote => Icons.straighten_rounded,
   };
 }
 
@@ -158,6 +174,8 @@ class TradingDrills {
       DrillKind.srLiq => _srLiq(f, r),
       DrillKind.breakout => _breakout(f, r),
       DrillKind.reversal => _reversal(f, r),
+      DrillKind.rangeDev => _rangeDev(f, r),
+      DrillKind.ote => _ote(f, r),
     };
   }
 
@@ -176,6 +194,102 @@ class TradingDrills {
     return k;
   }
 
+
+  // ── Deviation or acceptance: a close outside the range, then the next candle decides.
+  static Drill _rangeDev(_F f, math.Random r) {
+    final top = 64 + _j(r, -1, 1), bot = 52 + _j(r, -1, 1);
+    final b = buildLegs(56 + _j(r, -1, 1), [
+      [top, _n(r, 3, 4)],
+      [bot, _n(r, 3, 4)],
+      [top + _j(r, -.4, .4), _n(r, 3, 4)],
+      [bot + _j(r, -.4, .4), _n(r, 3, 4)],
+      [(top + bot) / 2 + _j(r, -1, 1), 3],
+    ], amp: .8);
+    final cs = <Candle>[...b.candles];
+    final rh = _hi(cs, 0, cs.length - 1), rl = _lo(cs, 0, cs.length - 1), eq = (rh + rl) / 2;
+    cs.addAll(buildLegs(cs.last.c, [[rl + 1, 2]], amp: .6).candles);
+    final o = cs.last.c, c = rl - _j(r, 2, 2.8);
+    cs.add(Candle(o, o + .3, rl - _j(r, 3, 4), c)); // closes below the range
+    final dev = r.nextBool();
+    if (dev) {
+      final k = rl + _j(r, 2, 3);
+      cs.add(Candle(c, k + .4, c - .4, k)); // back inside
+    } else {
+      final k = c - _j(r, 1.5, 2.5);
+      cs.add(Candle(c, rl - .8, k - .4, k)); // keeps going
+    }
+    final n0 = cs.length;
+    if (dev) {
+      cs.addAll(buildLegs(cs.last.c, [[rl + .9, 2], [eq, 3], [rh + .3, 4]], amp: .8).candles);
+    } else {
+      cs.addAll(buildLegs(cs.last.c, [[rl - .9, 2], [rl - _j(r, 9, 12), 5]], amp: .6).candles);
+    }
+    final end = cs.length + 1.0, x = n0 - 1.0;
+    return Drill(
+      kind: DrillKind.rangeDev,
+      prompt:
+          'Price closed ${f.w('below the range low', 'above the range high')}. Read the next candle. Deviation, or acceptance outside the range?',
+      chart: f.chart(cs, n0, [
+        f.hline(0, end, rh, C.red, text: f.w('range high', 'range low'), id: 'rh', start: .1, end: .4),
+        f.hline(0, end, rl, C.green, text: f.w('range low', 'range high'), id: 'rl', start: .2, end: .5),
+      ], [
+        dev
+            ? f.tag(x + 1, rl + 6, 'RECLAIM', C.green, start: .1, end: .3)
+            : f.tag(x + 1, rl - 7, 'ACCEPTED', C.red, start: .1, end: .3),
+        dev
+            ? f.arrow(x + 3, rl + 2, end - 2, rh - 1, C.green, start: .3, end: .8)
+            : f.arrow(x + 3, rl - 2, end - 2, rl - 9, C.red, start: .3, end: .8),
+      ]),
+      options: [
+        'Deviation: back inside, target the ${f.w('range high', 'range low')}',
+        'Acceptance: the ${f.w('breakdown', 'breakout')} continues',
+      ],
+      answer: dev ? 0 : 1,
+      why: dev
+          ? 'The next candle closed back inside the range: the move outside failed (a deviation). Trapped traders fuel the run to the other side of the range.'
+          : 'Price stayed outside and the next candle closed even further away. That is acceptance: the range is broken and the move continues.',
+    );
+  }
+
+  // ── Find the OTE: tap the 62-79% retracement of the impulse leg.
+  static Drill _ote(_F f, math.Random r) {
+    final s0 = 48 + _j(r, -2, 2);
+    final b = buildLegs(s0, [
+      [s0 + _j(r, 3, 5), 3],
+      [s0 - _j(r, 3, 5), 3],
+      [s0 + _j(r, 20, 24), _n(r, 4, 6)],
+    ], amp: .8);
+    final cs = <Candle>[...b.candles];
+    final lI = _argLo(cs, b.ends[0], b.ends[1] + 1), l = cs[lI].l;
+    final h0 = _hi(cs, 0, cs.length - 1);
+    cs.addAll(buildLegs(cs.last.c, [[h0 - .3 * (h0 - l), 2]], amp: .6).candles);
+    final n0 = cs.length;
+    final hI = _argHiI(cs, b.ends[1], n0 - 1), h = cs[hI].h, rg = h - l;
+    double fib(double x) => h - x * rg;
+    cs.addAll(buildLegs(cs.last.c, [[fib(.705) + .45, 2]], amp: .6).candles);
+    final eI = cs.length - 1;
+    cs.addAll(buildLegs(cs.last.c, [[h + .2 * rg, 6]], amp: .9).candles);
+    final end = cs.length + 1.0, hx = hI.toDouble();
+    final lo = f.p(fib(.79)), hi = f.p(fib(.62));
+    return Drill(
+      kind: DrillKind.ote,
+      prompt:
+          'A strong ${f.w('bullish', 'bearish')} leg broke structure and price is pulling back. Tap the OTE ${f.w('buy', 'sell')} zone.',
+      chart: f.chart(cs, n0, [
+        f.hline(lI.toDouble(), end, l, C.dim, text: f.w('swing low', 'swing high'), start: .1, end: .4),
+        f.hline(hx, end, h, C.dim, text: f.w('swing high', 'swing low'), start: .2, end: .5),
+      ], [
+        f.zone(hx, end, fib(.62), fib(.79), C.green, text: 'OTE 62-79%', glow: true, start: .05, end: .3),
+        f.hline(hx, end, fib(.5), C.amber, text: '50%', start: .2, end: .4),
+        f.ring(eI.toDouble(), cs[eI].l, C.green, start: .5, end: .7),
+      ]),
+      bandLo: math.min(lo, hi),
+      bandHi: math.max(lo, hi),
+      xLo: hx,
+      why:
+          'The OTE is the 62 to 79 percent retracement of the impulse leg, measured from the swing ${f.w('low to the swing high', 'high to the swing low')}. It sits deep in ${f.w('discount', 'premium')}, and price ${f.w('rallied', 'dropped')} from it.',
+    );
+  }
 
   // ── S/R or liquidity: a fresh level with a strong reaction, or equal lows with weakening bounces.
   static Drill _srLiq(_F f, math.Random r) {

@@ -1,0 +1,1968 @@
+{
+ "lessons": [
+  {
+   "id": "ml-what",
+   "title": "What Machine Learning Really Is",
+   "emoji": "01",
+   "accent": "pink",
+   "hook": "Normal code follows rules you write. Machine learning finds the rules from examples.",
+   "intro": "Welcome to A I and machine learning. Before neural networks and chatbots, you need one big idea: instead of writing rules by hand, we show the computer many examples and let it learn the rules. In this lesson you will see what that means and the three main kinds of learning.",
+   "keyPoints": [
+    "Programming: rules + data give answers. ML: data + answers give the rules (a model).",
+    "Training learns the model; inference uses it on new data.",
+    "Supervised (labels), unsupervised (patterns), reinforcement (rewards).",
+    "Always test on data the model has never seen."
+   ],
+   "quiz": {
+    "q": "What does a supervised learning model learn from?",
+    "options": [
+     "Rules written by a programmer",
+     "Examples paired with the correct answers (labels)",
+     "Random numbers",
+     "Only rewards from a game"
+    ],
+    "answer": 1,
+    "why": "Supervised learning uses labelled examples, like emails marked spam or not spam, and learns the mapping from input to label."
+   },
+   "scene": {
+    "title": "LEARNING FROM DATA",
+    "nodes": [
+     {
+      "id": "data",
+      "label": "Examples",
+      "x": 0.1,
+      "y": 0.3,
+      "w": 0.15,
+      "sub": "10,000 emails",
+      "color": "cyan"
+     },
+     {
+      "id": "labels",
+      "label": "Labels",
+      "x": 0.1,
+      "y": 0.7,
+      "w": 0.15,
+      "sub": "spam / not spam",
+      "color": "amber"
+     },
+     {
+      "id": "rules",
+      "label": "Hand-written rules",
+      "x": 0.45,
+      "y": 0.5,
+      "w": 0.2,
+      "sub": "if \"free money\"...",
+      "color": "red"
+     },
+     {
+      "id": "train",
+      "label": "Training",
+      "x": 0.45,
+      "y": 0.5,
+      "w": 0.15,
+      "sub": "find patterns",
+      "color": "violet"
+     },
+     {
+      "id": "model",
+      "label": "Model",
+      "x": 0.72,
+      "y": 0.5,
+      "w": 0.13,
+      "sub": "learned rules",
+      "color": "pink"
+     },
+     {
+      "id": "newmail",
+      "label": "New email",
+      "x": 0.72,
+      "y": 0.15,
+      "w": 0.14,
+      "sub": "never seen",
+      "color": "dim"
+     },
+     {
+      "id": "pred",
+      "label": "Prediction",
+      "x": 0.92,
+      "y": 0.5,
+      "w": 0.13,
+      "sub": "spam: 97%",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "data",
+      "to": "rules"
+     },
+     {
+      "from": "data",
+      "to": "train"
+     },
+     {
+      "from": "labels",
+      "to": "train"
+     },
+     {
+      "from": "train",
+      "to": "model",
+      "label": "learns"
+     },
+     {
+      "from": "newmail",
+      "to": "model"
+     },
+     {
+      "from": "model",
+      "to": "pred"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "The old way",
+     "sub": "Hand-written rules",
+     "caption": "Classic programming: a person writes rules like \"if it says free money, it is spam\". Spammers just change words.",
+     "show": [
+      "data",
+      "rules",
+      "data>rules"
+     ],
+     "hot": [
+      "rules"
+     ],
+     "say": "Imagine building a spam filter the classic way. You write rules: if the email says free money, mark it as spam. But spammers change their words every day, and you can never write enough rules to keep up.",
+     "points": [
+      "Classic code: a human writes every rule.",
+      "Breaks when the world changes or patterns are too subtle."
+     ],
+     "mistake": "Thinking AI is just a very long list of if statements."
+    },
+    {
+     "title": "Learn from examples",
+     "sub": "Data plus answers",
+     "caption": "Machine learning flips it: give thousands of emails with the right answer, and let the algorithm find the patterns.",
+     "show": [
+      "labels",
+      "train",
+      "data>train",
+      "labels>train"
+     ],
+     "gone": [
+      "rules",
+      "data>rules"
+     ],
+     "hot": [
+      "train"
+     ],
+     "flow": [
+      "data>train",
+      "labels>train"
+     ],
+     "say": "Machine learning flips the idea. You collect ten thousand emails, each labelled spam or not spam by a person. You give the examples and the answers to a training algorithm, and it finds the patterns itself, including ones no human would think to write down.",
+     "points": [
+      "Input: examples and their correct answers.",
+      "Output of training: a model."
+     ],
+     "mistake": "Believing more rules beat more data. For messy problems, data usually wins."
+    },
+    {
+     "title": "The model",
+     "sub": "Training then inference",
+     "caption": "Training produces a model. Using it on a brand new email is called inference.",
+     "show": [
+      "model",
+      "newmail",
+      "pred",
+      "train>model",
+      "newmail>model",
+      "model>pred"
+     ],
+     "hot": [
+      "model"
+     ],
+     "flow": [
+      "train>model",
+      "newmail>model",
+      "model>pred"
+     ],
+     "say": "The result of training is a model: a file full of learned numbers. Training is slow and happens once, or now and then. Using the model on a brand new email is called inference, and it takes milliseconds. The model says: ninety seven percent likely to be spam.",
+     "points": [
+      "Training: learn the model (slow, occasional).",
+      "Inference: use the model (fast, every request)."
+     ],
+     "mistake": "Confusing training a model with using a model."
+    },
+    {
+     "title": "Three kinds",
+     "sub": "How it learns",
+     "caption": "Supervised learns from labels. Unsupervised finds groups without labels. Reinforcement learns from rewards.",
+     "hot": [
+      "labels",
+      "train"
+     ],
+     "say": "There are three main kinds of machine learning. Supervised learning uses labelled examples, like our spam filter. Unsupervised learning finds structure without labels, like grouping customers by behaviour. Reinforcement learning learns by trial and error from rewards, like an agent learning to play a game.",
+     "points": [
+      "Supervised: predict a label or a number.",
+      "Unsupervised: clusters and patterns.",
+      "Reinforcement: actions and rewards."
+     ],
+     "mistake": "Using supervised learning when you have no labels at all."
+    },
+    {
+     "title": "Test on new data",
+     "sub": "The only score that counts",
+     "caption": "Hold back some data the model never sees in training, and measure it there. That shows how it will do in the real world.",
+     "hot": [
+      "newmail",
+      "pred"
+     ],
+     "flow": [
+      "newmail>model",
+      "model>pred"
+     ],
+     "vals": {
+      "pred": "Test accuracy: 96%"
+     },
+     "say": "How do you know the model is good? Not by testing it on the emails it learned from; it may have memorised them. You hold back a portion of the data, say twenty percent, never show it during training, and measure accuracy on that. That is how the model will behave in the real world.",
+     "points": [
+      "Split data: training set and test set.",
+      "Test accuracy predicts real-world accuracy."
+     ],
+     "mistake": "Reporting accuracy on the training data."
+    }
+   ]
+  },
+  {
+   "id": "ml-nn",
+   "title": "Neural Networks",
+   "emoji": "02",
+   "accent": "pink",
+   "hook": "Layers of tiny calculators that, together, can learn almost anything.",
+   "intro": "Neural networks power image recognition, speech, translation and every modern chatbot. They sound mysterious, but each piece is simple. In this lesson you will see what a single neuron does, how neurons stack into layers, and what the network really learns.",
+   "keyPoints": [
+    "A neuron: multiply inputs by weights, add a bias, apply an activation.",
+    "Layers: input, hidden layers, output.",
+    "Weights and biases are the parameters; they are what is learned.",
+    "Deep networks learn simple features first, then combine them into complex ones."
+   ],
+   "quiz": {
+    "q": "In a neural network, what is actually learned during training?",
+    "options": [
+     "The number of layers",
+     "The weights and biases",
+     "The input data",
+     "The activation function name"
+    ],
+    "answer": 1,
+    "why": "Training adjusts the weights and biases, the parameters. The architecture is chosen by people beforehand."
+   },
+   "scene": {
+    "title": "A NEURAL NETWORK",
+    "nodes": [
+     {
+      "id": "x1",
+      "label": "Size",
+      "x": 0.1,
+      "y": 0.2,
+      "w": 0.11,
+      "sub": "input",
+      "color": "cyan",
+      "shape": "round"
+     },
+     {
+      "id": "x2",
+      "label": "Rooms",
+      "x": 0.1,
+      "y": 0.5,
+      "w": 0.11,
+      "sub": "input",
+      "color": "cyan",
+      "shape": "round"
+     },
+     {
+      "id": "x3",
+      "label": "Location",
+      "x": 0.1,
+      "y": 0.8,
+      "w": 0.11,
+      "sub": "input",
+      "color": "cyan",
+      "shape": "round"
+     },
+     {
+      "id": "h1",
+      "label": "h1",
+      "x": 0.42,
+      "y": 0.2,
+      "w": 0.09,
+      "color": "violet",
+      "shape": "round"
+     },
+     {
+      "id": "h2",
+      "label": "h2",
+      "x": 0.42,
+      "y": 0.5,
+      "w": 0.09,
+      "color": "violet",
+      "shape": "round"
+     },
+     {
+      "id": "h3",
+      "label": "h3",
+      "x": 0.42,
+      "y": 0.8,
+      "w": 0.09,
+      "color": "violet",
+      "shape": "round"
+     },
+     {
+      "id": "out",
+      "label": "Price",
+      "x": 0.75,
+      "y": 0.5,
+      "w": 0.12,
+      "sub": "output",
+      "color": "green",
+      "shape": "round"
+     },
+     {
+      "id": "ans",
+      "label": "$ 240,000",
+      "x": 0.93,
+      "y": 0.5,
+      "w": 0.12,
+      "sub": "prediction",
+      "color": "dim"
+     }
+    ],
+    "edges": [
+     {
+      "from": "x1",
+      "to": "h1",
+      "label": "w=0.8"
+     },
+     {
+      "from": "x2",
+      "to": "h1",
+      "label": "w=0.3"
+     },
+     {
+      "from": "x3",
+      "to": "h1",
+      "label": "w=-0.2"
+     },
+     {
+      "from": "x1",
+      "to": "h2"
+     },
+     {
+      "from": "x2",
+      "to": "h2"
+     },
+     {
+      "from": "x3",
+      "to": "h2"
+     },
+     {
+      "from": "x1",
+      "to": "h3"
+     },
+     {
+      "from": "x2",
+      "to": "h3"
+     },
+     {
+      "from": "x3",
+      "to": "h3"
+     },
+     {
+      "from": "h1",
+      "to": "out"
+     },
+     {
+      "from": "h2",
+      "to": "out"
+     },
+     {
+      "from": "h3",
+      "to": "out"
+     },
+     {
+      "from": "out",
+      "to": "ans"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "One neuron",
+     "sub": "Weighted sum",
+     "caption": "A neuron multiplies each input by a weight, adds them up with a bias, and passes the result through an activation function.",
+     "show": [
+      "x1",
+      "x2",
+      "x3",
+      "h1",
+      "x1>h1",
+      "x2>h1",
+      "x3>h1"
+     ],
+     "hot": [
+      "h1"
+     ],
+     "flow": [
+      "x1>h1",
+      "x2>h1",
+      "x3>h1"
+     ],
+     "say": "Start with one neuron. It takes inputs, here a house's size, number of rooms and location score. It multiplies each input by a weight, adds them up, adds a bias, and passes the total through an activation function, which lets the network model curves, not only straight lines.",
+     "points": [
+      "Output = activation(w1 x1 + w2 x2 + w3 x3 + b).",
+      "Weights say how much each input matters."
+     ],
+     "mistake": "Thinking a neuron is complicated. It is a weighted sum and a simple function."
+    },
+    {
+     "title": "A layer",
+     "sub": "Many neurons",
+     "caption": "Put several neurons side by side and you get a layer. Each one learns to detect something different.",
+     "show": [
+      "h2",
+      "h3",
+      "x1>h2",
+      "x2>h2",
+      "x3>h2",
+      "x1>h3",
+      "x2>h3",
+      "x3>h3"
+     ],
+     "hot": [
+      "h1",
+      "h2",
+      "h3"
+     ],
+     "say": "Put several neurons side by side and every input connects to every neuron. That is a layer. Each neuron has its own weights, so each learns to detect something different, maybe one cares about size and another about location.",
+     "points": [
+      "A layer: many neurons, same inputs, different weights.",
+      "Each neuron becomes a feature detector."
+     ],
+     "mistake": "Giving every neuron the same starting weights; then they all learn the same thing."
+    },
+    {
+     "title": "Forward pass",
+     "sub": "Inputs to prediction",
+     "caption": "The hidden layer feeds the output neuron, which gives the prediction. Data flows forward through the network.",
+     "show": [
+      "out",
+      "ans",
+      "h1>out",
+      "h2>out",
+      "h3>out",
+      "out>ans"
+     ],
+     "hot": [
+      "out"
+     ],
+     "flow": [
+      "x2>h2",
+      "h1>out",
+      "h2>out",
+      "h3>out",
+      "out>ans"
+     ],
+     "say": "The hidden layer's outputs feed into the output neuron, which produces the prediction: a price of two hundred forty thousand dollars. Data flows from inputs, through the hidden layers, to the output. This is called the forward pass.",
+     "points": [
+      "Forward pass: compute layer by layer.",
+      "The output layer shape matches the task."
+     ],
+     "mistake": "Forgetting to scale inputs. Huge and tiny numbers mixed together make learning hard."
+    },
+    {
+     "title": "Parameters",
+     "sub": "The knowledge",
+     "caption": "All the weights and biases together are the parameters. Big language models have billions of them.",
+     "hot": [
+      "h1",
+      "h2",
+      "h3",
+      "out"
+     ],
+     "vals": {
+      "x1>h1": "w=0.8",
+      "ans": "16 parameters"
+     },
+     "say": "All the weights and biases together are called the parameters. They are the network's knowledge. This little network has about sixteen. A modern large language model has hundreds of billions. Training means finding good values for all of them.",
+     "points": [
+      "Parameters = weights + biases.",
+      "Model size is usually counted in parameters."
+     ],
+     "mistake": "Thinking more parameters always means a better model. Data and training matter as much."
+    },
+    {
+     "title": "Going deep",
+     "sub": "Features of features",
+     "caption": "Stack many layers and each one builds on the last: edges, then shapes, then faces. That is deep learning.",
+     "hot": [
+      "h1",
+      "h2",
+      "h3"
+     ],
+     "vals": {
+      "h1": "edges",
+      "h2": "shapes",
+      "h3": "faces"
+     },
+     "tints": {
+      "h1": "cyan",
+      "h2": "violet",
+      "h3": "pink"
+     },
+     "say": "Stack many hidden layers and you get deep learning. In an image network, early layers detect edges, middle layers combine edges into shapes like eyes, and later layers combine shapes into faces. Nobody programs these features; the network discovers them during training.",
+     "points": [
+      "Deep = many layers.",
+      "Layers build features from simple to complex."
+     ],
+     "mistake": "Adding depth to a tiny dataset; it will just memorise."
+    }
+   ]
+  },
+  {
+   "id": "ml-train",
+   "title": "How Training Works",
+   "emoji": "03",
+   "accent": "pink",
+   "hook": "Guess, measure the error, nudge every weight a little, repeat a million times.",
+   "intro": "A new network starts with random weights and gives terrible answers. Training turns it into something useful. In this lesson you will follow one training step: the prediction, the loss, backpropagation and gradient descent.",
+   "keyPoints": [
+    "Loss measures how wrong a prediction is.",
+    "Backpropagation finds how each weight affected the loss (the gradient).",
+    "Gradient descent nudges each weight a small step downhill; the learning rate sets the step.",
+    "Repeat over batches and epochs until the loss stops falling."
+   ],
+   "quiz": {
+    "q": "What happens if the learning rate is far too large?",
+    "options": [
+     "Training is slow but steady",
+     "The loss jumps around or blows up instead of decreasing",
+     "The model gets more parameters",
+     "Nothing changes"
+    ],
+    "answer": 1,
+    "why": "Steps that are too big overshoot the valley, so the loss bounces or diverges. Too small and training crawls."
+   },
+   "scene": {
+    "title": "ONE TRAINING STEP",
+    "nodes": [
+     {
+      "id": "x",
+      "label": "Input",
+      "x": 0.08,
+      "y": 0.3,
+      "w": 0.12,
+      "sub": "photo of a cat",
+      "color": "cyan"
+     },
+     {
+      "id": "net",
+      "label": "Network",
+      "x": 0.32,
+      "y": 0.3,
+      "w": 0.14,
+      "sub": "random weights",
+      "color": "violet"
+     },
+     {
+      "id": "pred",
+      "label": "Prediction",
+      "x": 0.56,
+      "y": 0.3,
+      "w": 0.14,
+      "sub": "dog: 70%",
+      "color": "amber"
+     },
+     {
+      "id": "label",
+      "label": "True label",
+      "x": 0.56,
+      "y": 0.75,
+      "w": 0.14,
+      "sub": "cat",
+      "color": "green"
+     },
+     {
+      "id": "loss",
+      "label": "Loss",
+      "x": 0.82,
+      "y": 0.52,
+      "w": 0.12,
+      "sub": "error = 1.2",
+      "color": "red"
+     },
+     {
+      "id": "opt",
+      "label": "Optimizer",
+      "x": 0.32,
+      "y": 0.75,
+      "w": 0.14,
+      "sub": "gradient descent",
+      "color": "pink"
+     }
+    ],
+    "edges": [
+     {
+      "from": "x",
+      "to": "net"
+     },
+     {
+      "from": "net",
+      "to": "pred"
+     },
+     {
+      "from": "pred",
+      "to": "loss"
+     },
+     {
+      "from": "label",
+      "to": "loss"
+     },
+     {
+      "from": "loss",
+      "to": "opt",
+      "label": "backprop: gradients",
+      "color": "red"
+     },
+     {
+      "from": "opt",
+      "to": "net",
+      "label": "update weights",
+      "color": "pink"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Make a guess",
+     "sub": "Forward pass",
+     "caption": "A photo of a cat goes in. The untrained network, with random weights, says: dog, 70 percent.",
+     "show": [
+      "x",
+      "net",
+      "pred",
+      "x>net",
+      "net>pred"
+     ],
+     "hot": [
+      "pred"
+     ],
+     "flow": [
+      "x>net",
+      "net>pred"
+     ],
+     "say": "Training starts with random weights. We feed in a photo of a cat. The data flows forward through the network and out comes a guess: dog, seventy percent. Terrible, but that is expected at the start.",
+     "points": [
+      "Training starts from random weights.",
+      "Step one: a normal forward pass."
+     ],
+     "mistake": "Expecting a fresh model to be useful."
+    },
+    {
+     "title": "Measure the error",
+     "sub": "The loss",
+     "caption": "Compare the guess with the true label. The loss function turns the mistake into one number.",
+     "show": [
+      "label",
+      "loss",
+      "pred>loss",
+      "label>loss"
+     ],
+     "hot": [
+      "loss"
+     ],
+     "flow": [
+      "pred>loss",
+      "label>loss"
+     ],
+     "say": "We compare the guess with the true label: cat. A loss function turns how wrong we were into a single number. Here the loss is one point two. Confident and wrong gives a high loss; confident and right gives a loss near zero.",
+     "points": [
+      "Loss = how wrong, as one number.",
+      "Classification often uses cross-entropy loss."
+     ],
+     "mistake": "Optimising accuracy directly; it is not smooth enough to learn from."
+    },
+    {
+     "title": "Backpropagation",
+     "sub": "Who is to blame?",
+     "caption": "Backpropagation works backwards from the loss to find each weight's gradient: how the loss changes if that weight changes.",
+     "show": [
+      "opt",
+      "loss>opt"
+     ],
+     "hot": [
+      "opt"
+     ],
+     "flow": [
+      "loss>opt"
+     ],
+     "say": "Now the clever part. Backpropagation works backwards from the loss through every layer, using calculus, to compute a gradient for each weight. The gradient answers: if I increase this weight a tiny bit, does the loss go up or down, and by how much?",
+     "points": [
+      "Gradient = direction and size of a weight's effect on the loss.",
+      "Computed for all weights in one backward pass."
+     ],
+     "mistake": "Thinking backprop updates the weights. It only computes the gradients."
+    },
+    {
+     "title": "Gradient descent",
+     "sub": "A small step downhill",
+     "caption": "The optimizer moves every weight a small step in the direction that lowers the loss. The step size is the learning rate.",
+     "show": [
+      "opt>net"
+     ],
+     "hot": [
+      "net"
+     ],
+     "flow": [
+      "opt>net"
+     ],
+     "vals": {
+      "net": "Network (updated)"
+     },
+     "say": "The optimizer then nudges every weight a small step in the direction that lowers the loss. Picture walking downhill in fog, one careful step at a time. The size of the step is the learning rate. Too big and you overshoot; too small and training takes forever.",
+     "points": [
+      "New weight = old weight minus learning rate times gradient.",
+      "Learning rate is the most important setting."
+     ],
+     "mistake": "Using a huge learning rate to train faster."
+    },
+    {
+     "title": "Repeat",
+     "sub": "Batches and epochs",
+     "caption": "Repeat for millions of examples, in small batches. One pass over all the data is an epoch. The loss falls.",
+     "hot": [
+      "pred",
+      "loss"
+     ],
+     "flow": [
+      "x>net",
+      "net>pred",
+      "pred>loss",
+      "loss>opt",
+      "opt>net"
+     ],
+     "vals": {
+      "pred": "cat: 95%",
+      "loss": "error = 0.05"
+     },
+     "tints": {
+      "pred": "green"
+     },
+     "say": "One step barely helps. So we repeat for millions of examples, usually in small batches of, say, thirty two at a time. One full pass over the training data is called an epoch. Step by step the loss falls, and the network now says: cat, ninety five percent.",
+     "points": [
+      "Batch: a small group of examples per step.",
+      "Epoch: one pass over all the data.",
+      "Watch the loss curve go down."
+     ],
+     "mistake": "Training until the training loss is zero; that usually means memorising."
+    }
+   ]
+  },
+  {
+   "id": "ml-overfit",
+   "title": "Overfitting and Evaluation",
+   "emoji": "04",
+   "accent": "pink",
+   "hook": "A model that memorises the textbook fails the exam. Here is how to catch it.",
+   "intro": "The most common failure in machine learning is a model that looks brilliant in training and falls apart on real data. That is overfitting. In this lesson you will learn how to split your data, how to spot overfitting, how to fix it, and which scores to trust.",
+   "keyPoints": [
+    "Split: training, validation (for tuning), test (once, at the end).",
+    "Overfitting: training loss keeps falling while validation loss rises.",
+    "Fixes: more data, regularisation, dropout, early stopping, simpler model.",
+    "Accuracy can lie on imbalanced data: check precision and recall."
+   ],
+   "quiz": {
+    "q": "Training loss keeps going down, but validation loss starts going up. What is happening?",
+    "options": [
+     "Underfitting",
+     "Overfitting: the model is memorising the training data",
+     "The learning rate is perfect",
+     "The test set is broken"
+    ],
+    "answer": 1,
+    "why": "When the model gets better on training data but worse on unseen data, it is memorising noise instead of learning general patterns."
+   },
+   "scene": {
+    "title": "EVALUATION",
+    "nodes": [
+     {
+      "id": "data",
+      "label": "All data",
+      "x": 0.1,
+      "y": 0.5,
+      "w": 0.13,
+      "sub": "100,000 examples",
+      "color": "cyan",
+      "shape": "db"
+     },
+     {
+      "id": "train",
+      "label": "Training set",
+      "x": 0.4,
+      "y": 0.18,
+      "w": 0.15,
+      "sub": "80%",
+      "color": "violet"
+     },
+     {
+      "id": "val",
+      "label": "Validation set",
+      "x": 0.4,
+      "y": 0.5,
+      "w": 0.15,
+      "sub": "10%",
+      "color": "amber"
+     },
+     {
+      "id": "test",
+      "label": "Test set",
+      "x": 0.4,
+      "y": 0.82,
+      "w": 0.15,
+      "sub": "10%: locked",
+      "color": "red"
+     },
+     {
+      "id": "model",
+      "label": "Model",
+      "x": 0.7,
+      "y": 0.35,
+      "w": 0.13,
+      "color": "pink"
+     },
+     {
+      "id": "score",
+      "label": "Score",
+      "x": 0.92,
+      "y": 0.5,
+      "w": 0.13,
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "data",
+      "to": "train"
+     },
+     {
+      "from": "data",
+      "to": "val"
+     },
+     {
+      "from": "data",
+      "to": "test"
+     },
+     {
+      "from": "train",
+      "to": "model",
+      "label": "learn"
+     },
+     {
+      "from": "val",
+      "to": "model",
+      "label": "tune"
+     },
+     {
+      "from": "test",
+      "to": "score",
+      "label": "final check"
+     },
+     {
+      "from": "model",
+      "to": "score"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Split the data",
+     "sub": "Three sets",
+     "caption": "Split once at the start: training to learn, validation to tune choices, test kept locked until the very end.",
+     "show": [
+      "data",
+      "train",
+      "val",
+      "test",
+      "data>train",
+      "data>val",
+      "data>test"
+     ],
+     "hot": [
+      "data"
+     ],
+     "flow": [
+      "data>train",
+      "data>val",
+      "data>test"
+     ],
+     "say": "Before training, split your data. About eighty percent is the training set, which the model learns from. Ten percent is the validation set, used to compare models and settings. The last ten percent is the test set. Lock it away and use it only once, at the very end.",
+     "points": [
+      "Training: learn weights.",
+      "Validation: choose settings.",
+      "Test: one honest final score."
+     ],
+     "mistake": "Tuning settings on the test set until it looks good. Then it is no longer a test."
+    },
+    {
+     "title": "Overfitting",
+     "sub": "Memorising",
+     "caption": "Training loss keeps falling, but validation loss starts rising. The model is memorising noise, not learning patterns.",
+     "show": [
+      "model",
+      "train>model",
+      "val>model"
+     ],
+     "hot": [
+      "model"
+     ],
+     "flow": [
+      "train>model",
+      "val>model"
+     ],
+     "vals": {
+      "model": "train 99% / val 71%"
+     },
+     "tints": {
+      "model": "red"
+     },
+     "say": "You train and watch two curves. Training loss keeps falling. But at some point validation loss turns and starts rising. The model is now memorising details and noise in the training data that do not exist in new data. That is overfitting.",
+     "points": [
+      "Watch training and validation loss together.",
+      "The gap between them is the warning sign."
+     ],
+     "mistake": "Celebrating ninety nine percent training accuracy."
+    },
+    {
+     "title": "Underfitting",
+     "sub": "Too simple",
+     "caption": "The opposite: both losses stay high because the model is too simple or under-trained.",
+     "hot": [
+      "model"
+     ],
+     "vals": {
+      "model": "train 62% / val 60%"
+     },
+     "tints": {
+      "model": "amber"
+     },
+     "say": "The opposite problem is underfitting. Both training and validation loss stay high, because the model is too simple or has not trained enough. It has not even learned the training data. Here the fix is a bigger model, better features, or more training.",
+     "points": [
+      "Underfitting: bad on training and validation.",
+      "Overfitting: good on training, bad on validation."
+     ],
+     "mistake": "Adding regularisation to a model that is underfitting."
+    },
+    {
+     "title": "The fixes",
+     "sub": "Generalise better",
+     "caption": "More data, regularisation, dropout, data augmentation and early stopping all reduce overfitting.",
+     "hot": [
+      "model",
+      "val"
+     ],
+     "flow": [
+      "val>model"
+     ],
+     "vals": {
+      "model": "train 94% / val 92%"
+     },
+     "tints": {
+      "model": "pink"
+     },
+     "say": "To fix overfitting: get more data, or create more with data augmentation, like flipping and cropping images. Add regularisation, which penalises very large weights. Use dropout, which randomly switches off neurons during training. And use early stopping: keep the model from the epoch where validation loss was lowest.",
+     "points": [
+      "More data is the strongest fix.",
+      "Regularisation and dropout limit memorising.",
+      "Early stopping keeps the best validation epoch."
+     ],
+     "mistake": "Only making the model bigger when it already overfits."
+    },
+    {
+     "title": "Honest scores",
+     "sub": "Beyond accuracy",
+     "caption": "Run the test set once. And on imbalanced data, accuracy lies: check precision and recall.",
+     "show": [
+      "score",
+      "test>score",
+      "model>score"
+     ],
+     "hot": [
+      "score",
+      "test"
+     ],
+     "flow": [
+      "test>score"
+     ],
+     "vals": {
+      "score": "precision 0.91 / recall 0.88"
+     },
+     "say": "Finally, run the test set once for an honest score. Choose the right metric. If only one percent of transactions are fraud, a model that always says not fraud is ninety nine percent accurate and completely useless. Check precision, how many flagged items were really fraud, and recall, how many frauds you caught.",
+     "points": [
+      "Precision: of what I flagged, how much was right?",
+      "Recall: of all real cases, how many did I catch?"
+     ],
+     "mistake": "Reporting accuracy on heavily imbalanced data."
+    }
+   ]
+  },
+  {
+   "id": "ml-tokens",
+   "title": "Tokens and Embeddings",
+   "emoji": "05",
+   "accent": "pink",
+   "hook": "How text becomes numbers, and how numbers can hold meaning.",
+   "intro": "Neural networks only understand numbers, so before a language model can read a single word, text must be turned into numbers. In this lesson you will see how text is split into tokens, how tokens become vectors called embeddings, and why similar meanings end up close together.",
+   "keyPoints": [
+    "Tokenizers split text into tokens: words or word pieces.",
+    "Each token has an ID; an embedding table turns IDs into vectors.",
+    "Similar meanings get nearby vectors.",
+    "Context windows and prices are counted in tokens."
+   ],
+   "quiz": {
+    "q": "What is an embedding?",
+    "options": [
+     "A compressed image",
+     "A list of numbers (vector) that represents a token's meaning",
+     "A password for the model",
+     "The model's final answer"
+    ],
+    "answer": 1,
+    "why": "An embedding is a vector of numbers. Tokens with similar meanings have vectors that are close together."
+   },
+   "scene": {
+    "title": "TEXT TO NUMBERS",
+    "nodes": [
+     {
+      "id": "text",
+      "label": "Text",
+      "x": 0.08,
+      "y": 0.5,
+      "w": 0.14,
+      "sub": "\"unhappiness\"",
+      "color": "cyan"
+     },
+     {
+      "id": "tok",
+      "label": "Tokenizer",
+      "x": 0.3,
+      "y": 0.5,
+      "w": 0.14,
+      "color": "violet"
+     },
+     {
+      "id": "ids",
+      "label": "Token IDs",
+      "x": 0.52,
+      "y": 0.5,
+      "w": 0.15,
+      "sub": "un | happi | ness",
+      "color": "amber"
+     },
+     {
+      "id": "emb",
+      "label": "Embedding table",
+      "x": 0.74,
+      "y": 0.5,
+      "w": 0.16,
+      "sub": "ID -> vector",
+      "color": "pink",
+      "shape": "db"
+     },
+     {
+      "id": "vec",
+      "label": "Vectors",
+      "x": 0.93,
+      "y": 0.5,
+      "w": 0.12,
+      "sub": "[0.2, -1.3, ...]",
+      "color": "green"
+     },
+     {
+      "id": "king",
+      "label": "king",
+      "x": 0.62,
+      "y": 0.14,
+      "w": 0.1,
+      "color": "dim",
+      "shape": "round"
+     },
+     {
+      "id": "queen",
+      "label": "queen",
+      "x": 0.8,
+      "y": 0.14,
+      "w": 0.1,
+      "color": "dim",
+      "shape": "round"
+     },
+     {
+      "id": "apple",
+      "label": "apple",
+      "x": 0.9,
+      "y": 0.86,
+      "w": 0.1,
+      "color": "dim",
+      "shape": "round"
+     }
+    ],
+    "edges": [
+     {
+      "from": "text",
+      "to": "tok"
+     },
+     {
+      "from": "tok",
+      "to": "ids",
+      "label": "split"
+     },
+     {
+      "from": "ids",
+      "to": "emb",
+      "label": "look up"
+     },
+     {
+      "from": "emb",
+      "to": "vec"
+     },
+     {
+      "from": "king",
+      "to": "queen",
+      "label": "close"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Split into tokens",
+     "sub": "Words and pieces",
+     "caption": "A tokenizer cuts text into tokens. Common words are one token; rare words are split into pieces.",
+     "show": [
+      "text",
+      "tok",
+      "ids",
+      "text>tok",
+      "tok>ids"
+     ],
+     "hot": [
+      "tok"
+     ],
+     "flow": [
+      "text>tok",
+      "tok>ids"
+     ],
+     "say": "A tokenizer splits text into tokens. Common words like the are a single token. Rarer words are split into pieces: unhappiness might become un, happi and ness. This way a fixed vocabulary of around one hundred thousand tokens can spell any text, in any language.",
+     "points": [
+      "Token = word or word piece.",
+      "Roughly 4 characters of English per token."
+     ],
+     "mistake": "Assuming one word always equals one token."
+    },
+    {
+     "title": "Token IDs",
+     "sub": "Just numbers",
+     "caption": "Each token is replaced by its number in the vocabulary. The model sees a list of IDs, not letters.",
+     "hot": [
+      "ids"
+     ],
+     "vals": {
+      "ids": "351 | 8022 | 41"
+     },
+     "say": "Each token is replaced by its position in the vocabulary, a plain number, for example three five one, eight zero two two, and four one. From now on, the model never sees letters, only these I Ds.",
+     "points": [
+      "Vocabulary: the fixed list of all tokens.",
+      "Text becomes a sequence of integers."
+     ],
+     "mistake": "Thinking the model reads characters the way people do. This is why models struggle to count letters."
+    },
+    {
+     "title": "Embeddings",
+     "sub": "IDs to vectors",
+     "caption": "An embedding table turns each ID into a long vector of numbers, learned during training.",
+     "show": [
+      "emb",
+      "vec",
+      "ids>emb",
+      "emb>vec"
+     ],
+     "hot": [
+      "emb"
+     ],
+     "flow": [
+      "ids>emb",
+      "emb>vec"
+     ],
+     "say": "An I D alone means nothing. So each I D is looked up in an embedding table and replaced by a vector, a list of hundreds or thousands of numbers. These numbers are learned during training, and they end up capturing what the token means and how it is used.",
+     "points": [
+      "Embedding = learned vector for a token.",
+      "Typical size: 768 to 12,000 numbers."
+     ],
+     "mistake": "Thinking the numbers in an embedding are chosen by people."
+    },
+    {
+     "title": "Meaning as distance",
+     "sub": "Close means similar",
+     "caption": "Words with similar meanings get nearby vectors. King is close to queen and far from apple.",
+     "show": [
+      "king",
+      "queen",
+      "apple",
+      "king>queen"
+     ],
+     "hot": [
+      "king",
+      "queen"
+     ],
+     "flow": [
+      "king>queen"
+     ],
+     "say": "Here is the magic. In this space of vectors, similar meanings sit close together. King is close to queen, and both are far from apple. Even directions carry meaning: king minus man plus woman lands near queen. Search engines and rag systems use exactly this to find related text.",
+     "points": [
+      "Similarity = closeness of vectors (cosine similarity).",
+      "Embeddings power semantic search."
+     ],
+     "mistake": "Matching only exact keywords when meaning-based search is available."
+    },
+    {
+     "title": "Tokens are the unit",
+     "sub": "Context and cost",
+     "caption": "A model's context window and its price are both counted in tokens.",
+     "hot": [
+      "ids",
+      "vec"
+     ],
+     "vals": {
+      "vec": "200,000-token window"
+     },
+     "say": "Tokens are the unit of everything in language models. The context window, how much text the model can look at once, is measured in tokens. A P I prices are per million tokens. And output is generated one token at a time.",
+     "points": [
+      "Context window: max tokens per request.",
+      "Cost and speed scale with tokens."
+     ],
+     "mistake": "Pasting huge documents into a prompt without counting tokens."
+    }
+   ]
+  },
+  {
+   "id": "ml-transformer",
+   "title": "Transformers and Attention",
+   "emoji": "06",
+   "accent": "pink",
+   "hook": "The architecture behind every modern language model, explained one step at a time.",
+   "intro": "Every modern large language model is a transformer. Its key idea, attention, lets each word look at every other word to understand its meaning in context. In this lesson you will see how attention works and how a transformer predicts the next token.",
+   "keyPoints": [
+    "Attention: each token looks at all others and weighs how relevant they are.",
+    "Query, key and value vectors compute those weights.",
+    "Many attention heads and many stacked layers build deep understanding.",
+    "Output: probabilities for the next token; generation repeats token by token."
+   ],
+   "quiz": {
+    "q": "In the sentence \"I sat by the river bank\", how does a transformer know \"bank\" is not a money bank?",
+    "options": [
+     "It looks the word up in a dictionary",
+     "Attention lets \"bank\" weigh related words like \"river\"",
+     "It always picks the most common meaning",
+     "It cannot tell"
+    ],
+    "answer": 1,
+    "why": "Through attention, the representation of \"bank\" mixes in information from \"river\", shifting it toward the riverside meaning."
+   },
+   "scene": {
+    "title": "SELF-ATTENTION",
+    "nodes": [
+     {
+      "id": "t1",
+      "label": "river",
+      "x": 0.1,
+      "y": 0.2,
+      "w": 0.11,
+      "sub": "token",
+      "color": "cyan"
+     },
+     {
+      "id": "t2",
+      "label": "bank",
+      "x": 0.1,
+      "y": 0.5,
+      "w": 0.11,
+      "sub": "token",
+      "color": "cyan"
+     },
+     {
+      "id": "t3",
+      "label": "money",
+      "x": 0.1,
+      "y": 0.8,
+      "w": 0.11,
+      "sub": "other sentence",
+      "color": "dim"
+     },
+     {
+      "id": "attn",
+      "label": "Self-attention",
+      "x": 0.4,
+      "y": 0.5,
+      "w": 0.16,
+      "sub": "Q . K -> weights",
+      "color": "violet"
+     },
+     {
+      "id": "ffn",
+      "label": "Feed-forward",
+      "x": 0.63,
+      "y": 0.5,
+      "w": 0.14,
+      "sub": "think per token",
+      "color": "pink"
+     },
+     {
+      "id": "stack",
+      "label": "x 96 layers",
+      "x": 0.63,
+      "y": 0.15,
+      "w": 0.13,
+      "color": "dim"
+     },
+     {
+      "id": "out",
+      "label": "Next token",
+      "x": 0.88,
+      "y": 0.5,
+      "w": 0.14,
+      "sub": "probabilities",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "t1",
+      "to": "attn",
+      "label": "0.8"
+     },
+     {
+      "from": "t2",
+      "to": "attn",
+      "label": "query"
+     },
+     {
+      "from": "t3",
+      "to": "attn",
+      "label": "0.05"
+     },
+     {
+      "from": "attn",
+      "to": "ffn"
+     },
+     {
+      "from": "ffn",
+      "to": "out"
+     },
+     {
+      "from": "ffn",
+      "to": "stack",
+      "label": "repeat",
+      "color": "dim"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Context matters",
+     "sub": "One word, two meanings",
+     "caption": "The word \"bank\" means different things next to \"river\" and next to \"money\". The model must use context.",
+     "show": [
+      "t1",
+      "t2",
+      "t3"
+     ],
+     "hot": [
+      "t2"
+     ],
+     "say": "Take the word bank. Next to river, it means the side of a river. Next to money, it means a financial bank. The embedding for bank is the same in both sentences, so the model needs a way to let context change a word's meaning.",
+     "points": [
+      "Embeddings alone ignore context.",
+      "Meaning depends on the surrounding words."
+     ],
+     "mistake": "Thinking language models process each word on its own."
+    },
+    {
+     "title": "Attention",
+     "sub": "Look at every token",
+     "caption": "Self-attention lets each token look at every other token and decide how much each one matters.",
+     "show": [
+      "attn",
+      "t1>attn",
+      "t2>attn",
+      "t3>attn"
+     ],
+     "hot": [
+      "attn"
+     ],
+     "flow": [
+      "t1>attn",
+      "t2>attn"
+     ],
+     "say": "Self attention solves this. Each token looks at every other token in the text and scores how relevant each one is. Bank gives a high score to river and a tiny score to unrelated words. Then it mixes in information from the relevant tokens, so bank now means river bank.",
+     "points": [
+      "Each token attends to all tokens in the context.",
+      "Relevant tokens get high weights."
+     ],
+     "mistake": "Thinking attention means the model is consciously focusing. It is weighted averaging."
+    },
+    {
+     "title": "Query, key, value",
+     "sub": "How the scores work",
+     "caption": "Each token makes a query (what am I looking for), a key (what do I contain) and a value (what I pass on).",
+     "hot": [
+      "attn"
+     ],
+     "flow": [
+      "t1>attn",
+      "t2>attn",
+      "t3>attn"
+     ],
+     "vals": {
+      "attn": "Q . K -> weights -> mix V"
+     },
+     "say": "How are the scores computed? Each token creates three vectors. A query: what am I looking for? A key: what do I contain? And a value: what information do I pass on? The query of bank is compared with every key; good matches get high weights, and the values are mixed by those weights.",
+     "points": [
+      "Score = query of one token compared with key of another.",
+      "Output = weighted sum of values.",
+      "Many heads look for different relationships in parallel."
+     ],
+     "mistake": "Mixing up keys and values."
+    },
+    {
+     "title": "Layers deep",
+     "sub": "Attention plus thinking",
+     "caption": "After attention, a feed-forward network processes each token. This block is stacked dozens of times.",
+     "show": [
+      "ffn",
+      "stack",
+      "attn>ffn",
+      "ffn>stack"
+     ],
+     "hot": [
+      "ffn"
+     ],
+     "flow": [
+      "attn>ffn",
+      "ffn>stack"
+     ],
+     "say": "After attention, each token passes through a feed forward network that processes what it has gathered. Attention plus feed forward make one transformer block. Large models stack around a hundred of these blocks, each refining the understanding further.",
+     "points": [
+      "Block = attention + feed-forward.",
+      "Big models stack ~100 blocks."
+     ],
+     "mistake": "Thinking all the knowledge lives in attention. Much of it is stored in the feed-forward layers."
+    },
+    {
+     "title": "Predict the next token",
+     "sub": "Then repeat",
+     "caption": "The output is a probability for every possible next token. Pick one, add it to the text, and run again.",
+     "show": [
+      "out",
+      "ffn>out"
+     ],
+     "hot": [
+      "out"
+     ],
+     "flow": [
+      "ffn>out"
+     ],
+     "vals": {
+      "out": "\"of\" 41% | \"and\" 12%"
+     },
+     "say": "At the end, the model outputs a probability for every token in its vocabulary: what comes next? One token is picked, appended to the text, and the whole thing runs again for the following token. That loop, one token at a time, is how a chatbot writes a whole answer.",
+     "points": [
+      "Output: a probability distribution over the vocabulary.",
+      "Generation is a loop: predict, append, repeat.",
+      "Temperature controls how random the pick is."
+     ],
+     "mistake": "Thinking the model plans the whole answer before writing it."
+    }
+   ]
+  },
+  {
+   "id": "ml-llm",
+   "title": "How an LLM Is Built",
+   "emoji": "07",
+   "accent": "pink",
+   "hook": "From a pile of internet text to a helpful assistant, in three training stages.",
+   "intro": "Large language models like Claude are not programmed; they are trained in stages. In this lesson you will follow the pipeline: pretraining on huge amounts of text, fine-tuning on examples of good answers, and learning from human feedback, plus the limits that remain.",
+   "keyPoints": [
+    "Pretraining: predict the next token on trillions of tokens; very expensive.",
+    "The base model knows a lot but only continues text.",
+    "Fine-tuning on instructions and answers makes it an assistant.",
+    "RLHF: people rank answers, a reward model learns, the LLM is optimised. Limits remain: hallucinations, knowledge cutoff."
+   ],
+   "quiz": {
+    "q": "What does a base model (after pretraining only) do when you type a question?",
+    "options": [
+     "Answers it politely",
+     "Continues the text, which may not be an answer",
+     "Refuses",
+     "Searches the web"
+    ],
+    "answer": 1,
+    "why": "A base model only learned to continue text. It may continue your question with more questions. Fine-tuning turns it into an assistant."
+   },
+   "scene": {
+    "title": "THE TRAINING PIPELINE",
+    "nodes": [
+     {
+      "id": "web",
+      "label": "Text data",
+      "x": 0.07,
+      "y": 0.5,
+      "w": 0.13,
+      "sub": "trillions of tokens",
+      "color": "cyan",
+      "shape": "db"
+     },
+     {
+      "id": "pre",
+      "label": "Pretraining",
+      "x": 0.28,
+      "y": 0.5,
+      "w": 0.14,
+      "sub": "next token",
+      "color": "violet"
+     },
+     {
+      "id": "base",
+      "label": "Base model",
+      "x": 0.49,
+      "y": 0.5,
+      "w": 0.13,
+      "sub": "continues text",
+      "color": "dim"
+     },
+     {
+      "id": "sft",
+      "label": "Fine-tuning",
+      "x": 0.68,
+      "y": 0.22,
+      "w": 0.14,
+      "sub": "good answers",
+      "color": "amber"
+     },
+     {
+      "id": "rlhf",
+      "label": "RLHF",
+      "x": 0.68,
+      "y": 0.78,
+      "w": 0.12,
+      "sub": "human ranks",
+      "color": "pink"
+     },
+     {
+      "id": "chat",
+      "label": "Assistant",
+      "x": 0.91,
+      "y": 0.5,
+      "w": 0.13,
+      "sub": "helpful, honest",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "web",
+      "to": "pre"
+     },
+     {
+      "from": "pre",
+      "to": "base",
+      "label": "months, many GPUs"
+     },
+     {
+      "from": "base",
+      "to": "sft"
+     },
+     {
+      "from": "sft",
+      "to": "rlhf"
+     },
+     {
+      "from": "rlhf",
+      "to": "chat"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Pretraining",
+     "sub": "Predict the next token",
+     "caption": "The model reads trillions of tokens of text and learns one task: predict the next token. This takes months on thousands of GPUs.",
+     "show": [
+      "web",
+      "pre",
+      "web>pre"
+     ],
+     "hot": [
+      "pre"
+     ],
+     "flow": [
+      "web>pre"
+     ],
+     "say": "Stage one is pretraining. The model reads trillions of tokens of text from books, websites and code, and learns a single task: predict the next token. To do that well, it has to absorb grammar, facts, reasoning patterns and much more. This takes months on thousands of G P Us and costs a fortune.",
+     "points": [
+      "Self-supervised: the next token is the label.",
+      "Most of the knowledge comes from this stage."
+     ],
+     "mistake": "Thinking the model stores and looks up documents. It stores patterns in its weights."
+    },
+    {
+     "title": "The base model",
+     "sub": "Knows a lot, not helpful",
+     "caption": "The result knows a lot but only continues text. Ask it a question and it might write more questions.",
+     "show": [
+      "base",
+      "pre>base"
+     ],
+     "hot": [
+      "base"
+     ],
+     "flow": [
+      "pre>base"
+     ],
+     "say": "The result is a base model. It knows a huge amount, but it only continues text. Type: what is the capital of France? It might continue with: what is the capital of Germany? because that is how quiz pages look on the internet.",
+     "points": [
+      "Base model = a powerful text continuer.",
+      "Not yet an assistant."
+     ],
+     "mistake": "Expecting a base model to follow instructions."
+    },
+    {
+     "title": "Fine-tuning",
+     "sub": "Learn to assist",
+     "caption": "Train further on many examples of instructions paired with great answers written by people.",
+     "show": [
+      "sft",
+      "base>sft"
+     ],
+     "hot": [
+      "sft"
+     ],
+     "flow": [
+      "base>sft"
+     ],
+     "say": "Stage two is supervised fine tuning. People write many thousands of examples: an instruction, and an excellent answer. The model is trained further on these, and it learns the format and behaviour of a helpful assistant: answer the question, follow the instructions.",
+     "points": [
+      "Small, high-quality dataset compared with pretraining.",
+      "Teaches format and behaviour."
+     ],
+     "mistake": "Thinking fine-tuning is where the model gets most of its knowledge."
+    },
+    {
+     "title": "Human feedback",
+     "sub": "RLHF",
+     "caption": "People rank several answers. A reward model learns their preferences, and the LLM is trained to earn higher rewards.",
+     "show": [
+      "rlhf",
+      "sft>rlhf"
+     ],
+     "hot": [
+      "rlhf"
+     ],
+     "flow": [
+      "sft>rlhf"
+     ],
+     "say": "Stage three is reinforcement learning from human feedback, or R L H F. The model writes several answers to the same prompt, and people rank them from best to worst. A reward model learns these preferences, and the language model is then trained to produce answers that score higher: more helpful, more honest, and safer. Some labs also use written principles and A I feedback for this step.",
+     "points": [
+      "Rankings train a reward model.",
+      "The LLM is optimised toward preferred answers."
+     ],
+     "mistake": "Assuming RLHF adds new facts. It mostly shapes behaviour."
+    },
+    {
+     "title": "The assistant",
+     "sub": "And its limits",
+     "caption": "The result is a helpful assistant, with real limits: it can hallucinate, and it does not know events after its training cutoff.",
+     "show": [
+      "chat",
+      "rlhf>chat"
+     ],
+     "hot": [
+      "chat"
+     ],
+     "flow": [
+      "web>pre",
+      "pre>base",
+      "base>sft",
+      "sft>rlhf",
+      "rlhf>chat"
+     ],
+     "say": "The result is an assistant. But limits remain. It can hallucinate: produce confident, fluent text that is false, because it predicts likely text, not verified truth. And it knows nothing after its training cutoff unless you give it tools or documents. That is where retrieval and agents come in.",
+     "points": [
+      "Hallucination: fluent but false output.",
+      "Knowledge cutoff: no built-in knowledge of recent events.",
+      "Tools and RAG extend what it knows."
+     ],
+     "mistake": "Trusting citations or numbers from a model without checking them."
+    }
+   ]
+  },
+  {
+   "id": "ml-rag",
+   "title": "RAG: Retrieval-Augmented Generation",
+   "emoji": "08",
+   "accent": "pink",
+   "hook": "Give the model the right pages before it answers, and it stops guessing.",
+   "intro": "A language model does not know your company's documents, and its knowledge stops at its training cutoff. Retrieval augmented generation, or rag, fixes both by finding relevant text and putting it in the prompt. In this lesson you will build the full pipeline, step by step.",
+   "keyPoints": [
+    "Indexing: split documents into chunks, embed each chunk, store vectors in a vector database.",
+    "Query: embed the question, retrieve the most similar chunks.",
+    "Augment the prompt with those chunks; the LLM answers from them, with sources.",
+    "Quality depends on chunking and retrieval; measure both."
+   ],
+   "quiz": {
+    "q": "In RAG, how are the relevant chunks found?",
+    "options": [
+     "The LLM reads every document each time",
+     "By comparing the question's embedding with chunk embeddings",
+     "By random sampling",
+     "By the file names"
+    ],
+    "answer": 1,
+    "why": "The question is embedded into a vector and compared with the stored chunk vectors; the closest ones are retrieved."
+   },
+   "scene": {
+    "title": "RAG PIPELINE",
+    "nodes": [
+     {
+      "id": "docs",
+      "label": "Documents",
+      "x": 0.08,
+      "y": 0.2,
+      "w": 0.14,
+      "sub": "PDFs, wiki, tickets",
+      "color": "cyan"
+     },
+     {
+      "id": "chunk",
+      "label": "Chunker",
+      "x": 0.3,
+      "y": 0.2,
+      "w": 0.13,
+      "sub": "~500 tokens",
+      "color": "violet"
+     },
+     {
+      "id": "embed",
+      "label": "Embedding model",
+      "x": 0.52,
+      "y": 0.2,
+      "w": 0.16,
+      "color": "pink"
+     },
+     {
+      "id": "vdb",
+      "label": "Vector DB",
+      "x": 0.76,
+      "y": 0.2,
+      "w": 0.14,
+      "sub": "chunks + vectors",
+      "color": "green",
+      "shape": "db"
+     },
+     {
+      "id": "q",
+      "label": "Question",
+      "x": 0.08,
+      "y": 0.78,
+      "w": 0.13,
+      "sub": "\"refund policy?\"",
+      "color": "amber"
+     },
+     {
+      "id": "llm",
+      "label": "LLM",
+      "x": 0.52,
+      "y": 0.78,
+      "w": 0.12,
+      "color": "violet"
+     },
+     {
+      "id": "ans",
+      "label": "Answer",
+      "x": 0.82,
+      "y": 0.78,
+      "w": 0.14,
+      "sub": "with sources",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "docs",
+      "to": "chunk"
+     },
+     {
+      "from": "chunk",
+      "to": "embed"
+     },
+     {
+      "from": "embed",
+      "to": "vdb",
+      "label": "store"
+     },
+     {
+      "from": "q",
+      "to": "embed",
+      "label": "embed question"
+     },
+     {
+      "from": "vdb",
+      "to": "llm",
+      "label": "top 5 chunks",
+      "color": "green"
+     },
+     {
+      "from": "q",
+      "to": "llm"
+     },
+     {
+      "from": "llm",
+      "to": "ans"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "The problem",
+     "sub": "It does not know",
+     "caption": "Ask an LLM about your company's refund policy and it guesses. It never saw your documents.",
+     "show": [
+      "q",
+      "llm",
+      "q>llm"
+     ],
+     "hot": [
+      "llm"
+     ],
+     "flow": [
+      "q>llm"
+     ],
+     "tints": {
+      "llm": "red"
+     },
+     "say": "An employee asks: what is our refund policy for annual plans? The model never saw your internal documents, and its knowledge stops at its training cutoff. So it either says it does not know, or worse, invents a plausible policy.",
+     "points": [
+      "LLMs lack private and recent knowledge.",
+      "Guessing leads to hallucinations."
+     ],
+     "mistake": "Fine-tuning the model every time a document changes."
+    },
+    {
+     "title": "Index the documents",
+     "sub": "Chunk them",
+     "caption": "Split every document into small chunks, a few hundred tokens each, so each piece is about one topic.",
+     "show": [
+      "docs",
+      "chunk",
+      "docs>chunk"
+     ],
+     "hot": [
+      "chunk"
+     ],
+     "flow": [
+      "docs>chunk"
+     ],
+     "tints": {
+      "llm": "violet"
+     },
+     "say": "So first, index your documents. Split each document into chunks of a few hundred tokens, ideally along headings and paragraphs, with a little overlap. Small, focused chunks are easier to match to a question.",
+     "points": [
+      "Chunk size: often 200 to 1,000 tokens.",
+      "Split on structure: headings and paragraphs."
+     ],
+     "mistake": "Chunking mid-sentence or making chunks so big they mix many topics."
+    },
+    {
+     "title": "Embed and store",
+     "sub": "Vector database",
+     "caption": "An embedding model turns every chunk into a vector. The vectors and their text go into a vector database.",
+     "show": [
+      "embed",
+      "vdb",
+      "chunk>embed",
+      "embed>vdb"
+     ],
+     "hot": [
+      "vdb"
+     ],
+     "flow": [
+      "chunk>embed",
+      "embed>vdb"
+     ],
+     "say": "Each chunk is passed through an embedding model, which turns it into a vector that captures its meaning. The vectors, together with the chunk text and its source, are stored in a vector database built for fast similarity search.",
+     "points": [
+      "Embed every chunk once (and again when it changes).",
+      "Store text, vector and source link together."
+     ],
+     "mistake": "Using a different embedding model for questions than for documents."
+    },
+    {
+     "title": "Retrieve",
+     "sub": "Nearest chunks",
+     "caption": "At question time, embed the question and fetch the chunks whose vectors are closest to it.",
+     "show": [
+      "q>embed",
+      "vdb>llm"
+     ],
+     "hot": [
+      "vdb"
+     ],
+     "flow": [
+      "q>embed",
+      "vdb>llm"
+     ],
+     "say": "Now the question arrives. It is embedded with the same model, and the vector database returns the chunks closest in meaning, say the top five, even if they use different words, like reimbursement instead of refund.",
+     "points": [
+      "Same embedding model for questions and chunks.",
+      "Top-k similarity search; often combined with keyword search."
+     ],
+     "mistake": "Retrieving only one chunk and missing the part that holds the answer."
+    },
+    {
+     "title": "Augment and answer",
+     "sub": "Grounded, with sources",
+     "caption": "The chunks are added to the prompt. The LLM answers from them and cites where each fact came from.",
+     "show": [
+      "ans",
+      "llm>ans"
+     ],
+     "hot": [
+      "ans"
+     ],
+     "flow": [
+      "vdb>llm",
+      "q>llm",
+      "llm>ans"
+     ],
+     "tints": {
+      "llm": "green"
+     },
+     "say": "Finally, the retrieved chunks are placed into the prompt with an instruction: answer only from these sources and cite them. The model now answers from your real policy, with links to where it found it. When the documents change, you just re-index; no retraining needed.",
+     "points": [
+      "Prompt = instructions + retrieved chunks + question.",
+      "Cite sources so answers can be checked.",
+      "Evaluate retrieval and answers separately."
+     ],
+     "mistake": "Blaming the LLM when the real problem is that retrieval returned the wrong chunks."
+    }
+   ]
+  }
+ ]
+}

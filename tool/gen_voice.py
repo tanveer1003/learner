@@ -8,6 +8,7 @@ or `pip install imageio-ffmpeg`).
     python3 tool/gen_voice.py                 # generate every missing clip
     python3 tool/gen_voice.py --force         # regenerate everything
     python3 tool/gen_voice.py --only which-ob # one lesson
+    python3 tool/gen_voice.py --only pa-qm,smc-ote  # several lessons (comma-separated)
     python3 tool/gen_voice.py --fake          # silent placeholder clips, to test pacing without Kokoro
 
 Every clip MUST go through voice_fmt.encode so clips can be joined without glitches.
@@ -68,7 +69,7 @@ def write_clip(path: str, a: np.ndarray):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--force', action='store_true')
-    ap.add_argument('--only', help='lesson id prefix, e.g. which-ob')
+    ap.add_argument('--only', help='lesson id(s), comma-separated, e.g. which-ob,pa-qm')
     ap.add_argument('--fake', action='store_true', help='silent placeholders (no Kokoro needed)')
     ap.add_argument('--speed', type=float, default=0.97, help='voice speed (1.0 = default)')
     args = ap.parse_args()
@@ -76,7 +77,8 @@ def main():
     data = json.load(open(os.path.join(ROOT, 'tool', 'narration.json'), encoding='utf-8'))
     items = data['clips'] + data['ui']
     if args.only:
-        items = [i for i in items if i['file'].startswith(args.only + '_')]
+        ids = [x.strip() for x in args.only.split(',') if x.strip()]
+        items = [i for i in items if any(i['file'].startswith(x + '_') for x in ids)]
     os.makedirs(OUT, exist_ok=True)
 
     pipe = None

@@ -1,0 +1,177 @@
+{
+  "smc-breaker": {
+    "intro": "Order blocks do not always hold. When one fails with force, it does not lose its meaning; it flips sides and becomes a breaker block. In this lesson you will learn how a breaker forms, why it works, and how to trade its retest.",
+    "steps": [
+      {
+        "say": "Price makes a low, rallies, and then drops. The last up candle before that drop is a bearish order block. Sellers entered there.",
+        "points": ["Bearish order block: the last up candle before a drop.", "Mark the earlier low as well."],
+        "mistake": "Marking any red candle as the order block."
+      },
+      {
+        "say": "The drop makes a lower low under the earlier low, and takes the sell-side liquidity resting there. Stops below the old low have been collected.",
+        "points": ["The sweep of the low is what makes a strong breaker.", "Breakers without a sweep are weaker."],
+        "mistake": "Assuming the lower low means the downtrend will continue."
+      },
+      {
+        "say": "Now a strong rally closes above the bearish order block. The sellers inside it have been beaten. The order block has failed.",
+        "points": ["The close through the order block is the key.", "Displacement, not a slow drift."],
+        "mistake": "Calling it a breaker when only a wick pokes through."
+      },
+      {
+        "say": "The failed bearish order block now flips into a bullish breaker block. Sellers trapped inside want to get out at break even, and new buyers defend the zone.",
+        "points": ["A failed bearish order block becomes bullish support.", "A failed bullish order block becomes bearish resistance."],
+        "mistake": "Continuing to treat the zone as resistance."
+      },
+      {
+        "say": "Price returns into the breaker and holds. This is the entry. Buy here, with the stop below the lower low that swept the liquidity.",
+        "points": ["Entry: the retest of the breaker.", "Stop: below the sweep low."],
+        "mistake": "Buying the breakout candle instead of waiting for the retest."
+      },
+      {
+        "say": "The breaker holds and price expands to new highs. A liquidity sweep, a failed order block, and then the retest: this is one of the cleanest setups in smart money concepts.",
+        "points": ["Sweep, break, retest.", "Target the next buy-side liquidity above."],
+        "mistake": "Trading breakers against the higher timeframe trend."
+      }
+    ]
+  },
+  "smc-ifvg": {
+    "intro": "A fair value gap is support or resistance, until it is not. When a candle body closes straight through a gap, the gap flips and becomes an inverse fair value gap. This lesson shows you how to spot it and trade it.",
+    "steps": [
+      {
+        "say": "A strong up candle leaves a bullish fair value gap between the high of candle one and the low of candle three. Normally this gap acts as support when price returns.",
+        "points": ["Bullish gap: candle one high below candle three low.", "Expected to act as support."],
+        "mistake": "Drawing the gap from candle bodies instead of wicks."
+      },
+      {
+        "say": "Price runs a little higher, then falls back toward the gap. A healthy gap should hold and push price up again. Watch how price behaves inside it.",
+        "points": ["The first return to a gap is the test.", "Watch the candle closes, not the wicks."],
+        "mistake": "Buying blindly the moment price touches the gap."
+      },
+      {
+        "say": "Instead, a candle body closes below the entire gap. The buyers inside the gap have failed. The gap no longer supports price.",
+        "points": ["A body close through the gap means it failed.", "Wicks through a gap do not count."],
+        "mistake": "Keeping a buy open because the gap should hold."
+      },
+      {
+        "say": "The failed bullish gap now becomes an inverse fair value gap. What was support is now resistance from below.",
+        "points": ["Inverse fair value gap: a gap that flipped sides.", "Bullish gap failed becomes bearish resistance."],
+        "mistake": "Deleting the gap from your chart after it fails. It is now more useful."
+      },
+      {
+        "say": "Price rallies back up into the inverse gap and gets rejected. Sell here, with the stop above the top of the gap.",
+        "points": ["Entry: the rejection inside the inverse gap.", "Stop: above the gap."],
+        "mistake": "Selling before price reaches the gap."
+      },
+      {
+        "say": "The inverse gap holds as resistance, and price drops to new lows. Use this whenever a gap fails with a body close: it often gives a clean entry in the new direction.",
+        "points": ["Failed gaps flip roles.", "Best when it lines up with a change of character."],
+        "mistake": "Treating every partially filled gap as inverted."
+      }
+    ]
+  },
+  "smc-ote": {
+    "intro": "Professionals do not chase moves. They wait for price to pull back to a precise area called the optimal trade entry. In this lesson you will learn how to draw it, why it works, and where to place stops and targets.",
+    "steps": [
+      {
+        "say": "A strong impulse leg breaks the old high. That is a break of structure, and it tells us buyers are in control. We want to buy, but not at the top of the move.",
+        "points": ["The optimal trade entry needs an impulse leg first.", "Buying at the top gives a poor price and a wide stop."],
+        "mistake": "Drawing the fib on weak, choppy moves."
+      },
+      {
+        "say": "Draw a Fibonacci from the swing low that started the impulse, which is one, to the swing high at its end, which is zero.",
+        "points": ["Buys: from low to high.", "Sells: from high to low."],
+        "mistake": "Anchoring the fib on the wrong swing."
+      },
+      {
+        "say": "The fifty percent line splits the leg in two. Above it is premium, below it is discount. When you buy, you only buy in discount.",
+        "points": ["Buy below fifty percent.", "Sell above fifty percent."],
+        "mistake": "Buying the first shallow pullback in premium."
+      },
+      {
+        "say": "The optimal trade entry is the zone between the sixty two and seventy nine percent retracement. The seventy point five percent level is the sweet spot inside it.",
+        "points": ["OTE zone: sixty two to seventy nine percent.", "Seventy point five percent is the sweet spot."],
+        "mistake": "Expecting price to touch an exact line. Treat it as a zone."
+      },
+      {
+        "say": "Price pulls back into the optimal trade entry zone and holds. Buy here, with the stop below the swing low. The setup is strongest when an order block or fair value gap sits inside the zone.",
+        "points": ["Entry inside the zone.", "Stop below the swing low, the one hundred percent level."],
+        "mistake": "Moving the stop inside the zone to make the risk look smaller."
+      },
+      {
+        "say": "The first target is the old high, the zero level. The second target is the minus twenty seven percent extension above it. That gives a good reward for a small risk.",
+        "points": ["Target one: the swing high.", "Target two: the minus twenty seven percent extension."],
+        "mistake": "Using the optimal trade entry against the higher timeframe trend."
+      }
+    ]
+  },
+  "smc-po3": {
+    "intro": "Many sessions and days follow the same three-act story: accumulation, manipulation, and distribution. This is called the power of three. Once you see it, you will stop chasing the fake move and start trading the real one.",
+    "steps": [
+      {
+        "say": "The session opens and price goes sideways in a tight range. Nothing seems to happen, but orders are being built up on both sides. This is accumulation.",
+        "points": ["Mark the opening price.", "Accumulation is the quiet range after the open."],
+        "mistake": "Trading inside the accumulation range."
+      },
+      {
+        "say": "Stops collect above the range as buy-side liquidity, and below the range as sell-side liquidity. Smart money will raid one side first.",
+        "points": ["Liquidity builds above and below the range.", "Ask which side the higher timeframe wants to hit last."],
+        "mistake": "Thinking the first break shows the day's direction."
+      },
+      {
+        "say": "Price breaks below the range. This is the manipulation, often called the Judas swing. It takes the sell-side stops and tricks traders into selling the breakdown.",
+        "points": ["The Judas swing moves against the real direction.", "On a bullish day, it drops below the open."],
+        "mistake": "Selling the Judas swing because it looks like a breakdown."
+      },
+      {
+        "say": "Price snaps back, and a strong candle closes above the range. That displacement tells you the fake move is over and the real move is starting.",
+        "points": ["Displacement back through the range is the confirmation.", "Look for an entry on the pullback after it."],
+        "mistake": "Waiting so long that the entry is far above the range."
+      },
+      {
+        "say": "Now comes distribution: price expands far above the range. This is the real move of the day, the one traders hoped to catch.",
+        "points": ["Distribution is the expansion.", "Targets: buy-side liquidity and higher timeframe levels."],
+        "mistake": "Taking profit at the range high and missing the expansion."
+      },
+      {
+        "say": "Picture this as one daily candle. On a bullish day, price opens, drops below the open during the manipulation, and then closes near the high. So the best buys are below the opening price, not above it.",
+        "points": ["Bullish day: low forms below the open.", "Bearish day: high forms above the open."],
+        "mistake": "Buying above the open on a day you expect to be bullish."
+      }
+    ]
+  },
+  "smc-mtf": {
+    "intro": "The higher timeframe tells you where to trade, and the lower timeframe tells you when. In this lesson you will combine them: a higher timeframe point of interest, a lower timeframe change of character, and an entry with a tiny stop.",
+    "steps": [
+      {
+        "say": "On the four hour chart, there is a demand zone, an order block. That is our point of interest. Now we zoom into the fifteen minute chart as price falls toward it.",
+        "points": ["Higher timeframe: bias and the point of interest.", "Lower timeframe: the trigger."],
+        "mistake": "Taking entries on the fifteen minute chart with no higher timeframe reason."
+      },
+      {
+        "say": "On the fifteen minute chart, price is still making lower highs and lower lows. Reaching the zone is not a reason to buy. A zone can break.",
+        "points": ["Respect the lower timeframe trend until it changes.", "The zone only says where to look."],
+        "mistake": "Buying the moment price touches the higher timeframe zone."
+      },
+      {
+        "say": "Inside the zone, price takes out the last low. The sell-side liquidity is grabbed exactly where the big buyers are waiting.",
+        "points": ["A sweep inside the point of interest is a strong clue.", "It fuels the move up."],
+        "mistake": "Placing your stop just under the obvious lows inside the zone."
+      },
+      {
+        "say": "Now a candle closes above the last lower high. The fifteen minute trend has changed character, right inside the four hour zone. This is permission to buy.",
+        "points": ["The lower timeframe change of character is the trigger.", "Higher timeframe zone plus lower timeframe shift."],
+        "mistake": "Accepting a change of character that happens outside the zone."
+      },
+      {
+        "say": "Buy the pullback into the fifteen minute order block that created the change of character. The stop goes below the sweep low, which is very small compared with a four hour stop.",
+        "points": ["Entry: the lower timeframe order block or fair value gap.", "Stop: below the sweep low."],
+        "mistake": "Chasing the change of character candle instead of waiting for the pullback."
+      },
+      {
+        "say": "The target is the next higher timeframe high. A fifteen minute stop with a four hour target gives a large reward to risk. This is how professionals get five or ten times their risk on good trades.",
+        "points": ["Lower timeframe stop, higher timeframe target.", "Take partials at internal highs on the way."],
+        "mistake": "Taking profit at the first fifteen minute high and missing the four hour move."
+      }
+    ]
+  }
+}

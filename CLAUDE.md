@@ -3,11 +3,11 @@
 Run: `flutter pub get && flutter run -d chrome`. Windows path with a space: `set PUB_CACHE=C:\pub_cache` (objective_c hook error is harmless on web).
 
 ## What it is
-Teacher-paced animated lessons (cover -> step -> Next, no autoplay), with pre-recorded voice clips. Courses: SMC trading (Dart lessons), DSA / System Design / Git / AI Agents (diagram JSON), Arabic, Persian and English x3 tracks each (Basics, Real Situations, Survival Kit). English is for Urdu speakers: explanations, narration and meanings are in Urdu.
+Teacher-paced animated lessons (cover -> step -> Next, no autoplay), with pre-recorded voice clips. Courses: SMC trading (Dart lessons), DSA / System Design / Git / AI Agents / AI & Machine Learning (diagram JSON), Arabic, Persian and English x3 tracks each (Basics, Real Situations, Survival Kit). English is for Urdu speakers: explanations, narration and meanings are in Urdu.
 
 ## Layout
 - `lib/data/models.dart` Lesson, LessonStep, Ann (chart annotations), Scene/SNode/SEdge (diagrams), Phrase, Convo (dialogues)
-- `lib/data/lessons_a/b/c.dart` SMC chart lessons; `lessons_pa.dart` Price Action course (`pa-*`, `assets/teaching/price_action.json`); `lessons_liq.dart` Liquidity course (`liq-*`, teaching text in `assets/teaching/liquidity.json`); `trading_drills.dart` generates random practice charts for `screens/drill_screen.dart` (shown on courses with `drills: true`; mirrored highs/lows, tested in `test/trading_drills_test.dart`); `catalog.dart` course list; `tech_lessons.dart` loads `assets/lessons/*.json`
+- `lib/data/lessons_a/b/c.dart` SMC chart lessons; `lessons_pa.dart` + `lessons_pa2.dart` Price Action course (`pa-*`, teaching in `price_action.json` / `price_action_pro.json`); `lessons_liq.dart` liquidity lessons (`liq-*`, `liquidity.json`) and `lessons_smc2.dart` advanced SMC (`smc-*`, `smc_advanced.json`), both inside the `smc` course; every chart lesson needs an entry in `lessonDrills` (a test checks); `trading_drills.dart` generates random practice charts for `screens/drill_screen.dart` (shown on courses with `drills: true`; mirrored highs/lows, tested in `test/trading_drills_test.dart`); `catalog.dart` course list; `tech_lessons.dart` loads `assets/lessons/*.json`
 - `lib/data/sections.dart` home layout: LANGUAGES (language -> tracks), STUDY (subject -> grade -> chapter; a chapter is a catalog course), DEVELOPMENT, TRADING. New courses must be placed here or they land in MORE.
 - `assets/teaching/*.json` extra text for SMC lessons; `assets/lessons/*.json` all other lessons (content + teaching text + quiz)
 - `lib/screens/lesson_screen.dart` the player (voice sequencing, Next, speed, keyboard)

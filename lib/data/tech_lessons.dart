@@ -15,6 +15,7 @@ class TechLessons {
     'sysdesign': 'assets/lessons/sysdesign.json',
     'git': 'assets/lessons/git.json',
     'ai': 'assets/lessons/ai.json',
+    'ml': 'assets/lessons/ml.json',
     'phy11': 'assets/lessons/phy11.json',
     'ar-basics': 'assets/lessons/ar_basics.json',
     'arabic': 'assets/lessons/arabic.json',

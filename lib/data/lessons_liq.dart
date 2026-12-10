@@ -180,7 +180,7 @@ Lesson liqSweepBreak() {
   final cs = <Candle>[...head.candles];
   final rh = _hi(cs, 0, 15);
   final rl = _lo(cs, 0, 15);
-  cs.add(Candle(56.3, 58.0, rl - 3.5, 58.3)); // 16: wick below, close back inside
+  cs.add(Candle(56.3, 58.6, rl - 3.5, 58.3)); // 16: wick below, close back inside
   cs.addAll(buildLegs(58.3, [
     [rh - 1.5, 4], // 17..20
     [rh - 4, 2], // 21..22
@@ -547,7 +547,7 @@ Lesson liqIntExt() {
   final sh = cs[hI].h;
   final lI = _argLo(cs, 10, 18);
   final sl = cs[lI].l;
-  cs.add(Candle(57.5, 59, sl - 3, 59.4)); // 19 sweep of the external low
+  cs.add(Candle(57.5, 59.8, sl - 3, 59.4)); // 19 sweep of the external low
   cs.addAll(buildLegs(59.4, [
     [(fvgTop + fvgBot) / 2, 4], // 20..23 into the FVG
     [61.5, 3], // 24..26

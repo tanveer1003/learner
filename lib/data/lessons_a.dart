@@ -259,7 +259,7 @@ Lesson liquidity() {
         title: 'The target',
         sub: 'Sell-side liquidity',
         caption: 'Price now heads for the next pool: the lows below. Plan your trade from the sweep to that target.',
-        visible: 36,
+        visible: 35,
         overlays: [
           Ann.hline(
             7,

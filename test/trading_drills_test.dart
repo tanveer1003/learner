@@ -20,14 +20,28 @@ void main() {
 
   bool touched(List<Candle> cs, double y) => cs.any((c) => c.l <= y && c.h >= y);
 
-  test('liquidity lessons have unique ids and valid candles', () {
-    final liq = catalog.firstWhere((c) => c.id == 'smc-liq');
-    expect(liq.lessons.length, 6);
+  test('chart lessons have unique ids and valid candles', () {
+    final smc = catalog.firstWhere((c) => c.id == 'smc');
+    expect(smc.lessons.where((l) => l.id.startsWith('liq-')).length, 6);
+    expect(catalog.any((c) => c.id == 'smc-liq'), isFalse);
     final ids = catalog.expand((c) => c.lessons.map((l) => l.id)).toList();
     expect(ids.toSet().length, ids.length);
-    for (final l in liq.lessons) {
-      for (final s in l.steps) {
-        expect(s.visible, lessThanOrEqualTo(l.candles.length));
+    for (final c in catalog.where((c) => c.drills)) {
+      for (final l in c.lessons) {
+        expect(l.candles, isNotEmpty, reason: l.id);
+        for (final k in l.candles) {
+          expect(k.h >= math.max(k.o, k.c) - 1e-9 && k.l <= math.min(k.o, k.c) + 1e-9, isTrue, reason: l.id);
+        }
+        for (final s in l.steps) {
+          expect(s.visible, lessThanOrEqualTo(l.candles.length), reason: l.id);
+        }
+        expect(l.quiz.answer, lessThan(l.quiz.options.length), reason: l.id);
+      }
+    }
+    // every lesson in a drill course has practice drills
+    for (final c in catalog.where((c) => c.drills)) {
+      for (final l in c.lessons) {
+        expect(lessonDrills.containsKey(l.id), isTrue, reason: l.id);
       }
     }
   });
@@ -141,7 +155,10 @@ void main() {
 
   test('price action lessons are in the catalog', () {
     final pa = catalog.firstWhere((c) => c.id == 'pa');
-    expect(pa.lessons.map((l) => l.id), ['pa-sr', 'pa-sr-liq', 'pa-breakout', 'pa-reversal']);
+    expect(pa.lessons.map((l) => l.id), [
+      'pa-sr', 'pa-sr-liq', 'pa-breakout', 'pa-reversal',
+      'pa-qm', 'pa-trap', 'pa-compression', 'pa-range', 'pa-3push',
+    ]);
   });
 
   test('S/R or liquidity drills: support holds, liquidity is run through', () {
@@ -198,6 +215,37 @@ void main() {
       final closedThrough = recent.any((c) => up ? c.c > far : c.c < far);
       final choch = recent.any((c) => up ? c.c < hl : c.c > hl);
       expect(d.answer, closedThrough ? 0 : (choch ? 2 : 1), reason: 'drill $i');
+    }
+  });
+
+  test('range deviation drills: the close after the break decides', () {
+    for (var i = 0; i < 300; i++) {
+      final d = TradingDrills.make(DrillKind.rangeDev, r);
+      validCandles(d.chart);
+      final q = d.chart.steps[0].overlays;
+      final rh = q.firstWhere((a) => a.id == 'rh').y1, rl = q.firstWhere((a) => a.id == 'rl').y1;
+      final cs = d.chart.candles, n0 = d.chart.steps[0].visible;
+      final lo = math.min(rh, rl), hi = math.max(rh, rl);
+      bool inside(double p) => p > lo && p < hi;
+      expect(inside(cs[n0 - 2].c), isFalse, reason: 'drill $i: the break closes outside');
+      expect(d.answer, inside(cs[n0 - 1].c) ? 0 : 1, reason: 'drill $i');
+      final reached = cs.skip(n0).any((c) => c.l <= rh && c.h >= rh);
+      if (d.answer == 0) expect(reached, isTrue, reason: 'drill $i reaches the other edge');
+    }
+  });
+
+  test('OTE drills: the band is the 62-79% retracement and price reaches it', () {
+    for (var i = 0; i < 300; i++) {
+      final d = TradingDrills.make(DrillKind.ote, r);
+      validCandles(d.chart);
+      final zone = d.chart.steps[1].overlays.firstWhere((a) => a.kind == OKind.zone);
+      expect((zone.y1 - d.bandHi).abs() < 1e-9 && (zone.y2 - d.bandLo).abs() < 1e-9, isTrue);
+      final mid = (zone.y1 + zone.y2) / 2, n0 = d.chart.steps[0].visible.toDouble();
+      expect(d.hit(mid, n0), isTrue);
+      expect(d.hit(zone.y1 + 4, n0), isFalse);
+      expect(d.hit(zone.y2 - 4, n0), isFalse);
+      final after = d.chart.candles.skip(d.chart.steps[0].visible);
+      expect(after.any((c) => c.l <= zone.y1 && c.h >= zone.y2), isTrue, reason: 'drill $i');
     }
   });
 }
