@@ -1,0 +1,3264 @@
+{
+ "lessons": [
+  {
+   "id": "py-start",
+   "title": "Your First Python Program",
+   "emoji": "01",
+   "accent": "teal",
+   "hook": "One line of code, one line on the screen. Every programmer starts here.",
+   "intro": "Welcome to Python. Python is one of the easiest and most useful programming languages in the world. It is used for websites, data, automation and artificial intelligence. In this lesson you will write your first program, see how Python reads your code, and learn how to leave notes for yourself.",
+   "keyPoints": [
+    "Install Python 3 from python.org and tick Add Python to PATH.",
+    "print() shows text on the screen. Text goes inside quotes.",
+    "Python runs your code from top to bottom, one line at a time.",
+    "A # starts a comment: Python ignores it.",
+    "Python is case-sensitive: print works, Print does not."
+   ],
+   "quiz": {
+    "q": "What does Python do with a line that starts with #?",
+    "options": [
+     "Prints it in bold",
+     "Ignores it, because it is a comment",
+     "Runs it twice",
+     "Shows an error"
+    ],
+    "answer": 1,
+    "why": "Everything after a # is a comment. It is a note for people reading the code, and Python skips it."
+   },
+   "scene": {
+    "title": "HOW PYTHON RUNS YOUR CODE",
+    "nodes": [
+     {
+      "id": "file",
+      "label": "hello.py",
+      "x": 0.15,
+      "y": 0.18,
+      "w": 0.24,
+      "sub": "your code file",
+      "color": "violet"
+     },
+     {
+      "id": "py",
+      "label": "Python",
+      "x": 0.5,
+      "y": 0.18,
+      "w": 0.22,
+      "sub": "reads top to bottom",
+      "color": "teal",
+      "shape": "round"
+     },
+     {
+      "id": "screen",
+      "label": "Screen",
+      "x": 0.85,
+      "y": 0.18,
+      "w": 0.22,
+      "sub": "output",
+      "color": "green"
+     },
+     {
+      "id": "code",
+      "label": "print(\"Hello, world!\")",
+      "x": 0.3,
+      "y": 0.5,
+      "w": 0.52,
+      "sub": "code",
+      "color": "cyan"
+     },
+     {
+      "id": "out",
+      "label": "Hello, world!",
+      "x": 0.8,
+      "y": 0.5,
+      "w": 0.32,
+      "sub": "output",
+      "color": "green"
+     },
+     {
+      "id": "note",
+      "label": "# a note for humans",
+      "x": 0.3,
+      "y": 0.8,
+      "w": 0.52,
+      "sub": "comment",
+      "color": "dim"
+     },
+     {
+      "id": "err",
+      "label": "skipped",
+      "x": 0.8,
+      "y": 0.8,
+      "w": 0.32,
+      "color": "dim"
+     }
+    ],
+    "edges": [
+     {
+      "from": "file",
+      "to": "py",
+      "label": "run"
+     },
+     {
+      "from": "py",
+      "to": "screen"
+     },
+     {
+      "from": "code",
+      "to": "out"
+     },
+     {
+      "from": "note",
+      "to": "err"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Write a file",
+     "sub": "Code is just text",
+     "caption": "You type instructions into a file such as hello.py. Python reads the file and runs it.",
+     "show": [
+      "file",
+      "py",
+      "screen",
+      "file>py",
+      "py>screen"
+     ],
+     "hot": [
+      "py"
+     ],
+     "flow": [
+      "file>py",
+      "py>screen"
+     ],
+     "say": "A program is just a text file full of instructions. You write the code in an editor, such as IDLE which comes with Python, or Visual Studio Code. You save it as hello dot p y, press run, and Python reads your instructions and carries them out.",
+     "points": [
+      "Install Python 3 from python.org.",
+      "On Windows, tick Add Python to PATH.",
+      "In IDLE: File, New File, save, then press F5 to run."
+     ],
+     "mistake": "Saving the file without the .py ending, so it will not run as Python."
+    },
+    {
+     "title": "print()",
+     "sub": "Show something",
+     "caption": "print() shows whatever is inside its brackets on the screen. Text goes inside quotation marks.",
+     "show": [
+      "code",
+      "out",
+      "code>out"
+     ],
+     "hot": [
+      "code"
+     ],
+     "flow": [
+      "code>out"
+     ],
+     "say": "Your first instruction is print. Whatever you put inside the brackets appears on the screen. Text must go inside quotation marks, so Python knows it is text and not a command.",
+     "points": [
+      "print(\"...\") shows text.",
+      "Quotes mark the start and end of text.",
+      "Brackets hold what you pass to print."
+     ],
+     "mistake": "Forgetting the closing quote or bracket. Python then reports a SyntaxError."
+    },
+    {
+     "title": "Top to bottom",
+     "sub": "One line at a time",
+     "caption": "Python runs line one, then line two, and so on. The output appears in the same order.",
+     "hot": [
+      "code"
+     ],
+     "flow": [
+      "code>out"
+     ],
+     "vals": {
+      "code": "print(\"Hi\")\nprint(\"Bye\")",
+      "out": "Hi\nBye"
+     },
+     "say": "Python always starts at the top of your file and works down, one line at a time. So if you print hi and then print bye, you will see hi first and bye second. Order matters.",
+     "points": [
+      "Each line runs after the one above it.",
+      "Output appears in the same order as the code."
+     ],
+     "mistake": "Using something on line 1 that you only create on line 5."
+    },
+    {
+     "title": "Comments",
+     "sub": "Notes for humans",
+     "caption": "Anything after a # is a comment. Python skips it, so use it to explain why the code does something.",
+     "show": [
+      "note",
+      "err",
+      "note>err"
+     ],
+     "hot": [
+      "note"
+     ],
+     "say": "A hash sign starts a comment. Python ignores everything after it on that line. Comments are notes for people, including you in a month, explaining why the code does what it does.",
+     "points": [
+      "# starts a comment.",
+      "Comments can sit on their own line or after code.",
+      "Explain why, not what."
+     ],
+     "mistake": "Writing a comment for every obvious line. Comment the parts that are not obvious."
+    },
+    {
+     "title": "Case matters",
+     "sub": "print is not Print",
+     "caption": "Python is case-sensitive. print works, but Print gives a NameError because Python has never heard of it.",
+     "hot": [
+      "note",
+      "err"
+     ],
+     "flow": [
+      "note>err"
+     ],
+     "vals": {
+      "note": "Print(\"Hi\")",
+      "err": "NameError"
+     },
+     "tints": {
+      "note": "red",
+      "err": "red"
+     },
+     "say": "Python cares about capital letters. Lowercase print is a built in command, but capital P Print is a completely different name that does not exist, so Python stops with a name error. Copy names exactly.",
+     "points": [
+      "Upper and lower case are different names.",
+      "Read the last line of an error first: it says what went wrong."
+     ],
+     "mistake": "Typing Print or PRINT and thinking Python is broken."
+    }
+   ]
+  },
+  {
+   "id": "py-vars",
+   "title": "Variables and Data Types",
+   "emoji": "02",
+   "accent": "teal",
+   "hook": "A variable is a name stuck on a value, so you can use it again and again.",
+   "intro": "Programs need to remember things: a name, an age, a price. In this lesson you will create variables, change them, and meet the four basic types of data in Python: text, whole numbers, decimals and true or false.",
+   "keyPoints": [
+    "A variable is a name that refers to a value.",
+    "A single = stores a value; you can change it any time.",
+    "str = text, int = whole number, float = decimal, bool = True/False.",
+    "type(x) tells you the type of a value.",
+    "Names: letters, numbers and _, never starting with a number."
+   ],
+   "quiz": {
+    "q": "What is the type of the value 4.5?",
+    "options": [
+     "int",
+     "str",
+     "float",
+     "bool"
+    ],
+    "answer": 2,
+    "why": "A number with a decimal point is a float. Whole numbers like 4 are int."
+   },
+   "scene": {
+    "title": "NAMES AND VALUES",
+    "nodes": [
+     {
+      "id": "c1",
+      "label": "name = \"Sara\"",
+      "x": 0.27,
+      "y": 0.14,
+      "w": 0.46,
+      "sub": "code",
+      "color": "cyan"
+     },
+     {
+      "id": "v1",
+      "label": "\"Sara\"",
+      "x": 0.8,
+      "y": 0.14,
+      "w": 0.3,
+      "sub": "name · str",
+      "color": "amber"
+     },
+     {
+      "id": "c2",
+      "label": "age = 20",
+      "x": 0.27,
+      "y": 0.36,
+      "w": 0.46,
+      "sub": "code",
+      "color": "cyan"
+     },
+     {
+      "id": "v2",
+      "label": "20",
+      "x": 0.8,
+      "y": 0.36,
+      "w": 0.3,
+      "sub": "age · int",
+      "color": "amber"
+     },
+     {
+      "id": "c3",
+      "label": "price = 4.5",
+      "x": 0.27,
+      "y": 0.6,
+      "w": 0.46,
+      "sub": "code",
+      "color": "cyan"
+     },
+     {
+      "id": "v3",
+      "label": "4.5",
+      "x": 0.8,
+      "y": 0.6,
+      "w": 0.3,
+      "sub": "price · float",
+      "color": "amber"
+     },
+     {
+      "id": "c4",
+      "label": "is_open = True",
+      "x": 0.27,
+      "y": 0.84,
+      "w": 0.46,
+      "sub": "code",
+      "color": "cyan"
+     },
+     {
+      "id": "v4",
+      "label": "True",
+      "x": 0.8,
+      "y": 0.84,
+      "w": 0.3,
+      "sub": "is_open · bool",
+      "color": "amber"
+     }
+    ],
+    "edges": [
+     {
+      "from": "c1",
+      "to": "v1"
+     },
+     {
+      "from": "c2",
+      "to": "v2"
+     },
+     {
+      "from": "c3",
+      "to": "v3"
+     },
+     {
+      "from": "c4",
+      "to": "v4"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "A named value",
+     "sub": "name = value",
+     "caption": "name = \"Sara\" creates a variable called name that refers to the text Sara.",
+     "show": [
+      "c1",
+      "v1",
+      "c1>v1"
+     ],
+     "hot": [
+      "v1"
+     ],
+     "flow": [
+      "c1>v1"
+     ],
+     "say": "A variable is a name that points to a value. Here, name equals Sara creates a variable called name. Whenever you write name later, Python uses the value Sara. The single equals sign means store this value, not is equal to.",
+     "points": [
+      "= stores a value in a variable.",
+      "Text values are called strings (str).",
+      "Use the name later instead of the value."
+     ],
+     "mistake": "Reading = as \"equals\". It means \"store\"."
+    },
+    {
+     "title": "Numbers",
+     "sub": "int",
+     "caption": "age = 20 stores a whole number. Whole numbers have the type int, short for integer.",
+     "show": [
+      "c2",
+      "v2",
+      "c2>v2"
+     ],
+     "hot": [
+      "v2"
+     ],
+     "flow": [
+      "c2>v2"
+     ],
+     "say": "Numbers do not need quotes. Age equals twenty stores a whole number, which Python calls an int, short for integer. Because it is a number, you can do maths with it.",
+     "points": [
+      "Whole numbers are int.",
+      "No quotes around numbers.",
+      "\"20\" with quotes is text, not a number."
+     ],
+     "mistake": "Writing age = \"20\" and then trying to add 1 to it."
+    },
+    {
+     "title": "Change it",
+     "sub": "Variables vary",
+     "caption": "Assign a new value and the name now points to it. The old value is forgotten.",
+     "hot": [
+      "v2"
+     ],
+     "flow": [
+      "c2>v2"
+     ],
+     "vals": {
+      "c2": "age = 21",
+      "v2": "21"
+     },
+     "say": "Variables can change, that is why they are called variables. Write age equals twenty one, and from now on age means twenty one. The old value is simply forgotten.",
+     "points": [
+      "Assigning again replaces the value.",
+      "Later lines see the newest value."
+     ],
+     "mistake": "Expecting the old value to still be there after reassigning."
+    },
+    {
+     "title": "Float and bool",
+     "sub": "Decimals and yes/no",
+     "caption": "Decimal numbers are float. True and False are bool. type() tells you which type a value is.",
+     "show": [
+      "c3",
+      "v3",
+      "c4",
+      "v4",
+      "c3>v3",
+      "c4>v4"
+     ],
+     "hot": [
+      "v3",
+      "v4"
+     ],
+     "flow": [
+      "c3>v3",
+      "c4>v4"
+     ],
+     "say": "Two more basic types. A number with a decimal point, like four point five, is a float. And True or False, with a capital first letter, is a bool, short for boolean, used for yes or no answers. If you are ever unsure, type of x tells you the type.",
+     "points": [
+      "4.5 is a float.",
+      "True and False are bool (capital T and F).",
+      "print(type(price)) shows <class 'float'>."
+     ],
+     "mistake": "Writing true in lowercase. Python only knows True and False."
+    },
+    {
+     "title": "Good names",
+     "sub": "Naming rules",
+     "caption": "Use letters, numbers and underscores. Do not start with a number or use spaces. Pick names that describe the value.",
+     "hot": [
+      "c3"
+     ],
+     "vals": {
+      "c3": "total_price = 4.5"
+     },
+     "say": "Variable names can use letters, numbers and underscores, like total underscore price. They cannot start with a number or contain spaces. Choose names that describe the value: score is much clearer than s.",
+     "points": [
+      "total_price and player2 are fine.",
+      "2nd_place and total price are not allowed.",
+      "Clear names make code easy to read."
+     ],
+     "mistake": "Using one-letter names everywhere, then forgetting what they mean."
+    }
+   ]
+  },
+  {
+   "id": "py-input",
+   "title": "Input, Maths and f-strings",
+   "emoji": "03",
+   "accent": "teal",
+   "hook": "Ask the user a question, do maths with the answer, and print a neat sentence.",
+   "intro": "Now your programs start to talk with people. In this lesson you will ask the user for input, turn their text into a number, use Python's maths operators, and build sentences with f strings.",
+   "keyPoints": [
+    "input() always returns text (str).",
+    "Convert with int(), float() or str() before doing maths.",
+    "Operators: + - * /  // (round down)  % (remainder)  ** (power).",
+    "f\"Hello {name}\" puts values inside text.",
+    "\"5\" + 2 is a TypeError: convert first."
+   ],
+   "quiz": {
+    "q": "What does input() give you when the user types 19?",
+    "options": [
+     "The number 19",
+     "The text \"19\"",
+     "A float 19.0",
+     "Nothing"
+    ],
+    "answer": 1,
+    "why": "input() always returns text. Use int(input(...)) to get a whole number you can do maths with."
+   },
+   "scene": {
+    "title": "FROM KEYBOARD TO ANSWER",
+    "nodes": [
+     {
+      "id": "user",
+      "label": "You type 19",
+      "x": 0.14,
+      "y": 0.14,
+      "w": 0.24,
+      "sub": "keyboard",
+      "color": "dim"
+     },
+     {
+      "id": "inp",
+      "label": "input(\"Age? \")",
+      "x": 0.5,
+      "y": 0.14,
+      "w": 0.34,
+      "sub": "code",
+      "color": "cyan"
+     },
+     {
+      "id": "txt",
+      "label": "\"19\"",
+      "x": 0.86,
+      "y": 0.14,
+      "w": 0.2,
+      "sub": "always str",
+      "color": "amber"
+     },
+     {
+      "id": "conv",
+      "label": "int(\"19\")",
+      "x": 0.5,
+      "y": 0.38,
+      "w": 0.3,
+      "sub": "convert",
+      "color": "violet"
+     },
+     {
+      "id": "num",
+      "label": "19",
+      "x": 0.86,
+      "y": 0.38,
+      "w": 0.2,
+      "sub": "int",
+      "color": "green"
+     },
+     {
+      "id": "math",
+      "label": "7 // 2 = 3",
+      "x": 0.3,
+      "y": 0.64,
+      "w": 0.46,
+      "sub": "maths operators",
+      "color": "teal"
+     },
+     {
+      "id": "fstr",
+      "label": "f\"Next year {age + 1}\"",
+      "x": 0.3,
+      "y": 0.88,
+      "w": 0.5,
+      "sub": "f-string",
+      "color": "cyan"
+     },
+     {
+      "id": "out",
+      "label": "Next year 20",
+      "x": 0.82,
+      "y": 0.88,
+      "w": 0.3,
+      "sub": "output",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "user",
+      "to": "inp"
+     },
+     {
+      "from": "inp",
+      "to": "txt"
+     },
+     {
+      "from": "txt",
+      "to": "conv"
+     },
+     {
+      "from": "conv",
+      "to": "num"
+     },
+     {
+      "from": "num",
+      "to": "fstr",
+      "label": "age"
+     },
+     {
+      "from": "fstr",
+      "to": "out"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Ask a question",
+     "sub": "input()",
+     "caption": "input() shows a question, waits for the user to type, and gives back what they typed as text.",
+     "show": [
+      "user",
+      "inp",
+      "txt",
+      "user>inp",
+      "inp>txt"
+     ],
+     "hot": [
+      "txt"
+     ],
+     "flow": [
+      "user>inp",
+      "inp>txt"
+     ],
+     "say": "Input shows a question and waits. Whatever the user types comes back as text, always, even if they type a number. So if they type nineteen, you get the text one nine, not the number nineteen.",
+     "points": [
+      "input(\"Question? \") waits for typing.",
+      "The answer is always a string."
+     ],
+     "mistake": "Doing maths on the answer straight away."
+    },
+    {
+     "title": "Convert it",
+     "sub": "int() and float()",
+     "caption": "int() turns text into a whole number. float() allows decimals. Now you can do maths.",
+     "show": [
+      "conv",
+      "num",
+      "txt>conv",
+      "conv>num"
+     ],
+     "hot": [
+      "num"
+     ],
+     "flow": [
+      "txt>conv",
+      "conv>num"
+     ],
+     "say": "To do maths, convert the text first. Int turns it into a whole number, and float turns it into a decimal number. Most of the time you write both at once: int of input.",
+     "points": [
+      "age = int(input(\"Age? \"))",
+      "float() for prices or temperatures.",
+      "str() turns a number back into text."
+     ],
+     "mistake": "Using int() on text like \"hello\": that is a ValueError."
+    },
+    {
+     "title": "Maths",
+     "sub": "Operators",
+     "caption": "Plus, minus, times and divide, plus // to round down, % for the remainder and ** for powers.",
+     "show": [
+      "math"
+     ],
+     "hot": [
+      "math"
+     ],
+     "vals": {
+      "math": "7 % 2 = 1   7 ** 2 = 49"
+     },
+     "say": "Python has the usual plus, minus, times and divide. Divide always gives a decimal, so seven divided by two is three point five. Double slash divides and rounds down, giving three. Percent gives the remainder, which is one. And double star is power: seven to the power two is forty nine.",
+     "points": [
+      "7 / 2 = 3.5",
+      "7 // 2 = 3 and 7 % 2 = 1",
+      "7 ** 2 = 49",
+      "n % 2 == 0 means n is even."
+     ],
+     "mistake": "Expecting 7 / 2 to give 3. Use // for whole-number division."
+    },
+    {
+     "title": "f-strings",
+     "sub": "Values inside text",
+     "caption": "Put f before the quote and write variables in curly brackets. You can even do maths inside them.",
+     "show": [
+      "fstr",
+      "out",
+      "num>fstr",
+      "fstr>out"
+     ],
+     "hot": [
+      "out"
+     ],
+     "flow": [
+      "num>fstr",
+      "fstr>out"
+     ],
+     "say": "To build a sentence with values, use an f string. Put the letter f before the opening quote, then put any variable or calculation inside curly brackets. Python replaces it with the value. Here, age plus one becomes twenty.",
+     "points": [
+      "f\"{quantity} x {item} = {price * quantity}\"",
+      "Works with any type of value.",
+      "{price:.2f} shows two decimal places."
+     ],
+     "mistake": "Forgetting the f, so the curly brackets are printed as they are."
+    },
+    {
+     "title": "Watch out",
+     "sub": "Text plus number",
+     "caption": "\"19\" + 1 is a TypeError: Python will not add text and a number. Convert first: int(\"19\") + 1.",
+     "hot": [
+      "conv"
+     ],
+     "vals": {
+      "conv": "\"19\" + 1",
+      "num": "TypeError"
+     },
+     "tints": {
+      "conv": "red",
+      "num": "red"
+     },
+     "say": "The most common beginner error: adding text to a number. Python refuses, and you get a type error. The fix is always the same, convert first. Int of nineteen plus one works perfectly.",
+     "points": [
+      "\"5\" + 2 → TypeError.",
+      "int(\"5\") + 2 → 7.",
+      "\"5\" + \"2\" → \"52\" (text joins)."
+     ],
+     "mistake": "Thinking Python will guess that \"19\" is a number."
+    }
+   ]
+  },
+  {
+   "id": "py-if",
+   "title": "Making Decisions: if, elif, else",
+   "emoji": "04",
+   "accent": "teal",
+   "hook": "Programs get smart when they can choose what to do.",
+   "intro": "So far every line has run every time. Now your program will make choices. In this lesson you will compare values, use if, elif and else to pick a path, and combine conditions with and, or and not.",
+   "keyPoints": [
+    "Comparisons (== != > < >= <=) give True or False.",
+    "if runs a block only when its condition is True.",
+    "elif checks the next condition; else catches everything left.",
+    "Only the FIRST true block runs.",
+    "Indent blocks by 4 spaces; the line before ends with :",
+    "and = both, or = at least one, not = reverse."
+   ],
+   "quiz": {
+    "q": "marks = 72. With \"if marks >= 80 / elif marks >= 60 / else\", what runs?",
+    "options": [
+     "The if block",
+     "The elif block",
+     "The else block",
+     "All three"
+    ],
+    "answer": 1,
+    "why": "72 >= 80 is False, so Python checks the elif: 72 >= 60 is True, so that block runs and the rest is skipped."
+   },
+   "scene": {
+    "title": "CHOOSING A PATH",
+    "nodes": [
+     {
+      "id": "m",
+      "label": "marks = 72",
+      "x": 0.5,
+      "y": 0.08,
+      "w": 0.3,
+      "color": "amber"
+     },
+     {
+      "id": "q1",
+      "label": "marks >= 80 ?",
+      "x": 0.5,
+      "y": 0.3,
+      "w": 0.34,
+      "sub": "if",
+      "color": "violet",
+      "shape": "round"
+     },
+     {
+      "id": "a",
+      "label": "Grade A",
+      "x": 0.88,
+      "y": 0.3,
+      "w": 0.2,
+      "color": "green"
+     },
+     {
+      "id": "q2",
+      "label": "marks >= 60 ?",
+      "x": 0.5,
+      "y": 0.56,
+      "w": 0.34,
+      "sub": "elif",
+      "color": "violet",
+      "shape": "round"
+     },
+     {
+      "id": "b",
+      "label": "Grade B",
+      "x": 0.88,
+      "y": 0.56,
+      "w": 0.2,
+      "color": "green"
+     },
+     {
+      "id": "e",
+      "label": "Keep practising",
+      "x": 0.5,
+      "y": 0.84,
+      "w": 0.34,
+      "sub": "else",
+      "color": "dim"
+     }
+    ],
+    "edges": [
+     {
+      "from": "m",
+      "to": "q1"
+     },
+     {
+      "from": "q1",
+      "to": "a",
+      "label": "True"
+     },
+     {
+      "from": "q1",
+      "to": "q2",
+      "label": "False"
+     },
+     {
+      "from": "q2",
+      "to": "b",
+      "label": "True"
+     },
+     {
+      "from": "q2",
+      "to": "e",
+      "label": "False"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Compare",
+     "sub": "True or False",
+     "caption": "A comparison like marks >= 80 is a question. The answer is always True or False.",
+     "show": [
+      "m",
+      "q1",
+      "m>q1"
+     ],
+     "hot": [
+      "q1"
+     ],
+     "flow": [
+      "m>q1"
+     ],
+     "say": "Every decision starts with a question. Marks greater than or equal to eighty is a comparison, and the answer is always True or False. Use double equals to check if two values are equal, and exclamation equals for not equal.",
+     "points": [
+      "== equal, != not equal",
+      "> < >= <=",
+      "Every comparison gives a bool."
+     ],
+     "mistake": "Writing = instead of ==. One equals stores, two equals compares."
+    },
+    {
+     "title": "if",
+     "sub": "Run it only when True",
+     "caption": "If the condition is True, the indented block runs. 72 >= 80 is False, so Grade A is skipped.",
+     "show": [
+      "a",
+      "q1>a"
+     ],
+     "hot": [
+      "q1"
+     ],
+     "tints": {
+      "a": "dim"
+     },
+     "say": "If runs a block of code only when its condition is True. The line ends with a colon, and the block below is indented by four spaces. Here seventy two is not eighty or more, so the answer is False and Grade A is skipped.",
+     "points": [
+      "if condition:  then an indented block.",
+      "Use 4 spaces for each level."
+     ],
+     "mistake": "Forgetting the colon, or not indenting the block."
+    },
+    {
+     "title": "elif",
+     "sub": "Try the next one",
+     "caption": "elif checks another condition only if everything above was False. 72 >= 60 is True: Grade B.",
+     "show": [
+      "q2",
+      "b",
+      "q1>q2",
+      "q2>b"
+     ],
+     "hot": [
+      "b"
+     ],
+     "flow": [
+      "m>q1",
+      "q1>q2",
+      "q2>b"
+     ],
+     "say": "Elif means else if. Python only checks it when everything above was False. Seventy two is at least sixty, so this one is True and Python prints Grade B. Once a block runs, Python skips the rest of the chain.",
+     "points": [
+      "Checked top to bottom.",
+      "Only the first True block runs.",
+      "Put the strictest condition first."
+     ],
+     "mistake": "Putting marks >= 60 before marks >= 80, so nobody ever gets an A."
+    },
+    {
+     "title": "else",
+     "sub": "Everything else",
+     "caption": "else has no condition. It runs when every check above was False.",
+     "show": [
+      "e",
+      "q2>e"
+     ],
+     "hot": [
+      "e"
+     ],
+     "flow": [
+      "m>q1",
+      "q1>q2",
+      "q2>e"
+     ],
+     "vals": {
+      "m": "marks = 40"
+     },
+     "say": "Else catches everything that is left. It has no condition of its own, it simply runs when every check above it was False. If marks were forty, the program would say keep practising.",
+     "points": [
+      "else: needs no condition.",
+      "It must come last.",
+      "You do not always need an else."
+     ],
+     "mistake": "Writing a condition after else, like \"else marks < 60:\"."
+    },
+    {
+     "title": "and, or, not",
+     "sub": "Combine conditions",
+     "caption": "and needs both sides True, or needs at least one, not flips the answer.",
+     "hot": [
+      "a"
+     ],
+     "flow": [
+      "m>q1",
+      "q1>a"
+     ],
+     "vals": {
+      "m": "age = 25, ticket = True",
+      "q1": "age >= 18 and ticket ?",
+      "a": "Welcome in!"
+     },
+     "tints": {
+      "a": "green"
+     },
+     "say": "You can combine questions. And needs both sides to be True: age at least eighteen and has a ticket. Or needs at least one side to be True. Not flips True to False. Here both are True, so the person is welcome in.",
+     "points": [
+      "age >= 18 and has_ticket",
+      "is_weekend or is_holiday",
+      "if not has_ticket:"
+     ],
+     "mistake": "Writing \"if age > 18 and < 60\". Repeat the variable: age > 18 and age < 60."
+    }
+   ]
+  },
+  {
+   "id": "py-loops",
+   "title": "Loops: for and while",
+   "emoji": "05",
+   "accent": "teal",
+   "hook": "Write it once, run it a thousand times.",
+   "intro": "Computers are great at repeating things without getting bored. In this lesson you will use a for loop to go through a list and a range of numbers, a while loop that repeats while a condition is true, and break and continue to control a loop.",
+   "keyPoints": [
+    "for goes through each item of a collection.",
+    "range(1, 6) gives 1, 2, 3, 4, 5. The stop number is never included.",
+    "while repeats as long as its condition is True.",
+    "A while loop must eventually become False, or it runs forever (Ctrl+C stops it).",
+    "break leaves the loop; continue skips to the next round."
+   ],
+   "quiz": {
+    "q": "What numbers does range(1, 5) produce?",
+    "options": [
+     "1, 2, 3, 4, 5",
+     "1, 2, 3, 4",
+     "0, 1, 2, 3, 4",
+     "2, 3, 4, 5"
+    ],
+    "answer": 1,
+    "why": "range stops BEFORE the stop number, so range(1, 5) gives 1, 2, 3 and 4."
+   },
+   "scene": {
+    "title": "REPEATING CODE",
+    "nodes": [
+     {
+      "id": "lst",
+      "label": "[\"apple\", \"mango\"]",
+      "x": 0.27,
+      "y": 0.12,
+      "w": 0.46,
+      "sub": "fruits",
+      "color": "amber"
+     },
+     {
+      "id": "f",
+      "label": "for fruit in fruits:",
+      "x": 0.27,
+      "y": 0.38,
+      "w": 0.46,
+      "sub": "loop",
+      "color": "violet"
+     },
+     {
+      "id": "body",
+      "label": "print(fruit)",
+      "x": 0.27,
+      "y": 0.66,
+      "w": 0.42,
+      "sub": "indented block",
+      "color": "teal"
+     },
+     {
+      "id": "out",
+      "label": "apple",
+      "x": 0.8,
+      "y": 0.66,
+      "w": 0.3,
+      "sub": "output",
+      "color": "green"
+     },
+     {
+      "id": "tot",
+      "label": "0",
+      "x": 0.8,
+      "y": 0.38,
+      "w": 0.26,
+      "sub": "total",
+      "color": "amber"
+     }
+    ],
+    "edges": [
+     {
+      "from": "lst",
+      "to": "f"
+     },
+     {
+      "from": "f",
+      "to": "body",
+      "label": "each item"
+     },
+     {
+      "from": "body",
+      "to": "out"
+     },
+     {
+      "from": "body",
+      "to": "tot"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "for each item",
+     "sub": "Go through a list",
+     "caption": "A for loop takes the items one at a time. First round: fruit is \"apple\".",
+     "show": [
+      "lst",
+      "f",
+      "body",
+      "out",
+      "lst>f",
+      "f>body",
+      "body>out"
+     ],
+     "hot": [
+      "out"
+     ],
+     "flow": [
+      "lst>f",
+      "f>body",
+      "body>out"
+     ],
+     "say": "A for loop goes through a collection one item at a time. For fruit in fruits means: take the first item, call it fruit, and run the indented block. On the first round, fruit is apple.",
+     "points": [
+      "for item in items:",
+      "The block runs once per item.",
+      "The loop variable changes every round."
+     ],
+     "mistake": "Forgetting the colon or the indentation under the for line."
+    },
+    {
+     "title": "Next round",
+     "sub": "And again",
+     "caption": "When the block finishes, the loop takes the next item. Now fruit is \"mango\". Then the list is done.",
+     "hot": [
+      "out"
+     ],
+     "flow": [
+      "f>body",
+      "body>out"
+     ],
+     "vals": {
+      "out": "mango"
+     },
+     "say": "When the block finishes, Python goes back to the top of the loop and takes the next item. Now fruit is mango, so the block prints mango. When there are no items left, the loop ends and the program continues below it.",
+     "points": [
+      "The loop ends by itself after the last item.",
+      "Code after the loop (not indented) runs once."
+     ],
+     "mistake": "Indenting a line you only wanted to run once after the loop."
+    },
+    {
+     "title": "range()",
+     "sub": "Count with numbers",
+     "caption": "range(1, 6) gives 1 to 5. Adding each number to a total gives 15.",
+     "show": [
+      "tot",
+      "body>tot"
+     ],
+     "hot": [
+      "tot"
+     ],
+     "flow": [
+      "f>body",
+      "body>tot"
+     ],
+     "vals": {
+      "lst": "range(1, 6)",
+      "f": "for n in range(1, 6):",
+      "body": "total = total + n",
+      "tot": "15"
+     },
+     "say": "To repeat with numbers, use range. Range one to six gives one, two, three, four and five, because the stop number is never included. Here each number is added to a total, which ends at fifteen.",
+     "points": [
+      "range(5) gives 0 to 4.",
+      "range(1, 6) gives 1 to 5.",
+      "range(0, 10, 2) counts in steps of 2."
+     ],
+     "mistake": "Using range(1, 5) and expecting it to include 5."
+    },
+    {
+     "title": "while",
+     "sub": "Repeat while True",
+     "caption": "A while loop repeats as long as its condition is True. Make sure something changes, or it never stops.",
+     "hot": [
+      "f"
+     ],
+     "flow": [
+      "f>body",
+      "body>out"
+     ],
+     "vals": {
+      "lst": "count = 3",
+      "f": "while count > 0:",
+      "body": "count = count - 1",
+      "out": "3  2  1",
+      "tot": "Go!"
+     },
+     "say": "A while loop repeats for as long as its condition is True. Here count starts at three, and each round we print it and take away one. When count reaches zero, the condition is False and the loop stops. If nothing ever changes, the loop runs forever, and you press control C to stop it.",
+     "points": [
+      "while count > 0:",
+      "Change the variable inside the loop.",
+      "Use while when you do not know how many rounds you need."
+     ],
+     "mistake": "Forgetting count = count - 1, which creates an infinite loop."
+    },
+    {
+     "title": "break, continue",
+     "sub": "Control the loop",
+     "caption": "continue skips to the next round. break leaves the loop straight away. Here 3 is skipped and the loop stops at 6.",
+     "hot": [
+      "body"
+     ],
+     "flow": [
+      "f>body",
+      "body>out"
+     ],
+     "vals": {
+      "lst": "range(1, 10)",
+      "f": "for n in range(1, 10):",
+      "body": "if n==3: continue\nif n==6: break",
+      "out": "1  2  4  5"
+     },
+     "say": "Two keywords give you more control. Continue skips the rest of this round and moves to the next one. Break leaves the loop completely. Counting one to nine, skipping three and stopping at six, prints one, two, four and five.",
+     "points": [
+      "continue: skip this round.",
+      "break: stop the loop now.",
+      "Often used with an if inside the loop."
+     ],
+     "mistake": "Using break when you only meant to skip one item."
+    }
+   ]
+  },
+  {
+   "id": "py-strings",
+   "title": "Working with Strings",
+   "emoji": "06",
+   "accent": "teal",
+   "hook": "Text is a row of characters, and Python gives you tools to slice and change it.",
+   "intro": "Most programs work with text: names, messages, file contents. In this lesson you will see a string as a row of characters with positions, pick out characters and slices, and use string methods like upper, strip and replace.",
+   "keyPoints": [
+    "Positions start at 0; [-1] is the last character.",
+    "word[0:3] slices from 0 up to (not including) 3.",
+    "len(word) counts the characters.",
+    "Methods: upper(), lower(), strip(), replace(), split().",
+    "Strings are immutable: methods return a NEW string.",
+    "\"py\" in word checks if text is inside."
+   ],
+   "quiz": {
+    "q": "word = \"Python\". What is word[0:3]?",
+    "options": [
+     "\"Pyt\"",
+     "\"Pyth\"",
+     "\"yth\"",
+     "\"P\""
+    ],
+    "answer": 0,
+    "why": "A slice starts at the first number and stops BEFORE the second: positions 0, 1 and 2, which is \"Pyt\"."
+   },
+   "scene": {
+    "title": "A STRING IS A ROW OF CHARACTERS",
+    "nodes": [
+     {
+      "id": "s",
+      "label": "word = \"Python\"",
+      "x": 0.5,
+      "y": 0.1,
+      "w": 0.42,
+      "sub": "a string",
+      "color": "amber"
+     },
+     {
+      "id": "p0",
+      "label": "P",
+      "x": 0.17,
+      "y": 0.34,
+      "w": 0.1,
+      "sub": "0",
+      "color": "cyan"
+     },
+     {
+      "id": "p1",
+      "label": "y",
+      "x": 0.30300000000000005,
+      "y": 0.34,
+      "w": 0.1,
+      "sub": "1",
+      "color": "cyan"
+     },
+     {
+      "id": "p2",
+      "label": "t",
+      "x": 0.43600000000000005,
+      "y": 0.34,
+      "w": 0.1,
+      "sub": "2",
+      "color": "cyan"
+     },
+     {
+      "id": "p3",
+      "label": "h",
+      "x": 0.5690000000000001,
+      "y": 0.34,
+      "w": 0.1,
+      "sub": "3",
+      "color": "cyan"
+     },
+     {
+      "id": "p4",
+      "label": "o",
+      "x": 0.7020000000000001,
+      "y": 0.34,
+      "w": 0.1,
+      "sub": "4",
+      "color": "cyan"
+     },
+     {
+      "id": "p5",
+      "label": "n",
+      "x": 0.8350000000000001,
+      "y": 0.34,
+      "w": 0.1,
+      "sub": "5",
+      "color": "cyan"
+     },
+     {
+      "id": "op",
+      "label": "word[0]",
+      "x": 0.3,
+      "y": 0.62,
+      "w": 0.46,
+      "sub": "code",
+      "color": "violet"
+     },
+     {
+      "id": "res",
+      "label": "\"P\"",
+      "x": 0.82,
+      "y": 0.62,
+      "w": 0.28,
+      "sub": "result",
+      "color": "green"
+     },
+     {
+      "id": "m",
+      "label": "word.upper()",
+      "x": 0.3,
+      "y": 0.86,
+      "w": 0.46,
+      "sub": "method",
+      "color": "teal"
+     },
+     {
+      "id": "mres",
+      "label": "\"PYTHON\"",
+      "x": 0.82,
+      "y": 0.86,
+      "w": 0.28,
+      "sub": "new string",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "op",
+      "to": "res"
+     },
+     {
+      "from": "m",
+      "to": "mres"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "A row of characters",
+     "sub": "Positions from 0",
+     "caption": "A string is a sequence of characters. Each one has a position, starting from 0, not 1.",
+     "show": [
+      "s",
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ],
+     "hot": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ],
+     "say": "A string is a row of characters, and each character has a position number called an index. Python starts counting at zero, so P is at position zero and n is at position five. Len of word counts the characters, which is six.",
+     "points": [
+      "Indexes start at 0.",
+      "len(\"Python\") is 6.",
+      "The last index is len - 1."
+     ],
+     "mistake": "Counting from 1, which is off by one every time."
+    },
+    {
+     "title": "Indexing",
+     "sub": "Pick one",
+     "caption": "word[0] picks the first character, \"P\". word[-1] counts from the end and gives \"n\".",
+     "show": [
+      "op",
+      "res",
+      "op>res"
+     ],
+     "hot": [
+      "p0"
+     ],
+     "flow": [
+      "op>res"
+     ],
+     "say": "Square brackets pick one character by its position. Word zero gives P. Negative numbers count from the end, so word minus one is the last character, n. That is handy when you do not know the length.",
+     "points": [
+      "word[0] → \"P\"",
+      "word[-1] → \"n\"",
+      "word[6] → IndexError: no position 6."
+     ],
+     "mistake": "Asking for word[6] in a 6-character word."
+    },
+    {
+     "title": "Slicing",
+     "sub": "Take a piece",
+     "caption": "word[0:3] takes positions 0, 1 and 2. The end number is not included, just like range.",
+     "hot": [
+      "p0",
+      "p1",
+      "p2"
+     ],
+     "flow": [
+      "op>res"
+     ],
+     "vals": {
+      "op": "word[0:3]",
+      "res": "\"Pyt\""
+     },
+     "say": "A slice takes a piece of the string. Word zero to three takes positions zero, one and two, giving P y t. Like range, the end number is not included. Leave a number out to go from the start or to the end.",
+     "points": [
+      "word[0:3] → \"Pyt\"",
+      "word[2:] → \"thon\"",
+      "word[:2] → \"Py\""
+     ],
+     "mistake": "Expecting word[0:3] to include position 3."
+    },
+    {
+     "title": "Methods",
+     "sub": "Built-in tools",
+     "caption": "Strings come with methods: upper(), lower(), strip() to remove spaces, replace() to swap text.",
+     "show": [
+      "m",
+      "mres",
+      "m>mres"
+     ],
+     "hot": [
+      "mres"
+     ],
+     "flow": [
+      "m>mres"
+     ],
+     "say": "Strings come with built in tools called methods. You call them with a dot. Upper makes capitals, lower makes small letters, strip removes spaces from both ends, and replace swaps one piece of text for another. Split breaks a sentence into a list of words.",
+     "points": [
+      "\" hi \".strip() → \"hi\"",
+      "text.replace(\"a\", \"b\")",
+      "\"a b c\".split() → [\"a\", \"b\", \"c\"]",
+      "\"th\" in word → True"
+     ],
+     "mistake": "Forgetting the brackets: word.upper without () does not run the method."
+    },
+    {
+     "title": "Immutable",
+     "sub": "Strings never change",
+     "caption": "You cannot change a character in place. Methods give back a new string, so save it: word = word.upper().",
+     "hot": [
+      "m"
+     ],
+     "vals": {
+      "m": "word[0] = \"J\"",
+      "mres": "TypeError"
+     },
+     "tints": {
+      "m": "red",
+      "mres": "red"
+     },
+     "say": "Strings are immutable, which means they never change. Trying to set word zero to J gives a type error. Methods do not change the original either, they give back a new string. If you want to keep the result, store it: word equals word dot upper.",
+     "points": [
+      "word[0] = \"J\" → TypeError.",
+      "word.upper() alone does not change word.",
+      "Save it: word = word.upper()"
+     ],
+     "mistake": "Calling word.upper() and expecting word itself to be in capitals."
+    }
+   ]
+  },
+  {
+   "id": "py-collections",
+   "title": "Lists, Tuples, Sets and Dictionaries",
+   "emoji": "07",
+   "accent": "teal",
+   "hook": "Four ways to keep many values together. Pick the right one for the job.",
+   "intro": "One variable, one value gets limiting fast. In this lesson you will meet Python's four main collections: lists for ordered changeable items, tuples for fixed data, sets for unique values, and dictionaries for labelled values.",
+   "keyPoints": [
+    "list [..]: ordered, changeable. append(), remove(), len().",
+    "tuple (..): ordered but fixed. Good for coordinates.",
+    "set {..}: unique values only, duplicates removed.",
+    "dict {key: value}: look up a value by its key.",
+    "Positions start at 0; a missing position is an IndexError, a missing key a KeyError."
+   ],
+   "quiz": {
+    "q": "Which collection removes duplicates automatically?",
+    "options": [
+     "list",
+     "tuple",
+     "set",
+     "dict"
+    ],
+    "answer": 2,
+    "why": "A set only keeps unique values, so {1, 2, 2, 3} becomes {1, 2, 3}."
+   },
+   "scene": {
+    "title": "FOUR COLLECTIONS",
+    "nodes": [
+     {
+      "id": "lst",
+      "label": "[\"apple\", \"mango\"]",
+      "x": 0.25,
+      "y": 0.14,
+      "w": 0.44,
+      "sub": "list: ordered, changeable",
+      "color": "cyan"
+     },
+     {
+      "id": "tup",
+      "label": "(35.9, 74.3)",
+      "x": 0.75,
+      "y": 0.14,
+      "w": 0.4,
+      "sub": "tuple: fixed",
+      "color": "violet"
+     },
+     {
+      "id": "st",
+      "label": "{1, 2, 3}",
+      "x": 0.25,
+      "y": 0.44,
+      "w": 0.44,
+      "sub": "set: unique only",
+      "color": "teal"
+     },
+     {
+      "id": "dc",
+      "label": "{\"name\": \"Hina\"}",
+      "x": 0.75,
+      "y": 0.44,
+      "w": 0.4,
+      "sub": "dict: key → value",
+      "color": "amber"
+     },
+     {
+      "id": "op",
+      "label": "fruits[0]",
+      "x": 0.3,
+      "y": 0.78,
+      "w": 0.5,
+      "sub": "code",
+      "color": "cyan"
+     },
+     {
+      "id": "res",
+      "label": "\"apple\"",
+      "x": 0.82,
+      "y": 0.78,
+      "w": 0.3,
+      "sub": "result",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "op",
+      "to": "res"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Lists",
+     "sub": "Ordered items",
+     "caption": "A list keeps items in order inside square brackets. fruits[0] is the first item.",
+     "show": [
+      "lst",
+      "op",
+      "res",
+      "op>res"
+     ],
+     "hot": [
+      "lst"
+     ],
+     "flow": [
+      "op>res"
+     ],
+     "say": "A list keeps many items in order, inside square brackets, separated by commas. Like strings, positions start at zero, so fruits zero is apple and fruits minus one is the last item.",
+     "points": [
+      "fruits = [\"apple\", \"mango\"]",
+      "fruits[0] and fruits[-1]",
+      "len(fruits) counts the items."
+     ],
+     "mistake": "Asking for fruits[2] in a list with only 2 items: IndexError."
+    },
+    {
+     "title": "Change a list",
+     "sub": "append, remove",
+     "caption": "Lists can grow and shrink: append() adds to the end, remove() takes an item out, and fruits[0] = ... replaces one.",
+     "hot": [
+      "lst"
+     ],
+     "flow": [
+      "op>res"
+     ],
+     "vals": {
+      "op": "fruits.append(\"kiwi\")",
+      "lst": "[\"apple\", \"mango\", \"kiwi\"]",
+      "res": "len = 3"
+     },
+     "say": "Lists are changeable. Append adds an item to the end, remove takes one out, and you can replace an item by its position. After appending kiwi, the list has three items.",
+     "points": [
+      "fruits.append(\"kiwi\")",
+      "fruits.remove(\"apple\")",
+      "fruits[0] = \"grape\""
+     ],
+     "mistake": "Writing fruits = fruits.append(\"kiwi\"). append changes the list and returns None."
+    },
+    {
+     "title": "Tuples",
+     "sub": "Fixed data",
+     "caption": "A tuple uses round brackets and cannot change after it is made. Use it for things like coordinates.",
+     "show": [
+      "tup"
+     ],
+     "hot": [
+      "tup"
+     ],
+     "flow": [
+      "op>res"
+     ],
+     "vals": {
+      "op": "point[0] = 1",
+      "res": "TypeError"
+     },
+     "tints": {
+      "res": "red"
+     },
+     "say": "A tuple looks like a list but uses round brackets, and it can never change once it is made. That is useful for data that should stay fixed, like a map coordinate. Trying to change it gives a type error.",
+     "points": [
+      "point = (35.9, 74.3)",
+      "point[0] works for reading.",
+      "point[0] = 1 → TypeError"
+     ],
+     "mistake": "Using a tuple for data you will need to add to later."
+    },
+    {
+     "title": "Sets",
+     "sub": "Unique values",
+     "caption": "A set keeps each value only once. It is great for removing duplicates and checking membership.",
+     "show": [
+      "st"
+     ],
+     "hot": [
+      "st"
+     ],
+     "flow": [
+      "op>res"
+     ],
+     "vals": {
+      "op": "set([1, 2, 2, 3])",
+      "res": "{1, 2, 3}"
+     },
+     "tints": {
+      "res": "green"
+     },
+     "say": "A set uses curly brackets and keeps each value only once. Put in one, two, two, three, and you get one, two, three. Sets are perfect for removing duplicates and for quickly checking if something is in a group.",
+     "points": [
+      "set([1, 2, 2, 3]) → {1, 2, 3}",
+      "numbers.add(4)",
+      "Sets have no order and no positions."
+     ],
+     "mistake": "Expecting a set to keep your items in order."
+    },
+    {
+     "title": "Dictionaries",
+     "sub": "Labelled values",
+     "caption": "A dict stores key: value pairs. Look up a value by its key, like finding a number by name.",
+     "show": [
+      "dc"
+     ],
+     "hot": [
+      "dc"
+     ],
+     "flow": [
+      "op>res"
+     ],
+     "vals": {
+      "op": "student[\"name\"]",
+      "res": "\"Hina\""
+     },
+     "say": "A dictionary stores pairs: a key and its value. You look things up by key, just like finding a phone number by a person's name. Student name gives Hina. Assigning to a new key adds a pair, and assigning to an existing key changes it.",
+     "points": [
+      "student[\"name\"] → \"Hina\"",
+      "student[\"city\"] = \"Karachi\" adds a pair.",
+      "Use a list when order matters, a dict when values need labels."
+     ],
+     "mistake": "Asking for a key that is not there: KeyError. Use student.get(\"x\") to be safe."
+    }
+   ]
+  },
+  {
+   "id": "py-funcs",
+   "title": "Functions",
+   "emoji": "08",
+   "accent": "teal",
+   "hook": "Name a piece of code once, then use it anywhere.",
+   "intro": "As programs grow, you will repeat the same steps again and again. Functions let you write those steps once, give them a name, and call them whenever you need. In this lesson you will define functions, pass in values, return results, and use default values.",
+   "keyPoints": [
+    "def name(parameters): defines a function.",
+    "The code inside runs only when you call it: name(arguments).",
+    "return sends a value back to the caller.",
+    "print shows a value; return gives it back to your code. No return means None.",
+    "Defaults: def tea(sugar=1). Variables inside a function stay inside."
+   ],
+   "quiz": {
+    "q": "What does a function give back if it has no return line?",
+    "options": [
+     "0",
+     "An empty string",
+     "None",
+     "An error"
+    ],
+    "answer": 2,
+    "why": "Without return, a function gives back None. Use return when the rest of the program needs the result."
+   },
+   "scene": {
+    "title": "DEFINE ONCE, CALL ANY TIME",
+    "nodes": [
+     {
+      "id": "def",
+      "label": "def area(l, w):",
+      "x": 0.3,
+      "y": 0.12,
+      "w": 0.46,
+      "sub": "define",
+      "color": "violet"
+     },
+     {
+      "id": "body",
+      "label": "return l * w",
+      "x": 0.3,
+      "y": 0.34,
+      "w": 0.42,
+      "sub": "body",
+      "color": "teal"
+     },
+     {
+      "id": "call",
+      "label": "room = area(5, 4)",
+      "x": 0.3,
+      "y": 0.6,
+      "w": 0.46,
+      "sub": "call",
+      "color": "cyan"
+     },
+     {
+      "id": "res",
+      "label": "20",
+      "x": 0.82,
+      "y": 0.47,
+      "w": 0.22,
+      "sub": "returned",
+      "color": "green"
+     },
+     {
+      "id": "dflt",
+      "label": "def tea(sugar=1):",
+      "x": 0.3,
+      "y": 0.86,
+      "w": 0.46,
+      "sub": "default value",
+      "color": "violet"
+     },
+     {
+      "id": "out2",
+      "label": "tea() → sugar 1",
+      "x": 0.8,
+      "y": 0.86,
+      "w": 0.34,
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "def",
+      "to": "body"
+     },
+     {
+      "from": "call",
+      "to": "def",
+      "label": "arguments"
+     },
+     {
+      "from": "body",
+      "to": "res",
+      "label": "return"
+     },
+     {
+      "from": "res",
+      "to": "call",
+      "label": "room"
+     },
+     {
+      "from": "dflt",
+      "to": "out2"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Define",
+     "sub": "def",
+     "caption": "def creates a function with a name and parameters. The code inside does not run yet.",
+     "show": [
+      "def",
+      "body",
+      "def>body"
+     ],
+     "hot": [
+      "def"
+     ],
+     "say": "Def defines a function. Here the function is called area, and it has two parameters, l and w, which are slots for values. Defining a function does not run it, it only teaches Python what area means.",
+     "points": [
+      "def name(parameters):",
+      "Indent the body.",
+      "Defining ≠ running."
+     ],
+     "mistake": "Defining a function and wondering why nothing happened. You still need to call it."
+    },
+    {
+     "title": "Call",
+     "sub": "Use it",
+     "caption": "area(5, 4) calls the function. 5 and 4 are arguments: they fill the slots l and w.",
+     "show": [
+      "call",
+      "call>def"
+     ],
+     "hot": [
+      "call"
+     ],
+     "flow": [
+      "call>def",
+      "def>body"
+     ],
+     "say": "To run a function, call it by name with brackets. Area of five and four sends five into l and four into w. The values you pass in are called arguments, and the slots that receive them are parameters.",
+     "points": [
+      "Parameters: names in the def line.",
+      "Arguments: values you pass in.",
+      "Order matters: first argument → first parameter."
+     ],
+     "mistake": "Passing the wrong number of arguments: TypeError."
+    },
+    {
+     "title": "Return",
+     "sub": "Send a value back",
+     "caption": "return sends the result back to where the function was called. room now holds 20.",
+     "show": [
+      "res",
+      "body>res",
+      "res>call"
+     ],
+     "hot": [
+      "res"
+     ],
+     "flow": [
+      "body>res",
+      "res>call"
+     ],
+     "say": "Return sends a result back to the line that called the function. Five times four is twenty, so area of five and four becomes twenty, and room stores it. Print only shows a value to a person, return hands it to your code to use again.",
+     "points": [
+      "return ends the function.",
+      "Store it: room = area(5, 4)",
+      "No return → None."
+     ],
+     "mistake": "Using print inside the function, then trying to do maths with the result."
+    },
+    {
+     "title": "Defaults",
+     "sub": "Optional arguments",
+     "caption": "A parameter can have a default value. If you leave that argument out, the default is used.",
+     "show": [
+      "dflt",
+      "out2",
+      "dflt>out2"
+     ],
+     "hot": [
+      "out2"
+     ],
+     "flow": [
+      "dflt>out2"
+     ],
+     "say": "Parameters can have default values. Make tea with sugar equals one means: if nobody says how much sugar, use one. Calling tea with sugar equals two overrides it. Defaults make functions easier to call.",
+     "points": [
+      "def tea(sugar=1, milk=True):",
+      "tea() uses the defaults.",
+      "tea(sugar=2) changes one of them."
+     ],
+     "mistake": "Putting a default parameter before one without a default."
+    },
+    {
+     "title": "Scope",
+     "sub": "Inside stays inside",
+     "caption": "A variable created inside a function only exists there. Using it outside gives a NameError.",
+     "hot": [
+      "call"
+     ],
+     "vals": {
+      "call": "print(tax)",
+      "res": "NameError"
+     },
+     "tints": {
+      "res": "red",
+      "call": "red"
+     },
+     "say": "Variables created inside a function only live inside it. If the function makes a variable called tax, you cannot use tax outside the function, you get a name error. To get a value out, return it.",
+     "points": [
+      "Local variables vanish when the function ends.",
+      "Return values you need outside."
+     ],
+     "mistake": "Relying on a variable created inside a function from the main program."
+    }
+   ]
+  },
+  {
+   "id": "py-modules",
+   "title": "Modules and Files",
+   "emoji": "09",
+   "accent": "teal",
+   "hook": "Borrow ready-made code, and save your data so it survives after the program ends.",
+   "intro": "Python comes with batteries included: thousands of ready made tools in modules. In this lesson you will import modules like math and random, install extra packages with pip, and read and write text files safely with with open.",
+   "keyPoints": [
+    "import math, then math.sqrt(25). import random, then random.randint(1, 6).",
+    "pip install requests adds packages from the internet.",
+    "with open(...) closes the file for you.",
+    "Modes: \"r\" read, \"w\" write (wipes the file!), \"a\" append.",
+    "Use encoding=\"utf-8\" for text files."
+   ],
+   "quiz": {
+    "q": "Which file mode deletes the old contents before writing?",
+    "options": [
+     "\"r\"",
+     "\"w\"",
+     "\"a\"",
+     "\"x\""
+    ],
+    "answer": 1,
+    "why": "\"w\" (write) starts the file from empty. Use \"a\" (append) to add to the end instead."
+   },
+   "scene": {
+    "title": "BORROW CODE, SAVE DATA",
+    "nodes": [
+     {
+      "id": "imp",
+      "label": "import math",
+      "x": 0.27,
+      "y": 0.12,
+      "w": 0.4,
+      "sub": "module",
+      "color": "violet"
+     },
+     {
+      "id": "mth",
+      "label": "math.sqrt(25)",
+      "x": 0.27,
+      "y": 0.34,
+      "w": 0.4,
+      "sub": "use it",
+      "color": "cyan"
+     },
+     {
+      "id": "r1",
+      "label": "5.0",
+      "x": 0.8,
+      "y": 0.34,
+      "w": 0.24,
+      "sub": "result",
+      "color": "green"
+     },
+     {
+      "id": "w",
+      "label": "open(\"notes.txt\", \"w\")",
+      "x": 0.3,
+      "y": 0.62,
+      "w": 0.5,
+      "sub": "with ... as file:",
+      "color": "teal"
+     },
+     {
+      "id": "file",
+      "label": "notes.txt",
+      "x": 0.82,
+      "y": 0.72,
+      "w": 0.24,
+      "sub": "on disk",
+      "color": "amber",
+      "shape": "db"
+     },
+     {
+      "id": "rd",
+      "label": "content = file.read()",
+      "x": 0.3,
+      "y": 0.88,
+      "w": 0.5,
+      "sub": "mode \"r\"",
+      "color": "cyan"
+     }
+    ],
+    "edges": [
+     {
+      "from": "imp",
+      "to": "mth"
+     },
+     {
+      "from": "mth",
+      "to": "r1"
+     },
+     {
+      "from": "w",
+      "to": "file",
+      "label": "write"
+     },
+     {
+      "from": "file",
+      "to": "rd",
+      "label": "read"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "import",
+     "sub": "Ready-made tools",
+     "caption": "import math loads the math module. Then math.sqrt(25) gives 5.0 and math.pi gives 3.14159...",
+     "show": [
+      "imp",
+      "mth",
+      "r1",
+      "imp>mth",
+      "mth>r1"
+     ],
+     "hot": [
+      "imp"
+     ],
+     "flow": [
+      "imp>mth",
+      "mth>r1"
+     ],
+     "say": "A module is a file of ready made Python code. Import math loads the maths module, and then you use its tools with a dot: math dot square root of twenty five gives five, and math dot pi gives pi.",
+     "points": [
+      "import math → math.sqrt(), math.pi",
+      "from math import sqrt → sqrt(25)",
+      "Python ships with hundreds of modules."
+     ],
+     "mistake": "Naming your own file math.py or random.py: it hides the real module."
+    },
+    {
+     "title": "random and pip",
+     "sub": "More modules",
+     "caption": "random.randint(1, 6) rolls a die. pip install adds packages made by other people, like requests.",
+     "hot": [
+      "r1"
+     ],
+     "flow": [
+      "imp>mth",
+      "mth>r1"
+     ],
+     "vals": {
+      "imp": "import random",
+      "mth": "random.randint(1, 6)",
+      "r1": "4"
+     },
+     "say": "The random module picks random values: random dot randint one to six is like rolling a dice. And when Python does not have something built in, pip, the package installer, downloads it. In a terminal, pip install requests adds a popular package for talking to websites.",
+     "points": [
+      "random.randint(1, 6), random.choice(list)",
+      "pip install requests (in the terminal)",
+      "Packages live at pypi.org."
+     ],
+     "mistake": "Typing pip install inside a Python file. Run it in the terminal."
+    },
+    {
+     "title": "Write a file",
+     "sub": "Save data",
+     "caption": "with open(\"notes.txt\", \"w\") as file: then file.write(...). The with block closes the file for you.",
+     "show": [
+      "w",
+      "file",
+      "w>file"
+     ],
+     "hot": [
+      "file"
+     ],
+     "flow": [
+      "w>file"
+     ],
+     "say": "Variables vanish when the program ends, files do not. With open notes dot t x t in write mode, as file, opens the file, and file dot write saves text into it. The with block closes the file automatically when it ends, even if an error happens.",
+     "points": [
+      "file.write(\"I am learning Python.\\n\")",
+      "\\n starts a new line.",
+      "with closes the file automatically."
+     ],
+     "mistake": "Opening files without with and forgetting to close them."
+    },
+    {
+     "title": "Read a file",
+     "sub": "Load it back",
+     "caption": "Open the same file in \"r\" mode and file.read() gives all its text back as one string.",
+     "show": [
+      "rd",
+      "file>rd"
+     ],
+     "hot": [
+      "rd"
+     ],
+     "flow": [
+      "file>rd"
+     ],
+     "say": "To load the data back, open the file in read mode. File dot read gives you the whole content as one string. You can also loop over the file to get one line at a time.",
+     "points": [
+      "open(\"notes.txt\", \"r\", encoding=\"utf-8\")",
+      "file.read() → one string",
+      "for line in file: → one line at a time"
+     ],
+     "mistake": "Reading a file that does not exist: FileNotFoundError."
+    },
+    {
+     "title": "Modes",
+     "sub": "r, w and a",
+     "caption": "\"w\" wipes the file and starts fresh. \"a\" appends to the end. \"r\" only reads. Pick carefully.",
+     "hot": [
+      "w"
+     ],
+     "flow": [
+      "w>file"
+     ],
+     "vals": {
+      "w": "open(\"notes.txt\", \"a\")"
+     },
+     "say": "Be careful with modes. W, for write, wipes the file and starts from empty every time. A, for append, adds new text to the end and keeps what was there. R only reads. Use append for things like a log or a list of expenses.",
+     "points": [
+      "\"r\": read (default)",
+      "\"w\": write, deletes old content",
+      "\"a\": append to the end"
+     ],
+     "mistake": "Using \"w\" for a log file and losing everything each run."
+    }
+   ]
+  },
+  {
+   "id": "py-errors",
+   "title": "Errors and try / except",
+   "emoji": "10",
+   "accent": "teal",
+   "hook": "Errors are not failures. They are Python telling you exactly what went wrong.",
+   "intro": "Everyone sees errors, including professionals. In this lesson you will learn to read an error message, recognise the common error types, and use try and except so your program handles bad input instead of crashing.",
+   "keyPoints": [
+    "Read the LAST line of an error first, then check the line number.",
+    "SyntaxError, IndentationError, NameError, TypeError, ValueError, IndexError, KeyError, AttributeError.",
+    "try: risky code. except SomeError: what to do instead.",
+    "Catch specific errors, not everything.",
+    "else runs if no error; finally always runs."
+   ],
+   "quiz": {
+    "q": "int(\"hello\") raises which error?",
+    "options": [
+     "TypeError",
+     "ValueError",
+     "NameError",
+     "SyntaxError"
+    ],
+    "answer": 1,
+    "why": "The type is right (a string) but the value cannot become a number, so it is a ValueError."
+   },
+   "scene": {
+    "title": "HANDLING ERRORS",
+    "nodes": [
+     {
+      "id": "inp",
+      "label": "n = int(input())",
+      "x": 0.27,
+      "y": 0.1,
+      "w": 0.44,
+      "sub": "risky",
+      "color": "cyan"
+     },
+     {
+      "id": "try",
+      "label": "try:  print(100 / n)",
+      "x": 0.27,
+      "y": 0.34,
+      "w": 0.46,
+      "sub": "try block",
+      "color": "violet"
+     },
+     {
+      "id": "ok",
+      "label": "Result",
+      "x": 0.82,
+      "y": 0.34,
+      "w": 0.26,
+      "sub": "no error",
+      "color": "green"
+     },
+     {
+      "id": "ve",
+      "label": "except ValueError",
+      "x": 0.27,
+      "y": 0.6,
+      "w": 0.46,
+      "sub": "not a number",
+      "color": "amber"
+     },
+     {
+      "id": "m1",
+      "label": "\"Enter a number\"",
+      "x": 0.8,
+      "y": 0.6,
+      "w": 0.32,
+      "color": "dim"
+     },
+     {
+      "id": "zd",
+      "label": "except ZeroDivisionError",
+      "x": 0.27,
+      "y": 0.86,
+      "w": 0.5,
+      "sub": "n was 0",
+      "color": "amber"
+     },
+     {
+      "id": "m2",
+      "label": "\"Cannot divide by 0\"",
+      "x": 0.8,
+      "y": 0.86,
+      "w": 0.34,
+      "color": "dim"
+     }
+    ],
+    "edges": [
+     {
+      "from": "inp",
+      "to": "try"
+     },
+     {
+      "from": "try",
+      "to": "ok",
+      "label": "no error"
+     },
+     {
+      "from": "try",
+      "to": "ve",
+      "label": "error!"
+     },
+     {
+      "from": "ve",
+      "to": "m1"
+     },
+     {
+      "from": "ve",
+      "to": "zd",
+      "label": "not this one"
+     },
+     {
+      "from": "zd",
+      "to": "m2"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "A crash",
+     "sub": "Read the error",
+     "caption": "Typing hello where a number is expected crashes with ValueError. The last line of the message says what happened.",
+     "show": [
+      "inp"
+     ],
+     "hot": [
+      "inp"
+     ],
+     "vals": {
+      "inp": "int(\"hello\")"
+     },
+     "tints": {
+      "inp": "red"
+     },
+     "say": "Here the user typed hello instead of a number, and the program crashed with a value error. Do not panic at the wall of red text. Read the last line first, it names the error and explains it, then look at the line number to see where.",
+     "points": [
+      "Last line: error type and message.",
+      "Line number: where it happened.",
+      "Most errors are typos."
+     ],
+     "mistake": "Reading the error from the top and getting lost."
+    },
+    {
+     "title": "try",
+     "sub": "Protect risky code",
+     "caption": "Put risky code inside try. If nothing goes wrong, it simply runs as normal.",
+     "show": [
+      "try",
+      "ok",
+      "inp>try",
+      "try>ok"
+     ],
+     "hot": [
+      "ok"
+     ],
+     "flow": [
+      "inp>try",
+      "try>ok"
+     ],
+     "vals": {
+      "inp": "n = int(input())"
+     },
+     "tints": {
+      "inp": "cyan"
+     },
+     "say": "Put code that might fail inside a try block. If everything works, the code runs normally and the except blocks are skipped. Here the user types four, and one hundred divided by four prints twenty five.",
+     "points": [
+      "try: then the risky lines, indented.",
+      "No error → except is skipped."
+     ],
+     "mistake": "Putting the whole program inside one giant try."
+    },
+    {
+     "title": "except",
+     "sub": "Catch the error",
+     "caption": "If a ValueError happens, Python jumps to except ValueError and runs that block instead of crashing.",
+     "show": [
+      "ve",
+      "m1",
+      "try>ve",
+      "ve>m1"
+     ],
+     "hot": [
+      "ve"
+     ],
+     "flow": [
+      "try>ve",
+      "ve>m1"
+     ],
+     "say": "If an error happens inside try, Python stops that block and looks for a matching except. If the user typed hello, it is a value error, so the program prints a friendly message instead of crashing.",
+     "points": [
+      "except ValueError: handles bad numbers.",
+      "The program keeps running afterwards."
+     ],
+     "mistake": "Writing a bare except: that hides every bug, even typos."
+    },
+    {
+     "title": "More than one",
+     "sub": "Different errors",
+     "caption": "You can have several excepts. Python checks them in order and runs the first one that matches.",
+     "show": [
+      "zd",
+      "m2",
+      "ve>zd",
+      "zd>m2"
+     ],
+     "hot": [
+      "zd"
+     ],
+     "flow": [
+      "try>ve",
+      "ve>zd",
+      "zd>m2"
+     ],
+     "say": "You can handle different errors in different ways. If the user types zero, the division fails with a zero division error. Python skips the value error block because it does not match, and runs the zero division block.",
+     "points": [
+      "One except per error type.",
+      "Checked top to bottom.",
+      "else: runs when no error; finally: always runs."
+     ],
+     "mistake": "Catching a general Exception first, so the specific ones never run."
+    },
+    {
+     "title": "Error names",
+     "sub": "Know the usual suspects",
+     "caption": "SyntaxError: missing colon or bracket. NameError: unknown name. TypeError: wrong type. IndexError / KeyError: missing item.",
+     "hot": [
+      "ve",
+      "zd"
+     ],
+     "say": "Learn the usual suspects. Syntax error means the code is not valid, like a missing colon or bracket. Indentation error means the spaces do not line up. Name error is a misspelled or missing variable. Type error mixes types. Index error and key error ask for a position or key that does not exist.",
+     "points": [
+      "SyntaxError, IndentationError",
+      "NameError, AttributeError",
+      "TypeError, ValueError",
+      "IndexError, KeyError"
+     ],
+     "mistake": "Ignoring the error type and changing random lines."
+    }
+   ]
+  },
+  {
+   "id": "py-classes",
+   "title": "Classes and Objects",
+   "emoji": "11",
+   "accent": "teal",
+   "hook": "A class is a blueprint. Objects are the real things built from it.",
+   "intro": "Classes let you group data and the functions that work on it into one neat package. In this lesson you will build a Dog class, create objects from it, and see how init, self and methods work together.",
+   "keyPoints": [
+    "class Dog: is the blueprint; Dog(\"Bruno\", 3) builds an object.",
+    "__init__ runs automatically and sets the starting values.",
+    "self means \"this particular object\".",
+    "Attributes = data (my_dog.name). Methods = functions (my_dog.bark()).",
+    "Each object keeps its own data."
+   ],
+   "quiz": {
+    "q": "What is self inside a method?",
+    "options": [
+     "The class itself",
+     "The object the method was called on",
+     "A global variable",
+     "The first argument you must pass by hand"
+    ],
+    "answer": 1,
+    "why": "self is the particular object, so self.name is Bruno for my_dog and Luna for other_dog. Python passes it for you."
+   },
+   "scene": {
+    "title": "BLUEPRINT AND OBJECTS",
+    "nodes": [
+     {
+      "id": "cls",
+      "label": "class Dog:",
+      "x": 0.5,
+      "y": 0.1,
+      "w": 0.3,
+      "sub": "the blueprint",
+      "color": "violet"
+     },
+     {
+      "id": "init",
+      "label": "__init__(self, name, age)",
+      "x": 0.5,
+      "y": 0.32,
+      "w": 0.5,
+      "sub": "sets starting values",
+      "color": "teal"
+     },
+     {
+      "id": "d1",
+      "label": "Bruno",
+      "x": 0.22,
+      "y": 0.58,
+      "w": 0.28,
+      "sub": "my_dog · age 3",
+      "color": "amber"
+     },
+     {
+      "id": "d2",
+      "label": "Luna",
+      "x": 0.78,
+      "y": 0.58,
+      "w": 0.28,
+      "sub": "other_dog · age 5",
+      "color": "amber"
+     },
+     {
+      "id": "m",
+      "label": "my_dog.bark()",
+      "x": 0.27,
+      "y": 0.86,
+      "w": 0.4,
+      "sub": "method call",
+      "color": "cyan"
+     },
+     {
+      "id": "out",
+      "label": "Bruno says woof!",
+      "x": 0.78,
+      "y": 0.86,
+      "w": 0.36,
+      "sub": "output",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "cls",
+      "to": "init"
+     },
+     {
+      "from": "init",
+      "to": "d1",
+      "label": "Dog(\"Bruno\", 3)"
+     },
+     {
+      "from": "init",
+      "to": "d2",
+      "label": "Dog(\"Luna\", 5)"
+     },
+     {
+      "from": "m",
+      "to": "out"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Blueprint",
+     "sub": "class",
+     "caption": "class Dog: describes what every dog has and can do. On its own it is just a plan.",
+     "show": [
+      "cls"
+     ],
+     "hot": [
+      "cls"
+     ],
+     "say": "A class is a blueprint. Class Dog describes what every dog has, like a name and an age, and what every dog can do, like bark. On its own the blueprint is not a dog yet, it is a plan for making dogs.",
+     "points": [
+      "class Name: (capital letter by convention)",
+      "Groups data and functions together."
+     ],
+     "mistake": "Thinking the class itself is an object you use directly."
+    },
+    {
+     "title": "__init__",
+     "sub": "Starting values",
+     "caption": "__init__ runs automatically when an object is made. self.name = name stores the value on that object.",
+     "show": [
+      "init",
+      "cls>init"
+     ],
+     "hot": [
+      "init"
+     ],
+     "flow": [
+      "cls>init"
+     ],
+     "say": "The init method, written with two underscores on each side, runs automatically every time you create an object. Inside, self dot name equals name stores the name on that new object. Self simply means this particular object.",
+     "points": [
+      "def __init__(self, name, age):",
+      "self.name = name",
+      "You never pass self yourself."
+     ],
+     "mistake": "Writing name = name instead of self.name = name, so nothing is saved."
+    },
+    {
+     "title": "Objects",
+     "sub": "Build real ones",
+     "caption": "Dog(\"Bruno\", 3) and Dog(\"Luna\", 5) are two separate objects. Each keeps its own name and age.",
+     "show": [
+      "d1",
+      "d2",
+      "init>d1",
+      "init>d2"
+     ],
+     "hot": [
+      "d1",
+      "d2"
+     ],
+     "flow": [
+      "init>d1",
+      "init>d2"
+     ],
+     "say": "Now build real dogs. Dog Bruno three creates one object, and Dog Luna five creates another. They come from the same blueprint, but each keeps its own data, so Bruno is three and Luna is five.",
+     "points": [
+      "my_dog = Dog(\"Bruno\", 3)",
+      "my_dog.age → 3",
+      "Each object has its own attributes."
+     ],
+     "mistake": "Expecting a change to one object to change the other."
+    },
+    {
+     "title": "Methods",
+     "sub": "Things it can do",
+     "caption": "A method is a function inside a class. my_dog.bark() uses self.name, so Bruno barks his own name.",
+     "show": [
+      "m",
+      "out",
+      "m>out"
+     ],
+     "hot": [
+      "out",
+      "d1"
+     ],
+     "flow": [
+      "m>out"
+     ],
+     "say": "A method is a function that belongs to the class. Bark uses self dot name, so when you call my dog dot bark, it prints Bruno says woof. Call it on Luna and you get Luna says woof. Same code, different object.",
+     "points": [
+      "def bark(self): print(f\"{self.name} says woof!\")",
+      "Call with object.method()"
+     ],
+     "mistake": "Forgetting self as the first parameter of a method."
+    },
+    {
+     "title": "Changing state",
+     "sub": "Objects remember",
+     "caption": "Methods and assignments can update attributes, and the object remembers. Luna is not affected.",
+     "hot": [
+      "d1"
+     ],
+     "flow": [
+      "m>out"
+     ],
+     "vals": {
+      "m": "my_dog.age = 4",
+      "out": "Bruno is now 4"
+     },
+     "say": "Objects remember changes. A bank account object can deposit and withdraw, and its balance stays updated. Here we set my dog dot age to four. Bruno is now four, but Luna is still five, because each object has its own data.",
+     "points": [
+      "my_dog.age = 4",
+      "self.balance = self.balance + amount",
+      "Other objects are unchanged."
+     ],
+     "mistake": "Writing balance instead of self.balance inside a method."
+    }
+   ]
+  },
+  {
+   "id": "py-oop",
+   "title": "Properties and Inheritance",
+   "emoji": "12",
+   "accent": "teal",
+   "hook": "Calculated attributes, safe setters, and classes that build on other classes.",
+   "intro": "Two tools make classes much more powerful. Properties let an attribute be calculated or checked automatically. Inheritance lets one class build on another, so you do not repeat yourself. In this lesson you will use both.",
+   "keyPoints": [
+    "@property: read a method like an attribute, with no brackets.",
+    "@name.setter: check values before storing them; raise ValueError for bad ones.",
+    "class Cat(Animal): Cat inherits everything from Animal.",
+    "A child can add new methods or override existing ones.",
+    "super().__init__(...) runs the parent version."
+   ],
+   "quiz": {
+    "q": "In class Cat(Animal), what does super().__init__(name) do?",
+    "options": [
+     "Deletes the parent class",
+     "Runs Animal's __init__ so name is set up",
+     "Creates a new Animal object",
+     "Nothing"
+    ],
+    "answer": 1,
+    "why": "super() gives you the parent class, so the child can reuse its setup instead of copying it."
+   },
+   "scene": {
+    "title": "BUILDING ON CLASSES",
+    "nodes": [
+     {
+      "id": "an",
+      "label": "class Animal",
+      "x": 0.25,
+      "y": 0.12,
+      "w": 0.38,
+      "sub": "name · speak()",
+      "color": "violet"
+     },
+     {
+      "id": "o1",
+      "label": "Rex makes a sound",
+      "x": 0.76,
+      "y": 0.12,
+      "w": 0.4,
+      "sub": "Animal(\"Rex\")",
+      "color": "green"
+     },
+     {
+      "id": "cat",
+      "label": "class Cat(Animal)",
+      "x": 0.25,
+      "y": 0.42,
+      "w": 0.42,
+      "sub": "adds colour",
+      "color": "teal"
+     },
+     {
+      "id": "o2",
+      "label": "Mishi the white cat says meow",
+      "x": 0.76,
+      "y": 0.42,
+      "w": 0.42,
+      "sub": "Cat(\"Mishi\", \"white\")",
+      "color": "green"
+     },
+     {
+      "id": "prop",
+      "label": "shape.area",
+      "x": 0.25,
+      "y": 0.78,
+      "w": 0.38,
+      "sub": "@property",
+      "color": "cyan"
+     },
+     {
+      "id": "pv",
+      "label": "12",
+      "x": 0.76,
+      "y": 0.78,
+      "w": 0.3,
+      "sub": "width 4 × height 3",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "an",
+      "to": "o1"
+     },
+     {
+      "from": "an",
+      "to": "cat",
+      "label": "inherits"
+     },
+     {
+      "from": "cat",
+      "to": "o2"
+     },
+     {
+      "from": "prop",
+      "to": "pv"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Property",
+     "sub": "Calculated value",
+     "caption": "@property lets you read a method like an attribute. shape.area is worked out fresh every time.",
+     "show": [
+      "prop",
+      "pv",
+      "prop>pv"
+     ],
+     "hot": [
+      "pv"
+     ],
+     "flow": [
+      "prop>pv"
+     ],
+     "say": "Put at property above a method, and you can read it like an attribute, with no brackets. Shape dot area multiplies width by height every time you ask, so it is always up to date. Change the width to ten, and area becomes thirty automatically.",
+     "points": [
+      "@property above def area(self):",
+      "Read it as shape.area (no brackets).",
+      "Always in sync with the data."
+     ],
+     "mistake": "Storing area as a plain attribute that goes stale when width changes."
+    },
+    {
+     "title": "Setter",
+     "sub": "Check new values",
+     "caption": "A setter runs on every assignment. It can reject bad values with raise ValueError.",
+     "hot": [
+      "pv"
+     ],
+     "flow": [
+      "prop>pv"
+     ],
+     "vals": {
+      "prop": "person.age = -5",
+      "pv": "ValueError"
+     },
+     "tints": {
+      "pv": "red"
+     },
+     "say": "A setter runs whenever someone assigns a value. It can check the value first. If somebody sets a person's age to minus five, the setter raises a value error instead of storing nonsense. The underscore in underscore age marks the real value as internal.",
+     "points": [
+      "@age.setter then def age(self, value):",
+      "raise ValueError(\"Age cannot be negative\")",
+      "self._age stores the real value."
+     ],
+     "mistake": "Adding properties everywhere. Start with plain attributes; add a property only when you need to calculate or check."
+    },
+    {
+     "title": "Parent class",
+     "sub": "Shared behaviour",
+     "caption": "Animal has a name and a speak() method. Every animal can use them.",
+     "show": [
+      "an",
+      "o1",
+      "an>o1"
+     ],
+     "hot": [
+      "an"
+     ],
+     "flow": [
+      "an>o1"
+     ],
+     "say": "Now inheritance. The Animal class has a name and a speak method that prints a general sound. Animal Rex speak prints Rex makes a sound.",
+     "points": [
+      "The parent holds shared code.",
+      "Write common things once."
+     ],
+     "mistake": "Copy-pasting the same methods into many similar classes."
+    },
+    {
+     "title": "Child class",
+     "sub": "Inherit and add",
+     "caption": "class Cat(Animal) gets everything from Animal. super().__init__(name) reuses the parent setup, then Cat adds colour.",
+     "show": [
+      "cat",
+      "an>cat"
+     ],
+     "hot": [
+      "cat"
+     ],
+     "flow": [
+      "an>cat"
+     ],
+     "say": "Class Cat, with Animal in brackets, inherits everything Animal has. In its init, super dot init of name lets the parent set up the name, and then Cat adds its own colour. You reuse code instead of rewriting it.",
+     "points": [
+      "class Cat(Animal):",
+      "super().__init__(name)",
+      "self.colour = colour"
+     ],
+     "mistake": "Forgetting super().__init__, so self.name never gets set."
+    },
+    {
+     "title": "Override",
+     "sub": "Replace a method",
+     "caption": "Cat writes its own speak(). Python uses the child version when the object is a Cat.",
+     "show": [
+      "o2",
+      "cat>o2"
+     ],
+     "hot": [
+      "o2"
+     ],
+     "flow": [
+      "cat>o2",
+      "an>o1"
+     ],
+     "say": "A child can replace a parent method by writing one with the same name. Cat has its own speak, so Mishi says meow, while Rex still uses the Animal version. Python always uses the most specific version for each object.",
+     "points": [
+      "Same method name in the child overrides it.",
+      "Call super().speak() to use the parent version too."
+     ],
+     "mistake": "Changing the parent method when only one child should behave differently."
+    }
+   ]
+  },
+  {
+   "id": "py-pro",
+   "title": "Pro Tools: Comprehensions, Lambda and Sorting",
+   "emoji": "13",
+   "accent": "teal",
+   "hook": "The short, powerful patterns real Python code is full of.",
+   "intro": "You know the basics. Now meet the tools that make Python code short and expressive: list comprehensions, enumerate and zip, small lambda functions, and sorting with a key. You will see these in almost every real project.",
+   "keyPoints": [
+    "[n * n for n in nums] builds a new list in one line.",
+    "Add a filter: [n for n in nums if n % 2 == 0].",
+    "enumerate(items, start=1) gives number + item; zip(a, b) pairs two lists.",
+    "lambda x: x * 2 is a tiny one-line function.",
+    "sorted(people, key=lambda p: p[\"age\"]) sorts by any field.",
+    "{k: v for ...} builds a dict the same way."
+   ],
+   "quiz": {
+    "q": "What does [n for n in [1, 2, 3, 4] if n % 2 == 0] give?",
+    "options": [
+     "[1, 3]",
+     "[2, 4]",
+     "[1, 2, 3, 4]",
+     "[4, 16]"
+    ],
+    "answer": 1,
+    "why": "The if keeps only numbers where n % 2 == 0, the even ones: 2 and 4."
+   },
+   "scene": {
+    "title": "SHORT AND POWERFUL",
+    "nodes": [
+     {
+      "id": "nums",
+      "label": "[1, 2, 3, 4, 5]",
+      "x": 0.27,
+      "y": 0.1,
+      "w": 0.42,
+      "sub": "nums",
+      "color": "amber"
+     },
+     {
+      "id": "comp",
+      "label": "[n * n for n in nums]",
+      "x": 0.3,
+      "y": 0.36,
+      "w": 0.52,
+      "sub": "comprehension",
+      "color": "cyan"
+     },
+     {
+      "id": "res",
+      "label": "[1, 4, 9, 16, 25]",
+      "x": 0.82,
+      "y": 0.36,
+      "w": 0.32,
+      "sub": "new list",
+      "color": "green"
+     },
+     {
+      "id": "lam",
+      "label": "lambda p: p[\"age\"]",
+      "x": 0.3,
+      "y": 0.64,
+      "w": 0.46,
+      "sub": "tiny function",
+      "color": "violet"
+     },
+     {
+      "id": "srt",
+      "label": "sorted(people, key=...)",
+      "x": 0.3,
+      "y": 0.88,
+      "w": 0.5,
+      "sub": "sort by a field",
+      "color": "teal"
+     },
+     {
+      "id": "res2",
+      "label": "Ali 19, Sara 24",
+      "x": 0.82,
+      "y": 0.88,
+      "w": 0.32,
+      "sub": "youngest first",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "nums",
+      "to": "comp"
+     },
+     {
+      "from": "comp",
+      "to": "res"
+     },
+     {
+      "from": "lam",
+      "to": "srt",
+      "label": "key"
+     },
+     {
+      "from": "srt",
+      "to": "res2"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Comprehension",
+     "sub": "A loop in one line",
+     "caption": "[n * n for n in nums] runs a loop and collects each result into a new list.",
+     "show": [
+      "nums",
+      "comp",
+      "res",
+      "nums>comp",
+      "comp>res"
+     ],
+     "hot": [
+      "res"
+     ],
+     "flow": [
+      "nums>comp",
+      "comp>res"
+     ],
+     "say": "A list comprehension is a loop squeezed into one line. N times n for n in nums means: go through nums, square each number, and collect the results into a new list. It replaces four lines of loop and append.",
+     "points": [
+      "[expression for item in items]",
+      "Same as a for loop with append().",
+      "The original list is unchanged."
+     ],
+     "mistake": "Writing very long comprehensions nobody can read. Use a normal loop then."
+    },
+    {
+     "title": "Filter",
+     "sub": "Add an if",
+     "caption": "Put an if at the end to keep only some items. Here only even numbers survive.",
+     "hot": [
+      "res"
+     ],
+     "flow": [
+      "nums>comp",
+      "comp>res"
+     ],
+     "vals": {
+      "comp": "[n for n in nums if n % 2 == 0]",
+      "res": "[2, 4]"
+     },
+     "say": "Add an if at the end to filter. N for n in nums if n is even keeps only two and four. This pattern, transform and filter in one line, is everywhere in real Python code.",
+     "points": [
+      "[n for n in nums if n % 2 == 0] → [2, 4]",
+      "{w: len(w) for w in words} builds a dict."
+     ],
+     "mistake": "Putting the if in the wrong place: it goes after the for."
+    },
+    {
+     "title": "enumerate, zip",
+     "sub": "Loop helpers",
+     "caption": "enumerate gives a counter with each item. zip walks two lists side by side.",
+     "hot": [
+      "comp"
+     ],
+     "flow": [
+      "nums>comp",
+      "comp>res"
+     ],
+     "vals": {
+      "comp": "zip(names, scores)",
+      "res": "(\"Ali\", 90) (\"Sara\", 85)"
+     },
+     "say": "Two loop helpers save a lot of work. Enumerate gives you a number with each item, perfect for numbered lists. Zip walks through two lists side by side, pairing names with scores, for example.",
+     "points": [
+      "for i, x in enumerate(items, start=1):",
+      "for name, score in zip(names, scores):"
+     ],
+     "mistake": "Using range(len(items)) just to get a counter."
+    },
+    {
+     "title": "lambda",
+     "sub": "Tiny functions",
+     "caption": "lambda p: p[\"age\"] is a one-line function with no name. It is handy when a function needs another function.",
+     "show": [
+      "lam"
+     ],
+     "hot": [
+      "lam"
+     ],
+     "say": "Lambda makes a tiny function in one line, without a name. Lambda p, colon, p age means: given p, give back its age. You use lambdas when a tool like sorted needs a small function as an argument.",
+     "points": [
+      "lambda x: x * 2  is like  def f(x): return x * 2",
+      "Only one expression; no statements."
+     ],
+     "mistake": "Writing big multi-step logic in a lambda. Use def for that."
+    },
+    {
+     "title": "Sort by key",
+     "sub": "sorted()",
+     "caption": "sorted(people, key=lambda p: p[\"age\"]) sorts a list of dicts by age. Add reverse=True for largest first.",
+     "show": [
+      "srt",
+      "res2",
+      "lam>srt",
+      "srt>res2"
+     ],
+     "hot": [
+      "res2"
+     ],
+     "flow": [
+      "lam>srt",
+      "srt>res2"
+     ],
+     "say": "Sorted returns a new sorted list. With key, you choose what to sort by. Here key is the lambda that picks each person's age, so the youngest comes first. Add reverse equals True for the oldest first.",
+     "points": [
+      "sorted(nums) / sorted(nums, reverse=True)",
+      "key= picks the field to sort by.",
+      "list.sort() sorts in place."
+     ],
+     "mistake": "Writing people = people.sort(), which sets people to None."
+    }
+   ]
+  },
+  {
+   "id": "py-project",
+   "title": "Project: Expense Tracker",
+   "emoji": "14",
+   "accent": "teal",
+   "hook": "Put it all together: a real program that loops, checks input, stores data and adds it up.",
+   "intro": "Time to build something real. This expense tracker uses almost everything you have learned: a list to store data, a while loop, input, an if with break, try and except for bad input, and sum to add it all up. Type it yourself, run it, then make it your own.",
+   "keyPoints": [
+    "A list stores the amounts.",
+    "while True: repeats until break.",
+    "try / except catches non-numbers.",
+    "sum(expenses) adds the list; f\"{x:.2f}\" shows 2 decimals.",
+    "Upgrade: descriptions, largest expense, save to a file, a to-do list class."
+   ],
+   "quiz": {
+    "q": "In the tracker, what stops the while True loop?",
+    "options": [
+     "An error",
+     "Typing \"done\", which runs break",
+     "Reaching 10 expenses",
+     "Nothing, it runs forever"
+    ],
+    "answer": 1,
+    "why": "while True never ends on its own. When the user types done, the if runs break and the program moves on to the total."
+   },
+   "scene": {
+    "title": "EXPENSE TRACKER",
+    "nodes": [
+     {
+      "id": "lst",
+      "label": "expenses = []",
+      "x": 0.25,
+      "y": 0.1,
+      "w": 0.38,
+      "sub": "empty list",
+      "color": "amber"
+     },
+     {
+      "id": "loop",
+      "label": "while True:",
+      "x": 0.25,
+      "y": 0.32,
+      "w": 0.34,
+      "sub": "repeat",
+      "color": "violet"
+     },
+     {
+      "id": "ask",
+      "label": "entry = input(...)",
+      "x": 0.25,
+      "y": 0.54,
+      "w": 0.42,
+      "sub": "amount or done",
+      "color": "cyan"
+     },
+     {
+      "id": "conv",
+      "label": "float(entry)",
+      "x": 0.25,
+      "y": 0.8,
+      "w": 0.36,
+      "sub": "try / except",
+      "color": "teal"
+     },
+     {
+      "id": "add",
+      "label": "expenses.append(x)",
+      "x": 0.76,
+      "y": 0.8,
+      "w": 0.4,
+      "sub": "store it",
+      "color": "green"
+     },
+     {
+      "id": "done",
+      "label": "\"done\" → break",
+      "x": 0.76,
+      "y": 0.32,
+      "w": 0.34,
+      "sub": "leave loop",
+      "color": "red"
+     },
+     {
+      "id": "total",
+      "label": "Total: Rs. 650.00",
+      "x": 0.76,
+      "y": 0.1,
+      "w": 0.36,
+      "sub": "sum(expenses)",
+      "color": "green"
+     }
+    ],
+    "edges": [
+     {
+      "from": "lst",
+      "to": "loop"
+     },
+     {
+      "from": "loop",
+      "to": "ask"
+     },
+     {
+      "from": "ask",
+      "to": "conv",
+      "label": "number"
+     },
+     {
+      "from": "conv",
+      "to": "add"
+     },
+     {
+      "from": "add",
+      "to": "lst",
+      "label": "stored"
+     },
+     {
+      "from": "ask",
+      "to": "done",
+      "label": "done"
+     },
+     {
+      "from": "done",
+      "to": "total"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "Storage",
+     "sub": "An empty list",
+     "caption": "Start with an empty list to hold the amounts, and a while True loop that keeps asking.",
+     "show": [
+      "lst",
+      "loop",
+      "lst>loop"
+     ],
+     "hot": [
+      "lst"
+     ],
+     "say": "Every program needs somewhere to keep its data. We start with an empty list called expenses. Then while True starts a loop that would run forever, we will give it a way out soon.",
+     "points": [
+      "expenses = []",
+      "while True: loops until break."
+     ],
+     "mistake": "Creating the list inside the loop, so it is emptied every round."
+    },
+    {
+     "title": "Ask",
+     "sub": "input()",
+     "caption": "Each round asks the user for an amount, or the word done.",
+     "show": [
+      "ask",
+      "loop>ask"
+     ],
+     "hot": [
+      "ask"
+     ],
+     "flow": [
+      "loop>ask"
+     ],
+     "say": "Each round, the program asks for an expense amount, or the word done. Remember, input always gives back text, so we cannot add it up yet.",
+     "points": [
+      "entry = input(\"Expense amount, or done: \")",
+      "Still a string at this point."
+     ],
+     "mistake": "Converting before checking for \"done\", which crashes on the word."
+    },
+    {
+     "title": "Check and store",
+     "sub": "try / except",
+     "caption": "Inside try, float(entry) converts the text. Bad input is caught by except ValueError. Good amounts are appended.",
+     "show": [
+      "conv",
+      "add",
+      "ask>conv",
+      "conv>add",
+      "add>lst"
+     ],
+     "hot": [
+      "add"
+     ],
+     "flow": [
+      "ask>conv",
+      "conv>add",
+      "add>lst"
+     ],
+     "say": "Inside a try block, float of entry turns the text into a number. If the user typed something silly, the value error is caught and we ask again. Negative amounts are skipped with continue. Good amounts are appended to the list.",
+     "points": [
+      "amount = float(entry)",
+      "if amount < 0: continue",
+      "expenses.append(amount)",
+      "except ValueError: print(\"Enter a number or done.\")"
+     ],
+     "mistake": "Forgetting try, so one typo crashes the whole tracker."
+    },
+    {
+     "title": "Done",
+     "sub": "break and total",
+     "caption": "Typing done runs break. After the loop, a for loop prints each expense and sum() prints the total.",
+     "show": [
+      "done",
+      "total",
+      "ask>done",
+      "done>total"
+     ],
+     "hot": [
+      "total"
+     ],
+     "flow": [
+      "ask>done",
+      "done>total"
+     ],
+     "say": "When the user types done, the if runs break and the loop ends. After the loop, a for loop prints every expense, and sum of expenses adds them up. The f string with colon point two f shows exactly two decimal places.",
+     "points": [
+      "if entry.lower() == \"done\": break",
+      "for e in expenses: print(f\"Rs. {e:.2f}\")",
+      "print(f\"Total: Rs. {sum(expenses):.2f}\")"
+     ],
+     "mistake": "Putting the total inside the loop, so it prints every round."
+    },
+    {
+     "title": "Make it yours",
+     "sub": "Upgrade ideas",
+     "caption": "Add descriptions with a dict per expense, show the largest with max(), save to a file, or turn it into a class.",
+     "hot": [
+      "total",
+      "lst"
+     ],
+     "vals": {
+      "total": "Largest: Rs. 400.00",
+      "lst": "expenses = [ ... ]"
+     },
+     "say": "Now make it your own. Store a description with each amount using a dictionary. Show the largest expense with max. Save the list to a file with append mode so it survives a restart. Or wrap it all in a class with add, total and show methods, just like a to do list. Building small projects like this is how you really learn.",
+     "points": [
+      "{\"what\": \"tea\", \"amount\": 80}",
+      "max(expenses), len(expenses)",
+      "Save with open(\"expenses.txt\", \"a\")",
+      "class Tracker with add(), total, show()"
+     ],
+     "mistake": "Only reading code. Type it, break it, fix it: that is how it sticks."
+    }
+   ]
+  }
+ ]
+}

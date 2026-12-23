@@ -3,7 +3,7 @@
 Run: `flutter pub get && flutter run -d chrome`. Windows path with a space: `set PUB_CACHE=C:\pub_cache` (objective_c hook error is harmless on web).
 
 ## What it is
-Teacher-paced animated lessons (cover -> step -> Next, no autoplay), with pre-recorded voice clips. Courses: SMC trading (Dart lessons), DSA / System Design / Git / AI Agents / AI & Machine Learning (diagram JSON), Arabic, Persian and English x3 tracks each (Basics, Real Situations, Survival Kit). English is for Urdu speakers: explanations, narration and meanings are in Urdu.
+Teacher-paced animated lessons (cover -> step -> Next, no autoplay), with pre-recorded voice clips. Courses: SMC trading (Dart lessons), Python / DSA / System Design / Git / AI Agents / AI & Machine Learning (diagram JSON), Arabic, Persian and English x3 tracks each (Basics, Real Situations, Survival Kit). English is for Urdu speakers: explanations, narration and meanings are in Urdu.
 
 ## Layout
 - `lib/data/models.dart` Lesson, LessonStep, Ann (chart annotations), Scene/SNode/SEdge (diagrams), Phrase, Convo (dialogues)

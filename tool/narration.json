@@ -2411,6 +2411,342 @@
       "text": "Superfluids are used in high precision gyroscopes to test predicted gravitational effects, and have even been used to trap and slow down light. Fluid ideas also matter in medicine. A sphygmomanometer squeezes the arm until blood stops. As the cuff pressure is slowly released, blood squirts through the narrow vessel turbulently and the stethoscope hears it: that is the systolic pressure, about one hundred twenty torr. When the flow becomes smooth and laminar again, the sound stops: that is the diastolic pressure, about seventy five to eighty torr."
     },
     {
+      "file": "py-start_intro",
+      "text": "Welcome to Python. Python is one of the easiest and most useful programming languages in the world. It is used for websites, data, automation and artificial intelligence. In this lesson you will write your first program, see how Python reads your code, and learn how to leave notes for yourself."
+    },
+    {
+      "file": "py-start_0",
+      "text": "A program is just a text file full of instructions. You write the code in an editor, such as IDLE which comes with Python, or Visual Studio Code. You save it as hello dot p y, press run, and Python reads your instructions and carries them out."
+    },
+    {
+      "file": "py-start_1",
+      "text": "Your first instruction is print. Whatever you put inside the brackets appears on the screen. Text must go inside quotation marks, so Python knows it is text and not a command."
+    },
+    {
+      "file": "py-start_2",
+      "text": "Python always starts at the top of your file and works down, one line at a time. So if you print hi and then print bye, you will see hi first and bye second. Order matters."
+    },
+    {
+      "file": "py-start_3",
+      "text": "A hash sign starts a comment. Python ignores everything after it on that line. Comments are notes for people, including you in a month, explaining why the code does what it does."
+    },
+    {
+      "file": "py-start_4",
+      "text": "Python cares about capital letters. Lowercase print is a built in command, but capital P Print is a completely different name that does not exist, so Python stops with a name error. Copy names exactly."
+    },
+    {
+      "file": "py-vars_intro",
+      "text": "Programs need to remember things: a name, an age, a price. In this lesson you will create variables, change them, and meet the four basic types of data in Python: text, whole numbers, decimals and true or false."
+    },
+    {
+      "file": "py-vars_0",
+      "text": "A variable is a name that points to a value. Here, name equals Sara creates a variable called name. Whenever you write name later, Python uses the value Sara. The single equals sign means store this value, not is equal to."
+    },
+    {
+      "file": "py-vars_1",
+      "text": "Numbers do not need quotes. Age equals twenty stores a whole number, which Python calls an int, short for integer. Because it is a number, you can do maths with it."
+    },
+    {
+      "file": "py-vars_2",
+      "text": "Variables can change, that is why they are called variables. Write age equals twenty one, and from now on age means twenty one. The old value is simply forgotten."
+    },
+    {
+      "file": "py-vars_3",
+      "text": "Two more basic types. A number with a decimal point, like four point five, is a float. And True or False, with a capital first letter, is a bool, short for boolean, used for yes or no answers. If you are ever unsure, type of x tells you the type."
+    },
+    {
+      "file": "py-vars_4",
+      "text": "Variable names can use letters, numbers and underscores, like total underscore price. They cannot start with a number or contain spaces. Choose names that describe the value: score is much clearer than s."
+    },
+    {
+      "file": "py-input_intro",
+      "text": "Now your programs start to talk with people. In this lesson you will ask the user for input, turn their text into a number, use Python's maths operators, and build sentences with f strings."
+    },
+    {
+      "file": "py-input_0",
+      "text": "Input shows a question and waits. Whatever the user types comes back as text, always, even if they type a number. So if they type nineteen, you get the text one nine, not the number nineteen."
+    },
+    {
+      "file": "py-input_1",
+      "text": "To do maths, convert the text first. Int turns it into a whole number, and float turns it into a decimal number. Most of the time you write both at once: int of input."
+    },
+    {
+      "file": "py-input_2",
+      "text": "Python has the usual plus, minus, times and divide. Divide always gives a decimal, so seven divided by two is three point five. Double slash divides and rounds down, giving three. Percent gives the remainder, which is one. And double star is power: seven to the power two is forty nine."
+    },
+    {
+      "file": "py-input_3",
+      "text": "To build a sentence with values, use an f string. Put the letter f before the opening quote, then put any variable or calculation inside curly brackets. Python replaces it with the value. Here, age plus one becomes twenty."
+    },
+    {
+      "file": "py-input_4",
+      "text": "The most common beginner error: adding text to a number. Python refuses, and you get a type error. The fix is always the same, convert first. Int of nineteen plus one works perfectly."
+    },
+    {
+      "file": "py-if_intro",
+      "text": "So far every line has run every time. Now your program will make choices. In this lesson you will compare values, use if, elif and else to pick a path, and combine conditions with and, or and not."
+    },
+    {
+      "file": "py-if_0",
+      "text": "Every decision starts with a question. Marks greater than or equal to eighty is a comparison, and the answer is always True or False. Use double equals to check if two values are equal, and exclamation equals for not equal."
+    },
+    {
+      "file": "py-if_1",
+      "text": "If runs a block of code only when its condition is True. The line ends with a colon, and the block below is indented by four spaces. Here seventy two is not eighty or more, so the answer is False and Grade A is skipped."
+    },
+    {
+      "file": "py-if_2",
+      "text": "Elif means else if. Python only checks it when everything above was False. Seventy two is at least sixty, so this one is True and Python prints Grade B. Once a block runs, Python skips the rest of the chain."
+    },
+    {
+      "file": "py-if_3",
+      "text": "Else catches everything that is left. It has no condition of its own, it simply runs when every check above it was False. If marks were forty, the program would say keep practising."
+    },
+    {
+      "file": "py-if_4",
+      "text": "You can combine questions. And needs both sides to be True: age at least eighteen and has a ticket. Or needs at least one side to be True. Not flips True to False. Here both are True, so the person is welcome in."
+    },
+    {
+      "file": "py-loops_intro",
+      "text": "Computers are great at repeating things without getting bored. In this lesson you will use a for loop to go through a list and a range of numbers, a while loop that repeats while a condition is true, and break and continue to control a loop."
+    },
+    {
+      "file": "py-loops_0",
+      "text": "A for loop goes through a collection one item at a time. For fruit in fruits means: take the first item, call it fruit, and run the indented block. On the first round, fruit is apple."
+    },
+    {
+      "file": "py-loops_1",
+      "text": "When the block finishes, Python goes back to the top of the loop and takes the next item. Now fruit is mango, so the block prints mango. When there are no items left, the loop ends and the program continues below it."
+    },
+    {
+      "file": "py-loops_2",
+      "text": "To repeat with numbers, use range. Range one to six gives one, two, three, four and five, because the stop number is never included. Here each number is added to a total, which ends at fifteen."
+    },
+    {
+      "file": "py-loops_3",
+      "text": "A while loop repeats for as long as its condition is True. Here count starts at three, and each round we print it and take away one. When count reaches zero, the condition is False and the loop stops. If nothing ever changes, the loop runs forever, and you press control C to stop it."
+    },
+    {
+      "file": "py-loops_4",
+      "text": "Two keywords give you more control. Continue skips the rest of this round and moves to the next one. Break leaves the loop completely. Counting one to nine, skipping three and stopping at six, prints one, two, four and five."
+    },
+    {
+      "file": "py-strings_intro",
+      "text": "Most programs work with text: names, messages, file contents. In this lesson you will see a string as a row of characters with positions, pick out characters and slices, and use string methods like upper, strip and replace."
+    },
+    {
+      "file": "py-strings_0",
+      "text": "A string is a row of characters, and each character has a position number called an index. Python starts counting at zero, so P is at position zero and n is at position five. Len of word counts the characters, which is six."
+    },
+    {
+      "file": "py-strings_1",
+      "text": "Square brackets pick one character by its position. Word zero gives P. Negative numbers count from the end, so word minus one is the last character, n. That is handy when you do not know the length."
+    },
+    {
+      "file": "py-strings_2",
+      "text": "A slice takes a piece of the string. Word zero to three takes positions zero, one and two, giving P y t. Like range, the end number is not included. Leave a number out to go from the start or to the end."
+    },
+    {
+      "file": "py-strings_3",
+      "text": "Strings come with built in tools called methods. You call them with a dot. Upper makes capitals, lower makes small letters, strip removes spaces from both ends, and replace swaps one piece of text for another. Split breaks a sentence into a list of words."
+    },
+    {
+      "file": "py-strings_4",
+      "text": "Strings are immutable, which means they never change. Trying to set word zero to J gives a type error. Methods do not change the original either, they give back a new string. If you want to keep the result, store it: word equals word dot upper."
+    },
+    {
+      "file": "py-collections_intro",
+      "text": "One variable, one value gets limiting fast. In this lesson you will meet Python's four main collections: lists for ordered changeable items, tuples for fixed data, sets for unique values, and dictionaries for labelled values."
+    },
+    {
+      "file": "py-collections_0",
+      "text": "A list keeps many items in order, inside square brackets, separated by commas. Like strings, positions start at zero, so fruits zero is apple and fruits minus one is the last item."
+    },
+    {
+      "file": "py-collections_1",
+      "text": "Lists are changeable. Append adds an item to the end, remove takes one out, and you can replace an item by its position. After appending kiwi, the list has three items."
+    },
+    {
+      "file": "py-collections_2",
+      "text": "A tuple looks like a list but uses round brackets, and it can never change once it is made. That is useful for data that should stay fixed, like a map coordinate. Trying to change it gives a type error."
+    },
+    {
+      "file": "py-collections_3",
+      "text": "A set uses curly brackets and keeps each value only once. Put in one, two, two, three, and you get one, two, three. Sets are perfect for removing duplicates and for quickly checking if something is in a group."
+    },
+    {
+      "file": "py-collections_4",
+      "text": "A dictionary stores pairs: a key and its value. You look things up by key, just like finding a phone number by a person's name. Student name gives Hina. Assigning to a new key adds a pair, and assigning to an existing key changes it."
+    },
+    {
+      "file": "py-funcs_intro",
+      "text": "As programs grow, you will repeat the same steps again and again. Functions let you write those steps once, give them a name, and call them whenever you need. In this lesson you will define functions, pass in values, return results, and use default values."
+    },
+    {
+      "file": "py-funcs_0",
+      "text": "Def defines a function. Here the function is called area, and it has two parameters, l and w, which are slots for values. Defining a function does not run it, it only teaches Python what area means."
+    },
+    {
+      "file": "py-funcs_1",
+      "text": "To run a function, call it by name with brackets. Area of five and four sends five into l and four into w. The values you pass in are called arguments, and the slots that receive them are parameters."
+    },
+    {
+      "file": "py-funcs_2",
+      "text": "Return sends a result back to the line that called the function. Five times four is twenty, so area of five and four becomes twenty, and room stores it. Print only shows a value to a person, return hands it to your code to use again."
+    },
+    {
+      "file": "py-funcs_3",
+      "text": "Parameters can have default values. Make tea with sugar equals one means: if nobody says how much sugar, use one. Calling tea with sugar equals two overrides it. Defaults make functions easier to call."
+    },
+    {
+      "file": "py-funcs_4",
+      "text": "Variables created inside a function only live inside it. If the function makes a variable called tax, you cannot use tax outside the function, you get a name error. To get a value out, return it."
+    },
+    {
+      "file": "py-modules_intro",
+      "text": "Python comes with batteries included: thousands of ready made tools in modules. In this lesson you will import modules like math and random, install extra packages with pip, and read and write text files safely with with open."
+    },
+    {
+      "file": "py-modules_0",
+      "text": "A module is a file of ready made Python code. Import math loads the maths module, and then you use its tools with a dot: math dot square root of twenty five gives five, and math dot pi gives pi."
+    },
+    {
+      "file": "py-modules_1",
+      "text": "The random module picks random values: random dot randint one to six is like rolling a dice. And when Python does not have something built in, pip, the package installer, downloads it. In a terminal, pip install requests adds a popular package for talking to websites."
+    },
+    {
+      "file": "py-modules_2",
+      "text": "Variables vanish when the program ends, files do not. With open notes dot t x t in write mode, as file, opens the file, and file dot write saves text into it. The with block closes the file automatically when it ends, even if an error happens."
+    },
+    {
+      "file": "py-modules_3",
+      "text": "To load the data back, open the file in read mode. File dot read gives you the whole content as one string. You can also loop over the file to get one line at a time."
+    },
+    {
+      "file": "py-modules_4",
+      "text": "Be careful with modes. W, for write, wipes the file and starts from empty every time. A, for append, adds new text to the end and keeps what was there. R only reads. Use append for things like a log or a list of expenses."
+    },
+    {
+      "file": "py-errors_intro",
+      "text": "Everyone sees errors, including professionals. In this lesson you will learn to read an error message, recognise the common error types, and use try and except so your program handles bad input instead of crashing."
+    },
+    {
+      "file": "py-errors_0",
+      "text": "Here the user typed hello instead of a number, and the program crashed with a value error. Do not panic at the wall of red text. Read the last line first, it names the error and explains it, then look at the line number to see where."
+    },
+    {
+      "file": "py-errors_1",
+      "text": "Put code that might fail inside a try block. If everything works, the code runs normally and the except blocks are skipped. Here the user types four, and one hundred divided by four prints twenty five."
+    },
+    {
+      "file": "py-errors_2",
+      "text": "If an error happens inside try, Python stops that block and looks for a matching except. If the user typed hello, it is a value error, so the program prints a friendly message instead of crashing."
+    },
+    {
+      "file": "py-errors_3",
+      "text": "You can handle different errors in different ways. If the user types zero, the division fails with a zero division error. Python skips the value error block because it does not match, and runs the zero division block."
+    },
+    {
+      "file": "py-errors_4",
+      "text": "Learn the usual suspects. Syntax error means the code is not valid, like a missing colon or bracket. Indentation error means the spaces do not line up. Name error is a misspelled or missing variable. Type error mixes types. Index error and key error ask for a position or key that does not exist."
+    },
+    {
+      "file": "py-classes_intro",
+      "text": "Classes let you group data and the functions that work on it into one neat package. In this lesson you will build a Dog class, create objects from it, and see how init, self and methods work together."
+    },
+    {
+      "file": "py-classes_0",
+      "text": "A class is a blueprint. Class Dog describes what every dog has, like a name and an age, and what every dog can do, like bark. On its own the blueprint is not a dog yet, it is a plan for making dogs."
+    },
+    {
+      "file": "py-classes_1",
+      "text": "The init method, written with two underscores on each side, runs automatically every time you create an object. Inside, self dot name equals name stores the name on that new object. Self simply means this particular object."
+    },
+    {
+      "file": "py-classes_2",
+      "text": "Now build real dogs. Dog Bruno three creates one object, and Dog Luna five creates another. They come from the same blueprint, but each keeps its own data, so Bruno is three and Luna is five."
+    },
+    {
+      "file": "py-classes_3",
+      "text": "A method is a function that belongs to the class. Bark uses self dot name, so when you call my dog dot bark, it prints Bruno says woof. Call it on Luna and you get Luna says woof. Same code, different object."
+    },
+    {
+      "file": "py-classes_4",
+      "text": "Objects remember changes. A bank account object can deposit and withdraw, and its balance stays updated. Here we set my dog dot age to four. Bruno is now four, but Luna is still five, because each object has its own data."
+    },
+    {
+      "file": "py-oop_intro",
+      "text": "Two tools make classes much more powerful. Properties let an attribute be calculated or checked automatically. Inheritance lets one class build on another, so you do not repeat yourself. In this lesson you will use both."
+    },
+    {
+      "file": "py-oop_0",
+      "text": "Put at property above a method, and you can read it like an attribute, with no brackets. Shape dot area multiplies width by height every time you ask, so it is always up to date. Change the width to ten, and area becomes thirty automatically."
+    },
+    {
+      "file": "py-oop_1",
+      "text": "A setter runs whenever someone assigns a value. It can check the value first. If somebody sets a person's age to minus five, the setter raises a value error instead of storing nonsense. The underscore in underscore age marks the real value as internal."
+    },
+    {
+      "file": "py-oop_2",
+      "text": "Now inheritance. The Animal class has a name and a speak method that prints a general sound. Animal Rex speak prints Rex makes a sound."
+    },
+    {
+      "file": "py-oop_3",
+      "text": "Class Cat, with Animal in brackets, inherits everything Animal has. In its init, super dot init of name lets the parent set up the name, and then Cat adds its own colour. You reuse code instead of rewriting it."
+    },
+    {
+      "file": "py-oop_4",
+      "text": "A child can replace a parent method by writing one with the same name. Cat has its own speak, so Mishi says meow, while Rex still uses the Animal version. Python always uses the most specific version for each object."
+    },
+    {
+      "file": "py-pro_intro",
+      "text": "You know the basics. Now meet the tools that make Python code short and expressive: list comprehensions, enumerate and zip, small lambda functions, and sorting with a key. You will see these in almost every real project."
+    },
+    {
+      "file": "py-pro_0",
+      "text": "A list comprehension is a loop squeezed into one line. N times n for n in nums means: go through nums, square each number, and collect the results into a new list. It replaces four lines of loop and append."
+    },
+    {
+      "file": "py-pro_1",
+      "text": "Add an if at the end to filter. N for n in nums if n is even keeps only two and four. This pattern, transform and filter in one line, is everywhere in real Python code."
+    },
+    {
+      "file": "py-pro_2",
+      "text": "Two loop helpers save a lot of work. Enumerate gives you a number with each item, perfect for numbered lists. Zip walks through two lists side by side, pairing names with scores, for example."
+    },
+    {
+      "file": "py-pro_3",
+      "text": "Lambda makes a tiny function in one line, without a name. Lambda p, colon, p age means: given p, give back its age. You use lambdas when a tool like sorted needs a small function as an argument."
+    },
+    {
+      "file": "py-pro_4",
+      "text": "Sorted returns a new sorted list. With key, you choose what to sort by. Here key is the lambda that picks each person's age, so the youngest comes first. Add reverse equals True for the oldest first."
+    },
+    {
+      "file": "py-project_intro",
+      "text": "Time to build something real. This expense tracker uses almost everything you have learned: a list to store data, a while loop, input, an if with break, try and except for bad input, and sum to add it all up. Type it yourself, run it, then make it your own."
+    },
+    {
+      "file": "py-project_0",
+      "text": "Every program needs somewhere to keep its data. We start with an empty list called expenses. Then while True starts a loop that would run forever, we will give it a way out soon."
+    },
+    {
+      "file": "py-project_1",
+      "text": "Each round, the program asks for an expense amount, or the word done. Remember, input always gives back text, so we cannot add it up yet."
+    },
+    {
+      "file": "py-project_2",
+      "text": "Inside a try block, float of entry turns the text into a number. If the user typed something silly, the value error is caught and we ask again. Negative amounts are skipped with continue. Good amounts are appended to the list."
+    },
+    {
+      "file": "py-project_3",
+      "text": "When the user types done, the if runs break and the loop ends. After the loop, a for loop prints every expense, and sum of expenses adds them up. The f string with colon point two f shows exactly two decimal places."
+    },
+    {
+      "file": "py-project_4",
+      "text": "Now make it your own. Store a description with each amount using a dictionary. Show the largest expense with max. Save the list to a file with append mode so it survives a restart. Or wrap it all in a class with add, total and show methods, just like a to do list. Building small projects like this is how you really learn."
+    },
+    {
       "file": "sys-url_intro",
       "text": "Welcome. Every time you open a website, a surprising amount happens in a fraction of a second. In this lesson we follow a single request: finding the server, connecting, securing the connection, and getting the page back."
     },

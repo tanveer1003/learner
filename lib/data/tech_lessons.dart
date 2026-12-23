@@ -11,6 +11,7 @@ import 'teaching.dart';
 /// Missing or broken files just mean that course has no lessons yet.
 class TechLessons {
   static const files = {
+    'python': 'assets/lessons/python.json',
     'dsa': 'assets/lessons/dsa.json',
     'sysdesign': 'assets/lessons/sysdesign.json',
     'git': 'assets/lessons/git.json',

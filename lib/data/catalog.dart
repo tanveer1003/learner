@@ -73,6 +73,17 @@ late final List<Course> catalog = [
     drills: true,
   ),
   Course(
+    id: 'python',
+    title: 'Python Programming',
+    tagline:
+        'From your first print() to classes: variables, input, decisions, loops, strings, collections, functions, files, errors, OOP, pro tools and a real project.',
+    level: 'Beginner to Intermediate',
+    icon: Icons.code_rounded,
+    accent: C.teal,
+    lessons: TechLessons.byCourse['python'] ?? const [],
+    comingSoon: (TechLessons.byCourse['python'] ?? const []).isEmpty,
+  ),
+  Course(
     id: 'dsa',
     title: 'Data Structures & Algorithms',
     tagline: 'Pointers, searching and stacks, drawn step by step.',
