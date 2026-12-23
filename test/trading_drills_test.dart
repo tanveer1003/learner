@@ -158,7 +158,69 @@ void main() {
     expect(pa.lessons.map((l) => l.id), [
       'pa-sr', 'pa-sr-liq', 'pa-breakout', 'pa-reversal',
       'pa-qm', 'pa-trap', 'pa-compression', 'pa-range', 'pa-3push',
+      'pa-swing-pullback', 'pa-swing-breakout', 'pa-swing-flag',
+      'pa-scalp-orb', 'pa-scalp-range', 'pa-scalp-momentum',
     ]);
+    for (final id in ['candle', 'trap', 'psych']) {
+      final c = catalog.firstWhere((c) => c.id == id);
+      expect(c.drills, isTrue);
+      expect(c.lessons.length, greaterThanOrEqualTo(4), reason: id);
+      expect(courseDrills.containsKey(id), isTrue, reason: id);
+    }
+  });
+
+  test('candle drills: big bodies and rejections vs doji', () {
+    for (var i = 0; i < 300; i++) {
+      final d = TradingDrills.make(DrillKind.candle, r);
+      validCandles(d.chart);
+      final k = d.chart.candles[d.chart.steps[0].visible - 1];
+      final body = (k.c - k.o).abs(), range = k.h - k.l;
+      if (d.answer == 2) {
+        expect(body / range, lessThan(.1));
+      } else {
+        expect(d.answer == 0, k.c > k.o, reason: 'buyers = green close');
+        expect(body / range > .5 || (math.min(k.o, k.c) - k.l) > 2 * body || (k.h - math.max(k.o, k.c)) > 2 * body, isTrue);
+      }
+    }
+  });
+
+  test('trap drills: the candle after the breakout decides', () {
+    for (var i = 0; i < 300; i++) {
+      final d = TradingDrills.make(DrillKind.trap, r);
+      validCandles(d.chart);
+      final level = d.chart.steps[0].overlays.first.y1;
+      final cs = d.chart.candles, n0 = d.chart.steps[0].visible;
+      final brk = cs[n0 - 2], next = cs[n0 - 1];
+      final side = (brk.c - level).sign;
+      expect(side, isNot(0));
+      final back = (next.c - level).sign != side;
+      expect(d.answer, back ? 0 : 1);
+    }
+  });
+
+  test('pullback drills: the flip zone is where price turns', () {
+    for (var i = 0; i < 300; i++) {
+      final d = TradingDrills.make(DrillKind.pullback, r);
+      validCandles(d.chart);
+      expect(d.tap, isTrue);
+      final after = d.chart.candles.skip(d.chart.steps[0].visible).toList();
+      expect(after.any((c) => c.l <= d.bandHi && c.h >= d.bandLo), isTrue);
+    }
+  });
+
+  test('fomo and plan drills: patience and the planned stop are always right', () {
+    for (var i = 0; i < 300; i++) {
+      final f = TradingDrills.make(DrillKind.fomo, r);
+      validCandles(f.chart);
+      expect(f.answer, 1);
+      final p = TradingDrills.make(DrillKind.plan, r);
+      validCandles(p.chart);
+      expect(p.answer, 1);
+      final stop = p.chart.steps[0].overlays[1].y1, entry = p.chart.steps[0].overlays[0].y1;
+      final long = entry > stop;
+      final q = p.chart.candles.take(p.chart.steps[0].visible);
+      expect(q.every((c) => long ? c.l > stop : c.h < stop), isTrue, reason: 'not stopped in the question');
+    }
   });
 
   test('S/R or liquidity drills: support holds, liquidity is run through', () {

@@ -1,0 +1,1658 @@
+{
+ "topics": [
+  {
+   "lesson": "py-start",
+   "examples": [
+    {
+     "title": "Hello, world",
+     "code": "print(\"Hello, world!\")\nprint(\"I am learning Python.\")",
+     "output": "Hello, world!\nI am learning Python.",
+     "explain": "Each print() shows one line. Python runs the lines from top to bottom, so the output comes in the same order."
+    },
+    {
+     "title": "Comments",
+     "code": "# This program introduces me\nprint(\"My name is Sara\")   # a comment can go after code too\nprint(\"I live in Karachi\")",
+     "output": "My name is Sara\nI live in Karachi",
+     "explain": "Everything after # is ignored by Python. Comments explain the code to people."
+    },
+    {
+     "title": "print() with several values",
+     "code": "print(\"Score:\", 95)\nprint(\"A\", \"B\", \"C\", sep=\"-\")\nprint(\"Same line, \", end=\"\")\nprint(\"continued\")",
+     "output": "Score: 95\nA-B-C\nSame line, continued",
+     "explain": "Commas put a space between values. sep= changes that separator, and end=\"\" stops print from starting a new line."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(\"Hi\")\n# print(\"Bye\")\nprint(\"Done\")",
+     "options": [
+      "Hi\nBye\nDone",
+      "Hi\nDone",
+      "Hi",
+      "Done"
+     ],
+     "answer": 1,
+     "why": "The middle line is a comment, so Python skips it."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(\"2 + 3\")\nprint(2 + 3)",
+     "options": [
+      "2 + 3\n2 + 3",
+      "5\n5",
+      "2 + 3\n5",
+      "5\n2 + 3"
+     ],
+     "answer": 2,
+     "why": "In quotes it is text and is printed as written. Without quotes Python does the maths."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(\"a\", \"b\", sep=\"\")",
+     "options": [
+      "a b",
+      "ab",
+      "a,b",
+      "a\nb"
+     ],
+     "answer": 1,
+     "why": "sep=\"\" means nothing goes between the values."
+    },
+    {
+     "kind": "bug",
+     "q": "This program crashes. Why?",
+     "code": "Print(\"Hello\")",
+     "options": [
+      "Text must use single quotes",
+      "Print has a capital P; Python only knows print",
+      "There is no semicolon at the end",
+      "Hello is too long"
+     ],
+     "answer": 1,
+     "why": "Python is case-sensitive. Print is an unknown name, so you get a NameError."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank so the program shows: Welcome!",
+     "code": "___(\"Welcome!\")",
+     "options": [
+      "show",
+      "print",
+      "echo",
+      "write"
+     ],
+     "answer": 1,
+     "why": "print() is the built-in function that shows text on the screen."
+    },
+    {
+     "kind": "write",
+     "q": "Print your name on one line and your city on the next, with a comment on top.",
+     "hint": "Two print() calls, one # line.",
+     "solution": "# This program introduces me\nprint(\"Ali\")\nprint(\"Lahore\")",
+     "output": "Ali\nLahore"
+    }
+   ]
+  },
+  {
+   "lesson": "py-vars",
+   "examples": [
+    {
+     "title": "Variables can change",
+     "code": "name = \"Sara\"\nage = 20\nprint(name, age)\n\nage = 21\nprint(name, age)",
+     "output": "Sara 20\nSara 21",
+     "explain": "A variable keeps its latest value. After age = 21, every later line sees 21."
+    },
+    {
+     "title": "The four basic types",
+     "code": "city = \"Lahore\"\npeople = 13000000\narea = 1772.0\nis_big = True\nprint(type(city), type(people))\nprint(type(area), type(is_big))",
+     "output": "<class 'str'> <class 'int'>\n<class 'float'> <class 'bool'>",
+     "explain": "type() tells you what kind of value a variable holds: str, int, float or bool."
+    },
+    {
+     "title": "Swap two values",
+     "code": "a = 5\nb = 9\na, b = b, a\nprint(\"a =\", a, \"b =\", b)",
+     "output": "a = 9 b = 5",
+     "explain": "Python can assign several names at once. a, b = b, a swaps the values without a helper variable."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "x = 10\nx = x + 5\nprint(x)",
+     "options": [
+      "10",
+      "15",
+      "x + 5",
+      "105"
+     ],
+     "answer": 1,
+     "why": "x + 5 uses the current value 10, and the result 15 is stored back in x."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "a = \"7\"\nb = \"3\"\nprint(a + b)",
+     "options": [
+      "10",
+      "73",
+      "7 3",
+      "TypeError: can only concatenate str (not \"int\") to str"
+     ],
+     "answer": 1,
+     "why": "Both are strings, so + joins them: \"7\" + \"3\" is \"73\"."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(type(3.0))",
+     "options": [
+      "<class 'int'>",
+      "<class 'float'>",
+      "<class 'str'>",
+      "3.0"
+     ],
+     "answer": 1,
+     "why": "Any number with a decimal point is a float, even 3.0."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "score = 50\nbonus = score\nscore = 80\nprint(bonus)",
+     "options": [
+      "50",
+      "80",
+      "130",
+      "score"
+     ],
+     "answer": 0,
+     "why": "bonus got the value 50. Changing score later does not change bonus."
+    },
+    {
+     "kind": "bug",
+     "q": "Which line is NOT a valid variable name?",
+     "code": "total_price = 10\nplayer2 = \"Ali\"\n2nd_place = \"Sara\"\n_hidden = True",
+     "options": [
+      "total_price",
+      "player2",
+      "2nd_place",
+      "_hidden"
+     ],
+     "answer": 2,
+     "why": "Names cannot start with a number, so 2nd_place is a SyntaxError."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank to store True or False.",
+     "code": "is_raining = ___",
+     "options": [
+      "true",
+      "True",
+      "\"True\"",
+      "yes"
+     ],
+     "answer": 1,
+     "why": "Booleans are True and False with a capital first letter. \"True\" in quotes would be text."
+    },
+    {
+     "kind": "write",
+     "q": "Store the length and width of a room (5 and 4) and print its area.",
+     "hint": "Multiply the two variables.",
+     "solution": "length = 5\nwidth = 4\nprint(\"Area:\", length * width)",
+     "output": "Area: 20"
+    }
+   ]
+  },
+  {
+   "lesson": "py-input",
+   "examples": [
+    {
+     "title": "Ask and answer",
+     "code": "name = input(\"Your name? \")\nage = int(input(\"Your age? \"))\nprint(f\"{name}, next year you will be {age + 1}.\")",
+     "output": "Your name? Ali\nYour age? 19\nAli, next year you will be 20.",
+     "explain": "input() returns text, so int() converts the age before adding 1. The f-string puts the values into the sentence."
+    },
+    {
+     "title": "All the maths operators",
+     "code": "a = 17\nb = 5\nprint(a + b, a - b, a * b)\nprint(a / b)\nprint(a // b, a % b)\nprint(2 ** 10)",
+     "output": "22 12 85\n3.4\n3 2\n1024",
+     "explain": "/ always gives a decimal. // divides and rounds down, % gives the remainder, ** is power."
+    },
+    {
+     "title": "Shop bill with f-strings",
+     "code": "item = \"notebook\"\nprice = 150\nqty = 3\ntotal = price * qty\nprint(f\"{qty} x {item} = {total} rupees\")\nprint(f\"With 5% tax: {total * 1.05:.2f}\")",
+     "output": "3 x notebook = 450 rupees\nWith 5% tax: 472.50",
+     "explain": "{total * 1.05:.2f} does maths inside the f-string and shows exactly two decimal places."
+    },
+    {
+     "title": "Celsius to Fahrenheit",
+     "code": "c = float(input(\"Celsius? \"))\nf = c * 9 / 5 + 32\nprint(f\"{c} C is {f} F\")",
+     "output": "Celsius? 30\n30.0 C is 86.0 F",
+     "explain": "float() allows decimals like 36.6. The formula follows normal maths order: * and / before +."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(7 // 2, 7 % 2)",
+     "options": [
+      "3.5 1",
+      "3 1",
+      "3 0",
+      "4 1"
+     ],
+     "answer": 1,
+     "why": "7 // 2 rounds 3.5 down to 3. 7 % 2 is the remainder, 1."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(10 / 2)",
+     "options": [
+      "5",
+      "5.0",
+      "5.00",
+      "2"
+     ],
+     "answer": 1,
+     "why": "The / operator always returns a float, so 10 / 2 is 5.0."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(2 + 3 * 4)",
+     "options": [
+      "20",
+      "14",
+      "24",
+      "9"
+     ],
+     "answer": 1,
+     "why": "Multiplication happens before addition: 3 * 4 = 12, then 2 + 12 = 14."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "n = 4\nprint(f\"{n} squared is {n ** 2}\")",
+     "options": [
+      "n squared is n ** 2",
+      "4 squared is 16",
+      "4 squared is 8",
+      "{n} squared is {n ** 2}"
+     ],
+     "answer": 1,
+     "why": "An f-string replaces each {...} with its value."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(int(\"8\") + 2)",
+     "options": [
+      "82",
+      "10",
+      "8 2",
+      "TypeError: can only concatenate str (not \"int\") to str"
+     ],
+     "answer": 1,
+     "why": "int(\"8\") is the number 8, so 8 + 2 = 10."
+    },
+    {
+     "kind": "bug",
+     "q": "The user types 5, but this crashes. What is the fix?",
+     "code": "n = input(\"Number? \")\nprint(n + 1)",
+     "options": [
+      "Use print(n, 1)",
+      "Convert it: n = int(input(\"Number? \"))",
+      "Use input without a question",
+      "Write n + \"1\""
+     ],
+     "answer": 1,
+     "why": "input() gives text. Adding a number to text is a TypeError, so convert with int() first."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank so the output is: Total: 250",
+     "code": "price = 250\nprint(___\"Total: {price}\")",
+     "options": [
+      "s",
+      "f",
+      "str",
+      "$"
+     ],
+     "answer": 1,
+     "why": "An f before the quote makes it an f-string, so {price} is replaced by 250."
+    },
+    {
+     "kind": "write",
+     "q": "Ask for two numbers and print their sum, difference, product and division.",
+     "hint": "Use float(input(...)) twice.",
+     "solution": "a = float(input(\"First? \"))\nb = float(input(\"Second? \"))\nprint(\"Sum:\", a + b)\nprint(\"Difference:\", a - b)\nprint(\"Product:\", a * b)\nprint(\"Division:\", a / b)",
+     "output": "First? 8\nSecond? 2\nSum: 10.0\nDifference: 6.0\nProduct: 16.0\nDivision: 4.0"
+    }
+   ]
+  },
+  {
+   "lesson": "py-if",
+   "examples": [
+    {
+     "title": "Grade calculator",
+     "code": "marks = 72\nif marks >= 80:\n    print(\"Grade A\")\nelif marks >= 70:\n    print(\"Grade B\")\nelif marks >= 60:\n    print(\"Grade C\")\nelse:\n    print(\"Needs improvement\")",
+     "output": "Grade B",
+     "explain": "Python checks from the top and runs only the first true block. 72 fails >= 80 but passes >= 70."
+    },
+    {
+     "title": "Even or odd",
+     "code": "for number in [14, 7]:\n    if number % 2 == 0:\n        print(number, \"is even\")\n    else:\n        print(number, \"is odd\")",
+     "output": "14 is even\n7 is odd",
+     "explain": "A number is even when dividing by 2 leaves no remainder: number % 2 == 0."
+    },
+    {
+     "title": "Combining conditions",
+     "code": "age = 25\nhas_ticket = True\nif age >= 18 and has_ticket:\n    print(\"Welcome in!\")\nif not has_ticket:\n    print(\"Please buy a ticket.\")\nday = \"Sunday\"\nif day == \"Saturday\" or day == \"Sunday\":\n    print(\"Weekend!\")",
+     "output": "Welcome in!\nWeekend!",
+     "explain": "and needs both sides True, or needs at least one, not flips True and False."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "x = 15\nif x > 10:\n    print(\"big\")\nelif x > 5:\n    print(\"medium\")\nelse:\n    print(\"small\")",
+     "options": [
+      "big",
+      "medium",
+      "big\nmedium",
+      "small"
+     ],
+     "answer": 0,
+     "why": "15 > 10 is True, so \"big\" prints and the rest of the chain is skipped."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "a = 5\nif a == 5:\n    print(\"five\")\nif a > 3:\n    print(\"more than 3\")",
+     "options": [
+      "five",
+      "more than 3",
+      "five\nmore than 3",
+      "Nothing"
+     ],
+     "answer": 2,
+     "why": "These are two separate if statements, not an elif chain, so both are checked and both run."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(3 > 2 and 2 > 5)",
+     "options": [
+      "True",
+      "False",
+      "3",
+      "None"
+     ],
+     "answer": 1,
+     "why": "and needs both sides True. 2 > 5 is False, so the whole thing is False."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(not (4 == 4))",
+     "options": [
+      "True",
+      "False",
+      "4",
+      "not True"
+     ],
+     "answer": 1,
+     "why": "4 == 4 is True, and not flips it to False."
+    },
+    {
+     "kind": "bug",
+     "q": "What is wrong with this code?",
+     "code": "age = 20\nif age = 18:\n    print(\"Just an adult\")",
+     "options": [
+      "age must be in quotes",
+      "It needs == to compare, not =",
+      "if needs brackets",
+      "print must not be indented"
+     ],
+     "answer": 1,
+     "why": "One = stores a value. To compare you need ==. This is a SyntaxError."
+    },
+    {
+     "kind": "bug",
+     "q": "Nobody ever gets \"Grade A\". Why?",
+     "code": "if marks >= 60:\n    print(\"Grade B\")\nelif marks >= 80:\n    print(\"Grade A\")",
+     "options": [
+      "elif should be else",
+      "Anyone with 80+ also has 60+, so the first block always wins. Check >= 80 first.",
+      "marks must be a string",
+      "You cannot use >= in elif"
+     ],
+     "answer": 1,
+     "why": "Only the first true block runs. Put the strictest condition first."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank so the message prints for 13 to 19 only.",
+     "code": "if age >= 13 ___ age <= 19:\n    print(\"Teenager\")",
+     "options": [
+      "or",
+      "and",
+      "not",
+      "&&"
+     ],
+     "answer": 1,
+     "why": "Both conditions must be True at the same time, so use and. (&& is not Python.)"
+    },
+    {
+     "kind": "write",
+     "q": "Store an age and print \"Child\" under 13, \"Teenager\" for 13 to 19, and \"Adult\" otherwise.",
+     "hint": "if / elif / else, smallest first.",
+     "solution": "age = 16\nif age < 13:\n    print(\"Child\")\nelif age <= 19:\n    print(\"Teenager\")\nelse:\n    print(\"Adult\")",
+     "output": "Teenager"
+    },
+    {
+     "kind": "write",
+     "q": "Store a number and print Positive, Negative or Zero.",
+     "hint": "Three branches: > 0, < 0, else.",
+     "solution": "n = -4\nif n > 0:\n    print(\"Positive\")\nelif n < 0:\n    print(\"Negative\")\nelse:\n    print(\"Zero\")",
+     "output": "Negative"
+    }
+   ]
+  },
+  {
+   "lesson": "py-loops",
+   "examples": [
+    {
+     "title": "Times table",
+     "code": "n = 7\nfor i in range(1, 11):\n    print(f\"{n} x {i} = {n * i}\")",
+     "output": "7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35\n7 x 6 = 42\n7 x 7 = 49\n7 x 8 = 56\n7 x 9 = 63\n7 x 10 = 70",
+     "explain": "range(1, 11) gives 1 to 10. The f-string builds each line."
+    },
+    {
+     "title": "Running total",
+     "code": "total = 0\nfor number in range(1, 6):\n    total = total + number\n    print(f\"Added {number}, total is {total}\")",
+     "output": "Added 1, total is 1\nAdded 2, total is 3\nAdded 3, total is 6\nAdded 4, total is 10\nAdded 5, total is 15",
+     "explain": "A variable outside the loop collects results across rounds."
+    },
+    {
+     "title": "Countdown with while",
+     "code": "countdown = 3\nwhile countdown > 0:\n    print(countdown)\n    countdown = countdown - 1\nprint(\"Go!\")",
+     "output": "3\n2\n1\nGo!",
+     "explain": "The loop repeats while countdown > 0. Taking 1 away each round makes sure it stops."
+    },
+    {
+     "title": "Looping over a dictionary",
+     "code": "prices = {\"tea\": 80, \"coffee\": 250, \"juice\": 150}\nfor drink, price in prices.items():\n    print(f\"{drink}: {price} rupees\")",
+     "output": "tea: 80 rupees\ncoffee: 250 rupees\njuice: 150 rupees",
+     "explain": ".items() gives each key together with its value."
+    },
+    {
+     "title": "Number pattern",
+     "code": "for row in range(1, 5):\n    print(\"*\" * row)",
+     "output": "*\n**\n***\n****",
+     "explain": "A string times a number repeats it, so each row prints one more star."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "for i in range(3):\n    print(i)",
+     "options": [
+      "1\n2\n3",
+      "0\n1\n2",
+      "0\n1\n2\n3",
+      "3"
+     ],
+     "answer": 1,
+     "why": "range(3) starts at 0 and stops before 3."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "total = 0\nfor n in [2, 4, 6]:\n    total += n\nprint(total)",
+     "options": [
+      "6",
+      "12",
+      "246",
+      "0"
+     ],
+     "answer": 1,
+     "why": "total += n adds each number: 2 + 4 + 6 = 12. The print is outside the loop, so it runs once."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "for n in range(1, 8):\n    if n == 3:\n        continue\n    if n == 5:\n        break\n    print(n)",
+     "options": [
+      "1\n2\n3\n4",
+      "1\n2\n4",
+      "1\n2\n4\n5",
+      "1\n2"
+     ],
+     "answer": 1,
+     "why": "3 is skipped by continue, and break stops the loop when n reaches 5."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "n = 10\nwhile n > 1:\n    n = n // 2\nprint(n)",
+     "options": [
+      "5",
+      "2",
+      "1",
+      "0"
+     ],
+     "answer": 2,
+     "why": "10 → 5 → 2 → 1. Then n > 1 is False and the loop ends."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(list(range(0, 10, 3)))",
+     "options": [
+      "[0, 3, 6, 9]",
+      "[3, 6, 9]",
+      "[0, 3, 6, 9, 12]",
+      "[0, 3, 6]"
+     ],
+     "answer": 0,
+     "why": "The third number is the step: start at 0, add 3, stop before 10."
+    },
+    {
+     "kind": "bug",
+     "q": "This loop never stops. Why?",
+     "code": "count = 1\nwhile count <= 5:\n    print(count)",
+     "options": [
+      "while needs brackets",
+      "count never changes, so count <= 5 is always True",
+      "print should be outside",
+      "5 should be 6"
+     ],
+     "answer": 1,
+     "why": "Add count += 1 inside the loop so the condition eventually becomes False."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank to print 1 to 5.",
+     "code": "for i in range(1, ___):\n    print(i)",
+     "options": [
+      "5",
+      "6",
+      "4",
+      "1, 5"
+     ],
+     "answer": 1,
+     "why": "The stop number is not included, so use 6 to reach 5."
+    },
+    {
+     "kind": "write",
+     "q": "Loop through [4, 9, 12, 7, 20] and print only the numbers greater than 8.",
+     "hint": "A for loop with an if inside.",
+     "solution": "for n in [4, 9, 12, 7, 20]:\n    if n > 8:\n        print(n)",
+     "output": "9\n12\n20"
+    },
+    {
+     "kind": "write",
+     "q": "Print the even numbers from 2 to 20.",
+     "hint": "range(2, 21, 2)",
+     "solution": "for n in range(2, 21, 2):\n    print(n)",
+     "output": "2\n4\n6\n8\n10\n12\n14\n16\n18\n20"
+    },
+    {
+     "kind": "write",
+     "q": "Use a while loop to count from 10 down to 1 in steps of 3.",
+     "hint": "Start at 10, subtract 3 each round.",
+     "solution": "n = 10\nwhile n >= 1:\n    print(n)\n    n = n - 3",
+     "output": "10\n7\n4\n1"
+    }
+   ]
+  },
+  {
+   "lesson": "py-strings",
+   "examples": [
+    {
+     "title": "Indexing and slicing",
+     "code": "word = \"Python\"\nprint(word[0], word[-1])\nprint(word[0:3])\nprint(word[2:])\nprint(len(word))",
+     "output": "P n\nPyt\nthon\n6",
+     "explain": "Positions start at 0; -1 is the last one. A slice stops before its end number."
+    },
+    {
+     "title": "Useful string methods",
+     "code": "message = \"  learn python  \"\nprint(message.strip())\nprint(message.upper())\nprint(message.replace(\"python\", \"coding\").strip())\nprint(\"python\" in message)",
+     "output": "learn python\n  LEARN PYTHON  \nlearn coding\nTrue",
+     "explain": "Methods return a NEW string. strip() removes spaces at both ends; in checks for a piece of text."
+    },
+    {
+     "title": "Split and join",
+     "code": "sentence = \"I love learning Python\"\nwords = sentence.split()\nprint(words)\nprint(len(words), \"words\")\nprint(\"-\".join(words))",
+     "output": "['I', 'love', 'learning', 'Python']\n4 words\nI-love-learning-Python",
+     "explain": "split() breaks text into a list of words; join() glues a list back together with a separator."
+    },
+    {
+     "title": "Reverse a word and check palindromes",
+     "code": "for w in [\"level\", \"python\"]:\n    back = w[::-1]\n    print(w, back, w == back)",
+     "output": "level level True\npython nohtyp False",
+     "explain": "A slice with step -1 walks backwards, which reverses the string."
+    },
+    {
+     "title": "Count vowels",
+     "code": "text = \"programming is fun\"\ncount = 0\nfor ch in text:\n    if ch in \"aeiou\":\n        count += 1\nprint(\"Vowels:\", count)",
+     "output": "Vowels: 5",
+     "explain": "A for loop over a string gives one character at a time."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "s = \"banana\"\nprint(s[1], s[-2])",
+     "options": [
+      "b n",
+      "a n",
+      "a a",
+      "n a"
+     ],
+     "answer": 1,
+     "why": "s[1] is the second letter \"a\"; s[-2] is the second from the end, \"n\"."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(\"hello\"[1:4])",
+     "options": [
+      "hel",
+      "ell",
+      "ello",
+      "hell"
+     ],
+     "answer": 1,
+     "why": "Positions 1, 2 and 3: e, l, l."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "name = \"ali\"\nname.upper()\nprint(name)",
+     "options": [
+      "ALI",
+      "ali",
+      "Ali",
+      "None"
+     ],
+     "answer": 1,
+     "why": "Strings never change. upper() returned a new string, but it was not saved."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(\"a,b,c\".split(\",\"))",
+     "options": [
+      "['a', 'b', 'c']",
+      "a b c",
+      "['a,b,c']",
+      "abc"
+     ],
+     "answer": 0,
+     "why": "split(\",\") cuts the text at every comma and gives a list."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(\"ha\" * 3)",
+     "options": [
+      "ha3",
+      "hahaha",
+      "ha ha ha",
+      "TypeError"
+     ],
+     "answer": 1,
+     "why": "Multiplying a string repeats it."
+    },
+    {
+     "kind": "bug",
+     "q": "Why does this crash?",
+     "code": "word = \"cat\"\nword[0] = \"b\"",
+     "options": [
+      "word must be a list",
+      "Strings are immutable: you cannot change one letter. Build a new string: \"b\" + word[1:]",
+      "Use word(0)",
+      "cat is too short"
+     ],
+     "answer": 1,
+     "why": "You get TypeError: 'str' object does not support item assignment."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank to remove spaces from both ends.",
+     "code": "clean = \"   hi   \".___()",
+     "options": [
+      "trim",
+      "strip",
+      "clean",
+      "cut"
+     ],
+     "answer": 1,
+     "why": "Python uses strip(). (trim is from other languages.)"
+    },
+    {
+     "kind": "write",
+     "q": "Ask for a word and print its length and its uppercase version.",
+     "hint": "len() and .upper()",
+     "solution": "word = input(\"Word? \")\nprint(\"Length:\", len(word))\nprint(\"Upper:\", word.upper())",
+     "output": "Word? python\nLength: 6\nUpper: PYTHON"
+    },
+    {
+     "kind": "write",
+     "q": "Count how many times the letter \"a\" appears in \"banana\".",
+     "hint": "Loop, or use the .count() method.",
+     "solution": "text = \"banana\"\nprint(text.count(\"a\"))",
+     "output": "3"
+    }
+   ]
+  },
+  {
+   "lesson": "py-collections",
+   "examples": [
+    {
+     "title": "Working with a list",
+     "code": "fruits = [\"apple\", \"mango\", \"banana\"]\nfruits.append(\"grape\")\nfruits.remove(\"apple\")\nfruits[0] = \"kiwi\"\nprint(fruits)\nprint(len(fruits), fruits[-1])",
+     "output": "['kiwi', 'banana', 'grape']\n3 grape",
+     "explain": "append adds to the end, remove takes an item out, and fruits[0] = ... replaces by position."
+    },
+    {
+     "title": "Shopping list total",
+     "code": "prices = [120, 80, 250, 45]\nprint(\"Items:\", len(prices))\nprint(\"Total:\", sum(prices))\nprint(\"Cheapest:\", min(prices))\nprint(\"Most expensive:\", max(prices))\nprint(\"Sorted:\", sorted(prices))",
+     "output": "Items: 4\nTotal: 495\nCheapest: 45\nMost expensive: 250\nSorted: [45, 80, 120, 250]",
+     "explain": "sum, min, max and sorted work on any list of numbers."
+    },
+    {
+     "title": "Dictionary of a student",
+     "code": "student = {\"name\": \"Hina\", \"age\": 22}\nstudent[\"city\"] = \"Karachi\"\nstudent[\"age\"] = 23\nprint(student)\nprint(student[\"name\"], \"is\", student[\"age\"])\nprint(student.get(\"phone\", \"no phone\"))",
+     "output": "{'name': 'Hina', 'age': 23, 'city': 'Karachi'}\nHina is 23\nno phone",
+     "explain": "Add or change a value by key. get() returns a default instead of crashing when a key is missing."
+    },
+    {
+     "title": "Sets remove duplicates",
+     "code": "visitors = [\"ali\", \"sara\", \"ali\", \"omar\", \"sara\"]\nunique = set(visitors)\nprint(len(visitors), \"visits by\", len(unique), \"people\")\nprint(\"omar\" in unique)",
+     "output": "5 visits by 3 people\nTrue",
+     "explain": "A set keeps each value once, and in checks membership very quickly."
+    },
+    {
+     "title": "Tuples for fixed data",
+     "code": "point = (35.9, 74.3)\nlat, lon = point\nprint(\"Latitude:\", lat)\nprint(\"Longitude:\", lon)",
+     "output": "Latitude: 35.9\nLongitude: 74.3",
+     "explain": "A tuple cannot change. You can unpack it into separate variables."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "nums = [10, 20, 30]\nnums.append(40)\nprint(nums[1], len(nums))",
+     "options": [
+      "10 3",
+      "20 4",
+      "20 3",
+      "40 4"
+     ],
+     "answer": 1,
+     "why": "nums[1] is the second item, 20. After append there are 4 items."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "a = [1, 2, 3]\nprint(a[-1] + a[0])",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "[3, 1]"
+     ],
+     "answer": 1,
+     "why": "a[-1] is 3 and a[0] is 1, so 3 + 1 = 4."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(len({1, 2, 2, 3, 3, 3}))",
+     "options": [
+      "6",
+      "3",
+      "1",
+      "2"
+     ],
+     "answer": 1,
+     "why": "A set keeps unique values only: {1, 2, 3}."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "d = {\"a\": 1, \"b\": 2}\nd[\"a\"] = 5\nprint(d)",
+     "options": [
+      "{'a': 1, 'b': 2}",
+      "{'a': 5, 'b': 2}",
+      "{'a': 1, 'b': 2, 'a': 5}",
+      "5"
+     ],
+     "answer": 1,
+     "why": "Assigning to an existing key replaces its value."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print([3, 1, 2][1:])",
+     "options": [
+      "[3, 1]",
+      "[1, 2]",
+      "[1]",
+      "[2]"
+     ],
+     "answer": 1,
+     "why": "Slicing works on lists too: from position 1 to the end."
+    },
+    {
+     "kind": "bug",
+     "q": "Why does this crash with IndexError?",
+     "code": "colours = [\"red\", \"green\", \"blue\"]\nprint(colours[3])",
+     "options": [
+      "Lists start at 1",
+      "Three items have positions 0, 1, 2; there is no position 3",
+      "colours must be a tuple",
+      "print cannot show lists"
+     ],
+     "answer": 1,
+     "why": "Use colours[2] or colours[-1] for the last item."
+    },
+    {
+     "kind": "choose",
+     "q": "You need to store each student's marks by name. Which is best?",
+     "code": "# \"Ali\" -> 85, \"Sara\" -> 92, ...",
+     "options": [
+      "A list",
+      "A tuple",
+      "A set",
+      "A dictionary"
+     ],
+     "answer": 3,
+     "why": "A dictionary looks values up by a key, such as a name."
+    },
+    {
+     "kind": "write",
+     "q": "Make a list of three foods, add a fourth, and print the first and last.",
+     "hint": "append(), [0] and [-1]",
+     "solution": "foods = [\"biryani\", \"pizza\", \"daal\"]\nfoods.append(\"kebab\")\nprint(foods[0], foods[-1])",
+     "output": "biryani kebab"
+    },
+    {
+     "kind": "write",
+     "q": "Make a dictionary for a book (title, author, year) and print one sentence using all three.",
+     "hint": "Use the keys inside an f-string.",
+     "solution": "book = {\"title\": \"My Book\", \"author\": \"Zara\", \"year\": 2024}\nprint(f\"{book['title']} by {book['author']} ({book['year']})\")",
+     "output": "My Book by Zara (2024)"
+    }
+   ]
+  },
+  {
+   "lesson": "py-funcs",
+   "examples": [
+    {
+     "title": "Define and call",
+     "code": "def greet(name):\n    print(f\"Hello, {name}!\")\n\ngreet(\"Bilal\")\ngreet(\"Ayesha\")",
+     "output": "Hello, Bilal!\nHello, Ayesha!",
+     "explain": "name is a parameter. Each call passes a different argument."
+    },
+    {
+     "title": "Return a value",
+     "code": "def area(length, width):\n    return length * width\n\nroom = area(5, 4)\nprint(f\"The room is {room} square metres\")\nprint(f\"Two rooms are {room * 2} square metres\")",
+     "output": "The room is 20 square metres\nTwo rooms are 40 square metres",
+     "explain": "return gives the result back, so the program can store and reuse it."
+    },
+    {
+     "title": "Default values",
+     "code": "def make_tea(sugar=1, milk=True):\n    print(f\"Tea with {sugar} sugar, milk: {milk}\")\n\nmake_tea()\nmake_tea(sugar=2)\nmake_tea(0, False)",
+     "output": "Tea with 1 sugar, milk: True\nTea with 2 sugar, milk: True\nTea with 0 sugar, milk: False",
+     "explain": "Leave an argument out and its default is used."
+    },
+    {
+     "title": "A useful helper: largest number",
+     "code": "def biggest(numbers):\n    largest = numbers[0]\n    for n in numbers:\n        if n > largest:\n            largest = n\n    return largest\n\nprint(biggest([3, 18, 6]))\nprint(biggest([-5, -2, -9]))",
+     "output": "18\n-2",
+     "explain": "Start with the first item, then keep whichever is bigger. This is how max() works inside."
+    },
+    {
+     "title": "Returning several values",
+     "code": "def stats(numbers):\n    return min(numbers), max(numbers), sum(numbers) / len(numbers)\n\nlow, high, avg = stats([4, 8, 15, 16, 23])\nprint(low, high, avg)",
+     "output": "4 23 13.2",
+     "explain": "Return several values separated by commas, then unpack them into separate names."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "def double(x):\n    return x * 2\n\nprint(double(4) + 1)",
+     "options": [
+      "8",
+      "9",
+      "10",
+      "41"
+     ],
+     "answer": 1,
+     "why": "double(4) returns 8, and 8 + 1 = 9."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "def say(msg=\"hi\"):\n    return msg.upper()\n\nprint(say(), say(\"bye\"))",
+     "options": [
+      "hi bye",
+      "HI BYE",
+      "HI",
+      "msg msg"
+     ],
+     "answer": 1,
+     "why": "The first call uses the default \"hi\"; both are upper-cased."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "def show(x):\n    print(x)\n\nresult = show(5)\nprint(result)",
+     "options": [
+      "5\n5",
+      "5\nNone",
+      "None",
+      "5"
+     ],
+     "answer": 1,
+     "why": "show prints 5 but has no return, so it gives back None."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "def power(base, exponent=2):\n    return base ** exponent\n\nprint(power(3), power(2, 3))",
+     "options": [
+      "9 8",
+      "6 6",
+      "9 6",
+      "8 9"
+     ],
+     "answer": 0,
+     "why": "3 ** 2 = 9 and 2 ** 3 = 8."
+    },
+    {
+     "kind": "bug",
+     "q": "Why does the last line fail?",
+     "code": "def add_tax(price):\n    tax = price * 0.1\n    return price + tax\n\nprint(add_tax(200))\nprint(tax)",
+     "options": [
+      "add_tax has no return",
+      "tax only exists inside the function, so outside it is a NameError",
+      "0.1 is not allowed",
+      "price is not defined"
+     ],
+     "answer": 1,
+     "why": "Variables created inside a function are local. Return what you need outside."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank so the function gives its answer back.",
+     "code": "def square(n):\n    ___ n * n",
+     "options": [
+      "print",
+      "return",
+      "give",
+      "yield"
+     ],
+     "answer": 1,
+     "why": "return sends the value back to the caller."
+    },
+    {
+     "kind": "write",
+     "q": "Write is_even(number) that returns True or False.",
+     "hint": "number % 2 == 0 is already True or False.",
+     "solution": "def is_even(number):\n    return number % 2 == 0\n\nprint(is_even(7))\nprint(is_even(10))",
+     "output": "False\nTrue"
+    },
+    {
+     "kind": "write",
+     "q": "Write a function that returns the larger of two numbers, without using max().",
+     "hint": "if a > b: return a",
+     "solution": "def larger(a, b):\n    if a > b:\n        return a\n    return b\n\nprint(larger(4, 9))",
+     "output": "9"
+    }
+   ]
+  },
+  {
+   "lesson": "py-modules",
+   "examples": [
+    {
+     "title": "The math module",
+     "code": "import math\nprint(math.sqrt(25))\nprint(round(math.pi, 4))\nprint(math.ceil(4.1), math.floor(4.9))",
+     "output": "5.0\n3.1416\n5 4",
+     "explain": "import loads a module; its tools are used with a dot. ceil rounds up, floor rounds down."
+    },
+    {
+     "title": "Dice with random",
+     "code": "import random\nroll = random.randint(1, 6)\nprint(\"You rolled\", roll)\nprint(random.choice([\"rock\", \"paper\", \"scissors\"]))",
+     "output": "You rolled 4\npaper",
+     "explain": "randint picks a whole number in the range (both ends included). choice picks a random item. Your output will differ each run."
+    },
+    {
+     "title": "Write and read a file",
+     "code": "with open(\"notes.txt\", \"w\", encoding=\"utf-8\") as file:\n    file.write(\"I am learning Python.\\n\")\n    file.write(\"Files keep data safe.\\n\")\n\nwith open(\"notes.txt\", \"r\", encoding=\"utf-8\") as file:\n    for line in file:\n        print(line.strip())",
+     "output": "I am learning Python.\nFiles keep data safe.",
+     "explain": "with closes the file automatically. Looping over a file gives one line at a time; strip() removes the newline."
+    },
+    {
+     "title": "Append to a log",
+     "code": "from datetime import date\n\nwith open(\"log.txt\", \"a\", encoding=\"utf-8\") as f:\n    f.write(f\"{date.today()}: studied loops\\n\")\nprint(\"Saved\")",
+     "output": "Saved",
+     "explain": "Mode \"a\" adds to the end without deleting old lines. from ... import ... brings in one name directly."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "import math\nprint(math.sqrt(16) + 1)",
+     "options": [
+      "5",
+      "5.0",
+      "17",
+      "4.0"
+     ],
+     "answer": 1,
+     "why": "sqrt returns a float, 4.0, and 4.0 + 1 = 5.0."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "from math import floor\nprint(floor(7.8))",
+     "options": [
+      "8",
+      "7",
+      "7.8",
+      "7.0"
+     ],
+     "answer": 1,
+     "why": "floor rounds down to the whole number below."
+    },
+    {
+     "kind": "choose",
+     "q": "You want to ADD a line to an existing file without losing what is there. Which mode?",
+     "code": "with open(\"diary.txt\", ___) as f:\n    f.write(\"New entry\\n\")",
+     "options": [
+      "\"r\"",
+      "\"w\"",
+      "\"a\"",
+      "\"x\""
+     ],
+     "answer": 2,
+     "why": "\"a\" appends. \"w\" would wipe the file first."
+    },
+    {
+     "kind": "bug",
+     "q": "Every time this runs, the old shopping list disappears. Why?",
+     "code": "with open(\"list.txt\", \"w\") as f:\n    f.write(\"milk\\n\")",
+     "options": [
+      "The file is not closed",
+      "\"w\" deletes the old content before writing; use \"a\"",
+      "write needs print()",
+      "The \\n is wrong"
+     ],
+     "answer": 1,
+     "why": "Write mode starts from an empty file every time."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank to use randint.",
+     "code": "import random\nprint(___.randint(1, 6))",
+     "options": [
+      "math",
+      "random",
+      "rand",
+      "dice"
+     ],
+     "answer": 1,
+     "why": "Tools from a module are used as module_name.tool."
+    },
+    {
+     "kind": "write",
+     "q": "Write three names to \"names.txt\", one per line, then read the file and print how many lines it has.",
+     "hint": "Write with \"w\", then read with readlines().",
+     "solution": "with open(\"names.txt\", \"w\", encoding=\"utf-8\") as f:\n    for name in [\"Ali\", \"Sara\", \"Omar\"]:\n        f.write(name + \"\\n\")\n\nwith open(\"names.txt\", encoding=\"utf-8\") as f:\n    lines = f.readlines()\nprint(len(lines), \"lines\")",
+     "output": "3 lines"
+    }
+   ]
+  },
+  {
+   "lesson": "py-errors",
+   "examples": [
+    {
+     "title": "Catch bad input",
+     "code": "try:\n    number = int(\"hello\")\n    print(100 / number)\nexcept ValueError:\n    print(\"Please enter a valid whole number.\")\nexcept ZeroDivisionError:\n    print(\"You cannot divide by zero.\")",
+     "output": "Please enter a valid whole number.",
+     "explain": "int(\"hello\") raises ValueError, so Python jumps to the matching except instead of crashing."
+    },
+    {
+     "title": "Keep asking until it works",
+     "code": "answers = [\"abc\", \"0\", \"4\"]   # pretend the user typed these\nfor typed in answers:\n    try:\n        n = int(typed)\n        print(\"100 /\", n, \"=\", 100 / n)\n        break\n    except ValueError:\n        print(typed, \"is not a number\")\n    except ZeroDivisionError:\n        print(\"cannot divide by zero\")",
+     "output": "abc is not a number\ncannot divide by zero\n100 / 4 = 25.0",
+     "explain": "A loop with try/except is the standard way to keep asking until the input is valid."
+    },
+    {
+     "title": "else and finally",
+     "code": "try:\n    value = int(\"42\")\nexcept ValueError:\n    print(\"bad\")\nelse:\n    print(\"converted\", value)\nfinally:\n    print(\"always runs\")",
+     "output": "converted 42\nalways runs",
+     "explain": "else runs only if there was no error; finally runs every time, error or not."
+    },
+    {
+     "title": "Raising your own error",
+     "code": "def withdraw(balance, amount):\n    if amount > balance:\n        raise ValueError(\"Not enough money\")\n    return balance - amount\n\ntry:\n    withdraw(100, 500)\nexcept ValueError as e:\n    print(\"Error:\", e)",
+     "output": "Error: Not enough money",
+     "explain": "raise stops the function with an error. except ... as e gives you the message."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "try:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"oops\")",
+     "options": [
+      "0",
+      "oops",
+      "ZeroDivisionError: division by zero",
+      "Infinity"
+     ],
+     "answer": 1,
+     "why": "Dividing by zero raises ZeroDivisionError, which is caught."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "try:\n    x = int(\"7\")\nexcept ValueError:\n    print(\"bad\")\nelse:\n    print(x * 2)",
+     "options": [
+      "bad",
+      "14",
+      "77",
+      "7"
+     ],
+     "answer": 1,
+     "why": "\"7\" converts fine, so the else block runs."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "try:\n    items = [1, 2]\n    print(items[5])\nexcept IndexError:\n    print(\"no such item\")\nfinally:\n    print(\"done\")",
+     "options": [
+      "no such item",
+      "done",
+      "no such item\ndone",
+      "IndexError: list index out of range"
+     ],
+     "answer": 2,
+     "why": "IndexError is caught, then finally always runs."
+    },
+    {
+     "kind": "choose",
+     "q": "Which error does {\"a\": 1}[\"b\"] raise?",
+     "code": "data = {\"a\": 1}\ndata[\"b\"]",
+     "options": [
+      "IndexError",
+      "KeyError",
+      "ValueError",
+      "NameError"
+     ],
+     "answer": 1,
+     "why": "A missing dictionary key is a KeyError."
+    },
+    {
+     "kind": "choose",
+     "q": "Which error does this cause?",
+     "code": "if True\n    print(\"hi\")",
+     "options": [
+      "NameError",
+      "TypeError",
+      "SyntaxError",
+      "ValueError"
+     ],
+     "answer": 2,
+     "why": "The colon after the condition is missing, so the code is not valid Python."
+    },
+    {
+     "kind": "bug",
+     "q": "Why is a bare except a bad idea here?",
+     "code": "try:\n    totl = 5\n    print(total)\nexcept:\n    print(\"Invalid number\")",
+     "options": [
+      "It is fine",
+      "It also hides the NameError from the typo, showing a misleading message",
+      "except must come first",
+      "print cannot be in try"
+     ],
+     "answer": 1,
+     "why": "Catch specific errors like ValueError, so real bugs still show up."
+    },
+    {
+     "kind": "write",
+     "q": "Ask for a number and print 100 divided by it, handling both bad text and zero.",
+     "hint": "Two except blocks.",
+     "solution": "try:\n    n = int(input(\"Number? \"))\n    print(100 / n)\nexcept ValueError:\n    print(\"That is not a whole number.\")\nexcept ZeroDivisionError:\n    print(\"Cannot divide by zero.\")",
+     "output": "Number? 0\nCannot divide by zero."
+    }
+   ]
+  },
+  {
+   "lesson": "py-classes",
+   "examples": [
+    {
+     "title": "A Dog class",
+     "code": "class Dog:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def bark(self):\n        print(f\"{self.name} says woof!\")\n\nmy_dog = Dog(\"Bruno\", 3)\nother_dog = Dog(\"Luna\", 5)\nprint(my_dog.age)\nmy_dog.bark()\nother_dog.bark()",
+     "output": "3\nBruno says woof!\nLuna says woof!",
+     "explain": "__init__ sets each object's own name and age. self is the object the method is called on."
+    },
+    {
+     "title": "Bank account",
+     "code": "class BankAccount:\n    def __init__(self, owner, balance=0):\n        self.owner = owner\n        self.balance = balance\n\n    def deposit(self, amount):\n        self.balance += amount\n\n    def withdraw(self, amount):\n        if amount > self.balance:\n            print(\"Not enough money\")\n        else:\n            self.balance -= amount\n\naccount = BankAccount(\"Omar\", 1000)\naccount.deposit(500)\naccount.withdraw(5000)\naccount.withdraw(300)\nprint(account.owner, account.balance)",
+     "output": "Not enough money\nOmar 1200",
+     "explain": "Methods change the object's attributes, and the object remembers the new balance."
+    },
+    {
+     "title": "Printing objects nicely",
+     "code": "class Book:\n    def __init__(self, title, pages):\n        self.title = title\n        self.pages = pages\n\n    def __str__(self):\n        return f\"{self.title} ({self.pages} pages)\"\n\nshelf = [Book(\"Python Basics\", 120), Book(\"Clean Code\", 431)]\nfor b in shelf:\n    print(b)",
+     "output": "Python Basics (120 pages)\nClean Code (431 pages)",
+     "explain": "__str__ decides what print() shows for your object. Objects can live in lists like any other value."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "class Counter:\n    def __init__(self):\n        self.count = 0\n\n    def add(self):\n        self.count += 1\n\nc = Counter()\nc.add()\nc.add()\nprint(c.count)",
+     "options": [
+      "0",
+      "1",
+      "2",
+      "None"
+     ],
+     "answer": 2,
+     "why": "Each add() increases the object's own count."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "class Car:\n    def __init__(self, brand):\n        self.brand = brand\n        self.speed = 0\n\na = Car(\"Suzuki\")\nb = Car(\"Toyota\")\na.speed = 40\nprint(a.speed, b.speed)",
+     "options": [
+      "40 40",
+      "40 0",
+      "0 0",
+      "0 40"
+     ],
+     "answer": 1,
+     "why": "Each object has its own attributes, so b is unchanged."
+    },
+    {
+     "kind": "bug",
+     "q": "Calling p.greet() crashes. What is missing?",
+     "code": "class Person:\n    def __init__(self, name):\n        self.name = name\n\n    def greet():\n        print(\"Hi, I am\", self.name)",
+     "options": [
+      "A return line",
+      "self as the first parameter of greet",
+      "Brackets after class Person",
+      "A print in __init__"
+     ],
+     "answer": 1,
+     "why": "Every method needs self first: def greet(self):"
+    },
+    {
+     "kind": "bug",
+     "q": "balance never changes. Why?",
+     "code": "class Wallet:\n    def __init__(self):\n        self.balance = 0\n\n    def add(self, amount):\n        balance = self.balance + amount",
+     "options": [
+      "add needs return",
+      "It stores into a local variable; it should be self.balance = self.balance + amount",
+      "0 should be 0.0",
+      "amount must be positive"
+     ],
+     "answer": 1,
+     "why": "Without self., the result goes into a temporary local variable that is thrown away."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank: the method that runs automatically when an object is created.",
+     "code": "class Item:\n    def ___(self, name):\n        self.name = name",
+     "options": [
+      "init",
+      "__init__",
+      "start",
+      "__new__"
+     ],
+     "answer": 1,
+     "why": "__init__ (two underscores on each side) sets up a new object."
+    },
+    {
+     "kind": "write",
+     "q": "Write a Car class with a brand and a speed that starts at 0, plus accelerate(amount). Create two cars and accelerate one.",
+     "hint": "self.speed = 0 in __init__.",
+     "solution": "class Car:\n    def __init__(self, brand):\n        self.brand = brand\n        self.speed = 0\n\n    def accelerate(self, amount):\n        self.speed = self.speed + amount\n\nfirst = Car(\"Suzuki\")\nsecond = Car(\"Toyota\")\nfirst.accelerate(40)\nprint(first.speed, second.speed)",
+     "output": "40 0"
+    }
+   ]
+  },
+  {
+   "lesson": "py-oop",
+   "examples": [
+    {
+     "title": "A calculated property",
+     "code": "class Rectangle:\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n\n    @property\n    def area(self):\n        return self.width * self.height\n\nshape = Rectangle(4, 3)\nprint(shape.area)\nshape.width = 10\nprint(shape.area)",
+     "output": "12\n30",
+     "explain": "@property lets you read area like an attribute. It is worked out each time, so it is always up to date."
+    },
+    {
+     "title": "A setter that checks values",
+     "code": "class Person:\n    def __init__(self, age):\n        self.age = age\n\n    @property\n    def age(self):\n        return self._age\n\n    @age.setter\n    def age(self, value):\n        if value < 0:\n            raise ValueError(\"Age cannot be negative\")\n        self._age = value\n\nperson = Person(30)\nperson.age = 31\nprint(person.age)\nperson.age = -5",
+     "output": "31\nValueError: Age cannot be negative",
+     "explain": "The setter runs on every assignment, even the one in __init__, and rejects bad values."
+    },
+    {
+     "title": "Inheritance and super()",
+     "code": "class Animal:\n    def __init__(self, name):\n        self.name = name\n\n    def speak(self):\n        print(f\"{self.name} makes a sound\")\n\nclass Cat(Animal):\n    def __init__(self, name, colour):\n        super().__init__(name)\n        self.colour = colour\n\n    def speak(self):\n        print(f\"{self.name} the {self.colour} cat says meow\")\n\nfor pet in [Animal(\"Rex\"), Cat(\"Mishi\", \"white\")]:\n    pet.speak()",
+     "output": "Rex makes a sound\nMishi the white cat says meow",
+     "explain": "Cat reuses Animal's setup through super() and overrides speak(). The loop calls the right version for each object."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "class Square:\n    def __init__(self, side):\n        self.side = side\n\n    @property\n    def area(self):\n        return self.side ** 2\n\ns = Square(3)\ns.side = 5\nprint(s.area)",
+     "options": [
+      "9",
+      "25",
+      "15",
+      "area"
+     ],
+     "answer": 1,
+     "why": "area is calculated when you read it, using the current side, 5."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "class A:\n    def hello(self):\n        return \"A\"\n\nclass B(A):\n    pass\n\nprint(B().hello())",
+     "options": [
+      "B",
+      "A",
+      "None",
+      "AttributeError"
+     ],
+     "answer": 1,
+     "why": "B inherits hello() from A without changing it."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "class A:\n    def hello(self):\n        return \"A\"\n\nclass B(A):\n    def hello(self):\n        return \"B\" + super().hello()\n\nprint(B().hello())",
+     "options": [
+      "B",
+      "A",
+      "BA",
+      "AB"
+     ],
+     "answer": 2,
+     "why": "B overrides hello() but also calls the parent version with super()."
+    },
+    {
+     "kind": "bug",
+     "q": "Creating ElectricCar(\"Volt\", 80) and reading .brand fails. Why?",
+     "code": "class Car:\n    def __init__(self, brand):\n        self.brand = brand\n\nclass ElectricCar(Car):\n    def __init__(self, brand, battery):\n        self.battery = battery",
+     "options": [
+      "ElectricCar must not have __init__",
+      "It never calls super().__init__(brand), so brand is never set",
+      "battery must be a string",
+      "Car needs a property"
+     ],
+     "answer": 1,
+     "why": "When a child has its own __init__, call the parent one with super().__init__(...)."
+    },
+    {
+     "kind": "fill",
+     "q": "Fill the blank so area can be read without brackets: c.area",
+     "code": "class Circle:\n    def __init__(self, r):\n        self.r = r\n\n    ___\n    def area(self):\n        return 3.14159 * self.r ** 2",
+     "options": [
+      "@staticmethod",
+      "@property",
+      "@area",
+      "@classmethod"
+     ],
+     "answer": 1,
+     "why": "@property turns a method into a read-only attribute."
+    },
+    {
+     "kind": "write",
+     "q": "Write a Circle class with a radius and an area property (pi = 3.14159).",
+     "hint": "return 3.14159 * self.radius ** 2",
+     "solution": "class Circle:\n    def __init__(self, radius):\n        self.radius = radius\n\n    @property\n    def area(self):\n        return 3.14159 * self.radius ** 2\n\nprint(Circle(2).area)",
+     "output": "12.56636"
+    },
+    {
+     "kind": "write",
+     "q": "Create ElectricCar that inherits from Car and adds a battery attribute.",
+     "hint": "super().__init__(brand)",
+     "solution": "class Car:\n    def __init__(self, brand):\n        self.brand = brand\n        self.speed = 0\n\n    def accelerate(self, amount):\n        self.speed += amount\n\nclass ElectricCar(Car):\n    def __init__(self, brand, battery):\n        super().__init__(brand)\n        self.battery = battery\n\ncar = ElectricCar(\"Volt\", 80)\ncar.accelerate(50)\nprint(car.brand, car.speed, car.battery)",
+     "output": "Volt 50 80"
+    }
+   ]
+  },
+  {
+   "lesson": "py-pro",
+   "examples": [
+    {
+     "title": "List comprehensions",
+     "code": "nums = [1, 2, 3, 4, 5, 6]\nsquares = [n * n for n in nums]\nevens = [n for n in nums if n % 2 == 0]\nprint(squares)\nprint(evens)",
+     "output": "[1, 4, 9, 16, 25, 36]\n[2, 4, 6]",
+     "explain": "A comprehension builds a new list in one line; an if at the end filters items."
+    },
+    {
+     "title": "Dictionary comprehension",
+     "code": "words = [\"tea\", \"coffee\", \"milk\"]\nlengths = {w: len(w) for w in words}\nprint(lengths)",
+     "output": "{'tea': 3, 'coffee': 6, 'milk': 4}",
+     "explain": "Same idea as a list comprehension, but builds key: value pairs."
+    },
+    {
+     "title": "enumerate and zip",
+     "code": "names = [\"Ali\", \"Sara\", \"Omar\"]\nscores = [90, 85, 78]\nfor i, name in enumerate(names, start=1):\n    print(i, name)\nfor name, score in zip(names, scores):\n    print(f\"{name}: {score}\")",
+     "output": "1 Ali\n2 Sara\n3 Omar\nAli: 90\nSara: 85\nOmar: 78",
+     "explain": "enumerate adds a counter; zip walks two lists side by side."
+    },
+    {
+     "title": "Sorting with a key",
+     "code": "people = [\n    {\"name\": \"Sara\", \"age\": 24},\n    {\"name\": \"Ali\", \"age\": 19},\n    {\"name\": \"Omar\", \"age\": 31},\n]\nfor p in sorted(people, key=lambda p: p[\"age\"]):\n    print(p[\"name\"], p[\"age\"])\noldest = max(people, key=lambda p: p[\"age\"])\nprint(\"Oldest:\", oldest[\"name\"])",
+     "output": "Ali 19\nSara 24\nOmar 31\nOldest: Omar",
+     "explain": "key= tells sorted (and max, min) which value to compare. The lambda picks the age."
+    },
+    {
+     "title": "Word frequency counter",
+     "code": "text = \"the cat and the hat and the bat\"\ncounts = {}\nfor word in text.split():\n    counts[word] = counts.get(word, 0) + 1\ntop = sorted(counts.items(), key=lambda kv: kv[1], reverse=True)\nprint(top[:2])",
+     "output": "[('the', 3), ('and', 2)]",
+     "explain": "A classic pattern: get(word, 0) + 1 counts, then sort the pairs by count, largest first."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print([x * 10 for x in range(3)])",
+     "options": [
+      "[10, 20, 30]",
+      "[0, 10, 20]",
+      "[0, 1, 2]",
+      "[0, 10, 20, 30]"
+     ],
+     "answer": 1,
+     "why": "range(3) is 0, 1, 2; each is multiplied by 10."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print([w.upper() for w in [\"a\", \"bb\", \"ccc\"] if len(w) > 1])",
+     "options": [
+      "['A', 'BB', 'CCC']",
+      "['BB', 'CCC']",
+      "['bb', 'ccc']",
+      "['A']"
+     ],
+     "answer": 1,
+     "why": "The if keeps words longer than 1 letter, then each is upper-cased."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "f = lambda x: x + 1\nprint(f(f(3)))",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+     ],
+     "answer": 1,
+     "why": "f(3) is 4, and f(4) is 5."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(sorted([\"pear\", \"fig\", \"banana\"], key=len))",
+     "options": [
+      "['banana', 'fig', 'pear']",
+      "['fig', 'pear', 'banana']",
+      "['pear', 'fig', 'banana']",
+      "['banana', 'pear', 'fig']"
+     ],
+     "answer": 1,
+     "why": "key=len sorts by length: 3, 4, 6 letters."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "print(list(zip([1, 2], [\"a\", \"b\"])))",
+     "options": [
+      "[(1, 'a'), (2, 'b')]",
+      "[1, 2, 'a', 'b']",
+      "[(1, 2), ('a', 'b')]",
+      "{1: 'a', 2: 'b'}"
+     ],
+     "answer": 0,
+     "why": "zip pairs the items at the same position into tuples."
+    },
+    {
+     "kind": "bug",
+     "q": "Why does printing nums show None?",
+     "code": "nums = [3, 1, 2]\nnums = nums.sort()\nprint(nums)",
+     "options": [
+      "sort() needs a key",
+      "list.sort() sorts in place and returns None; use nums.sort() alone or nums = sorted(nums)",
+      "Lists cannot be sorted",
+      "print cannot show lists"
+     ],
+     "answer": 1,
+     "why": "Methods that change a list in place, like sort() and append(), return None."
+    },
+    {
+     "kind": "write",
+     "q": "From [5, 12, 7, 20, 3], build a list of the numbers above 6, doubled, in one line.",
+     "hint": "[expression for n in nums if condition]",
+     "solution": "nums = [5, 12, 7, 20, 3]\nresult = [n * 2 for n in nums if n > 6]\nprint(result)",
+     "output": "[24, 14, 40]"
+    }
+   ]
+  },
+  {
+   "lesson": "py-project",
+   "examples": [
+    {
+     "title": "Expense tracker",
+     "code": "expenses = []\nwhile True:\n    entry = input(\"Expense amount, or done: \")\n    if entry.lower() == \"done\":\n        break\n    try:\n        amount = float(entry)\n        if amount < 0:\n            print(\"Enter a positive amount.\")\n            continue\n        expenses.append(amount)\n    except ValueError:\n        print(\"Enter a number or done.\")\n\nprint(\"Your expenses:\")\nfor expense in expenses:\n    print(f\"Rs. {expense:.2f}\")\nprint(f\"Total: Rs. {sum(expenses):.2f}\")",
+     "output": "Expense amount, or done: 250\nExpense amount, or done: abc\nEnter a number or done.\nExpense amount, or done: 400\nExpense amount, or done: done\nYour expenses:\nRs. 250.00\nRs. 400.00\nTotal: Rs. 650.00",
+     "explain": "A list stores the amounts, while True repeats, done breaks out, try/except handles bad input, and sum adds the values."
+    },
+    {
+     "title": "To-do list class",
+     "code": "class TodoList:\n    def __init__(self):\n        self.tasks = []\n\n    def add(self, title):\n        self.tasks.append({\"title\": title, \"done\": False})\n\n    def finish(self, number):\n        if 1 <= number <= len(self.tasks):\n            self.tasks[number - 1][\"done\"] = True\n        else:\n            print(\"There is no task with that number\")\n\n    @property\n    def remaining(self):\n        return len([t for t in self.tasks if not t[\"done\"]])\n\n    def show(self):\n        for number, task in enumerate(self.tasks, start=1):\n            mark = \"x\" if task[\"done\"] else \" \"\n            print(f\"{number}. [{mark}] {task['title']}\")\n        print(f\"{self.remaining} left to do\")\n\ntodo = TodoList()\ntodo.add(\"Learn variables\")\ntodo.add(\"Practise loops\")\ntodo.add(\"Build a class\")\ntodo.finish(1)\ntodo.finish(9)\ntodo.show()",
+     "output": "There is no task with that number\n1. [x] Learn variables\n2. [ ] Practise loops\n3. [ ] Build a class\n2 left to do",
+     "explain": "Brings classes, lists of dictionaries, a property, enumerate and a one-line if/else together."
+    },
+    {
+     "title": "Number guessing game",
+     "code": "import random\n\nsecret = random.randint(1, 20)\ntries = 0\nwhile True:\n    guess = int(input(\"Guess 1-20: \"))\n    tries += 1\n    if guess < secret:\n        print(\"Higher!\")\n    elif guess > secret:\n        print(\"Lower!\")\n    else:\n        print(f\"Correct in {tries} tries!\")\n        break",
+     "output": "Guess 1-20: 10\nHigher!\nGuess 1-20: 15\nLower!\nGuess 1-20: 13\nCorrect in 3 tries!",
+     "explain": "random picks a secret, the loop keeps asking, and if/elif/else gives hints until the guess is right."
+    },
+    {
+     "title": "Grade report from a dictionary",
+     "code": "marks = {\"Ali\": 85, \"Sara\": 92, \"Omar\": 58, \"Hina\": 74}\n\ndef grade(m):\n    if m >= 80:\n        return \"A\"\n    elif m >= 70:\n        return \"B\"\n    elif m >= 60:\n        return \"C\"\n    return \"F\"\n\nfor name, m in sorted(marks.items(), key=lambda kv: kv[1], reverse=True):\n    print(f\"{name:<6}{m:>4}  {grade(m)}\")\nprint(\"Class average:\", sum(marks.values()) / len(marks))",
+     "output": "Sara    92  A\nAli     85  A\nHina    74  B\nOmar    58  F\nClass average: 77.25",
+     "explain": "A function for the grading rule, sorting by marks, and f-string alignment (<6 left, >4 right) for a tidy table."
+    }
+   ],
+   "tasks": [
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "expenses = [250.0, 400.0]\nprint(f\"Total: Rs. {sum(expenses):.2f}\")",
+     "options": [
+      "Total: Rs. 650",
+      "Total: Rs. 650.0",
+      "Total: Rs. 650.00",
+      "Total: Rs. 650.000"
+     ],
+     "answer": 2,
+     "why": ":.2f always shows exactly two decimal places."
+    },
+    {
+     "kind": "output",
+     "q": "What does this print?",
+     "code": "done = True\nmark = \"x\" if done else \" \"\nprint(f\"[{mark}]\")",
+     "options": [
+      "[ ]",
+      "[x]",
+      "[True]",
+      "x"
+     ],
+     "answer": 1,
+     "why": "The one-line if/else picks \"x\" because done is True."
+    },
+    {
+     "kind": "bug",
+     "q": "Every new expense replaces the old ones. Why?",
+     "code": "while True:\n    expenses = []\n    entry = input(\"Amount? \")\n    if entry == \"done\":\n        break\n    expenses.append(float(entry))",
+     "options": [
+      "append is wrong",
+      "expenses = [] is inside the loop, so the list is emptied every round",
+      "float is wrong",
+      "break should be continue"
+     ],
+     "answer": 1,
+     "why": "Create the list once, before the loop."
+    },
+    {
+     "kind": "write",
+     "q": "Upgrade: add a remove(number) method to TodoList that deletes a task.",
+     "hint": "Check the number is valid, then self.tasks.pop(number - 1).",
+     "solution": "class TodoList:\n    def __init__(self):\n        self.tasks = []\n\n    def add(self, title):\n        self.tasks.append({\"title\": title, \"done\": False})\n\n    def remove(self, number):\n        if 1 <= number <= len(self.tasks):\n            removed = self.tasks.pop(number - 1)\n            print(\"Removed:\", removed[\"title\"])\n        else:\n            print(\"There is no task with that number\")\n\ntodo = TodoList()\ntodo.add(\"Learn loops\")\ntodo.add(\"Learn classes\")\ntodo.remove(1)\nprint(len(todo.tasks), \"task left\")",
+     "output": "Removed: Learn loops\n1 task left"
+    },
+    {
+     "kind": "write",
+     "q": "Upgrade the expense tracker: print the number of expenses and the largest one.",
+     "hint": "len() and max() on the list.",
+     "solution": "expenses = [250.0, 400.0, 80.0]\nprint(\"Entries:\", len(expenses))\nprint(f\"Largest: Rs. {max(expenses):.2f}\")",
+     "output": "Entries: 3\nLargest: Rs. 400.00"
+    }
+   ]
+  }
+ ]
+}

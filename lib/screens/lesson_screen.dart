@@ -8,7 +8,9 @@ import '../core/progress.dart';
 import '../core/theme.dart';
 import '../data/models.dart';
 import '../data/teaching.dart';
+import '../data/code_practice.dart';
 import '../data/trading_drills.dart';
+import 'code_practice_screen.dart';
 import '../widgets/chart_painter.dart';
 import '../widgets/conversation_stage.dart';
 import '../widgets/lesson_widgets.dart';
@@ -791,6 +793,41 @@ class _LessonScreenState extends State<LessonScreen>
     ),
   );
 
+  /// After a programming lesson: its example programs and exercises.
+  Widget _codePracticeCard(CodeTopic topic) {
+    return GestureDetector(
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          builder: (_) => CodePracticeScreen(lesson: lesson, accent: lesson.accent),
+        ),
+      ),
+      child: Container(
+        padding: const EdgeInsets.all(16),
+        decoration: glowCard(glow: C.amber, active: true),
+        child: Row(
+          children: [
+            const Icon(Icons.terminal_rounded, color: C.amber, size: 28),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('Practice this topic', style: sans(15.5, w: FontWeight.w800)),
+                  const SizedBox(height: 3),
+                  Text(
+                    '${topic.examples.length} example programs  ·  ${topic.tasks.length} exercises',
+                    style: sans(12.5, color: C.dim, w: FontWeight.w500),
+                  ),
+                ],
+              ),
+            ),
+            const Icon(Icons.play_circle_fill_rounded, color: C.amber, size: 28),
+          ],
+        ),
+      ),
+    );
+  }
+
   /// After a trading lesson: practise the same concept on fresh charts.
   Widget _practiceCard(List<DrillKind> kinds) {
     return GestureDetector(
@@ -900,6 +937,10 @@ class _LessonScreenState extends State<LessonScreen>
         if (lessonDrills[lesson.id] case final kinds?) ...[
           const SizedBox(height: 12),
           _practiceCard(kinds),
+        ],
+        if (CodePractice.byLesson[lesson.id] case final topic?) ...[
+          const SizedBox(height: 12),
+          _codePracticeCard(topic),
         ],
         const SizedBox(height: 14),
         Row(

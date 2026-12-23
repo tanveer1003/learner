@@ -11,6 +11,7 @@ class Progress extends ChangeNotifier {
   static const _kXp = 'progress.xp';
   static const _kDrill = 'progress.drill'; // [best streak, right, total]
   static const _kDrillKinds = 'progress.drillKinds'; // "kind:right:total"
+  static const _kCode = 'progress.code'; // "lessonId:best:total" (code practice)
 
   final Set<String> _done = {};
   int xp = 0;
@@ -18,6 +19,9 @@ class Progress extends ChangeNotifier {
 
   /// Per drill type: [right, total]. Keys are DrillKind names.
   final Map<String, List<int>> drillKinds = {};
+
+  /// Code practice: best score per topic (lesson id) -> [best, total].
+  final Map<String, List<int>> codeBest = {};
   SharedPreferences? _prefs;
 
   Future<void> load() async {
@@ -37,6 +41,12 @@ class Progress extends ChangeNotifier {
           drillKinds[p[0]] = [int.tryParse(p[1]) ?? 0, int.tryParse(p[2]) ?? 0];
         }
       }
+      for (final e in _prefs!.getStringList(_kCode) ?? const <String>[]) {
+        final p = e.split(':');
+        if (p.length == 3) {
+          codeBest[p[0]] = [int.tryParse(p[1]) ?? 0, int.tryParse(p[2]) ?? 0];
+        }
+      }
     } catch (_) {}
   }
 
@@ -47,6 +57,9 @@ class Progress extends ChangeNotifier {
       _prefs?.setStringList(_kDrill, ['$drillBest', '$drillRight', '$drillTotal']);
       _prefs?.setStringList(_kDrillKinds, [
         for (final e in drillKinds.entries) '${e.key}:${e.value[0]}:${e.value[1]}',
+      ]);
+      _prefs?.setStringList(_kCode, [
+        for (final e in codeBest.entries) '${e.key}:${e.value[0]}:${e.value[1]}',
       ]);
     } catch (_) {}
   }
@@ -84,6 +97,25 @@ class Progress extends ChangeNotifier {
     final k = drillKinds[kind];
     if (k == null || k[1] == 0) return 0;
     return (k[0] + 1) / (k[1] + 2);
+  }
+
+  /// One answered code exercise (+10 XP when right).
+  void codeAnswer(bool right) {
+    if (right) {
+      xp += 10;
+      _save();
+      notifyListeners();
+    }
+  }
+
+  /// A finished code practice round; keeps the best score per topic.
+  void codeRound(String lessonId, int right, int total) {
+    final b = codeBest[lessonId];
+    if (b == null || right > b[0] || total != b[1]) {
+      codeBest[lessonId] = [right, total];
+      _save();
+      notifyListeners();
+    }
   }
 
   void complete(String lessonId, {bool quizCorrect = false}) {

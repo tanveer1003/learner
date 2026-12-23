@@ -1,0 +1,642 @@
+{
+ "psy-fomo": {
+  "intro": "Welcome to trading psychology. Most losses do not come from bad strategies, they come from emotions. In this lesson you will meet FOMO, the fear of missing out, and see on a real chart how it makes traders buy the top.",
+  "steps": [
+   {
+    "say": "Price breaks out and runs higher without you. Every new green candle makes the urge to jump in stronger. That feeling is FOMO.",
+    "points": [
+     "FOMO is the fear of missing a move.",
+     "It gets stronger as price moves away."
+    ],
+    "mistake": "Thinking the feeling itself is a signal."
+   },
+   {
+    "say": "A huge green candle appears and the trader finally buys, right at its top, far away from any level. The stop is placed nervously just below.",
+    "points": [
+     "FOMO entries are late and far from levels.",
+     "Stops are placed by feeling, not structure."
+    ],
+    "mistake": "Buying because a candle is big and exciting."
+   },
+   {
+    "say": "Then a completely normal pullback comes. It hits the FOMO stop. The trader loses money right before the move continues.",
+    "points": [
+     "Normal pullbacks hit emotional stops."
+    ],
+    "mistake": "Blaming the market for hunting your stop."
+   },
+   {
+    "say": "The patient trader had a plan: wait for price to come back to the breakout level. They bought there, with a small stop just below the level.",
+    "points": [
+     "Planned entries are at levels.",
+     "A level gives a logical stop."
+    ],
+    "mistake": "Waiting for a pullback but then panicking and buying early."
+   },
+   {
+    "say": "Same market, same move, two very different results. One trader lost because of impatience. The other got a better price and a smaller risk.",
+    "points": [
+     "Patience improves price and risk."
+    ],
+    "mistake": "Judging a trade only by whether the market went up afterwards."
+   },
+   {
+    "say": "Remember this: a missed move costs you nothing, but a chased move costs real money. There will always be another setup.",
+    "points": [
+     "No setup, no trade.",
+     "Missing out is free."
+    ],
+    "mistake": "Feeling you must be in every move."
+   }
+  ]
+ },
+ "psy-revenge": {
+  "intro": "One loss never destroys an account. What destroys it is the reaction to that loss. In this lesson you will see how revenge trading and tilt turn a small loss into a disaster, and the simple rule that stops it.",
+  "steps": [
+   {
+    "say": "The trader buys a push up and price drops to the stop. A planned loss of one R. This is completely normal. Every good strategy has losing trades.",
+    "points": [
+     "A planned loss is part of the business."
+    ],
+    "mistake": "Seeing every loss as a personal failure."
+   },
+   {
+    "say": "But the trader is angry. Without any setup, they instantly sell the bottom with double size, trying to win the money back right now. That is revenge trading.",
+    "points": [
+     "Revenge trades have no setup.",
+     "Size goes up after a loss: danger."
+    ],
+    "mistake": "Trying to make the money back on the very next trade."
+   },
+   {
+    "say": "Now down three R, the trader is on tilt. They buy the top with triple size in a choppy market. Bigger risk, no plan, worse decisions.",
+    "points": [
+     "Tilt = emotional, fast, oversized trading."
+    ],
+    "mistake": "Switching to faster timeframes to win it back quicker."
+   },
+   {
+    "say": "One normal loss became a minus six R day. Weeks of good trading were erased in one emotional hour.",
+    "points": [
+     "Emotional losses grow quickly."
+    ],
+    "mistake": "Thinking it will not happen to you."
+   },
+   {
+    "say": "The fix is a rule set before the day begins. For example: after two losses, or minus two R, you close the platform and walk away. The rule decides, not your mood. And never increase size after a loss.",
+    "points": [
+     "Daily loss limit: about 2 R.",
+     "Two losses in a row: stop.",
+     "Never raise size after a loss."
+    ],
+    "mistake": "Breaking your own daily limit just this once."
+   },
+   {
+    "say": "With a fresh mind the next day, a clean setup appears. A rested trader can see it clearly and take it at normal size.",
+    "points": [
+     "Fresh mind, clear decisions."
+    ],
+    "mistake": "Carrying yesterday's anger into today's trades."
+   }
+  ]
+ },
+ "psy-fear-greed": {
+  "intro": "Two emotions sit on every open trade: fear and greed. Fear makes you close winners too early. Greed makes you hold them too long. In this lesson you will see both, and how a plan protects you.",
+  "steps": [
+   {
+    "say": "This is a clean buy at support. Before entering, the trader sets the stop and a target at two times the risk. The plan is complete.",
+    "points": [
+     "Set stop and target before entry."
+    ],
+    "mistake": "Entering first and planning later."
+   },
+   {
+    "say": "Price rallies, then dips back toward the entry. The profit shrinks, and fear whispers: get out before it is all gone.",
+    "points": [
+     "Dips inside a trade are normal."
+    ],
+    "mistake": "Watching every tick of an open trade."
+   },
+   {
+    "say": "The fearful trader closes for a tiny profit. But nothing in the plan said to exit. The stop was never touched and the trade idea was still valid.",
+    "points": [
+     "If the stop is not hit, the idea is still valid."
+    ],
+    "mistake": "Closing winners early to feel safe."
+   },
+   {
+    "say": "Price reaches the target. The trader who followed the plan banks plus two R.",
+    "points": [
+     "Let the plan finish."
+    ],
+    "mistake": "Feeling regret that you did not take even more."
+   },
+   {
+    "say": "The greedy trader ignored the target, hoping for much more. Then price turned, and the winner became a loss.",
+    "points": [
+     "Greed turns winners into losers."
+    ],
+    "mistake": "Moving the target further away while in profit."
+   },
+   {
+    "say": "Set the stop and target before you enter, and then let price hit one of them. A helpful trick is to take partial profit at one R and move the stop to entry. It calms both fear and greed.",
+    "points": [
+     "Plan decides, not feelings.",
+     "Partial at 1 R, stop to entry."
+    ],
+    "mistake": "Changing the plan in the middle of a trade."
+   }
+  ]
+ },
+ "psy-plan": {
+  "intro": "Professional traders decide everything before price arrives, and then they simply execute. In this lesson you will build a trading plan, size a position with the one percent rule, and learn why a journal makes you better.",
+  "steps": [
+   {
+    "say": "While price is still far away, the plan is written: the zone, the trigger, the stop and the target. No decisions are left for the stressful moment.",
+    "points": [
+     "Plan the trade before price arrives."
+    ],
+    "mistake": "Making decisions while price is moving fast."
+   },
+   {
+    "say": "Price has reached the zone. The checklist says: wait for the trigger candle. It has not appeared yet, so there is no trade yet.",
+    "points": [
+     "Follow the checklist step by step."
+    ],
+    "mistake": "Entering because price is in the zone, before the trigger."
+   },
+   {
+    "say": "The bullish trigger candle closes. Every rule is met, so the trader takes the trade without hesitation. Hesitating on a valid setup is also a mistake.",
+    "points": [
+     "All rules met = execute."
+    ],
+    "mistake": "Skipping a valid setup because the last trade lost."
+   },
+   {
+    "say": "Risk is fixed at one percent of the account. To find the position size, divide the money at risk by the stop distance. For example, a ten thousand dollar account risks one hundred dollars. With a two dollar stop, that is fifty shares.",
+    "points": [
+     "Risk 1 percent per trade.",
+     "Size = risk ÷ stop distance."
+    ],
+    "mistake": "Choosing size by feeling instead of by the stop."
+   },
+   {
+    "say": "This trade reaches the target for plus two R. But even if it had lost, following the plan would still make it a good trade. Judge the process, not one result.",
+    "points": [
+     "Good process beats lucky results.",
+     "With 2 R targets you can win 40 percent and still grow."
+    ],
+    "mistake": "Calling a trade bad just because it lost."
+   },
+   {
+    "say": "After the trade, write it in your journal: a screenshot, the reason, how you felt, and a grade. Over time the journal shows exactly which mistakes cost you the most.",
+    "points": [
+     "Journal every trade.",
+     "Review weekly."
+    ],
+    "mistake": "Only journaling the winning trades."
+   }
+  ]
+ },
+ "cp-anatomy": {
+  "intro": "Welcome to candle psychology. A candle is not just a shape, it is the record of a battle between buyers and sellers. In this lesson you will learn to read who won each battle from the body and the wicks.",
+  "steps": [
+   {
+    "say": "Every candle records four prices: where it opened, the highest price, the lowest price, and where it closed. A green candle closed higher than it opened.",
+    "points": [
+     "Open, high, low, close.",
+     "Green: close above open. Red: close below open."
+    ],
+    "mistake": "Only looking at colour and ignoring size and wicks."
+   },
+   {
+    "say": "The body shows who won. A big green body means buyers pushed price up and kept it there until the close. Buyers won this battle clearly.",
+    "points": [
+     "Big body = strong control.",
+     "Small body = weak control."
+    ],
+    "mistake": "Treating a small green candle like a big one."
+   },
+   {
+    "say": "A wick shows prices that were tried and rejected. Here buyers pushed price high, but sellers drove it back down before the close. Those higher prices were rejected.",
+    "points": [
+     "Long upper wick = sellers rejected highs.",
+     "Long lower wick = buyers rejected lows."
+    ],
+    "mistake": "Ignoring long wicks at key levels."
+   },
+   {
+    "say": "When the open and close are almost the same, the candle is a doji. Neither side won. It shows indecision, often a pause after a move.",
+    "points": [
+     "Doji = balance between buyers and sellers."
+    ],
+    "mistake": "Treating every doji as a reversal."
+   },
+   {
+    "say": "Then a big red body erases the green candle. Rejection, then indecision, then sellers in control. Read together, these candles tell the story of a top.",
+    "points": [
+     "Read candles as a sequence, not one by one."
+    ],
+    "mistake": "Reading each candle in isolation."
+   },
+   {
+    "say": "Always read candles in context. Compare their size to recent candles, and pay most attention to candles that form at important levels.",
+    "points": [
+     "Context and location matter most."
+    ],
+    "mistake": "Trading candle patterns in the middle of nowhere."
+   }
+  ]
+ },
+ "cp-pinbar": {
+  "intro": "A pin bar is a candle with a long wick and a small body. It shows that one side tried hard and failed. In this lesson you will learn what makes a strong pin bar, and how to trade it.",
+  "steps": [
+   {
+    "say": "Price falls back to a support level that held before. This is where we pay close attention to how the candles behave.",
+    "points": [
+     "Mark the level first, then watch the candles."
+    ],
+    "mistake": "Looking for pin bars everywhere on the chart."
+   },
+   {
+    "say": "A candle prints with a long lower wick, at least twice the size of its body, and closes near its high. That is a bullish pin bar.",
+    "points": [
+     "Lower wick at least 2 times the body.",
+     "Close near the high."
+    ],
+    "mistake": "Calling a candle with a small wick a pin bar."
+   },
+   {
+    "say": "Inside this one candle, sellers pushed price below support, and then buyers slammed it all the way back up. The sellers who sold the low are now trapped.",
+    "points": [
+     "The wick is the failed push.",
+     "Trapped sellers become future buyers."
+    ],
+    "mistake": "Forgetting that the wick shows rejected prices."
+   },
+   {
+    "say": "The next candle closes above the high of the pin bar. Buyers followed through, so the rejection is confirmed.",
+    "points": [
+     "Confirmation: close above the pin high."
+    ],
+    "mistake": "Entering before the pin bar candle has even closed."
+   },
+   {
+    "say": "Buy on the confirmation, with the stop below the wick. The wick low is the price the market already rejected, so it is a logical place to be wrong.",
+    "points": [
+     "Stop below the wick low."
+    ],
+    "mistake": "Placing the stop in the middle of the wick."
+   },
+   {
+    "say": "A pin bar at a key level, in the direction of the trend, and confirmed by the next candle, is a strong signal. A pin bar in the middle of nowhere means very little. At resistance, the mirror image is a bearish pin, also called a shooting star.",
+    "points": [
+     "Location first, shape second."
+    ],
+    "mistake": "Trading a pin bar against a strong trend with no level."
+   }
+  ]
+ },
+ "cp-engulf": {
+  "intro": "An engulfing candle swallows the previous candle completely. It shows control flipping from one side to the other in a single candle. In this lesson you will see a bearish engulfing at resistance.",
+  "steps": [
+   {
+    "say": "Price rallies back up to a resistance level where it turned down before.",
+    "points": [
+     "Engulfing candles matter most at levels."
+    ],
+    "mistake": "Ignoring where the pattern forms."
+   },
+   {
+    "say": "A small green candle appears. Buyers are still pushing, but with very little strength.",
+    "points": [
+     "Small bodies after a rally show tiring buyers."
+    ],
+    "mistake": "Seeing any green candle as strength."
+   },
+   {
+    "say": "Then a big red candle opens near the top and closes below the green body. Its body engulfs the previous body completely. That is a bearish engulfing candle.",
+    "points": [
+     "The red body must cover the previous body."
+    ],
+    "mistake": "Calling it engulfing when only the wicks are covered."
+   },
+   {
+    "say": "Everyone who bought during that green candle is now losing money. When they exit, they sell, and that adds fuel to the drop.",
+    "points": [
+     "Engulfing traps the previous candle's traders."
+    ],
+    "mistake": "Forgetting that trapped traders fuel the move."
+   },
+   {
+    "say": "Sell after the engulfing candle closes, with the stop above its high. Price falls away from resistance.",
+    "points": [
+     "Entry after the close.",
+     "Stop above the engulfing high."
+    ],
+    "mistake": "Selling before the candle has closed."
+   },
+   {
+    "say": "The bigger the engulfing candle compared to recent candles, and the more important the level, the stronger the signal. The bullish engulfing at support is the exact mirror.",
+    "points": [
+     "Size plus location = strength."
+    ],
+    "mistake": "Trading small engulfing candles in a choppy range."
+   }
+  ]
+ },
+ "cp-indecision": {
+  "intro": "Not every candle shows a winner. Doji and inside bars show balance, where buyers and sellers are evenly matched. In this lesson you will learn to treat indecision as a pause, and to trade the break.",
+  "steps": [
+   {
+    "say": "Price climbs with healthy green candles. Buyers are clearly in control.",
+    "points": [
+     "Identify who is in control before the pause."
+    ],
+    "mistake": "Ignoring the trend before the indecision."
+   },
+   {
+    "say": "A doji appears: the open and close are almost the same. After a strong run, it shows buyers and sellers are now balanced.",
+    "points": [
+     "Doji after a run = balance, a warning."
+    ],
+    "mistake": "Selling every doji in an uptrend."
+   },
+   {
+    "say": "A wide candle, the mother bar, is followed by smaller candles that stay completely inside its range. These are inside bars. The market is coiling, like a spring.",
+    "points": [
+     "Inside bars stay within the mother bar.",
+     "Coiling often leads to a strong move."
+    ],
+    "mistake": "Trading inside the mother bar range."
+   },
+   {
+    "say": "Do not guess the direction. Mark the high and the low of the mother bar. A close beyond either side shows which side won.",
+    "points": [
+     "Buy above, sell below.",
+     "Let the market choose."
+    ],
+    "mistake": "Predicting the break before it happens."
+   },
+   {
+    "say": "A strong red candle closes below the mother bar low. The indecision is resolved, and sellers won. Price falls away.",
+    "points": [
+     "Trade the close beyond the range."
+    ],
+    "mistake": "Ignoring the break because you expected the other side."
+   },
+   {
+    "say": "Indecision is a pause, not a signal. It becomes tradable only when price breaks out of it, ideally at an important level.",
+    "points": [
+     "Pause first, signal on the break."
+    ],
+    "mistake": "Treating a doji alone as an entry signal."
+   }
+  ]
+ },
+ "cp-momentum": {
+  "intro": "Candles show not only direction, but also strength. Growing bodies mean a move is strong. Shrinking bodies and growing wicks mean it is getting tired. In this lesson you will learn to read momentum and exhaustion.",
+  "steps": [
+   {
+    "say": "Each green candle is bigger than the one before, with tiny wicks. Buyers are getting stronger with every candle. That is momentum.",
+    "points": [
+     "Growing bodies, small wicks = momentum."
+    ],
+    "mistake": "Selling into strong momentum because price looks high."
+   },
+   {
+    "say": "A small red candle barely dents the move, and the next green candle is big again. Momentum is still intact.",
+    "points": [
+     "Shallow pauses keep momentum alive."
+    ],
+    "mistake": "Panicking on the first red candle."
+   },
+   {
+    "say": "Now the bodies start to shrink. Buyers are still winning each candle, but by less and less.",
+    "points": [
+     "Shrinking bodies = less push."
+    ],
+    "mistake": "Not noticing that candles are getting smaller."
+   },
+   {
+    "say": "The upper wicks grow longer, and a red candle closes below its open. Sellers are rejecting the highs. This is exhaustion.",
+    "points": [
+     "Growing upper wicks = sellers appear."
+    ],
+    "mistake": "Buying more as the move shows exhaustion."
+   },
+   {
+    "say": "Price rolls over. Traders who bought those tired candles at the top are now trapped.",
+    "points": [
+     "Late buyers at exhaustion get trapped."
+    ],
+    "mistake": "Buying the top because the trend has been up for a long time."
+   },
+   {
+    "say": "Hold your trade while bodies grow. When bodies shrink and wicks grow, take profit or tighten your stop. Never enter on exhaustion.",
+    "points": [
+     "Momentum: hold.",
+     "Exhaustion: protect profit."
+    ],
+    "mistake": "Treating exhaustion as an instant reversal signal without a level."
+   }
+  ]
+ },
+ "tr-bull": {
+  "intro": "Welcome to trap trading. A trap happens when traders enter a move that quickly fails, and they get stuck in a loss. In this lesson you will learn the bull trap: a breakout above resistance that slams shut.",
+  "steps": [
+   {
+    "say": "Resistance has held twice. Everyone sees it, and breakout buyers are waiting with buy orders just above it.",
+    "points": [
+     "Obvious levels attract breakout traders."
+    ],
+    "mistake": "Assuming the next touch must break through."
+   },
+   {
+    "say": "Price pops above resistance. Breakout buyers rush in and place their stops below the level. This candle is the bait.",
+    "points": [
+     "Breakout buyers enter on the pop.",
+     "Their stops sit below the level."
+    ],
+    "mistake": "Buying the first candle above resistance without waiting."
+   },
+   {
+    "say": "The very next candle closes back below resistance. There was no follow through at all. The breakout failed: it was a bull trap.",
+    "points": [
+     "A quick close back inside = trap."
+    ],
+    "mistake": "Hoping the breakout will come back."
+   },
+   {
+    "say": "The trapped buyers have stops below the level. When price drops, those stops turn into sell orders, and that selling becomes fuel for the move down.",
+    "points": [
+     "Trapped traders' stops are fuel."
+    ],
+    "mistake": "Forgetting where other traders' stops are."
+   },
+   {
+    "say": "Sell when price retests the level from below and fails. Put the stop above the trap high, and target the range low.",
+    "points": [
+     "Entry: failed retest from below.",
+     "Stop above the trap high.",
+     "Target: range low."
+    ],
+    "mistake": "Shorting in the middle of the range with no retest."
+   },
+   {
+    "say": "A breakout that closes back inside quickly is a signal for the other side. The trapped traders are your fuel.",
+    "points": [
+     "Failed breakout = signal."
+    ],
+    "mistake": "Ignoring failed breakouts because they look confusing."
+   }
+  ]
+ },
+ "tr-bear": {
+  "intro": "The bear trap is the mirror of the bull trap. Price breaks below support, sellers jump in, and then price reverses straight back up. In this lesson you will learn to trade it.",
+  "steps": [
+   {
+    "say": "Support has held twice. Breakdown sellers are waiting with sell orders just below it.",
+    "points": [
+     "Obvious support attracts breakdown sellers."
+    ],
+    "mistake": "Assuming support must break eventually."
+   },
+   {
+    "say": "Price closes below support. Sellers jump in, with stops placed just above the level.",
+    "points": [
+     "Breakdown sellers enter on the close.",
+     "Their stops sit above the level."
+    ],
+    "mistake": "Selling the first close below support without waiting."
+   },
+   {
+    "say": "The next candle closes back above support. The breakdown failed, so this is a bear trap.",
+    "points": [
+     "Quick close back above = bear trap."
+    ],
+    "mistake": "Holding a short after price is back above support."
+   },
+   {
+    "say": "The trapped sellers have stops above the level. As price rises, they must buy to close their trades, and that pushes price even higher.",
+    "points": [
+     "Trapped sellers must buy back."
+    ],
+    "mistake": "Forgetting that shorts exit by buying."
+   },
+   {
+    "say": "Buy when price retests the level from above and holds. Put the stop below the trap low, and target the top of the range.",
+    "points": [
+     "Entry: retest from above.",
+     "Stop below the trap low.",
+     "Target: range high."
+    ],
+    "mistake": "Buying with a stop inside the trap candle."
+   },
+   {
+    "say": "Same logic as the bull trap, on the opposite side. A breakdown that closes back inside is a buy signal, fuelled by trapped sellers.",
+    "points": [
+     "Failed breakdown = buy signal."
+    ],
+    "mistake": "Only looking for traps in one direction."
+   }
+  ]
+ },
+ "tr-stophunt": {
+  "intro": "Stop hunts are traps built on stop losses. Equal lows and equal highs collect huge piles of stops, and big players use them to fill their orders. In this lesson you will learn to trade the hunt instead of being hunted.",
+  "steps": [
+   {
+    "say": "Price has bounced from the same low three times. Every buyer put a stop just below those equal lows. That pile of stops is a target.",
+    "points": [
+     "Equal lows = a pool of stop losses."
+    ],
+    "mistake": "Putting your own stop exactly under obvious lows."
+   },
+   {
+    "say": "One candle spikes below the lows. It triggers all those stops, and big players buy the shares that the stopped traders are forced to sell.",
+    "points": [
+     "A sharp wick through the level grabs the stops."
+    ],
+    "mistake": "Selling the spike because the level broke."
+   },
+   {
+    "say": "The candle closes back above the equal lows. That close is the key: it says this was a hunt, not a real breakdown.",
+    "points": [
+     "Wick below plus close above = hunt."
+    ],
+    "mistake": "Reacting to the wick before the candle closes."
+   },
+   {
+    "say": "Buy as the next candle confirms, with the stop below the wick of the hunt. The wick low is the extreme that the market already rejected.",
+    "points": [
+     "Confirm first.",
+     "Stop below the hunt wick."
+    ],
+    "mistake": "Placing the stop just below the old lows again."
+   },
+   {
+    "say": "Price runs to the other side of the range, where the next pile of stops is waiting above the highs.",
+    "points": [
+     "Target the opposite pool of stops."
+    ],
+    "mistake": "Taking profit in the middle of the range."
+   },
+   {
+    "say": "Trade the hunt, do not be the hunted. Place your own stops beyond logical wicks, never exactly at the most obvious level.",
+    "points": [
+     "Smart stop placement avoids hunts."
+    ],
+    "mistake": "Using the same obvious stop as everyone else."
+   }
+  ]
+ },
+ "tr-confirm": {
+  "intro": "How do you know if a breakout is a trap or real? In this lesson you will see two breakouts of the same level side by side. One fails, one works, and the difference is a simple checklist.",
+  "steps": [
+   {
+    "say": "Resistance has capped price twice. Two breakout attempts are coming. Watch the details.",
+    "points": [
+     "Same level, two attempts."
+    ],
+    "mistake": "Treating every breakout the same."
+   },
+   {
+    "say": "The first breakout has a long upper wick and closes barely above the level. That is a weak close.",
+    "points": [
+     "Long wick, small close beyond = weak."
+    ],
+    "mistake": "Buying weak breakouts because price is above the level."
+   },
+   {
+    "say": "The next candle closes back inside the range. There is no follow through, so it was a trap.",
+    "points": [
+     "No follow through = trap."
+    ],
+    "mistake": "Waiting too long to exit a failed breakout."
+   },
+   {
+    "say": "The second breakout is a big body that closes far above the level, and the very next candle keeps going.",
+    "points": [
+     "Big body, far close, follow through = strength."
+    ],
+    "mistake": "Being too scared to buy after the first trap."
+   },
+   {
+    "say": "Price retests the level from above and holds. Every check passes. This breakout is real.",
+    "points": [
+     "A clean retest is the final confirmation."
+    ],
+    "mistake": "Skipping the retest on a real breakout and buying the top."
+   },
+   {
+    "say": "Before trusting a breakout, check five things: a strong close far beyond the level, follow through, a retest that holds, the higher timeframe trend, and enough room to the next level.",
+    "points": [
+     "Close, follow through, retest.",
+     "Higher timeframe trend.",
+     "Room to the next level."
+    ],
+    "mistake": "Using only one check to decide."
+   }
+  ]
+ }
+}

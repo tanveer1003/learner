@@ -10,7 +10,7 @@ import 'models.dart';
 /// (liquidity above / bullish) and mirrored half the time, so both sides get
 /// practised with the same code.
 
-enum DrillKind { srLiq, breakout, reversal, structure, orderBlock, fvg, premium, spot, sweep, target, stop, rangeDev, ote }
+enum DrillKind { srLiq, breakout, reversal, structure, orderBlock, fvg, premium, spot, sweep, target, stop, rangeDev, ote, candle, trap, pullback, fomo, plan }
 
 /// Drills for one lesson topic (shown as "Practice this" after the lesson).
 const lessonDrills = <String, List<DrillKind>>{
@@ -43,11 +43,36 @@ const lessonDrills = <String, List<DrillKind>>{
   'liq-inducement': [DrillKind.orderBlock, DrillKind.stop],
   'liq-int-ext': [DrillKind.target, DrillKind.fvg],
   'liq-sessions': [DrillKind.sweep, DrillKind.target],
+  'pa-swing-pullback': [DrillKind.pullback, DrillKind.structure],
+  'pa-swing-breakout': [DrillKind.breakout, DrillKind.pullback],
+  'pa-swing-flag': [DrillKind.pullback, DrillKind.trap],
+  'pa-scalp-orb': [DrillKind.trap, DrillKind.breakout],
+  'pa-scalp-range': [DrillKind.rangeDev, DrillKind.candle],
+  'pa-scalp-momentum': [DrillKind.candle, DrillKind.fomo],
+  'cp-anatomy': [DrillKind.candle],
+  'cp-pinbar': [DrillKind.candle, DrillKind.reversal],
+  'cp-engulf': [DrillKind.candle, DrillKind.reversal],
+  'cp-indecision': [DrillKind.candle, DrillKind.trap],
+  'cp-momentum': [DrillKind.candle, DrillKind.fomo],
+  'tr-bull': [DrillKind.trap, DrillKind.rangeDev],
+  'tr-bear': [DrillKind.trap, DrillKind.rangeDev],
+  'tr-stophunt': [DrillKind.sweep, DrillKind.trap],
+  'tr-confirm': [DrillKind.trap, DrillKind.breakout],
+  'psy-fomo': [DrillKind.fomo],
+  'psy-revenge': [DrillKind.plan, DrillKind.fomo],
+  'psy-fear-greed': [DrillKind.plan],
+  'psy-plan': [DrillKind.plan, DrillKind.stop],
 };
 
 /// Drill sets for a course's practice card.
 const courseDrills = <String, List<DrillKind>>{
-  'pa': [DrillKind.srLiq, DrillKind.breakout, DrillKind.reversal, DrillKind.rangeDev, DrillKind.sweep, DrillKind.structure],
+  'pa': [
+    DrillKind.srLiq, DrillKind.breakout, DrillKind.reversal, DrillKind.rangeDev, DrillKind.sweep, DrillKind.structure,
+    DrillKind.pullback, DrillKind.trap,
+  ],
+  'candle': [DrillKind.candle, DrillKind.reversal, DrillKind.trap],
+  'trap': [DrillKind.trap, DrillKind.sweep, DrillKind.rangeDev, DrillKind.breakout],
+  'psych': [DrillKind.fomo, DrillKind.plan, DrillKind.stop],
   'smc': [
     DrillKind.structure, DrillKind.spot, DrillKind.sweep, DrillKind.target, DrillKind.stop,
     DrillKind.orderBlock, DrillKind.fvg, DrillKind.premium, DrillKind.ote,
@@ -70,6 +95,11 @@ extension DrillKindInfo on DrillKind {
     DrillKind.stop => 'Stop placement',
     DrillKind.rangeDev => 'Deviation or acceptance',
     DrillKind.ote => 'Find the OTE',
+    DrillKind.candle => 'Who is in control?',
+    DrillKind.trap => 'Trap or real?',
+    DrillKind.pullback => 'Swing buy zone',
+    DrillKind.fomo => 'FOMO check',
+    DrillKind.plan => 'Stick to the plan',
   };
   IconData get icon => switch (this) {
     DrillKind.srLiq => Icons.horizontal_rule_rounded,
@@ -85,6 +115,11 @@ extension DrillKindInfo on DrillKind {
     DrillKind.stop => Icons.shield_rounded,
     DrillKind.rangeDev => Icons.swap_vert_rounded,
     DrillKind.ote => Icons.straighten_rounded,
+    DrillKind.candle => Icons.candlestick_chart_rounded,
+    DrillKind.trap => Icons.warning_amber_rounded,
+    DrillKind.pullback => Icons.south_east_rounded,
+    DrillKind.fomo => Icons.self_improvement_rounded,
+    DrillKind.plan => Icons.rule_rounded,
   };
 }
 
@@ -127,6 +162,7 @@ class _F {
   const _F(this.flip);
   double p(double v) => flip ? 100 - v : v;
   String w(String up, String down) => flip ? down : up;
+  Color w2(Color up, Color down) => flip ? down : up;
   Candle c(Candle k) => flip ? Candle(100 - k.o, 100 - k.l, 100 - k.h, 100 - k.c) : k;
 
   Ann zone(double x1, double x2, double a, double b, Color col,
@@ -176,6 +212,11 @@ class TradingDrills {
       DrillKind.reversal => _reversal(f, r),
       DrillKind.rangeDev => _rangeDev(f, r),
       DrillKind.ote => _ote(f, r),
+      DrillKind.candle => _candle(f, r),
+      DrillKind.trap => _trap(f, r),
+      DrillKind.pullback => _pullback(f, r),
+      DrillKind.fomo => _fomo(f, r),
+      DrillKind.plan => _plan(f, r),
     };
   }
 
@@ -194,6 +235,251 @@ class TradingDrills {
     return k;
   }
 
+
+
+  // ── Who is in control? Read one candle: buyers, sellers, or indecision.
+  // t: 0 big body, 1 hammer at a low, 2 engulfing after a drop, 3 doji (built bullish, mirrored half the time).
+  static Drill _candle(_F f, math.Random r) {
+    final t = r.nextInt(4);
+    final base = 50 + _j(r, -2, 2);
+    final cs = <Candle>[];
+    if (t == 1 || t == 2) {
+      cs.addAll(buildLegs(base + _j(r, 10, 13), [
+        [base + _j(r, 4, 6), _n(r, 3, 4)],
+        [base + _j(r, 6, 8), 2],
+        [base, _n(r, 3, 4)],
+      ], amp: .7).candles);
+    } else {
+      cs.addAll(buildLegs(base - _j(r, 6, 9), [
+        [base + _j(r, 2, 4), _n(r, 4, 5)],
+        [base - _j(r, 0, 1.5), 3],
+        [base + _j(r, .5, 1.5), 2],
+      ], amp: .7).candles);
+    }
+    final o = cs.last.c;
+    switch (t) {
+      case 0:
+        final c = o + _j(r, 3.8, 5.2);
+        cs.add(Candle(o, c + .2, o - .2, c));
+      case 1:
+        final c = o + _j(r, .3, .7);
+        cs.add(Candle(o, c + .25, o - _j(r, 3, 4), c));
+      case 2:
+        if (cs.last.o <= cs.last.c) cs.add(Candle(o + .9, o + 1.1, o - .2, o));
+        final p = cs.last;
+        cs.add(Candle(p.c - .1, p.o + .9, p.c - .4, p.o + .7));
+      default:
+        final c = o + _j(r, -.08, .08);
+        cs.add(Candle(o, math.max(o, c) + _j(r, 1, 1.6), math.min(o, c) - _j(r, 1, 1.6), c));
+    }
+    final x = cs.length - 1;
+    final n0 = cs.length;
+    final last = cs.last.c;
+    if (t < 3) {
+      cs.addAll(buildLegs(last, [[last + _j(r, 5, 8), _n(r, 4, 5)]], amp: .6).candles);
+    } else {
+      cs.addAll(buildLegs(last, [[last + .6, 1], [last - .4, 1], [last + .2, 1]], amp: .5).candles);
+    }
+    final buyers = f.w('Buyers', 'Sellers'), sellers = f.w('sellers', 'buyers');
+    final why = switch (t) {
+      0 => 'A big ${f.w('green', 'red')} body with tiny wicks: $buyers pushed price all the way and held it to the close. $buyers are in control.',
+      1 => 'A long ${f.w('lower', 'upper')} wick at a ${f.w('low', 'high')}: $sellers pushed price ${f.w('down', 'up')}, but ${buyers.toLowerCase()} rejected those prices and closed it back near the ${f.w('high', 'low')}. ${f.w('Bullish', 'Bearish')} rejection.',
+      2 => 'The ${f.w('green', 'red')} body engulfs the previous ${f.w('red', 'green')} body after a ${f.w('drop', 'rally')}. Control flipped: $buyers took over.',
+      _ => 'Open and close are almost the same with wicks on both sides: a doji. Neither side won, so wait for the next move.',
+    };
+    return Drill(
+      kind: DrillKind.candle,
+      prompt: 'Read the highlighted candle. Who won the battle?',
+      chart: f.chart(cs, n0, [
+        Ann.candleHL(_d(x), C.amber, start: .1, end: .4),
+      ], [
+        Ann.candleHL(_d(x), t == 3 ? C.dim : f.w2(C.green, C.red), start: .05, end: .3),
+      ]),
+      options: const ['Buyers in control', 'Sellers in control', 'Indecision: nobody won'],
+      answer: t == 3 ? 2 : (f.flip ? 1 : 0),
+      why: why,
+    );
+  }
+
+  // ── Trap or real? A close beyond the level, then the next candle decides.
+  static Drill _trap(_F f, math.Random r) {
+    final top = 60 + _j(r, -1, 1);
+    final b = buildLegs(50 + _j(r, -1, 1), [
+      [top, _n(r, 3, 4)],
+      [top - _j(r, 5, 7), 3],
+      [top + _j(r, -.3, .3), 3],
+      [top - _j(r, 4, 6), 3],
+      [top - _j(r, 1.5, 2.5), 2],
+    ], amp: .8);
+    final cs = <Candle>[...b.candles];
+    final rh = _hi(cs, 0, cs.length - 1), rl = _lo(cs, b.ends[0], cs.length - 1);
+    final o = cs.last.c, bc = rh + _j(r, 1.5, 2.5);
+    final bI = cs.length;
+    cs.add(Candle(o, bc + _j(r, .3, .8), o - .2, bc));
+    final trap = r.nextBool();
+    if (trap) {
+      final k = rh - _j(r, 1.5, 2.5);
+      cs.add(Candle(bc, bc + .3, k - .3, k));
+    } else {
+      final k = bc + _j(r, 1.2, 2);
+      cs.add(Candle(bc, k + .3, bc - .4, k));
+    }
+    final n0 = cs.length;
+    if (trap) {
+      cs.addAll(buildLegs(cs.last.c, [[rh - .8, 2], [rl - _j(r, 1, 3), 6]], amp: .7).candles);
+    } else {
+      cs.addAll(buildLegs(cs.last.c, [[rh + .8, 3], [rh + _j(r, 8, 11), 5]], amp: .6).candles);
+    }
+    final end = cs.length + 1.0, x = n0 - 1.0;
+    return Drill(
+      kind: DrillKind.trap,
+      prompt: 'Price closed ${f.w('above resistance', 'below support')}. Read the next candle: trap or real breakout?',
+      chart: f.chart(cs, n0, [
+        f.hline(0, end, rh, C.red, text: f.w('resistance', 'support'), start: .1, end: .4),
+        Ann.candleHL(_d(bI), C.amber, start: .2, end: .5),
+      ], [
+        trap
+            ? f.tag(x + 1, rh - 6, f.w('BULL TRAP', 'BEAR TRAP'), C.red, start: .1, end: .3)
+            : f.tag(x + 1, rh + 9, 'REAL', C.green, start: .1, end: .3),
+        trap
+            ? f.arrow(x + 2, rh - 2, end - 2, rl - 1, C.red, start: .3, end: .8)
+            : f.arrow(x + 3, rh + 2, end - 2, rh + 8, C.green, start: .3, end: .8),
+      ]),
+      options: [
+        'Trap: it failed. ${f.w('Sell', 'Buy')} toward the range ${f.w('low', 'high')}',
+        'Real: it held. ${f.w('Buy', 'Sell')} the continuation',
+      ],
+      answer: trap ? 0 : 1,
+      why: trap
+          ? 'The next candle closed straight back ${f.w('below resistance', 'above support')}: no follow-through. ${f.w('Breakout buyers', 'Breakdown sellers')} are trapped and their exits push price the other way.'
+          : 'The next candle closed even further ${f.w('above', 'below')} the level: follow-through. The breakout was accepted, and the retest held.',
+    );
+  }
+
+  // ── Swing buy zone: tap the flip zone (old resistance) in a pullback.
+  static Drill _pullback(_F f, math.Random r) {
+    final s0 = 42 + _j(r, -2, 2);
+    final b = buildLegs(s0, [
+      [s0 + _j(r, 9, 11), _n(r, 4, 5)],
+      [s0 + _j(r, 4, 6), 3],
+      [s0 + _j(r, 14, 16), _n(r, 4, 5)],
+      [s0 + _j(r, 9, 11), 3],
+      [s0 + _j(r, 22, 25), _n(r, 4, 5)],
+    ], amp: .8);
+    final cs = <Candle>[...b.candles];
+    final rI = _argHiI(cs, b.ends[1] + 1, b.ends[3]), res = cs[rI].h;
+    final hh = _hi(cs, b.ends[3], cs.length - 1);
+    cs.addAll(buildLegs(cs.last.c, [[res + _j(r, 4, 5), 2]], amp: .6).candles);
+    final n0 = cs.length;
+    cs.addAll(buildLegs(cs.last.c, [[res + .3, 2]], amp: .5).candles);
+    final eI = cs.length - 1;
+    cs.addAll(buildLegs(cs.last.c, [[hh + _j(r, 4, 7), 6]], amp: .7).candles);
+    final end = cs.length + 1.0;
+    final a = f.p(res - 2), c = f.p(res + 1.2);
+    return Drill(
+      kind: DrillKind.pullback,
+      prompt:
+          '${f.w('Uptrend', 'Downtrend')}: price broke ${f.w('above an old high', 'below an old low')} and is pulling back. Tap where you would plan the swing ${f.w('buy', 'sell')}.',
+      chart: f.chart(cs, n0, [], [
+        f.zone(_d(rI), end, res + 1.2, res - 2, C.teal, text: 'FLIP ZONE', glow: true, start: .05, end: .3),
+        f.ring(_d(eI), cs[eI].l, C.green, start: .4, end: .6),
+      ]),
+      bandLo: math.min(a, c),
+      bandHi: math.max(a, c),
+      xLo: _d(rI),
+      why:
+          'The old ${f.w('high (resistance)', 'low (support)')} was broken, so it tends to flip into ${f.w('support', 'resistance')}. Planning the entry there gives a small stop beyond the zone and the trend as your target.',
+    );
+  }
+
+  // ── FOMO check: a hard move just happened. Chase, wait, or fade?
+  static Drill _fomo(_F f, math.Random r) {
+    final base = 52 + _j(r, -1, 1);
+    final cs = <Candle>[
+      ...buildLegs(base, [[base + 4, 3], [base - 1, 3], [base + 3.8, 3], [base, 2]], amp: .6).candles,
+    ];
+    final lv = _hi(cs, 0, cs.length - 1);
+    cs.addAll(buildLegs(cs.last.c, [[lv + 2, 2], [lv + 5, 2], [lv + _j(r, 7, 9), 2]], amp: .6).candles);
+    final o = cs.last.c;
+    final bI = cs.length;
+    cs.add(Candle(o, o + _j(r, 3.6, 4.4), o - .2, o + _j(r, 3.2, 3.5)));
+    final n0 = cs.length, top = cs[bI].h;
+    final pull = r.nextBool();
+    if (pull) {
+      cs.addAll(buildLegs(cs.last.c, [[lv + 3, 2], [lv + .5, 3], [lv + 5, 2], [top + 3, 4]], amp: .6).candles);
+    } else {
+      cs.addAll(buildLegs(cs.last.c, [[top + 1, 2], [top - .5, 1], [top + 6, 4]], amp: .5).candles);
+    }
+    final end = cs.length + 1.0;
+    return Drill(
+      kind: DrillKind.fomo,
+      prompt:
+          'You missed the ${f.w('breakout', 'breakdown')}. A huge ${f.w('green', 'red')} candle just printed and you feel the urge to jump in. What do you do?',
+      chart: f.chart(cs, n0, [
+        f.hline(0, end, lv, C.teal, text: f.w('breakout level', 'breakdown level'), start: .1, end: .4),
+        Ann.candleHL(_d(bI), C.amber, start: .2, end: .5),
+      ], [
+        pull
+            ? f.tag(_d(n0 + 4), lv - 3, 'PLANNED ENTRY', C.green, start: .2, end: .5)
+            : f.tag(_d(n0 + 2), top + 9, 'NO PULLBACK: NO TRADE', C.dim, start: .2, end: .5),
+      ]),
+      options: [
+        '${f.w('Buy', 'Sell')} now before it runs away',
+        'Wait for a pullback to the level, or skip it',
+        '${f.w('Sell', 'Buy')} it: it has moved too far',
+      ],
+      answer: 1,
+      why: pull
+          ? 'Price pulled back to the ${f.w('breakout', 'breakdown')} level, where a planned entry had a small stop. Chasing the top of the big candle would likely have been stopped out first.'
+          : 'This time price kept running without a pullback, and that is fine: a missed trade costs nothing. Chasing a huge candle means a bad price and a wide stop, and fading a strong move has no setup.',
+    );
+  }
+
+  // ── Stick to the plan: price is near your stop. Move it, keep it, or add?
+  static Drill _plan(_F f, math.Random r) {
+    final s = 50 + _j(r, -2, 2);
+    final cs = <Candle>[
+      ...buildLegs(s + _j(r, 8, 10), [[s, _n(r, 4, 5)]], amp: .7).candles,
+    ];
+    final o = cs.last.c;
+    final eI = cs.length;
+    cs.add(Candle(o, o + 1.6, o - .4, o + 1.4));
+    final entry = cs[eI].c, stop = _lo(cs, 0, eI) - 1.2, tp = entry + 2 * (entry - stop);
+    cs.addAll(buildLegs(entry, [[entry + 1.2, 2], [stop + 1.2, 3]], amp: .4).candles);
+    final n0 = cs.length;
+    final stopped = r.nextBool();
+    if (stopped) {
+      cs.addAll(buildLegs(cs.last.c, [[stop - 1.5, 2], [stop - 4, 4]], amp: .6).candles);
+    } else {
+      cs.addAll(buildLegs(cs.last.c, [[stop + .9, 1], [tp + .5, 7]], amp: .4).candles);
+    }
+    final end = cs.length + 1.0;
+    return Drill(
+      kind: DrillKind.plan,
+      prompt:
+          'Your ${f.w('long', 'short')} is going against you and price is close to your stop. The setup was valid. What do you do?',
+      chart: f.chart(cs, n0, [
+        f.hline(_d(eI) - 1, end, entry, C.cyan, text: 'entry', start: .1, end: .3),
+        f.hline(_d(eI) - 1, end, stop, C.red, text: 'stop', start: .2, end: .4),
+        f.hline(_d(eI) - 1, end, tp, C.green, text: 'target', start: .3, end: .5),
+      ], [
+        stopped
+            ? f.tag(end - 4, stop - 6, 'PLANNED -1R', C.amber, start: .3, end: .6)
+            : f.tag(end - 4, tp + 3, '+2R', C.green, start: .3, end: .6),
+      ]),
+      options: const [
+        'Move the stop further away to give it room',
+        'Keep the stop where the plan put it',
+        'Add more to improve the average price',
+      ],
+      answer: 1,
+      why: stopped
+          ? 'Price hit the stop for a planned -1R loss. Moving the stop or adding size would have turned it into -2R or worse. Small, planned losses keep you in the game.'
+          : 'Price held and reached the target for +2R. The stop sat where the idea is wrong, not where it hurts. Keep it, either way.',
+    );
+  }
+
+  static double _d(int i) => i.toDouble();
 
   // ── Deviation or acceptance: a close outside the range, then the next candle decides.
   static Drill _rangeDev(_F f, math.Random r) {

@@ -1,0 +1,316 @@
+{
+ "pa-swing-pullback": {
+  "intro": "Welcome to swing trading. Swing trades last days to weeks and follow the bigger trend. In this lesson you will learn the most reliable swing setup: buying a pullback in an uptrend at the level that used to be resistance, the flip zone.",
+  "steps": [
+   {
+    "say": "Start on the daily chart. Price is making higher highs and higher lows, so the trend is up. A swing trader only looks for buys in this market, never sells.",
+    "points": [
+     "Higher highs and higher lows = uptrend.",
+     "Use the daily chart to decide direction."
+    ],
+    "mistake": "Looking for swing trades against the daily trend."
+   },
+   {
+    "say": "Price broke above an old high that had stopped it before. That old resistance often turns into support when price comes back. We call it the flip zone, and it is where we want to buy.",
+    "points": [
+     "Broken resistance often becomes support.",
+     "Mark the zone, not a single thin line."
+    ],
+    "mistake": "Drawing the zone after price has already bounced from it."
+   },
+   {
+    "say": "Do not buy the breakout candle at the top. That is where late buyers get in. Be patient and let price pull back into the flip zone.",
+    "points": [
+     "Chasing the top gives a bad price and a wide stop.",
+     "Pullbacks give a better price."
+    ],
+    "mistake": "Buying the top of the breakout because of fear of missing out."
+   },
+   {
+    "say": "Now price dips into the zone and a candle wicks down and closes strongly back above it. Buyers defended the level. That rejection candle is the entry trigger.",
+    "points": [
+     "The trigger is a close, not just a touch.",
+     "Long lower wick = rejected lower prices."
+    ],
+    "mistake": "Buying as soon as price touches the zone, before any rejection."
+   },
+   {
+    "say": "Place the stop below the wick of the rejection candle, where the idea is wrong. The first target is the previous high. After that, the trend can carry the trade much further.",
+    "points": [
+     "Stop below the rejection wick.",
+     "Target one: the previous high.",
+     "Risk 1 percent of the account."
+    ],
+    "mistake": "Putting the stop inside the zone where normal noise hits it."
+   },
+   {
+    "say": "Swing trades need patience. After the first target, move the stop up under each new higher low. You stay in while the trend keeps working, and the trailing stop takes you out when it ends.",
+    "points": [
+     "Trail the stop under each new higher low.",
+     "Expect to hold for days or weeks."
+    ],
+    "mistake": "Checking the chart every five minutes and closing a swing trade on a small dip."
+   }
+  ]
+ },
+ "pa-swing-breakout": {
+  "intro": "Some of the biggest swing moves come out of long, quiet bases. In this lesson you will see how a tight base stores energy, how to enter the breakout safely on the retest, and how to trail your stop to ride the trend.",
+  "steps": [
+   {
+    "say": "After a rally, price moves sideways in a tight base. Every dip gets bought and price cannot go much lower. Energy is building, like a spring being pressed down.",
+    "points": [
+     "A tight, sideways base after a rally is bullish.",
+     "Shallow dips show buyers absorbing selling."
+    ],
+    "mistake": "Calling the base a top just because price stopped rising."
+   },
+   {
+    "say": "A big candle closes clearly above the base. That is the breakout. The stored energy is released and new buyers enter.",
+    "points": [
+     "Look for a big body closing well above the base.",
+     "The close matters more than the wick."
+    ],
+    "mistake": "Buying a breakout that only wicked above the base."
+   },
+   {
+    "say": "Price comes back to the top of the base and holds above it. The old ceiling has become the new floor. That retest is a safer entry than the breakout candle itself.",
+    "points": [
+     "The retest confirms the breakout.",
+     "Holding above the base top is the key."
+    ],
+    "mistake": "Skipping the retest and buying the extended breakout candle."
+   },
+   {
+    "say": "Buy as the retest holds. Put the stop below the retest low, back inside the base. If price falls back deep into the base, the breakout has failed.",
+    "points": [
+     "Stop below the retest low.",
+     "If price re-enters the base deeply, exit."
+    ],
+    "mistake": "Using a huge stop below the whole base."
+   },
+   {
+    "say": "As the trend climbs, each pullback makes a higher low. Move your stop up under each new higher low. You lock in profit step by step without trying to guess the top.",
+    "points": [
+     "Trail under each higher low.",
+     "The trend decides when you exit."
+    ],
+    "mistake": "Moving the stop too tight, right under the last candle."
+   },
+   {
+    "say": "Two kinds of patience make this setup work: waiting for the retest, and holding while the trailing stop does its job.",
+    "points": [
+     "Enter on the retest.",
+     "Exit when the trailing stop is hit."
+    ],
+    "mistake": "Taking profit early because the trade feels too good to last."
+   }
+  ]
+ },
+ "pa-swing-flag": {
+  "intro": "The bull flag is one of the clearest continuation patterns. A sharp rally, a calm pause, then the next leg up. In this lesson you will learn to spot a good flag, enter the breakout, and set a measured target.",
+  "steps": [
+   {
+    "say": "First comes the pole: price rallies hard in a few big candles. This shows strong buyers have stepped in.",
+    "points": [
+     "A pole is a fast, strong move.",
+     "Big bodies, small wicks."
+    ],
+    "mistake": "Calling any small rally a pole."
+   },
+   {
+    "say": "Then price drifts down slowly in a small channel, with small candles. Sellers are weak and buyers are just resting. That calm pullback is the flag.",
+    "points": [
+     "Small candles, shallow drift.",
+     "Draw lines on the flag highs and lows."
+    ],
+    "mistake": "Trading a deep or violent pullback as if it were a flag."
+   },
+   {
+    "say": "A strong candle closes above the top line of the flag. The trend is resuming. This is the entry.",
+    "points": [
+     "Enter on the close above the flag line.",
+     "A strong body is a better signal."
+    ],
+    "mistake": "Buying inside the flag before it breaks."
+   },
+   {
+    "say": "The stop goes below the flag low. If price falls back there, the pattern has failed and you want out.",
+    "points": [
+     "Stop below the lowest point of the flag."
+    ],
+    "mistake": "Placing the stop below the whole pole."
+   },
+   {
+    "say": "For the target, measure the height of the pole and project it up from the flag low. That measured move is the classic target for the next leg.",
+    "points": [
+     "Target = flag low + pole height.",
+     "Take partial profit on the way if you like."
+    ],
+    "mistake": "Expecting every flag to reach the full target."
+   },
+   {
+    "say": "Good flags are quiet. Small candles, a shallow drift and a short duration. If the flag is long, deep or wild, it is not a bull flag.",
+    "points": [
+     "Quiet flag = strong trend.",
+     "Deep flag = weak trend."
+    ],
+    "mistake": "Forcing a flag pattern onto a messy chart."
+   }
+  ]
+ },
+ "pa-scalp-orb": {
+  "intro": "Scalping means very short trades, from minutes to an hour, with small targets. In this lesson you will learn the opening range breakout, a simple scalp used by many day traders at the start of the session.",
+  "steps": [
+   {
+    "say": "On a five minute chart, mark the high and the low of the first thirty minutes of the session. This is the opening range. It shows the first balance of the day.",
+    "points": [
+     "Use the first 30 minutes of the session.",
+     "Mark both the high and the low."
+    ],
+    "mistake": "Using a random time window instead of the session open."
+   },
+   {
+    "say": "Wait for a candle to close above the range high. A wick above is not enough: many wicks are just stop runs that fall back.",
+    "points": [
+     "A close outside the range confirms the break."
+    ],
+    "mistake": "Entering on the first tick above the range."
+   },
+   {
+    "say": "Price dips back to the range high and holds. That retest is your entry. Your stop can sit just inside the range, which keeps the risk small.",
+    "points": [
+     "Enter on the retest.",
+     "Stop just inside the range."
+    ],
+    "mistake": "Using no stop because the trade will be quick."
+   },
+   {
+    "say": "Scalps use a fixed target, here two times the risk. You are not looking for a home run, just a clean, repeatable profit.",
+    "points": [
+     "Fixed target: 1.5 to 2 R.",
+     "Decide it before entering."
+    ],
+    "mistake": "Moving the target further away while in the trade."
+   },
+   {
+    "say": "Price reaches the target within a few candles. Close the trade, write it in your journal, and do not look back.",
+    "points": [
+     "Close at the target.",
+     "Log every scalp."
+    ],
+    "mistake": "Re-entering immediately because it kept going after your exit."
+   },
+   {
+    "say": "Scalping needs strict rules. Trade only during the active hours, limit yourself to a few trades a day, and remember that fees and spread take a big bite out of small targets.",
+    "points": [
+     "Trade active hours only.",
+     "Maximum 3 trades a day.",
+     "Count fees and spread."
+    ],
+    "mistake": "Taking twenty scalps a day and paying more in fees than you earn."
+   }
+  ]
+ },
+ "pa-scalp-range": {
+  "intro": "When the market is quiet, it often moves sideways in a range. A range scalper buys the bottom and sells the top with tiny stops. In this lesson you will learn when this works, and when to stop.",
+  "steps": [
+   {
+    "say": "Price is bouncing between a clear high and a clear low, at least twice on each side. The market is balanced. Mark the high, the low and the middle.",
+    "points": [
+     "At least two touches on each side.",
+     "Mark the midpoint too."
+    ],
+    "mistake": "Calling it a range after only one touch."
+   },
+   {
+    "say": "The middle of the range is random, so never trade there. Only act when price reaches one of the edges, where the risk is small and the target is clear.",
+    "points": [
+     "Buy zone at the bottom, sell zone at the top.",
+     "Middle = no trade."
+    ],
+    "mistake": "Trading in the middle because you are bored."
+   },
+   {
+    "say": "At the range low, a candle rejects lower prices and closes up. That is the trigger. Buy, with the stop just outside the range.",
+    "points": [
+     "Wait for a rejection candle at the edge.",
+     "Stop just beyond the edge."
+    ],
+    "mistake": "Buying a range low while price is still falling hard."
+   },
+   {
+    "say": "Take half the position at the middle of the range and move the stop to your entry. Then hold the rest to the other edge. This gives a risk free second half.",
+    "points": [
+     "Target one: the middle.",
+     "Target two: the other edge."
+    ],
+    "mistake": "Holding everything for the other edge and giving back profit."
+   },
+   {
+    "say": "Ranges do not last forever. If a candle closes outside the range and the next candle stays outside, the range is over. Stop fading it and switch to breakout thinking.",
+    "points": [
+     "Close outside plus acceptance = range over."
+    ],
+    "mistake": "Fading a real breakout again and again."
+   },
+   {
+    "say": "The whole method fits in one line: edge, rejection, tight stop, middle then edge. Small, repeatable trades.",
+    "points": [
+     "Edges only.",
+     "Rejection first.",
+     "Stop outside the range."
+    ],
+    "mistake": "Making the stop wider each time a trade fails."
+   }
+  ]
+ },
+ "pa-scalp-momentum": {
+  "intro": "When momentum suddenly appears, beginners chase the big candle. Professionals wait for the first small pause and buy as it breaks. In this lesson you will learn the momentum micro pullback scalp.",
+  "steps": [
+   {
+    "say": "Out of a quiet market, three big green candles appear in a row. Momentum has arrived and buyers are clearly in control.",
+    "points": [
+     "Several big bodies in one direction = momentum."
+    ],
+    "mistake": "Ignoring the size of candles and only looking at direction."
+   },
+   {
+    "say": "Buying the top of the third big candle is a mistake. The stop would be far away and you are buying where early buyers take profit. Wait for one breath.",
+    "points": [
+     "Never buy the impulse candle itself."
+    ],
+    "mistake": "Chasing the biggest candle on the screen."
+   },
+   {
+    "say": "One or two small red candles pause the move. Their small bodies show that sellers are weak. This is the micro pullback.",
+    "points": [
+     "Small, shallow pause = healthy momentum."
+    ],
+    "mistake": "Treating a deep, strong red candle as a pause."
+   },
+   {
+    "say": "Enter when price breaks above the high of the pause. Put the stop under the low of the pause. The risk is small and clearly defined.",
+    "points": [
+     "Entry: break of the pause high.",
+     "Stop: below the pause low."
+    ],
+    "mistake": "Entering before the pause high breaks."
+   },
+   {
+    "say": "Take profit quickly, around one and a half times the risk. Momentum scalps are fast: in, paid, and out.",
+    "points": [
+     "Target around 1.5 R.",
+     "Do not turn a scalp into a swing."
+    ],
+    "mistake": "Hoping the momentum lasts all day."
+   },
+   {
+    "say": "Only take the first pullback after a fresh impulse. The second and third pullbacks fail more often, because momentum fades with every push.",
+    "points": [
+     "First pullback only."
+    ],
+    "mistake": "Buying every small dip in an old, tired move."
+   }
+  ]
+ }
+}

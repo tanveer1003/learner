@@ -124,7 +124,7 @@ final List<HomeSection> sections = () {
     ]),
     HomeSection('AI', courses: _pick(['ml', 'ai'])),
     HomeSection('DEVELOPMENT', courses: _pick(['python', 'dsa', 'sysdesign', 'git'])),
-    HomeSection('TRADING', courses: _pick(['pa', 'smc', 'smc-strat'])),
+    HomeSection('TRADING', courses: _pick(['pa', 'candle', 'trap', 'smc', 'smc-strat', 'psych'])),
   ];
   // Anything new in the catalog that is not placed above still shows up.
   final placed = {

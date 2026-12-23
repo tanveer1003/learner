@@ -5,8 +5,10 @@ import 'lessons_a.dart';
 import 'lessons_b.dart';
 import 'lessons_c.dart';
 import 'lessons_liq.dart';
+import 'lessons_mind.dart';
 import 'lessons_pa.dart';
 import 'lessons_pa2.dart';
+import 'lessons_pa3.dart';
 import 'lessons_smc2.dart';
 import 'models.dart';
 import 'tech_lessons.dart';
@@ -16,7 +18,7 @@ late final List<Course> catalog = [
     id: 'pa',
     title: 'Trading: Price Action',
     tagline:
-        'From zones and checklists to pro setups: Quasimodo, failed breakout traps, compression, range deviations, three-push exhaustion. With practice drills.',
+        'From zones and checklists to pro setups: Quasimodo, failed breakout traps, compression, range deviations, three-push exhaustion, plus swing and scalp strategies. With practice drills.',
     level: 'Beginner to Advanced',
     icon: Icons.show_chart_rounded,
     accent: C.teal,
@@ -30,7 +32,46 @@ late final List<Course> catalog = [
       paCompression(),
       paRange(),
       paThreePush(),
+      paSwingPullback(),
+      paSwingBreakout(),
+      paSwingFlag(),
+      paScalpOrb(),
+      paScalpRange(),
+      paScalpMomentum(),
     ],
+    drills: true,
+  ),
+  Course(
+    id: 'candle',
+    title: 'Trading: Candle Psychology',
+    tagline:
+        'Read the battle inside every candle: bodies and wicks, pin bars, engulfing, doji and inside bars, momentum vs exhaustion. With practice drills.',
+    level: 'Beginner',
+    icon: Icons.candlestick_chart_rounded,
+    accent: C.amber,
+    lessons: [cpAnatomy(), cpPinBar(), cpEngulfing(), cpIndecision(), cpMomentum()],
+    drills: true,
+  ),
+  Course(
+    id: 'trap',
+    title: 'Trading: Trap Trading',
+    tagline:
+        'Bull traps, bear traps and stop hunts: how traders get trapped, and how to trade their exits. Plus the trap-or-real checklist.',
+    level: 'Intermediate',
+    icon: Icons.warning_amber_rounded,
+    accent: C.red,
+    lessons: [trBullTrap(), trBearTrap(), trStopHunt(), trConfirm()],
+    drills: true,
+  ),
+  Course(
+    id: 'psych',
+    title: 'Trading Psychology',
+    tagline:
+        'The mind behind the chart: FOMO, revenge trading and tilt, fear and greed, and the discipline of plan, risk and journal.',
+    level: 'All levels',
+    icon: Icons.self_improvement_rounded,
+    accent: C.pink,
+    lessons: [psyFomo(), psyRevenge(), psyFearGreed(), psyPlan()],
     drills: true,
   ),
   Course(

@@ -391,6 +391,370 @@
       "text": "New York carries price all the way to the bigger pool, the previous day high, and takes it. Session sweep first, then the daily target. Watch for this pattern every day."
     },
     {
+      "file": "psy-fomo_intro",
+      "text": "Welcome to trading psychology. Most losses do not come from bad strategies, they come from emotions. In this lesson you will meet FOMO, the fear of missing out, and see on a real chart how it makes traders buy the top."
+    },
+    {
+      "file": "psy-fomo_0",
+      "text": "Price breaks out and runs higher without you. Every new green candle makes the urge to jump in stronger. That feeling is FOMO."
+    },
+    {
+      "file": "psy-fomo_1",
+      "text": "A huge green candle appears and the trader finally buys, right at its top, far away from any level. The stop is placed nervously just below."
+    },
+    {
+      "file": "psy-fomo_2",
+      "text": "Then a completely normal pullback comes. It hits the FOMO stop. The trader loses money right before the move continues."
+    },
+    {
+      "file": "psy-fomo_3",
+      "text": "The patient trader had a plan: wait for price to come back to the breakout level. They bought there, with a small stop just below the level."
+    },
+    {
+      "file": "psy-fomo_4",
+      "text": "Same market, same move, two very different results. One trader lost because of impatience. The other got a better price and a smaller risk."
+    },
+    {
+      "file": "psy-fomo_5",
+      "text": "Remember this: a missed move costs you nothing, but a chased move costs real money. There will always be another setup."
+    },
+    {
+      "file": "psy-revenge_intro",
+      "text": "One loss never destroys an account. What destroys it is the reaction to that loss. In this lesson you will see how revenge trading and tilt turn a small loss into a disaster, and the simple rule that stops it."
+    },
+    {
+      "file": "psy-revenge_0",
+      "text": "The trader buys a push up and price drops to the stop. A planned loss of one R. This is completely normal. Every good strategy has losing trades."
+    },
+    {
+      "file": "psy-revenge_1",
+      "text": "But the trader is angry. Without any setup, they instantly sell the bottom with double size, trying to win the money back right now. That is revenge trading."
+    },
+    {
+      "file": "psy-revenge_2",
+      "text": "Now down three R, the trader is on tilt. They buy the top with triple size in a choppy market. Bigger risk, no plan, worse decisions."
+    },
+    {
+      "file": "psy-revenge_3",
+      "text": "One normal loss became a minus six R day. Weeks of good trading were erased in one emotional hour."
+    },
+    {
+      "file": "psy-revenge_4",
+      "text": "The fix is a rule set before the day begins. For example: after two losses, or minus two R, you close the platform and walk away. The rule decides, not your mood. And never increase size after a loss."
+    },
+    {
+      "file": "psy-revenge_5",
+      "text": "With a fresh mind the next day, a clean setup appears. A rested trader can see it clearly and take it at normal size."
+    },
+    {
+      "file": "psy-fear-greed_intro",
+      "text": "Two emotions sit on every open trade: fear and greed. Fear makes you close winners too early. Greed makes you hold them too long. In this lesson you will see both, and how a plan protects you."
+    },
+    {
+      "file": "psy-fear-greed_0",
+      "text": "This is a clean buy at support. Before entering, the trader sets the stop and a target at two times the risk. The plan is complete."
+    },
+    {
+      "file": "psy-fear-greed_1",
+      "text": "Price rallies, then dips back toward the entry. The profit shrinks, and fear whispers: get out before it is all gone."
+    },
+    {
+      "file": "psy-fear-greed_2",
+      "text": "The fearful trader closes for a tiny profit. But nothing in the plan said to exit. The stop was never touched and the trade idea was still valid."
+    },
+    {
+      "file": "psy-fear-greed_3",
+      "text": "Price reaches the target. The trader who followed the plan banks plus two R."
+    },
+    {
+      "file": "psy-fear-greed_4",
+      "text": "The greedy trader ignored the target, hoping for much more. Then price turned, and the winner became a loss."
+    },
+    {
+      "file": "psy-fear-greed_5",
+      "text": "Set the stop and target before you enter, and then let price hit one of them. A helpful trick is to take partial profit at one R and move the stop to entry. It calms both fear and greed."
+    },
+    {
+      "file": "psy-plan_intro",
+      "text": "Professional traders decide everything before price arrives, and then they simply execute. In this lesson you will build a trading plan, size a position with the one percent rule, and learn why a journal makes you better."
+    },
+    {
+      "file": "psy-plan_0",
+      "text": "While price is still far away, the plan is written: the zone, the trigger, the stop and the target. No decisions are left for the stressful moment."
+    },
+    {
+      "file": "psy-plan_1",
+      "text": "Price has reached the zone. The checklist says: wait for the trigger candle. It has not appeared yet, so there is no trade yet."
+    },
+    {
+      "file": "psy-plan_2",
+      "text": "The bullish trigger candle closes. Every rule is met, so the trader takes the trade without hesitation. Hesitating on a valid setup is also a mistake."
+    },
+    {
+      "file": "psy-plan_3",
+      "text": "Risk is fixed at one percent of the account. To find the position size, divide the money at risk by the stop distance. For example, a ten thousand dollar account risks one hundred dollars. With a two dollar stop, that is fifty shares."
+    },
+    {
+      "file": "psy-plan_4",
+      "text": "This trade reaches the target for plus two R. But even if it had lost, following the plan would still make it a good trade. Judge the process, not one result."
+    },
+    {
+      "file": "psy-plan_5",
+      "text": "After the trade, write it in your journal: a screenshot, the reason, how you felt, and a grade. Over time the journal shows exactly which mistakes cost you the most."
+    },
+    {
+      "file": "cp-anatomy_intro",
+      "text": "Welcome to candle psychology. A candle is not just a shape, it is the record of a battle between buyers and sellers. In this lesson you will learn to read who won each battle from the body and the wicks."
+    },
+    {
+      "file": "cp-anatomy_0",
+      "text": "Every candle records four prices: where it opened, the highest price, the lowest price, and where it closed. A green candle closed higher than it opened."
+    },
+    {
+      "file": "cp-anatomy_1",
+      "text": "The body shows who won. A big green body means buyers pushed price up and kept it there until the close. Buyers won this battle clearly."
+    },
+    {
+      "file": "cp-anatomy_2",
+      "text": "A wick shows prices that were tried and rejected. Here buyers pushed price high, but sellers drove it back down before the close. Those higher prices were rejected."
+    },
+    {
+      "file": "cp-anatomy_3",
+      "text": "When the open and close are almost the same, the candle is a doji. Neither side won. It shows indecision, often a pause after a move."
+    },
+    {
+      "file": "cp-anatomy_4",
+      "text": "Then a big red body erases the green candle. Rejection, then indecision, then sellers in control. Read together, these candles tell the story of a top."
+    },
+    {
+      "file": "cp-anatomy_5",
+      "text": "Always read candles in context. Compare their size to recent candles, and pay most attention to candles that form at important levels."
+    },
+    {
+      "file": "cp-pinbar_intro",
+      "text": "A pin bar is a candle with a long wick and a small body. It shows that one side tried hard and failed. In this lesson you will learn what makes a strong pin bar, and how to trade it."
+    },
+    {
+      "file": "cp-pinbar_0",
+      "text": "Price falls back to a support level that held before. This is where we pay close attention to how the candles behave."
+    },
+    {
+      "file": "cp-pinbar_1",
+      "text": "A candle prints with a long lower wick, at least twice the size of its body, and closes near its high. That is a bullish pin bar."
+    },
+    {
+      "file": "cp-pinbar_2",
+      "text": "Inside this one candle, sellers pushed price below support, and then buyers slammed it all the way back up. The sellers who sold the low are now trapped."
+    },
+    {
+      "file": "cp-pinbar_3",
+      "text": "The next candle closes above the high of the pin bar. Buyers followed through, so the rejection is confirmed."
+    },
+    {
+      "file": "cp-pinbar_4",
+      "text": "Buy on the confirmation, with the stop below the wick. The wick low is the price the market already rejected, so it is a logical place to be wrong."
+    },
+    {
+      "file": "cp-pinbar_5",
+      "text": "A pin bar at a key level, in the direction of the trend, and confirmed by the next candle, is a strong signal. A pin bar in the middle of nowhere means very little. At resistance, the mirror image is a bearish pin, also called a shooting star."
+    },
+    {
+      "file": "cp-engulf_intro",
+      "text": "An engulfing candle swallows the previous candle completely. It shows control flipping from one side to the other in a single candle. In this lesson you will see a bearish engulfing at resistance."
+    },
+    {
+      "file": "cp-engulf_0",
+      "text": "Price rallies back up to a resistance level where it turned down before."
+    },
+    {
+      "file": "cp-engulf_1",
+      "text": "A small green candle appears. Buyers are still pushing, but with very little strength."
+    },
+    {
+      "file": "cp-engulf_2",
+      "text": "Then a big red candle opens near the top and closes below the green body. Its body engulfs the previous body completely. That is a bearish engulfing candle."
+    },
+    {
+      "file": "cp-engulf_3",
+      "text": "Everyone who bought during that green candle is now losing money. When they exit, they sell, and that adds fuel to the drop."
+    },
+    {
+      "file": "cp-engulf_4",
+      "text": "Sell after the engulfing candle closes, with the stop above its high. Price falls away from resistance."
+    },
+    {
+      "file": "cp-engulf_5",
+      "text": "The bigger the engulfing candle compared to recent candles, and the more important the level, the stronger the signal. The bullish engulfing at support is the exact mirror."
+    },
+    {
+      "file": "cp-indecision_intro",
+      "text": "Not every candle shows a winner. Doji and inside bars show balance, where buyers and sellers are evenly matched. In this lesson you will learn to treat indecision as a pause, and to trade the break."
+    },
+    {
+      "file": "cp-indecision_0",
+      "text": "Price climbs with healthy green candles. Buyers are clearly in control."
+    },
+    {
+      "file": "cp-indecision_1",
+      "text": "A doji appears: the open and close are almost the same. After a strong run, it shows buyers and sellers are now balanced."
+    },
+    {
+      "file": "cp-indecision_2",
+      "text": "A wide candle, the mother bar, is followed by smaller candles that stay completely inside its range. These are inside bars. The market is coiling, like a spring."
+    },
+    {
+      "file": "cp-indecision_3",
+      "text": "Do not guess the direction. Mark the high and the low of the mother bar. A close beyond either side shows which side won."
+    },
+    {
+      "file": "cp-indecision_4",
+      "text": "A strong red candle closes below the mother bar low. The indecision is resolved, and sellers won. Price falls away."
+    },
+    {
+      "file": "cp-indecision_5",
+      "text": "Indecision is a pause, not a signal. It becomes tradable only when price breaks out of it, ideally at an important level."
+    },
+    {
+      "file": "cp-momentum_intro",
+      "text": "Candles show not only direction, but also strength. Growing bodies mean a move is strong. Shrinking bodies and growing wicks mean it is getting tired. In this lesson you will learn to read momentum and exhaustion."
+    },
+    {
+      "file": "cp-momentum_0",
+      "text": "Each green candle is bigger than the one before, with tiny wicks. Buyers are getting stronger with every candle. That is momentum."
+    },
+    {
+      "file": "cp-momentum_1",
+      "text": "A small red candle barely dents the move, and the next green candle is big again. Momentum is still intact."
+    },
+    {
+      "file": "cp-momentum_2",
+      "text": "Now the bodies start to shrink. Buyers are still winning each candle, but by less and less."
+    },
+    {
+      "file": "cp-momentum_3",
+      "text": "The upper wicks grow longer, and a red candle closes below its open. Sellers are rejecting the highs. This is exhaustion."
+    },
+    {
+      "file": "cp-momentum_4",
+      "text": "Price rolls over. Traders who bought those tired candles at the top are now trapped."
+    },
+    {
+      "file": "cp-momentum_5",
+      "text": "Hold your trade while bodies grow. When bodies shrink and wicks grow, take profit or tighten your stop. Never enter on exhaustion."
+    },
+    {
+      "file": "tr-bull_intro",
+      "text": "Welcome to trap trading. A trap happens when traders enter a move that quickly fails, and they get stuck in a loss. In this lesson you will learn the bull trap: a breakout above resistance that slams shut."
+    },
+    {
+      "file": "tr-bull_0",
+      "text": "Resistance has held twice. Everyone sees it, and breakout buyers are waiting with buy orders just above it."
+    },
+    {
+      "file": "tr-bull_1",
+      "text": "Price pops above resistance. Breakout buyers rush in and place their stops below the level. This candle is the bait."
+    },
+    {
+      "file": "tr-bull_2",
+      "text": "The very next candle closes back below resistance. There was no follow through at all. The breakout failed: it was a bull trap."
+    },
+    {
+      "file": "tr-bull_3",
+      "text": "The trapped buyers have stops below the level. When price drops, those stops turn into sell orders, and that selling becomes fuel for the move down."
+    },
+    {
+      "file": "tr-bull_4",
+      "text": "Sell when price retests the level from below and fails. Put the stop above the trap high, and target the range low."
+    },
+    {
+      "file": "tr-bull_5",
+      "text": "A breakout that closes back inside quickly is a signal for the other side. The trapped traders are your fuel."
+    },
+    {
+      "file": "tr-bear_intro",
+      "text": "The bear trap is the mirror of the bull trap. Price breaks below support, sellers jump in, and then price reverses straight back up. In this lesson you will learn to trade it."
+    },
+    {
+      "file": "tr-bear_0",
+      "text": "Support has held twice. Breakdown sellers are waiting with sell orders just below it."
+    },
+    {
+      "file": "tr-bear_1",
+      "text": "Price closes below support. Sellers jump in, with stops placed just above the level."
+    },
+    {
+      "file": "tr-bear_2",
+      "text": "The next candle closes back above support. The breakdown failed, so this is a bear trap."
+    },
+    {
+      "file": "tr-bear_3",
+      "text": "The trapped sellers have stops above the level. As price rises, they must buy to close their trades, and that pushes price even higher."
+    },
+    {
+      "file": "tr-bear_4",
+      "text": "Buy when price retests the level from above and holds. Put the stop below the trap low, and target the top of the range."
+    },
+    {
+      "file": "tr-bear_5",
+      "text": "Same logic as the bull trap, on the opposite side. A breakdown that closes back inside is a buy signal, fuelled by trapped sellers."
+    },
+    {
+      "file": "tr-stophunt_intro",
+      "text": "Stop hunts are traps built on stop losses. Equal lows and equal highs collect huge piles of stops, and big players use them to fill their orders. In this lesson you will learn to trade the hunt instead of being hunted."
+    },
+    {
+      "file": "tr-stophunt_0",
+      "text": "Price has bounced from the same low three times. Every buyer put a stop just below those equal lows. That pile of stops is a target."
+    },
+    {
+      "file": "tr-stophunt_1",
+      "text": "One candle spikes below the lows. It triggers all those stops, and big players buy the shares that the stopped traders are forced to sell."
+    },
+    {
+      "file": "tr-stophunt_2",
+      "text": "The candle closes back above the equal lows. That close is the key: it says this was a hunt, not a real breakdown."
+    },
+    {
+      "file": "tr-stophunt_3",
+      "text": "Buy as the next candle confirms, with the stop below the wick of the hunt. The wick low is the extreme that the market already rejected."
+    },
+    {
+      "file": "tr-stophunt_4",
+      "text": "Price runs to the other side of the range, where the next pile of stops is waiting above the highs."
+    },
+    {
+      "file": "tr-stophunt_5",
+      "text": "Trade the hunt, do not be the hunted. Place your own stops beyond logical wicks, never exactly at the most obvious level."
+    },
+    {
+      "file": "tr-confirm_intro",
+      "text": "How do you know if a breakout is a trap or real? In this lesson you will see two breakouts of the same level side by side. One fails, one works, and the difference is a simple checklist."
+    },
+    {
+      "file": "tr-confirm_0",
+      "text": "Resistance has capped price twice. Two breakout attempts are coming. Watch the details."
+    },
+    {
+      "file": "tr-confirm_1",
+      "text": "The first breakout has a long upper wick and closes barely above the level. That is a weak close."
+    },
+    {
+      "file": "tr-confirm_2",
+      "text": "The next candle closes back inside the range. There is no follow through, so it was a trap."
+    },
+    {
+      "file": "tr-confirm_3",
+      "text": "The second breakout is a big body that closes far above the level, and the very next candle keeps going."
+    },
+    {
+      "file": "tr-confirm_4",
+      "text": "Price retests the level from above and holds. Every check passes. This breakout is real."
+    },
+    {
+      "file": "tr-confirm_5",
+      "text": "Before trusting a breakout, check five things: a strong close far beyond the level, follow through, a retest that holds, the higher timeframe trend, and enough room to the next level."
+    },
+    {
       "file": "pa-sr_intro",
       "text": "Support and resistance are the foundation of price action. In this lesson you will learn to draw them as zones, what makes a level strong, and how a broken level flips its role."
     },
@@ -641,6 +1005,174 @@
     {
       "file": "pa-3push_5",
       "text": "Exhaustion moves often travel back to where the second push began. That is the natural first target. If it breaks, the whole trend can unwind."
+    },
+    {
+      "file": "pa-swing-pullback_intro",
+      "text": "Welcome to swing trading. Swing trades last days to weeks and follow the bigger trend. In this lesson you will learn the most reliable swing setup: buying a pullback in an uptrend at the level that used to be resistance, the flip zone."
+    },
+    {
+      "file": "pa-swing-pullback_0",
+      "text": "Start on the daily chart. Price is making higher highs and higher lows, so the trend is up. A swing trader only looks for buys in this market, never sells."
+    },
+    {
+      "file": "pa-swing-pullback_1",
+      "text": "Price broke above an old high that had stopped it before. That old resistance often turns into support when price comes back. We call it the flip zone, and it is where we want to buy."
+    },
+    {
+      "file": "pa-swing-pullback_2",
+      "text": "Do not buy the breakout candle at the top. That is where late buyers get in. Be patient and let price pull back into the flip zone."
+    },
+    {
+      "file": "pa-swing-pullback_3",
+      "text": "Now price dips into the zone and a candle wicks down and closes strongly back above it. Buyers defended the level. That rejection candle is the entry trigger."
+    },
+    {
+      "file": "pa-swing-pullback_4",
+      "text": "Place the stop below the wick of the rejection candle, where the idea is wrong. The first target is the previous high. After that, the trend can carry the trade much further."
+    },
+    {
+      "file": "pa-swing-pullback_5",
+      "text": "Swing trades need patience. After the first target, move the stop up under each new higher low. You stay in while the trend keeps working, and the trailing stop takes you out when it ends."
+    },
+    {
+      "file": "pa-swing-breakout_intro",
+      "text": "Some of the biggest swing moves come out of long, quiet bases. In this lesson you will see how a tight base stores energy, how to enter the breakout safely on the retest, and how to trail your stop to ride the trend."
+    },
+    {
+      "file": "pa-swing-breakout_0",
+      "text": "After a rally, price moves sideways in a tight base. Every dip gets bought and price cannot go much lower. Energy is building, like a spring being pressed down."
+    },
+    {
+      "file": "pa-swing-breakout_1",
+      "text": "A big candle closes clearly above the base. That is the breakout. The stored energy is released and new buyers enter."
+    },
+    {
+      "file": "pa-swing-breakout_2",
+      "text": "Price comes back to the top of the base and holds above it. The old ceiling has become the new floor. That retest is a safer entry than the breakout candle itself."
+    },
+    {
+      "file": "pa-swing-breakout_3",
+      "text": "Buy as the retest holds. Put the stop below the retest low, back inside the base. If price falls back deep into the base, the breakout has failed."
+    },
+    {
+      "file": "pa-swing-breakout_4",
+      "text": "As the trend climbs, each pullback makes a higher low. Move your stop up under each new higher low. You lock in profit step by step without trying to guess the top."
+    },
+    {
+      "file": "pa-swing-breakout_5",
+      "text": "Two kinds of patience make this setup work: waiting for the retest, and holding while the trailing stop does its job."
+    },
+    {
+      "file": "pa-swing-flag_intro",
+      "text": "The bull flag is one of the clearest continuation patterns. A sharp rally, a calm pause, then the next leg up. In this lesson you will learn to spot a good flag, enter the breakout, and set a measured target."
+    },
+    {
+      "file": "pa-swing-flag_0",
+      "text": "First comes the pole: price rallies hard in a few big candles. This shows strong buyers have stepped in."
+    },
+    {
+      "file": "pa-swing-flag_1",
+      "text": "Then price drifts down slowly in a small channel, with small candles. Sellers are weak and buyers are just resting. That calm pullback is the flag."
+    },
+    {
+      "file": "pa-swing-flag_2",
+      "text": "A strong candle closes above the top line of the flag. The trend is resuming. This is the entry."
+    },
+    {
+      "file": "pa-swing-flag_3",
+      "text": "The stop goes below the flag low. If price falls back there, the pattern has failed and you want out."
+    },
+    {
+      "file": "pa-swing-flag_4",
+      "text": "For the target, measure the height of the pole and project it up from the flag low. That measured move is the classic target for the next leg."
+    },
+    {
+      "file": "pa-swing-flag_5",
+      "text": "Good flags are quiet. Small candles, a shallow drift and a short duration. If the flag is long, deep or wild, it is not a bull flag."
+    },
+    {
+      "file": "pa-scalp-orb_intro",
+      "text": "Scalping means very short trades, from minutes to an hour, with small targets. In this lesson you will learn the opening range breakout, a simple scalp used by many day traders at the start of the session."
+    },
+    {
+      "file": "pa-scalp-orb_0",
+      "text": "On a five minute chart, mark the high and the low of the first thirty minutes of the session. This is the opening range. It shows the first balance of the day."
+    },
+    {
+      "file": "pa-scalp-orb_1",
+      "text": "Wait for a candle to close above the range high. A wick above is not enough: many wicks are just stop runs that fall back."
+    },
+    {
+      "file": "pa-scalp-orb_2",
+      "text": "Price dips back to the range high and holds. That retest is your entry. Your stop can sit just inside the range, which keeps the risk small."
+    },
+    {
+      "file": "pa-scalp-orb_3",
+      "text": "Scalps use a fixed target, here two times the risk. You are not looking for a home run, just a clean, repeatable profit."
+    },
+    {
+      "file": "pa-scalp-orb_4",
+      "text": "Price reaches the target within a few candles. Close the trade, write it in your journal, and do not look back."
+    },
+    {
+      "file": "pa-scalp-orb_5",
+      "text": "Scalping needs strict rules. Trade only during the active hours, limit yourself to a few trades a day, and remember that fees and spread take a big bite out of small targets."
+    },
+    {
+      "file": "pa-scalp-range_intro",
+      "text": "When the market is quiet, it often moves sideways in a range. A range scalper buys the bottom and sells the top with tiny stops. In this lesson you will learn when this works, and when to stop."
+    },
+    {
+      "file": "pa-scalp-range_0",
+      "text": "Price is bouncing between a clear high and a clear low, at least twice on each side. The market is balanced. Mark the high, the low and the middle."
+    },
+    {
+      "file": "pa-scalp-range_1",
+      "text": "The middle of the range is random, so never trade there. Only act when price reaches one of the edges, where the risk is small and the target is clear."
+    },
+    {
+      "file": "pa-scalp-range_2",
+      "text": "At the range low, a candle rejects lower prices and closes up. That is the trigger. Buy, with the stop just outside the range."
+    },
+    {
+      "file": "pa-scalp-range_3",
+      "text": "Take half the position at the middle of the range and move the stop to your entry. Then hold the rest to the other edge. This gives a risk free second half."
+    },
+    {
+      "file": "pa-scalp-range_4",
+      "text": "Ranges do not last forever. If a candle closes outside the range and the next candle stays outside, the range is over. Stop fading it and switch to breakout thinking."
+    },
+    {
+      "file": "pa-scalp-range_5",
+      "text": "The whole method fits in one line: edge, rejection, tight stop, middle then edge. Small, repeatable trades."
+    },
+    {
+      "file": "pa-scalp-momentum_intro",
+      "text": "When momentum suddenly appears, beginners chase the big candle. Professionals wait for the first small pause and buy as it breaks. In this lesson you will learn the momentum micro pullback scalp."
+    },
+    {
+      "file": "pa-scalp-momentum_0",
+      "text": "Out of a quiet market, three big green candles appear in a row. Momentum has arrived and buyers are clearly in control."
+    },
+    {
+      "file": "pa-scalp-momentum_1",
+      "text": "Buying the top of the third big candle is a mistake. The stop would be far away and you are buying where early buyers take profit. Wait for one breath."
+    },
+    {
+      "file": "pa-scalp-momentum_2",
+      "text": "One or two small red candles pause the move. Their small bodies show that sellers are weak. This is the micro pullback."
+    },
+    {
+      "file": "pa-scalp-momentum_3",
+      "text": "Enter when price breaks above the high of the pause. Put the stop under the low of the pause. The risk is small and clearly defined."
+    },
+    {
+      "file": "pa-scalp-momentum_4",
+      "text": "Take profit quickly, around one and a half times the risk. Momentum scalps are fast: in, paid, and out."
+    },
+    {
+      "file": "pa-scalp-momentum_5",
+      "text": "Only take the first pullback after a fresh impulse. The second and third pullbacks fail more often, because momentum fades with every push."
     },
     {
       "file": "smc-breaker_intro",

@@ -4,6 +4,7 @@ import '../core/progress.dart';
 import '../core/theme.dart';
 import '../data/models.dart';
 import '../widgets/fade_slide.dart';
+import 'code_practice_screen.dart';
 import 'drill_screen.dart';
 import 'lesson_screen.dart';
 
@@ -114,6 +115,8 @@ class CourseScreen extends StatelessWidget {
                 const SizedBox(height: 22),
                 if (course.drills)
                   FadeSlide(index: 3, child: DrillTile(course: course)),
+                if (practiceLessons(course).isNotEmpty)
+                  FadeSlide(index: 3, child: CodePracticeTile(course: course)),
                 for (var i = 0; i < course.lessons.length; i++)
                   FadeSlide(
                     index: i + 3,
